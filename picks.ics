@@ -1630,117 +1630,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ab87184803-h2h-Brentford@edgeline
-DTSTAMP:20261127T203615Z
+DTSTAMP:20261128T220437Z
 DTSTART:20261128T150000Z
 DTEND:20261128T180000Z
-SUMMARY:Brentford ML +220 at BetMGM · Medium
+SUMMARY:Brentford ML +220 at BetMGM · Won +2.20u
 DESCRIPTION:Soccer · Manchester United vs. Brentford · Sat Nov 28\, 10:00
-  AM ET\nMoneyline: Brentford ML at +220 (BetMGM). Our probability 44.6% fr
- om game data\, the price implies 31.3%\, edge +13.4 pts\, EV +42.9% per un
- it. Confidence: Medium.\nOur probability is 44.6%\, from the game data: th
- is season's results and margins\, recent form\, rest\, the injury report a
- nd home edge (projected margin -0.3 for the home side). BetMGM offers +220
- \, which implies only 31.3%. Its bar is 10.3 points: the model's own margi
- n of error on this side\, with 11 games behind the thinner team (±0.47 go
- als on the margin). It clears it by 3.1. Not graded against other books' p
- rices\; for reference the market makes it 31.9%.\nWhat supports it:\n- Man
- chester United rate -0.2 a game over 11 (1-5)\, Brentford +0.4 over 11 (4-
- 2)\; last season +0.5 and +0.1 a game.\n- Manchester United trending: last
-  five -1.8 vs -0.8 on the season.\n- Brentford are rested (5 days).\n- Pro
- jected margin +0.3 for Brentford.\nWhat could go wrong:\n- Home edge +0.2 
- for Manchester United.\n- Manchester United are rested (6 days).\n- Weathe
- r at kickoff: Drizzle\, 47°F\, wind 15 mph\, 100% rain. Rough conditions 
- add variance.\nVerdict: The game data lines up behind this side at this pr
- ice.\nPrices: BetMGM +220\, BetRivers +215\, Bovada +210\, DraftKings +205
- \, BetOnline.ag +204 and 2 more.\nFull breakdown: https://ajur21.github.io
- /edgeline-ai/picks.html#ab87184803-h2h-Brentford
+  AM ET\nMoneyline: Brentford ML at +220 (BetMGM). Won +2.20u.\nFinal: 4-0\
+ nClosing line value: +1.7 pts (closed +190\, DraftKings close (ESPN)).\nRe
+ cord and every graded lean: https://ajur21.github.io/edgeline-ai/performan
+ ce.html
 LOCATION:Old Trafford\, Manchester
-URL:https://ajur21.github.io/edgeline-ai/picks.html#ab87184803-h2h-Brentfor
- d
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261127T203615Z
+LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Brentford ML +220 at BetMGM · Medium
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e98180af14-h2h-Charlotte-FC@edgeline
-DTSTAMP:20261128T140715Z
-DTSTART:20261128T173000Z
-DTEND:20261128T203000Z
-SUMMARY:Charlotte FC ML +168 at BetOnline.ag · High
-DESCRIPTION:Soccer · Charlotte FC vs. Chicago Fire · Sat Nov 28\, 12:30 P
- M ET\nMoneyline: Charlotte FC ML at +168 (BetOnline.ag). Our probability 5
- 2.4% from game data\, the price implies 37.3%\, edge +15.1 pts\, EV +40.6%
-  per unit. Confidence: High.\nOur probability is 52.4%\, from the game dat
- a: this season's results and margins\, recent form\, rest\, the injury rep
- ort and home edge (projected margin +0.7 for the home side). BetOnline.ag 
- offers +168\, which implies only 37.3%. Its bar is 7.4 points: the model's
-  own margin of error on this side\, with 35 games behind the thinner team 
- (±0.31 goals on the margin). It clears it by 7.7. Not graded against othe
- r books' prices\; for reference the market makes it 35.7%.\nWhat supports 
- it:\n- Charlotte FC rate +0.4 a game over 35 (16-10)\, Chicago Fire +0.2 o
- ver 35 (16-12)\; last season +0.2 and +0.2 a game.\n- Charlotte FC trendin
- g: last five +1.6 vs +0.5 on the season.\n- Home edge +0.5 for Charlotte F
- C.\n- Projected margin +0.7 for Charlotte FC.\n- A better price is availab
- le now: +170 at Bovada.\nVerdict: The game data lines up behind this side 
- at this price.\nPrices: Bovada +170\, BetOnline.ag +168\, FanDuel +165\, C
- aesars +162\, BetMGM +160 and 5 more.\nFull breakdown: https://ajur21.gith
- ub.io/edgeline-ai/picks.html#e98180af14-h2h-Charlotte-FC
-LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
-URL:https://ajur21.github.io/edgeline-ai/picks.html#e98180af14-h2h-Charlott
- e-FC
-CATEGORIES:Soccer
-LAST-MODIFIED:20261128T140715Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Charlotte FC ML +168 at BetOnline.ag · High
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9d23f6ad21-totals-Under@edgeline
-DTSTAMP:20261127T203615Z
-DTSTART:20261128T173000Z
-DTEND:20261128T203000Z
-SUMMARY:Under 3 goals -105 at Bovada · Low
-DESCRIPTION:Soccer · Ipswich Town vs. Aston Villa · Sat Nov 28\, 12:30 PM
-  ET\nTotal: Under 3 goals at -105 (Bovada). Our probability 57.2% from gam
- e data\, the price implies 51.2%\, edge +6.0 pts\, EV +11.7% per unit. Con
- fidence: Lean.\nOur probability at 3 is 57.2%\, from the game data: this s
- eason's results and margins\, recent form\, rest\, the injury report and h
- ome edge (projected total 2.8). Bovada offers -105\, which implies only 51
- .2%. Its bar is 5.7 points: the model's own margin of error on this side\,
-  with 11 games behind the thinner team (±0.18 goals on the total). It cle
- ars it by 0.4. Not graded against other books' prices\; for reference the 
- market makes it 50.5%.\nWhat supports it:\n- Combined scoring 3.4 a game i
- n Ipswich Town's games\, 2.8 in Aston Villa's (league average 2.8).\n- Pro
- jected total 2.8 against 3.\n- Weather at kickoff: Drizzle\, 42°F\, wind 
- 12 mph\, 79% rain. Wind\, rain or cold suppresses scoring.\nVerdict: The g
- ame data lines up behind this side at this price.\nPrices: Bovada -105\, B
- etOnline.ag -105.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pi
- cks.html#9d23f6ad21-totals-Under
-LOCATION:Portman Road\, Ipswich
-URL:https://ajur21.github.io/edgeline-ai/picks.html#9d23f6ad21-totals-Under
-CATEGORIES:Soccer
-LAST-MODIFIED:20261127T203615Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 3 goals -105 at Bovada · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-11-28@edgeline
-DTSTAMP:20261128T140715Z
+DTSTAMP:20261128T220437Z
 DTSTART:20261128T173000Z
 DTEND:20261129T031000Z
 SUMMARY:Parlay lean of the day: 2 legs +230 at Bovada
@@ -1750,7 +1658,7 @@ DESCRIPTION:All legs priced at Bovada. Fair 38.8%\, implied 30.3%\, EV +27.
  very parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261128T140715Z
+LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1760,11 +1668,46 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:e98180af14-h2h-Charlotte-FC@edgeline
+DTSTAMP:20261128T220437Z
+DTSTART:20261128T173000Z
+DTEND:20261128T203000Z
+SUMMARY:Charlotte FC ML +168 at BetOnline.ag · Won +1.68u
+DESCRIPTION:Soccer · Charlotte FC vs. Chicago Fire · Sat Nov 28\, 12:30 P
+ M ET\nMoneyline: Charlotte FC ML at +168 (BetOnline.ag). Won +1.68u.\nFina
+ l: 1-2\nClosing line value: -3.7 pts (closed +175\, DraftKings close (ESPN
+ )).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/pe
+ rformance.html
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:Soccer
+LAST-MODIFIED:20261128T220437Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d23f6ad21-totals-Under@edgeline
+DTSTAMP:20261128T220437Z
+DTSTART:20261128T173000Z
+DTEND:20261128T203000Z
+SUMMARY:Under 3 goals -105 at Bovada · Lost -1.00u
+DESCRIPTION:Soccer · Ipswich Town vs. Aston Villa · Sat Nov 28\, 12:30 PM
+  ET\nTotal: Under 3 goals at -105 (Bovada). Lost -1.00u.\nFinal: 2-2\nThe 
+ line moved toward the lean before close.\nRecord and every graded lean: ht
+ tps://ajur21.github.io/edgeline-ai/performance.html
+LOCATION:Portman Road\, Ipswich
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:Soccer
+LAST-MODIFIED:20261128T220437Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6a172659dc-spreads-Vegas-Golden-Knights@edgeline
 DTSTAMP:20261128T140715Z
 DTSTART:20261128T211000Z
 DTEND:20261129T001000Z
-SUMMARY:Vegas Golden Knights -1.5 +210 at BetRivers · Low
+SUMMARY:Vegas Golden Knights -1.5 +210 at BetRivers · in play
 DESCRIPTION:NHL · Montréal Canadiens @ Vegas Golden Knights · Sat Nov 28
  \, 4:10 PM ET\nPuck line: Vegas Golden Knights -1.5 at +210 (BetRivers). O
  ur probability 39.7% from game data\, the price implies 32.3%\, edge +7.4 
@@ -1798,18 +1741,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261128T140715Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Vegas Golden Knights -1.5 +210 at BetRivers · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:43752672d2-h2h-New-England-Revolution@edgeline
 DTSTAMP:20261128T140715Z
 DTSTART:20261128T213000Z
 DTEND:20261129T003000Z
-SUMMARY:New England Revolution ML +460 at BetRivers · Low
+SUMMARY:New England Revolution ML +460 at BetRivers · in play
 DESCRIPTION:Soccer · Philadelphia Union vs. New England Revolution · Sat 
  Nov 28\, 4:30 PM ET\nMoneyline: New England Revolution ML at +460 (BetRive
  rs). Our probability 25.2% from game data\, the price implies 17.9%\, edge
@@ -1836,15 +1774,10 @@ CATEGORIES:Soccer
 LAST-MODIFIED:20261128T140715Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:New England Revolution ML +460 at BetRivers · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:274d3542bf-spreads-Winnipeg-Jets@edgeline
-DTSTAMP:20261128T140715Z
+DTSTAMP:20261128T220437Z
 DTSTART:20261129T001000Z
 DTEND:20261129T031000Z
 SUMMARY:Winnipeg Jets +1.5 -135 at DraftKings · Medium
@@ -1868,14 +1801,14 @@ DESCRIPTION:NHL · Winnipeg Jets @ New Jersey Devils · Sat Nov 28\, 7:10 P
  or New Jersey Devils.\n- Winnipeg Jets without Dylan DeMelo (D)\, Isak Ros
  en (RW)\, Vladislav Namestnikov (C) (+0.2).\n- Projected margin -0.2 for W
  innipeg Jets against +1.5.\nVerdict: The game data lines up behind this si
- de at this price.\nPrices: theScore Bet -135\, ESPN BET -135\, Caesars -13
- 9\, BetMGM -140\, FanDuel -144 and 3 more.\nFull breakdown: https://ajur21
- .github.io/edgeline-ai/picks.html#274d3542bf-spreads-Winnipeg-Jets
+ de at this price.\nPrices: theScore Bet -135\, Caesars -150\, Bovada -150\
+ , BetRivers -152\, DraftKings -155 and 3 more.\nFull breakdown: https://aj
+ ur21.github.io/edgeline-ai/picks.html#274d3542bf-spreads-Winnipeg-Jets
 LOCATION:Prudential Center\, Newark
 URL:https://ajur21.github.io/edgeline-ai/picks.html#274d3542bf-spreads-Winn
  ipeg-Jets
 CATEGORIES:NHL
-LAST-MODIFIED:20261128T140715Z
+LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1886,7 +1819,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2eb8dba3fd-totals-Under@edgeline
-DTSTAMP:20261128T140715Z
+DTSTAMP:20261128T220437Z
 DTSTART:20261129T001000Z
 DTEND:20261129T031000Z
 SUMMARY:Under 6.5 +117 at BetOnline.ag · Low
@@ -1905,14 +1838,14 @@ DESCRIPTION:NHL · Toronto Maple Leafs @ Pittsburgh Penguins · Sat Nov 28\
  (RW)\, lower body\; Nick Robertson (LW)\, lower body and 13 more. Fewer he
  althy scorers leans under.\n- Pittsburgh Penguins and Toronto Maple Leafs 
  on a back-to-back\; tired legs lean under.\nVerdict: The game data lines u
- p behind this side at this price.\nPrices: BetOnline.ag +117\, PointsBet +
- 115\, DraftKings +114\, FanDuel +112\, Bovada +112 and 6 more.\nFull break
+ p behind this side at this price.\nPrices: BetOnline.ag +117\, Bovada +115
+ \, PointsBet +115\, DraftKings +114\, Caesars +111 and 6 more.\nFull break
  down: https://ajur21.github.io/edgeline-ai/picks.html#2eb8dba3fd-totals-Un
  der
 LOCATION:PPG Paints Arena\, Pittsburgh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2eb8dba3fd-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261128T140715Z
+LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1923,7 +1856,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:13c3edd2c9-totals-Under@edgeline
-DTSTAMP:20261128T140715Z
+DTSTAMP:20261128T220437Z
 DTSTART:20261129T001000Z
 DTEND:20261129T031000Z
 SUMMARY:Under 6.5 +117 at BetOnline.ag · Low
@@ -1938,19 +1871,19 @@ DESCRIPTION:NHL · Washington Capitals @ St Louis Blues · Sat Nov 28\, 7:1
  books' prices\; for reference the market makes it 44.9%.\nWhat supports it
  :\n- Combined scoring 6.6 a game in St Louis Blues's games\, 7.5 in Washin
  gton Capitals's (league average 6.4).\n- A better price is now available: 
- +124 at DraftKings.\n- A better price is available now: +125 at PointsBet.
- \n- Scorers out: Jimmy Snuggerud (RW)\, upper body\; Brandon Carlo (D)\, l
- ower body\; Torey Krug (D)\, ankle and 4 more. Fewer healthy scorers leans
-  under.\n- St Louis Blues and Washington Capitals on a back-to-back\; tire
- d legs lean under.\nWhat could go wrong:\n- Projected total 6.52 against 6
- .5.\nVerdict: The game data lines up behind this side at this price.\nPric
- es: PointsBet +125\, DraftKings +124\, ESPN BET +120\, FanDuel +118\, BetO
- nline.ag +117 and 4 more.\nFull breakdown: https://ajur21.github.io/edgeli
- ne-ai/picks.html#13c3edd2c9-totals-Under
+ +124 at DraftKings.\n- A better price is available now: +128 at FanDuel.\n
+ - Scorers out: Jimmy Snuggerud (RW)\, upper body\; Brandon Carlo (D)\, low
+ er body\; Torey Krug (D)\, ankle and 4 more. Fewer healthy scorers leans u
+ nder.\n- St Louis Blues and Washington Capitals on a back-to-back\; tired 
+ legs lean under.\nWhat could go wrong:\n- Projected total 6.52 against 6.5
+ .\nVerdict: The game data lines up behind this side at this price.\nPrices
+ : FanDuel +128\, ESPN BET +125\, PointsBet +125\, DraftKings +124\, BetOnl
+ ine.ag +117 and 4 more.\nFull breakdown: https://ajur21.github.io/edgeline
+ -ai/picks.html#13c3edd2c9-totals-Under
 LOCATION:Enterprise Center\, St. Louis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#13c3edd2c9-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261128T140715Z
+LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1961,7 +1894,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b6e5d5ff4-totals-Over@edgeline
-DTSTAMP:20261128T140715Z
+DTSTAMP:20261128T220437Z
 DTSTART:20261129T004000Z
 DTEND:20261129T034000Z
 SUMMARY:Over 5.5 -117 at BetRivers · Low
@@ -1982,13 +1915,13 @@ DESCRIPTION:NHL · New York Islanders @ Philadelphia Flyers · Sat Nov 28\,
  ebenkin (RW)\, back\; Kyle Palmieri (C)\, knee and 2 more. Fewer healthy s
  corers leans under.\n- Philadelphia Flyers and New York Islanders on a bac
  k-to-back\; tired legs lean under.\nVerdict: More working against this one
-  than for it\; size down.\nPrices: BetRivers -117\, Unibet -128\, DraftKin
- gs -130\, FanDuel -130\, PointsBet -130 and 2 more.\nFull breakdown: https
+  than for it\; size down.\nPrices: BetRivers -117\, PointsBet -125\, FanDu
+ el -128\, Unibet -128\, DraftKings -130 and 2 more.\nFull breakdown: https
  ://ajur21.github.io/edgeline-ai/picks.html#2b6e5d5ff4-totals-Over
 LOCATION:Xfinity Mobile Arena\, Philadelphia
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2b6e5d5ff4-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261128T140715Z
+LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1999,7 +1932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0ee85d9195-h2h-Draw@edgeline
-DTSTAMP:20261128T140715Z
+DTSTAMP:20261128T220437Z
 DTSTART:20261129T013000Z
 DTEND:20261129T043000Z
 SUMMARY:Draw +350 at FanDuel · Low
@@ -2017,13 +1950,13 @@ DESCRIPTION:Soccer · Los Angeles FC vs. St. Louis City SC · Sat Nov 28\,
  geles FC trending: last five -0.8 vs +0.3 on the season.\n- St. Louis City
   SC trending: last five -0.6 vs +0.3 on the season.\n- Home edge +0.5 for 
  Los Angeles FC.\nVerdict: More working against this one than for it\; size
-  down.\nPrices: BetOnline.ag +350\, theScore Bet +340\, ESPN BET +340\, Bo
- vada +335\, FanDuel +330 and 5 more.\nFull breakdown: https://ajur21.githu
+  down.\nPrices: BetOnline.ag +350\, Bovada +340\, theScore Bet +340\, ESPN
+  BET +340\, FanDuel +330 and 5 more.\nFull breakdown: https://ajur21.githu
  b.io/edgeline-ai/picks.html#0ee85d9195-h2h-Draw
 LOCATION:BMO Stadium\, Los Angeles\, California
 URL:https://ajur21.github.io/edgeline-ai/picks.html#0ee85d9195-h2h-Draw
 CATEGORIES:Soccer
-LAST-MODIFIED:20261128T140715Z
+LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

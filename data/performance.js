@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-11-28",
   "windowDays": 30,
   "record": {
-    "wins": 46,
-    "losses": 39,
+    "wins": 48,
+    "losses": 40,
     "pushes": 0
   },
-  "units": 15.66,
-  "roi": 18.4,
-  "avgEdge": 8.3,
-  "graded": 85,
+  "units": 18.54,
+  "roi": 21.1,
+  "avgEdge": 8.4,
+  "graded": 88,
   "daily": [
     {
       "date": "2026-11-05",
@@ -97,6 +97,10 @@ window.PERF_DATA = {
     {
       "date": "2026-11-27",
       "units": 15.66
+    },
+    {
+      "date": "2026-11-28",
+      "units": 18.54
     }
   ],
   "bySport": [
@@ -112,8 +116,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 12.46,
-      "record": "11-7"
+      "units": 15.34,
+      "record": "13-8"
     },
     {
       "sport": "NFL",
@@ -122,6 +126,51 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-28",
+      "sport": "Soccer",
+      "event": "Ipswich Town vs. Aston Villa",
+      "pick": "Under 3 goals",
+      "odds": -105,
+      "result": "Loss",
+      "units": -1,
+      "clv": null,
+      "closeOdds": 135,
+      "closeLine": 2.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "toward",
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-28",
+      "sport": "Soccer",
+      "event": "Charlotte FC vs. Chicago Fire",
+      "pick": "Charlotte FC ML",
+      "odds": 168,
+      "result": "Win",
+      "units": 1.68,
+      "clv": -0.0368,
+      "closeOdds": 175,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-28",
+      "sport": "Soccer",
+      "event": "Manchester United vs. Brentford",
+      "pick": "Brentford ML",
+      "odds": 220,
+      "result": "Win",
+      "units": 2.2,
+      "clv": 0.0171,
+      "closeOdds": 190,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-11-27",
       "sport": "Soccer",
@@ -253,51 +302,6 @@ window.PERF_DATA = {
       "clv": 0.0187,
       "closeOdds": -135,
       "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-24",
-      "sport": "NHL",
-      "event": "Vegas Golden Knights @ Edmonton Oilers",
-      "pick": "Edmonton Oilers ML",
-      "odds": 109,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0002,
-      "closeOdds": 100,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-23",
-      "sport": "NFL",
-      "event": "Cincinnati Bengals @ Washington Commanders",
-      "pick": "Washington Commanders ML",
-      "odds": 250,
-      "result": "Win",
-      "units": 2.5,
-      "clv": -0.0005,
-      "closeOdds": 237,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-23",
-      "sport": "NBA",
-      "event": "Phoenix Suns @ New Orleans Pelicans",
-      "pick": "Phoenix Suns ML",
-      "odds": -146,
-      "result": "Win",
-      "units": 0.68,
-      "clv": -0.0095,
-      "closeOdds": -155,
-      "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -450,6 +454,13 @@ window.PERF_DATA = {
       "wins": 3,
       "losses": 1,
       "pushes": 0
+    },
+    {
+      "date": "2026-11-28",
+      "units": 2.88,
+      "wins": 2,
+      "losses": 1,
+      "pushes": 0
     }
   ],
   "potd": {
@@ -570,25 +581,25 @@ window.PERF_DATA = {
     "n": 21
   },
   "clv": {
-    "n": 77,
+    "n": 79,
     "avg": -0.91,
-    "beat": 24,
-    "beatPct": 31.2,
-    "graded": 85,
-    "lineToward": 2,
+    "beat": 25,
+    "beatPct": 31.6,
+    "graded": 88,
+    "lineToward": 3,
     "lineAway": 6,
-    "espnCloses": 85,
+    "espnCloses": 88,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 46,
-      "losses": 39,
+      "wins": 48,
+      "losses": 40,
       "pushes": 0,
-      "units": 15.66,
-      "n": 85,
-      "roi": 18.4,
-      "pending": 10,
+      "units": 18.54,
+      "n": 88,
+      "roi": 21.1,
+      "pending": 7,
       "since": "2026-11-05"
     },
     "price": {
