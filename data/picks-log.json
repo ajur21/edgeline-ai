@@ -44847,8 +44847,8 @@
    "Edge 16.5 points over the price, 5.8 past its bar of 10.7",
    "Market reference 29.4%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-11-29T01:30:16.096Z",
   "availability": null,
   "current": {
@@ -45279,7 +45279,30 @@
      "fair": 0.3159
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "34-30",
+  "finalScore": {
+   "home": 30,
+   "away": 34
+  },
+  "gradedAt": "2026-11-29T22:05:25.865Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401873088",
+   "line": null,
+   "odds": 178,
+   "fair": 0.3458,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -135,
+    "fair": 0.5514
+   },
+   "samples": 2
+  },
+  "clv": 0.0381,
+  "lineMove": null
  },
  {
   "key": "69a1dbe9de3d3212c3a7a55be5d204ab|h2h|Arizona Cardinals|null",
@@ -46734,8 +46757,8 @@
    "Edge 11.6 points over the price, 1.3 past its bar of 10.3",
    "Market reference 29.3%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-11-29T14:07:25.522Z",
   "availability": null,
   "current": {
@@ -47045,7 +47068,30 @@
     "best": 230,
     "n": 8
    }
-  ]
+  ],
+  "result": "Loss",
+  "score": "23-12",
+  "finalScore": {
+   "home": 12,
+   "away": 23
+  },
+  "gradedAt": "2026-11-29T22:05:25.865Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401873089",
+   "line": null,
+   "odds": 243,
+   "fair": 0.2799,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -125,
+    "fair": 0.5325
+   },
+   "samples": 1
+  },
+  "clv": -0.0231,
+  "lineMove": null
  },
  {
   "type": "prop",
@@ -47101,13 +47147,14 @@
   ],
   "proj": 9.4,
   "linesAt": "2026-11-29T14:08:46.510Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
+  "status": "graded",
+  "actual": 12,
+  "result": "Win",
+  "units": 0.79,
   "lockedAt": "2026-11-29T14:09:43.216Z",
   "potd": "2026-11-29",
-  "potdAt": "2026-11-29T14:09:43.216Z"
+  "potdAt": "2026-11-29T14:09:43.216Z",
+  "gradedAt": "2026-11-29T22:05:25.865Z"
  },
  {
   "type": "prop",
@@ -47229,8 +47276,8 @@
    "theScore Bet": -400,
    "BetOnline.ag": -380,
    "BetRivers": -400,
-   "Bovada": -350,
-   "Unibet": -400,
+   "Bovada": -390,
+   "Unibet": -417,
    "Caesars": -450,
    "PointsBet": -370,
    "ESPN BET": -400
@@ -47490,7 +47537,14 @@
    "note": null,
    "swing": null,
    "changes": [],
-   "checkedAt": null
+   "checkedAt": "2026-11-29T22:05:25.865Z",
+   "read": {
+    "at": "2026-11-29T22:05:25.865Z",
+    "report": {
+     "label": "5:00 PM ET",
+     "at": "2026-11-29T22:00:00.000Z"
+    }
+   }
   },
   "current": {
    "at": "2026-11-29T20:36:15.455Z",
@@ -47663,7 +47717,7 @@
       "home": -112,
       "away": -108
      },
-     "total": 219.5,
+     "total": 220.5,
      "totalOdds": {
       "over": -110,
       "under": -110
@@ -47725,10 +47779,10 @@
    },
    "now": {
     "line": null,
-    "odds": -318
+    "odds": -319
    },
    "moved": "away",
-   "label": "The market (8 books) opened -967, now -318"
+   "label": "The market (8 books) opened -967, now -319"
   },
   "breakdown": {
    "tier": "Medium",
@@ -47748,7 +47802,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 75.4% (-2.4 points against the best price). For reference only.",
     "Market: DraftKings opened -356, now -380, moving toward this side since the open.",
-    "Market: The market (8 books) opened -967, now -318, the consensus moving against this side since the open.",
+    "Market: The market (8 books) opened -967, now -319, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: Minnesota Timberwolves 14-6 · Sacramento Kings 2-16 · Golden 1 Center, Sacramento."
    ],
@@ -47758,28 +47812,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "12MYesV58uUvNt9lesHR",
-   "at": "2026-11-29T20:36:15.455Z",
+   "at": "2026-11-29T22:05:25.865Z",
    "books": {
     "FanDuel": -375,
-    "Unibet": -400,
+    "Unibet": -417,
     "Caesars": -450,
     "PointsBet": -370,
     "DraftKings": -380,
     "BetMGM": -375,
     "ESPN BET": -400,
-    "Bovada": -350
+    "Bovada": -390
    },
    "n": 8,
    "best": {
-    "book": "Bovada",
-    "odds": -350
+    "book": "PointsBet",
+    "odds": -370
    },
-   "fair": 0.7602,
+   "fair": 0.7626,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": -318,
-    "fair": 0.7608,
+    "odds": -319,
+    "fair": 0.7613,
     "sameLine": true
    },
    "open": {
@@ -47788,12 +47842,12 @@
    },
    "now": {
     "line": null,
-    "odds": -318
+    "odds": -319
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-11-29T20:36:15.455Z",
+  "pricesAt": "2026-11-29T22:05:25.865Z",
   "sgoHistory": [
    {
     "at": "2026-11-29T20:36:15.455Z",
@@ -47802,6 +47856,15 @@
     "line": null,
     "odds": -318,
     "best": -350,
+    "n": 8
+   },
+   {
+    "at": "2026-11-29T22:05:25.865Z",
+    "fair": 0.7626,
+    "vendorFair": 0.7613,
+    "line": null,
+    "odds": -319,
+    "best": -370,
     "n": 8
    }
   ]

@@ -1879,7 +1879,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-11-29@edgeline
-DTSTAMP:20261129T203615Z
+DTSTAMP:20261129T220525Z
 DTSTART:20261129T180000Z
 DTEND:20261130T002500Z
 SUMMARY:Parlay lean of the day: 2 legs +254 at Caesars
@@ -1890,7 +1890,7 @@ DESCRIPTION:All legs priced at Caesars. Fair 34.8%\, implied 28.2%\, EV +23
  https://ajur21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261129T203615Z
+LAST-MODIFIED:20261129T220525Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1901,97 +1901,57 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prop-NFL-401873090-4362619-car-under-18.5@edgeline
-DTSTAMP:20261129T140943Z
+DTSTAMP:20261129T220525Z
 DTSTART:20261129T180000Z
 DTEND:20261129T210000Z
 SUMMARY:Lean of the day: Chris Rodriguez Jr. under 18.5 carries -127 at Dra
- ftKings · in play
+ ftKings · Won +0.79u
 DESCRIPTION:NFL · Tennessee Titans @ Jacksonville Jaguars · Sun Nov 29\, 
  1:00 PM ET\nPlayer prop: Chris Rodriguez Jr. under 18.5 carries at -127 (D
  raftKings). Our chance 59.7% (the model's own 86.4%\, cut to the 27% of an
   edge that graded props have borne out)\, the price implies 55.9%\, EV +6.
- 7% per unit. Grade: High.\n- Stayed under 18.5 in 10 of the last 10\n- Pro
- jects 9.4 (8.9 carries a game\, +3% at home\; season 6.3)\nEvery prop\, ra
- nked: https://ajur21.github.io/edgeline-ai/props.html
-URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+ 7% per unit. Grade: High.\nWon +0.79u: finished on 12 carries\, graded on 
+ the box score.\nRecord and every graded lean: https://ajur21.github.io/edg
+ eline-ai/performance.html
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL,Prop
-LAST-MODIFIED:20261129T140943Z
+LAST-MODIFIED:20261129T220525Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9da808e36-h2h-Indianapolis-Colts@edgeline
-DTSTAMP:20261129T140725Z
+DTSTAMP:20261129T220525Z
 DTSTART:20261129T180000Z
 DTEND:20261129T210000Z
-SUMMARY:Indianapolis Colts ML +225 at theScore Bet · in play
+SUMMARY:Indianapolis Colts ML +225 at theScore Bet · Lost -1.00u
 DESCRIPTION:NFL · New York Giants @ Indianapolis Colts · Sun Nov 29\, 1:0
- 0 PM ET\nMoneyline: Indianapolis Colts ML at +225 (theScore Bet). Our prob
- ability 47.3% from game data\, the price implies 30.8%\, edge +16.5 pts\, 
- EV +53.8% per unit. Confidence: High.\nOur probability is 47.3%\, from the
-  game data: this season's results and margins\, recent form\, rest\, the i
- njury report and home edge (projected margin -1 for the home side). theSco
- re Bet offers +225\, which implies only 30.8%. Its bar is 10.7 points: the
-  model's own margin of error on this side\, with 10 games behind the thinn
- er team (±3.93 points on the margin). It clears it by 5.8. Not graded aga
- inst other books' prices\; for reference the market makes it 29.4%.\nWhat 
- supports it:\n- J.J. McCarthy starts for New York Giants: -0.1 EPA a dropb
- ack against -0.04 behind their numbers (-1.8 points).\n- Home edge +2.1 fo
- r Indianapolis Colts.\n- Indianapolis Colts rested longer (10 days against
-  7\, +0.5).\n- New York Giants without Elijah Campbell (S)\, Shelby Harris
-  (DT)\, Greg Newsome II (CB) (+1.7).\nWhat could go wrong:\n- Indianapolis
-  Colts rate -2.9 and New York Giants -1.1 points a game against their sche
- dules (this season's results\, last season carried over)\; EPA a play -0.0
- 9 and -0.02 net of defence (nflverse).\n- Anthony Richardson starts for In
- dianapolis Colts: -0.11 EPA a dropback against -0.06 behind their numbers 
- (-1.6 points).\n- Indianapolis Colts without Jerry Tillery (DT)\, Jalen Tr
- avis (OT)\, Will Mallory (TE) and 3 more (-2.9).\n- Projected margin -1 fo
- r Indianapolis Colts.\nVerdict: The game data lines up behind this side at
-  this price.\nPrices: theScore Bet +225\, BetOnline.ag +219\, FanDuel +210
- \, ESPN BET +210\, DraftKings +208 and 6 more.\nFull breakdown: https://aj
- ur21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianapolis-Colts
+ 0 PM ET\nMoneyline: Indianapolis Colts ML at +225 (theScore Bet). Lost -1.
+ 00u.\nFinal: 34-30\nClosing line value: +3.8 pts (closed +178\, DraftKings
+  close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/ed
+ geline-ai/performance.html
 LOCATION:Lucas Oil Stadium\, Indianapolis
-URL:https://ajur21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianap
- olis-Colts
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL
-LAST-MODIFIED:20261129T140725Z
+LAST-MODIFIED:20261129T220525Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5ea0e3ea59-h2h-Miami-Dolphins@edgeline
-DTSTAMP:20261129T140725Z
+DTSTAMP:20261129T220525Z
 DTSTART:20261129T180000Z
 DTEND:20261129T210000Z
-SUMMARY:Miami Dolphins ML +230 at theScore Bet · in play
+SUMMARY:Miami Dolphins ML +230 at theScore Bet · Lost -1.00u
 DESCRIPTION:NFL · New York Jets @ Miami Dolphins · Sun Nov 29\, 1:00 PM E
- T\nMoneyline: Miami Dolphins ML at +230 (theScore Bet). Our probability 41
- .9% from game data\, the price implies 30.3%\, edge +11.6 pts\, EV +38.3% 
- per unit. Confidence: Lean.\nOur probability is 41.9%\, from the game data
- : this season's results and margins\, recent form\, rest\, the injury repo
- rt and home edge (projected margin -2.9 for the home side). theScore Bet o
- ffers +230\, which implies only 30.3%. Its bar is 10.3 points: the model's
-  own margin of error on this side\, with 10 games behind the thinner team 
- (±3.86 points on the margin). It clears it by 1.3. Not graded against oth
- er books' prices\; for reference the market makes it 29.3%.\nWhat supports
-  it:\n- Miami Dolphins rate -4.2 and New York Jets -4.8 points a game agai
- nst their schedules (this season's results\, last season carried over)\; E
- PA a play -0.08 and -0.04 net of defence (nflverse).\n- Home edge +2.1 for
-  Miami Dolphins.\n- New York Jets without Omar Cooper Jr. (WR) (+0.6).\nWh
- at could go wrong:\n- Kyle McCord starts for Miami Dolphins: -0.14 EPA a d
- ropback against -0.02 behind their numbers (-3.4 points).\n- Geno Smith st
- arts for New York Jets: -0.02 EPA a dropback against -0.06 behind their nu
- mbers (+1.3 points).\n- Miami Dolphins without Bradley Pinion (P)\, Jared 
- Wayne (WR)\, JuJu Brents (CB) (-1.1).\n- Projected margin -2.9 for Miami D
- olphins.\nVerdict: More working against this one than for it\; size down.\
- nPrices: theScore Bet +230\, ESPN BET +230\, DraftKings +227\, BetOnline.a
- g +226\, FanDuel +225 and 6 more.\nFull breakdown: https://ajur21.github.i
- o/edgeline-ai/picks.html#5ea0e3ea59-h2h-Miami-Dolphins
+ T\nMoneyline: Miami Dolphins ML at +230 (theScore Bet). Lost -1.00u.\nFina
+ l: 23-12\nClosing line value: -2.3 pts (closed +243\, DraftKings close (ES
+ PN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/
+ performance.html
 LOCATION:Hard Rock Stadium\, Miami Gardens
-URL:https://ajur21.github.io/edgeline-ai/picks.html#5ea0e3ea59-h2h-Miami-Do
- lphins
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL
-LAST-MODIFIED:20261129T140725Z
+LAST-MODIFIED:20261129T220525Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2000,7 +1960,7 @@ UID:69a1dbe9de-h2h-Arizona-Cardinals@edgeline
 DTSTAMP:20261129T203615Z
 DTSTART:20261129T212500Z
 DTEND:20261130T002500Z
-SUMMARY:Arizona Cardinals ML +276 at DraftKings · High
+SUMMARY:Arizona Cardinals ML +276 at DraftKings · in play
 DESCRIPTION:NFL · Washington Commanders @ Arizona Cardinals · Sun Nov 29\
  , 4:25 PM ET\nMoneyline: Arizona Cardinals ML at +276 (DraftKings). Our pr
  obability 42.6% from game data\, the price implies 26.6%\, edge +16.0 pts\
@@ -2028,15 +1988,10 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261129T203615Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Arizona Cardinals ML +276 at DraftKings · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99e180a053-h2h-Minnesota-Timberwolves@edgeline
-DTSTAMP:20261129T203615Z
+DTSTAMP:20261129T220525Z
 DTSTART:20261130T021000Z
 DTEND:20261130T051000Z
 SUMMARY:Minnesota Timberwolves ML -350 at Bovada · Medium
@@ -2059,15 +2014,15 @@ DESCRIPTION:NBA · Minnesota Timberwolves @ Sacramento Kings · Sun Nov 29\
  ithout LaMelo Ball (G)\, Jaylen Clark (G)\, Anthony Edwards (G) (+3.5)\, o
  ut per the 3:30 PM ET official report.\n- Minnesota Timberwolves have Rudy
   Gobert (C) questionable per the 3:30 PM ET official report.\nVerdict: Mor
- e working against this one than for it\; size down.\nPrices: Bovada -350\,
-  PointsBet -370\, FanDuel -375\, BetMGM -375\, DraftKings -380 and 6 more.
- \nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#99e180a0
- 53-h2h-Minnesota-Timberwolves
+ e working against this one than for it\; size down.\nPrices: PointsBet -37
+ 0\, FanDuel -375\, BetMGM -375\, DraftKings -380\, BetOnline.ag -380 and 6
+  more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#99
+ e180a053-h2h-Minnesota-Timberwolves
 LOCATION:Golden 1 Center\, Sacramento
 URL:https://ajur21.github.io/edgeline-ai/picks.html#99e180a053-h2h-Minnesot
  a-Timberwolves
 CATEGORIES:NBA
-LAST-MODIFIED:20261129T203615Z
+LAST-MODIFIED:20261129T220525Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

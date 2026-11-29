@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-11-29T20:36:15.455Z",
+  "trackedAt": "2026-11-29T22:05:25.865Z",
   "playOfDay": {
     "kind": "prop",
     "id": "prop-NFL-401873090-4362619-car-under-18.5",
@@ -58,11 +59,11 @@ window.PICKS_DATA = {
       "Stayed under 18.5 in 10 of the last 10",
       "Projects 9.4 (8.9 carries a game, +3% at home; season 6.3)"
     ],
-    "status": "pending",
+    "status": "graded",
     "started": true,
-    "result": null,
-    "units": null,
-    "actual": null,
+    "result": "Win",
+    "units": 0.79,
+    "actual": 12,
     "voidReason": null,
     "score": null,
     "loggedAt": "2026-11-29T14:09:43.216Z",
@@ -90,7 +91,7 @@ window.PICKS_DATA = {
         "price": -130,
         "commence": "2026-11-29T18:00:00.000Z",
         "started": true,
-        "result": null,
+        "result": "Win",
         "void": false,
         "league": "NFL",
         "sportKey": "americanfootball_nfl",
@@ -112,7 +113,7 @@ window.PICKS_DATA = {
         "side": "under",
         "line": 18.5,
         "modelProb": 0.5968,
-        "actual": null
+        "actual": 12
       },
       {
         "id": "prop-NFL-401873092-4697815-rushYds-over-10.5",
@@ -122,7 +123,7 @@ window.PICKS_DATA = {
         "sport": "NFL",
         "price": 100,
         "commence": "2026-11-29T21:25:00.000Z",
-        "started": false,
+        "started": true,
         "result": null,
         "void": false,
         "league": "NFL",
@@ -180,528 +181,6 @@ window.PICKS_DATA = {
   },
   "picks": [
     {
-      "id": "69a1dbe9de-h2h-Arizona-Cardinals",
-      "sport": "NFL",
-      "league": "NFL",
-      "sportKey": "americanfootball_nfl",
-      "event": "Washington Commanders @ Arizona Cardinals",
-      "home": "Arizona Cardinals",
-      "away": "Washington Commanders",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Arizona Cardinals",
-        "point": null
-      },
-      "commence": "2026-11-29T21:25:00Z",
-      "start": "Today 4:25 PM ET",
-      "market": "Moneyline",
-      "pick": "Arizona Cardinals ML",
-      "odds": 276,
-      "book": "DraftKings",
-      "prices": {
-        "DraftKings": 251,
-        "FanDuel": 260,
-        "BetRivers": 260,
-        "BetOnline.ag": 270,
-        "BetMGM": 240,
-        "theScore Bet": 250,
-        "Bovada": 230,
-        "Caesars": 250,
-        "Unibet": 250,
-        "PointsBet": 260,
-        "ESPN BET": 250
-      },
-      "pricesAt": "2026-11-29T20:36:15.455Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.4256,
-      "ev": 0.6003,
-      "confidence": "High",
-      "basis": "game",
-      "model": {
-        "margin": -2.7,
-        "total": 46.2,
-        "sd": 13.3,
-        "sdTotal": 13.4,
-        "gp": 10,
-        "gpHome": 11,
-        "gpAway": 10,
-        "thin": false,
-        "parts": {
-          "ratingHome": -5.2,
-          "ratingAway": -1.8,
-          "lastHome": -7.8,
-          "lastAway": -5.6,
-          "homeEdge": 2.146,
-          "rest": 0.2,
-          "injuriesHome": -0.9,
-          "injuriesAway": 0.5,
-          "scoringOut": 0.2,
-          "pace": 46.4,
-          "model": "nflverse",
-          "epaHome": -0.061,
-          "epaAway": -0.017,
-          "epaPoints": -0.5,
-          "qbPoints": -0.7,
-          "qbHome": "Gardner Minshew",
-          "qbAway": "Jayden Daniels",
-          "marginSd": 3.94
-        },
-        "reasons": {
-          "for": [
-            "Home edge +2.1 for Arizona Cardinals",
-            "Washington Commanders without Amik Robertson (CB) (+0.5)"
-          ],
-          "against": [
-            "Arizona Cardinals rate -5.2 and Washington Commanders -1.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.06 and -0.02 net of defence (nflverse)",
-            "Arizona Cardinals without Jon Gaines II (G), Jeremiyah Love (RB) (-0.9)",
-            "Projected margin -2.7 for Arizona Cardinals"
-          ]
-        }
-      },
-      "marketFair": 0.2784,
-      "marketEdge": 0.0125,
-      "rationale": "Our probability is 42.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.7 for the home side). DraftKings offers +276, which implies only 26.6%. Its bar is 10.6 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.94 points on the margin). It clears it by 5.4. Not graded against other books' prices; for reference the market makes it 27.8%.",
-      "factors": [
-        "Best price +276 at DraftKings",
-        "Probability 42.6% from game data, not other books",
-        "Edge 16.0 points over the price, 5.4 past its bar of 10.6",
-        "Market reference 27.8%"
-      ],
-      "breakdown": {
-        "tier": "High",
-        "tierWhy": "Our probability for this side is 42.6%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at DraftKings implies 26.6%, so the edge is 16.0 points. Its bar is 10.6 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.94 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 5.4 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 42.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.7 for the home side). DraftKings offers +276, which implies only 26.6%. Its bar is 10.6 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.94 points on the margin). It clears it by 5.4. Not graded against other books' prices; for reference the market makes it 27.8%.",
-        "support": [
-          "Home edge +2.1 for Arizona Cardinals.",
-          "Washington Commanders without Amik Robertson (CB) (+0.5)."
-        ],
-        "risks": [
-          "Arizona Cardinals rate -5.2 and Washington Commanders -1.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.06 and -0.02 net of defence (nflverse).",
-          "Arizona Cardinals without Jon Gaines II (G), Jeremiyah Love (RB) (-0.9).",
-          "Projected margin -2.7 for Arizona Cardinals."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 27.8% (+1.3 points against the best price). For reference only.",
-          "Market: the sharp line has moved toward this side since it was logged (27.8% → 28.9%).",
-          "Market: DraftKings opened +180, now +251, moving against this side since the open.",
-          "Market: The market (8 books) opened +176, now +265, the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Records: Washington Commanders 4-5-1 · Arizona Cardinals 3-8 · State Farm Stadium, Glendale."
-        ],
-        "verdict": "More working against this one than for it; size down."
-      },
-      "context": {
-        "espnEventId": "401873092",
-        "venue": "State Farm Stadium, Glendale",
-        "indoor": true,
-        "records": {
-          "Arizona Cardinals": {
-            "overall": "3-8",
-            "home": "0-4",
-            "away": "3-4"
-          },
-          "Washington Commanders": {
-            "overall": "4-5-1",
-            "home": "3-2-1",
-            "away": "1-3"
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Arizona Cardinals": [
-            {
-              "name": "Joey Aguilar",
-              "pos": "QB",
-              "athleteId": "5151948",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5151948.png",
-              "status": "Out",
-              "type": "Coach's Decision",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T20:20Z",
-              "note": "Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Commanders on Sunday, Darren Urban of the Cardinals' offici"
-            },
-            {
-              "name": "Starling Thomas V",
-              "pos": "CB",
-              "athleteId": "4363408",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4363408.png",
-              "status": "Out",
-              "type": "Coach's Decision",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T20:01Z",
-              "note": "inactive"
-            },
-            {
-              "name": "Kingsley Eguakun",
-              "pos": "C",
-              "athleteId": "4567410",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567410.png",
-              "status": "Out",
-              "type": "Coach's Decision",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T20:01Z",
-              "note": "inactive"
-            },
-            {
-              "name": "Jon Gaines II",
-              "pos": "G",
-              "athleteId": "4367199",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367199.png",
-              "status": "Out",
-              "type": "Ankle",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T20:01Z",
-              "note": "inactive"
-            },
-            {
-              "name": "Carson Beck",
-              "pos": "QB",
-              "athleteId": "4430841",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430841.png",
-              "status": "Out",
-              "type": "Back",
-              "detail": "Spasms",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T20:01Z",
-              "note": "inactive"
-            },
-            {
-              "name": "Andrew Billings",
-              "pos": "DT",
-              "athleteId": "3051775",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051775.png",
-              "status": "Out",
-              "type": "Coach's Decision",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T20:01Z",
-              "note": "inactive"
-            },
-            {
-              "name": "Zachary Carter",
-              "pos": "DT",
-              "athleteId": "4240619",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240619.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-28T02:25Z",
-              "note": "Carter (knee) has been ruled out for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports."
-            },
-            {
-              "name": "Jeremiyah Love",
-              "pos": "RB",
-              "athleteId": "4870808",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870808.png",
-              "status": "Injured Reserve",
-              "type": "Ankle",
-              "detail": "Sprain",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-27T18:12Z",
-              "note": "Head coach Mike LaFleur said Friday that he has no update on Love (ankle), who is eligible to come off injured reserve following Sunday's game against the Comma"
-            }
-          ],
-          "Washington Commanders": [
-            {
-              "name": "Athan Kaliakmanis",
-              "pos": "QB",
-              "athleteId": "4432722",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432722.png",
-              "status": "Out",
-              "type": "Coach's Decision",
-              "detail": "",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T20:07Z",
-              "note": "Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Cardinals on Sunday."
-            },
-            {
-              "name": "Amik Robertson",
-              "pos": "CB",
-              "athleteId": "4239694",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239694.png",
-              "status": "Out",
-              "type": "Ankle",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T19:59Z",
-              "note": "inactive"
-            },
-            {
-              "name": "Tanoa Togiai",
-              "pos": "G",
-              "athleteId": "4605488",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4605488.png",
-              "status": "Out",
-              "type": "Coach's Decision",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T19:59Z",
-              "note": "inactive"
-            },
-            {
-              "name": "Robert Henry Jr.",
-              "pos": "RB",
-              "athleteId": "5151317",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5151317.png",
-              "status": "Out",
-              "type": "Coach's Decision",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T19:59Z",
-              "note": "inactive"
-            },
-            {
-              "name": "Ricky Barber",
-              "pos": "DT",
-              "athleteId": "4428343",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428343.png",
-              "status": "Out",
-              "type": "Coach's Decision",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-29T19:59Z",
-              "note": "inactive"
-            },
-            {
-              "name": "Laremy Tunsil",
-              "pos": "OT",
-              "athleteId": "3051890",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051890.png",
-              "status": "Injured Reserve",
-              "type": "Triceps",
-              "detail": "Surgery",
-              "returnDate": "2026-12-20",
-              "date": "2026-11-21T00:56Z",
-              "note": "Tunsil (triceps) is progressing well in his recovery but is not expected to return by the end of the 2026 regular season, Tashan Reed of The Washington Post rep"
-            }
-          ]
-        },
-        "rest": {
-          "Arizona Cardinals": {
-            "restDays": 7,
-            "b2b": false,
-            "lastGame": "2026-11-22",
-            "gamesLast7": 0
-          },
-          "Washington Commanders": {
-            "restDays": 6,
-            "b2b": false,
-            "lastGame": "2026-11-24",
-            "gamesLast7": 1
-          }
-        },
-        "weather": {
-          "summary": "Sunny",
-          "tempF": 74,
-          "source": "ESPN"
-        },
-        "broadcast": "Fox",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 6,
-            "spreadOdds": {
-              "home": -106,
-              "away": -114
-            },
-            "total": 42.5,
-            "totalOdds": {
-              "over": -105,
-              "under": -114
-            },
-            "ml": {
-              "home": 251,
-              "away": -308
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": 4.5,
-            "spreadOdds": {
-              "home": -110,
-              "away": -110
-            },
-            "total": 47.5,
-            "totalOdds": {
-              "over": -110,
-              "under": -110
-            },
-            "ml": {
-              "home": 180,
-              "away": -218
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": 276,
-        "loggedFair": 0.4256,
-        "currentOdds": 260,
-        "currentBook": "FanDuel",
-        "currentFair": 0.2887,
-        "currentEdge": 0.1474,
-        "checkedAt": "2026-11-29T20:36:15.455Z",
-        "history": [
-          {
-            "at": "2026-11-29T01:30:16.096Z",
-            "odds": 276,
-            "fair": 0.2784
-          },
-          {
-            "at": "2026-11-29T14:07:25.522Z",
-            "odds": 267,
-            "fair": 0.2746
-          },
-          {
-            "at": "2026-11-29T20:36:15.455Z",
-            "odds": 260,
-            "fair": 0.2887
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": 180,
-          "fair": 0.34252477380439467
-        },
-        "now": {
-          "line": null,
-          "odds": 251,
-          "fair": 0.2739946812797164
-        },
-        "moved": "away",
-        "label": "DraftKings opened +180, now +251"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-11-29T01:30:16.096Z",
-          "line": null,
-          "odds": 276,
-          "fair": 0.2557
-        },
-        {
-          "at": "2026-11-29T03:36:26.100Z",
-          "line": null,
-          "odds": 277,
-          "fair": 0.255
-        },
-        {
-          "at": "2026-11-29T06:32:06.241Z",
-          "line": null,
-          "odds": 265,
-          "fair": 0.2636
-        },
-        {
-          "at": "2026-11-29T14:07:25.522Z",
-          "line": null,
-          "odds": 267,
-          "fair": 0.2617
-        },
-        {
-          "at": "2026-11-29T20:36:15.455Z",
-          "line": null,
-          "odds": 251,
-          "fair": 0.274
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 8,
-        "open": {
-          "line": null,
-          "odds": 176
-        },
-        "now": {
-          "line": null,
-          "odds": 265
-        },
-        "moved": "away",
-        "label": "The market (8 books) opened +176, now +265"
-      },
-      "sgo": {
-        "at": "2026-11-29T20:36:15.455Z",
-        "n": 8,
-        "best": {
-          "book": "FanDuel",
-          "odds": 260
-        },
-        "fair": 0.2748,
-        "vendorFair": 0.274,
-        "open": {
-          "line": null,
-          "odds": 176
-        },
-        "now": {
-          "line": null,
-          "odds": 265
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-11-29T01:30:16.096Z",
-          "fair": 0.267,
-          "vendorFair": 0.2653,
-          "line": null,
-          "odds": 277,
-          "best": 276,
-          "n": 8
-        },
-        {
-          "at": "2026-11-29T14:07:25.522Z",
-          "fair": 0.2657,
-          "vendorFair": 0.2703,
-          "line": null,
-          "odds": 270,
-          "best": 267,
-          "n": 8
-        },
-        {
-          "at": "2026-11-29T20:36:15.455Z",
-          "fair": 0.2748,
-          "vendorFair": 0.274,
-          "line": null,
-          "odds": 265,
-          "best": 260,
-          "n": 8
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-11-29T01:30:16.096Z",
-      "valueTo": 213,
-      "bar": 0.1056,
-      "past": 0.054,
-      "barParts": {
-        "error": 0.1056,
-        "units": 3.94,
-        "unit": "points",
-        "gp": 10,
-        "floor": 0.03
-      },
-      "now": {
-        "at": "2026-11-29T20:36:15.455Z",
-        "odds": 260,
-        "book": "FanDuel",
-        "modelProb": 0.4252,
-        "edge": 0.1474,
-        "bar": 0.1056
-      },
-      "standing": "clears",
-      "availability": null
-    },
-    {
       "id": "99e180a053-h2h-Minnesota-Timberwolves",
       "sport": "NBA",
       "league": "NBA",
@@ -727,13 +206,13 @@ window.PICKS_DATA = {
         "theScore Bet": -400,
         "BetOnline.ag": -380,
         "BetRivers": -400,
-        "Bovada": -350,
-        "Unibet": -400,
+        "Bovada": -390,
+        "Unibet": -417,
         "Caesars": -450,
         "PointsBet": -370,
         "ESPN BET": -400
       },
-      "pricesAt": "2026-11-29T20:36:15.455Z",
+      "pricesAt": "2026-11-29T22:05:25.865Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.8681,
@@ -802,7 +281,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 75.4% (-2.4 points against the best price). For reference only.",
           "Market: DraftKings opened -356, now -380, moving toward this side since the open.",
-          "Market: The market (8 books) opened -967, now -318, the consensus moving against this side since the open.",
+          "Market: The market (8 books) opened -967, now -319, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: Minnesota Timberwolves 14-6 · Sacramento Kings 2-16 · Golden 1 Center, Sacramento."
         ],
@@ -963,7 +442,7 @@ window.PICKS_DATA = {
               "home": -112,
               "away": -108
             },
-            "total": 219.5,
+            "total": 220.5,
             "totalOdds": {
               "over": -110,
               "under": -110
@@ -1026,27 +505,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -318
+          "odds": -319
         },
         "moved": "away",
-        "label": "The market (8 books) opened -967, now -318"
+        "label": "The market (8 books) opened -967, now -319"
       },
       "sgo": {
-        "at": "2026-11-29T20:36:15.455Z",
+        "at": "2026-11-29T22:05:25.865Z",
         "n": 8,
         "best": {
-          "book": "Bovada",
-          "odds": -350
+          "book": "PointsBet",
+          "odds": -370
         },
-        "fair": 0.7602,
-        "vendorFair": 0.7608,
+        "fair": 0.7626,
+        "vendorFair": 0.7613,
         "open": {
           "line": null,
           "odds": -967
         },
         "now": {
           "line": null,
-          "odds": -318
+          "odds": -319
         }
       },
       "sgoHistory": [
@@ -1057,6 +536,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -318,
           "best": -350,
+          "n": 8
+        },
+        {
+          "at": "2026-11-29T22:05:25.865Z",
+          "fair": 0.7626,
+          "vendorFair": 0.7613,
+          "line": null,
+          "odds": -319,
+          "best": -370,
           "n": 8
         }
       ],
@@ -1083,7 +571,7 @@ window.PICKS_DATA = {
         "note": null,
         "swing": null,
         "changes": [],
-        "checkedAt": null,
+        "checkedAt": "2026-11-29T22:05:25.865Z",
         "posted": {
           "read": "2026-11-29T20:36:15.455Z",
           "report": {
@@ -2964,11 +2452,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 30,
+        "away": 34
+      },
       "loggedAt": "2026-11-29T01:30:16.096Z",
       "valueTo": 174,
       "bar": 0.1072,
@@ -3353,11 +2844,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 12,
+        "away": 23
+      },
       "loggedAt": "2026-11-29T14:07:25.522Z",
       "valueTo": 217,
       "bar": 0.1032,
@@ -3371,6 +2865,528 @@ window.PICKS_DATA = {
       },
       "now": null,
       "standing": null,
+      "availability": null
+    },
+    {
+      "id": "69a1dbe9de-h2h-Arizona-Cardinals",
+      "sport": "NFL",
+      "league": "NFL",
+      "sportKey": "americanfootball_nfl",
+      "event": "Washington Commanders @ Arizona Cardinals",
+      "home": "Arizona Cardinals",
+      "away": "Washington Commanders",
+      "marketKey": "h2h",
+      "outcome": {
+        "name": "Arizona Cardinals",
+        "point": null
+      },
+      "commence": "2026-11-29T21:25:00Z",
+      "start": "Today 4:25 PM ET",
+      "market": "Moneyline",
+      "pick": "Arizona Cardinals ML",
+      "odds": 276,
+      "book": "DraftKings",
+      "prices": {
+        "DraftKings": 251,
+        "FanDuel": 260,
+        "BetRivers": 260,
+        "BetOnline.ag": 270,
+        "BetMGM": 240,
+        "theScore Bet": 250,
+        "Bovada": 230,
+        "Caesars": 250,
+        "Unibet": 250,
+        "PointsBet": 260,
+        "ESPN BET": 250
+      },
+      "pricesAt": "2026-11-29T20:36:15.455Z",
+      "books": 8,
+      "anchor": "Pinnacle",
+      "modelProb": 0.4256,
+      "ev": 0.6003,
+      "confidence": "High",
+      "basis": "game",
+      "model": {
+        "margin": -2.7,
+        "total": 46.2,
+        "sd": 13.3,
+        "sdTotal": 13.4,
+        "gp": 10,
+        "gpHome": 11,
+        "gpAway": 10,
+        "thin": false,
+        "parts": {
+          "ratingHome": -5.2,
+          "ratingAway": -1.8,
+          "lastHome": -7.8,
+          "lastAway": -5.6,
+          "homeEdge": 2.146,
+          "rest": 0.2,
+          "injuriesHome": -0.9,
+          "injuriesAway": 0.5,
+          "scoringOut": 0.2,
+          "pace": 46.4,
+          "model": "nflverse",
+          "epaHome": -0.061,
+          "epaAway": -0.017,
+          "epaPoints": -0.5,
+          "qbPoints": -0.7,
+          "qbHome": "Gardner Minshew",
+          "qbAway": "Jayden Daniels",
+          "marginSd": 3.94
+        },
+        "reasons": {
+          "for": [
+            "Home edge +2.1 for Arizona Cardinals",
+            "Washington Commanders without Amik Robertson (CB) (+0.5)"
+          ],
+          "against": [
+            "Arizona Cardinals rate -5.2 and Washington Commanders -1.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.06 and -0.02 net of defence (nflverse)",
+            "Arizona Cardinals without Jon Gaines II (G), Jeremiyah Love (RB) (-0.9)",
+            "Projected margin -2.7 for Arizona Cardinals"
+          ]
+        }
+      },
+      "marketFair": 0.2784,
+      "marketEdge": 0.0125,
+      "rationale": "Our probability is 42.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.7 for the home side). DraftKings offers +276, which implies only 26.6%. Its bar is 10.6 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.94 points on the margin). It clears it by 5.4. Not graded against other books' prices; for reference the market makes it 27.8%.",
+      "factors": [
+        "Best price +276 at DraftKings",
+        "Probability 42.6% from game data, not other books",
+        "Edge 16.0 points over the price, 5.4 past its bar of 10.6",
+        "Market reference 27.8%"
+      ],
+      "breakdown": {
+        "tier": "High",
+        "tierWhy": "Our probability for this side is 42.6%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at DraftKings implies 26.6%, so the edge is 16.0 points. Its bar is 10.6 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.94 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 5.4 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability is 42.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.7 for the home side). DraftKings offers +276, which implies only 26.6%. Its bar is 10.6 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.94 points on the margin). It clears it by 5.4. Not graded against other books' prices; for reference the market makes it 27.8%.",
+        "support": [
+          "Home edge +2.1 for Arizona Cardinals.",
+          "Washington Commanders without Amik Robertson (CB) (+0.5)."
+        ],
+        "risks": [
+          "Arizona Cardinals rate -5.2 and Washington Commanders -1.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.06 and -0.02 net of defence (nflverse).",
+          "Arizona Cardinals without Jon Gaines II (G), Jeremiyah Love (RB) (-0.9).",
+          "Projected margin -2.7 for Arizona Cardinals."
+        ],
+        "notes": [
+          "Where the market sits: Pinnacle's de-vigged price makes this side 27.8% (+1.3 points against the best price). For reference only.",
+          "Market: the sharp line has moved toward this side since it was logged (27.8% → 28.9%).",
+          "Market: DraftKings opened +180, now +251, moving against this side since the open.",
+          "Market: The market (8 books) opened +176, now +265, the consensus moving against this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Records: Washington Commanders 4-5-1 · Arizona Cardinals 3-8 · State Farm Stadium, Glendale."
+        ],
+        "verdict": "More working against this one than for it; size down."
+      },
+      "context": {
+        "espnEventId": "401873092",
+        "venue": "State Farm Stadium, Glendale",
+        "indoor": true,
+        "records": {
+          "Arizona Cardinals": {
+            "overall": "3-8",
+            "home": "0-4",
+            "away": "3-4"
+          },
+          "Washington Commanders": {
+            "overall": "4-5-1",
+            "home": "3-2-1",
+            "away": "1-3"
+          }
+        },
+        "probables": {},
+        "injuries": {
+          "Arizona Cardinals": [
+            {
+              "name": "Joey Aguilar",
+              "pos": "QB",
+              "athleteId": "5151948",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5151948.png",
+              "status": "Out",
+              "type": "Coach's Decision",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T20:20Z",
+              "note": "Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Commanders on Sunday, Darren Urban of the Cardinals' offici"
+            },
+            {
+              "name": "Starling Thomas V",
+              "pos": "CB",
+              "athleteId": "4363408",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4363408.png",
+              "status": "Out",
+              "type": "Coach's Decision",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T20:01Z",
+              "note": "inactive"
+            },
+            {
+              "name": "Kingsley Eguakun",
+              "pos": "C",
+              "athleteId": "4567410",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567410.png",
+              "status": "Out",
+              "type": "Coach's Decision",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T20:01Z",
+              "note": "inactive"
+            },
+            {
+              "name": "Jon Gaines II",
+              "pos": "G",
+              "athleteId": "4367199",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367199.png",
+              "status": "Out",
+              "type": "Ankle",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T20:01Z",
+              "note": "inactive"
+            },
+            {
+              "name": "Carson Beck",
+              "pos": "QB",
+              "athleteId": "4430841",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430841.png",
+              "status": "Out",
+              "type": "Back",
+              "detail": "Spasms",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T20:01Z",
+              "note": "inactive"
+            },
+            {
+              "name": "Andrew Billings",
+              "pos": "DT",
+              "athleteId": "3051775",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051775.png",
+              "status": "Out",
+              "type": "Coach's Decision",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T20:01Z",
+              "note": "inactive"
+            },
+            {
+              "name": "Zachary Carter",
+              "pos": "DT",
+              "athleteId": "4240619",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240619.png",
+              "status": "Injured Reserve",
+              "type": "Knee",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-28T02:25Z",
+              "note": "Carter (knee) has been ruled out for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports."
+            },
+            {
+              "name": "Jeremiyah Love",
+              "pos": "RB",
+              "athleteId": "4870808",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870808.png",
+              "status": "Injured Reserve",
+              "type": "Ankle",
+              "detail": "Sprain",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-27T18:12Z",
+              "note": "Head coach Mike LaFleur said Friday that he has no update on Love (ankle), who is eligible to come off injured reserve following Sunday's game against the Comma"
+            }
+          ],
+          "Washington Commanders": [
+            {
+              "name": "Athan Kaliakmanis",
+              "pos": "QB",
+              "athleteId": "4432722",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432722.png",
+              "status": "Out",
+              "type": "Coach's Decision",
+              "detail": "",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T20:07Z",
+              "note": "Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Cardinals on Sunday."
+            },
+            {
+              "name": "Amik Robertson",
+              "pos": "CB",
+              "athleteId": "4239694",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239694.png",
+              "status": "Out",
+              "type": "Ankle",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T19:59Z",
+              "note": "inactive"
+            },
+            {
+              "name": "Tanoa Togiai",
+              "pos": "G",
+              "athleteId": "4605488",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4605488.png",
+              "status": "Out",
+              "type": "Coach's Decision",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T19:59Z",
+              "note": "inactive"
+            },
+            {
+              "name": "Robert Henry Jr.",
+              "pos": "RB",
+              "athleteId": "5151317",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5151317.png",
+              "status": "Out",
+              "type": "Coach's Decision",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T19:59Z",
+              "note": "inactive"
+            },
+            {
+              "name": "Ricky Barber",
+              "pos": "DT",
+              "athleteId": "4428343",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428343.png",
+              "status": "Out",
+              "type": "Coach's Decision",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-06",
+              "date": "2026-11-29T19:59Z",
+              "note": "inactive"
+            },
+            {
+              "name": "Laremy Tunsil",
+              "pos": "OT",
+              "athleteId": "3051890",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051890.png",
+              "status": "Injured Reserve",
+              "type": "Triceps",
+              "detail": "Surgery",
+              "returnDate": "2026-12-20",
+              "date": "2026-11-21T00:56Z",
+              "note": "Tunsil (triceps) is progressing well in his recovery but is not expected to return by the end of the 2026 regular season, Tashan Reed of The Washington Post rep"
+            }
+          ]
+        },
+        "rest": {
+          "Arizona Cardinals": {
+            "restDays": 7,
+            "b2b": false,
+            "lastGame": "2026-11-22",
+            "gamesLast7": 0
+          },
+          "Washington Commanders": {
+            "restDays": 6,
+            "b2b": false,
+            "lastGame": "2026-11-24",
+            "gamesLast7": 1
+          }
+        },
+        "weather": {
+          "summary": "Sunny",
+          "tempF": 74,
+          "source": "ESPN"
+        },
+        "broadcast": "Fox",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": 6,
+            "spreadOdds": {
+              "home": -106,
+              "away": -114
+            },
+            "total": 42.5,
+            "totalOdds": {
+              "over": -105,
+              "under": -114
+            },
+            "ml": {
+              "home": 251,
+              "away": -308
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": 4.5,
+            "spreadOdds": {
+              "home": -110,
+              "away": -110
+            },
+            "total": 47.5,
+            "totalOdds": {
+              "over": -110,
+              "under": -110
+            },
+            "ml": {
+              "home": 180,
+              "away": -218
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": {
+        "loggedOdds": 276,
+        "loggedFair": 0.4256,
+        "currentOdds": 260,
+        "currentBook": "FanDuel",
+        "currentFair": 0.2887,
+        "currentEdge": 0.1474,
+        "checkedAt": "2026-11-29T20:36:15.455Z",
+        "history": [
+          {
+            "at": "2026-11-29T01:30:16.096Z",
+            "odds": 276,
+            "fair": 0.2784
+          },
+          {
+            "at": "2026-11-29T14:07:25.522Z",
+            "odds": 267,
+            "fair": 0.2746
+          },
+          {
+            "at": "2026-11-29T20:36:15.455Z",
+            "odds": 260,
+            "fair": 0.2887
+          }
+        ]
+      },
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": null,
+          "odds": 180,
+          "fair": 0.34252477380439467
+        },
+        "now": {
+          "line": null,
+          "odds": 251,
+          "fair": 0.2739946812797164
+        },
+        "moved": "away",
+        "label": "DraftKings opened +180, now +251"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-11-29T01:30:16.096Z",
+          "line": null,
+          "odds": 276,
+          "fair": 0.2557
+        },
+        {
+          "at": "2026-11-29T03:36:26.100Z",
+          "line": null,
+          "odds": 277,
+          "fair": 0.255
+        },
+        {
+          "at": "2026-11-29T06:32:06.241Z",
+          "line": null,
+          "odds": 265,
+          "fair": 0.2636
+        },
+        {
+          "at": "2026-11-29T14:07:25.522Z",
+          "line": null,
+          "odds": 267,
+          "fair": 0.2617
+        },
+        {
+          "at": "2026-11-29T20:36:15.455Z",
+          "line": null,
+          "odds": 251,
+          "fair": 0.274
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 8,
+        "open": {
+          "line": null,
+          "odds": 176
+        },
+        "now": {
+          "line": null,
+          "odds": 265
+        },
+        "moved": "away",
+        "label": "The market (8 books) opened +176, now +265"
+      },
+      "sgo": {
+        "at": "2026-11-29T20:36:15.455Z",
+        "n": 8,
+        "best": {
+          "book": "FanDuel",
+          "odds": 260
+        },
+        "fair": 0.2748,
+        "vendorFair": 0.274,
+        "open": {
+          "line": null,
+          "odds": 176
+        },
+        "now": {
+          "line": null,
+          "odds": 265
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-11-29T01:30:16.096Z",
+          "fair": 0.267,
+          "vendorFair": 0.2653,
+          "line": null,
+          "odds": 277,
+          "best": 276,
+          "n": 8
+        },
+        {
+          "at": "2026-11-29T14:07:25.522Z",
+          "fair": 0.2657,
+          "vendorFair": 0.2703,
+          "line": null,
+          "odds": 270,
+          "best": 267,
+          "n": 8
+        },
+        {
+          "at": "2026-11-29T20:36:15.455Z",
+          "fair": 0.2748,
+          "vendorFair": 0.274,
+          "line": null,
+          "odds": 265,
+          "best": 260,
+          "n": 8
+        }
+      ],
+      "status": "pending",
+      "started": true,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-11-29T01:30:16.096Z",
+      "valueTo": 213,
+      "bar": 0.1056,
+      "past": 0.054,
+      "barParts": {
+        "error": 0.1056,
+        "units": 3.94,
+        "unit": "points",
+        "gp": 10,
+        "floor": 0.03
+      },
+      "now": {
+        "at": "2026-11-29T20:36:15.455Z",
+        "odds": 260,
+        "book": "FanDuel",
+        "modelProb": 0.4252,
+        "edge": 0.1474,
+        "bar": 0.1056
+      },
+      "standing": "clears",
       "availability": null
     }
   ]

@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-11-29T20:37:07.198Z",
- "checkedAt": null,
+ "checkedAt": "2026-11-29T22:05:42.398Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -53,20 +53,20 @@ window.NFL_WEEK_DATA = {
   },
   "week": {
    "label": "Week 12",
-   "w": 2,
+   "w": 8,
    "l": 3,
    "p": 0,
-   "pending": 11,
-   "pct": 0.4,
-   "avgProb": 0.6322
+   "pending": 5,
+   "pct": 0.7273,
+   "avgProb": 0.6708
   },
   "season": {
-   "w": 19,
+   "w": 25,
    "l": 13,
    "p": 0,
-   "pending": 11,
-   "pct": 0.5938,
-   "avgProb": 0.6514
+   "pending": 5,
+   "pct": 0.6579,
+   "avgProb": 0.6596
   }
  },
  "games": [
@@ -991,9 +991,9 @@ window.NFL_WEEK_DATA = {
    "week": 12,
    "kickoff": "2026-11-29T18:00Z",
    "timeValid": true,
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "8:52 - 4th",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "score": {
     "home": 28,
     "away": 14
@@ -1157,18 +1157,24 @@ window.NFL_WEEK_DATA = {
    "leanFrom": null,
    "board": null,
    "posted": null,
-   "result": null
+   "result": {
+    "home": 28,
+    "away": 14,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   }
   },
   {
    "id": "401873085",
    "week": 12,
    "kickoff": "2026-11-29T18:00Z",
    "timeValid": true,
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "7:56 - 4th",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final/OT",
    "score": {
-    "home": 16,
+    "home": 26,
     "away": 23
    },
    "home": {
@@ -1324,19 +1330,25 @@ window.NFL_WEEK_DATA = {
    "leanFrom": null,
    "board": null,
    "posted": null,
-   "result": null
+   "result": {
+    "home": 26,
+    "away": 23,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   }
   },
   {
    "id": "401873087",
    "week": 12,
    "kickoff": "2026-11-29T18:00Z",
    "timeValid": true,
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "5:40 - 4th",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "score": {
     "home": 19,
-    "away": 3
+    "away": 9
    },
    "home": {
     "id": "4",
@@ -1506,19 +1518,25 @@ window.NFL_WEEK_DATA = {
    "leanFrom": null,
    "board": null,
    "posted": null,
-   "result": null
+   "result": {
+    "home": 19,
+    "away": 9,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   }
   },
   {
    "id": "401873088",
    "week": 12,
    "kickoff": "2026-11-29T18:00Z",
    "timeValid": true,
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "10:02 - 4th",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "score": {
     "home": 30,
-    "away": 27
+    "away": 34
    },
    "home": {
     "id": "11",
@@ -1685,22 +1703,28 @@ window.NFL_WEEK_DATA = {
     "marketKey": "h2h",
     "odds": 225,
     "book": "theScore Bet",
-    "status": "pending",
-    "result": null
+    "status": "graded",
+    "result": "Loss"
    },
-   "result": null
+   "result": {
+    "home": 30,
+    "away": 34,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   }
   },
   {
    "id": "401873089",
    "week": 12,
    "kickoff": "2026-11-29T18:00Z",
    "timeValid": true,
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "1:42 - 3rd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "score": {
-    "home": 6,
-    "away": 17
+    "home": 12,
+    "away": 23
    },
    "home": {
     "id": "15",
@@ -1870,21 +1894,27 @@ window.NFL_WEEK_DATA = {
     "marketKey": "h2h",
     "odds": 230,
     "book": "theScore Bet",
-    "status": "pending",
-    "result": null
+    "status": "graded",
+    "result": "Loss"
    },
-   "result": null
+   "result": {
+    "home": 12,
+    "away": 23,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   }
   },
   {
    "id": "401873090",
    "week": 12,
    "kickoff": "2026-11-29T18:00Z",
    "timeValid": true,
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "10:05 - 4th",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "score": {
-    "home": 31,
+    "home": 37,
     "away": 20
    },
    "home": {
@@ -2049,17 +2079,26 @@ window.NFL_WEEK_DATA = {
    "leanFrom": null,
    "board": null,
    "posted": null,
-   "result": null
+   "result": {
+    "home": 37,
+    "away": 20,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   }
   },
   {
    "id": "401873093",
    "week": 12,
    "kickoff": "2026-11-29T21:05Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "11/29 - 4:05 PM EST",
-   "score": null,
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
+   "detail": "10:16 - 2nd",
+   "score": {
+    "home": 7,
+    "away": 14
+   },
    "home": {
     "id": "24",
     "abbr": "LAC",
@@ -2086,7 +2125,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-11-29T20:37:07.198Z",
-    "locked": false,
+    "locked": true,
     "margin": -4.46,
     "total": 41.3,
     "marginSd": 3.98,
@@ -2216,30 +2255,8 @@ window.NFL_WEEK_DATA = {
     }
    },
    "weather": null,
-   "leanFrom": {
-    "home": {
-     "prob": 0.3786,
-     "bar": 0.1036,
-     "price": 264
-    },
-    "away": {
-     "prob": 0.6214,
-     "bar": 0.1036,
-     "price": -107
-    }
-   },
-   "board": {
-    "eventId": "c64ceba13ede564e8658693e3171e7f9",
-    "pricedAt": "2026-11-29T20:36:15.455Z",
-    "home": {
-     "odds": 159,
-     "book": "BetOnline.ag"
-    },
-    "away": {
-     "odds": -165,
-     "book": "BetRivers"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": null,
    "result": null
   },
@@ -2248,10 +2265,13 @@ window.NFL_WEEK_DATA = {
    "week": 12,
    "kickoff": "2026-11-29T21:25Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "11/29 - 4:25 PM EST",
-   "score": null,
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
+   "detail": "13:11 - 2nd",
+   "score": {
+    "home": 3,
+    "away": 7
+   },
    "home": {
     "id": "25",
     "abbr": "SF",
@@ -2278,7 +2298,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-11-29T20:37:07.198Z",
-    "locked": false,
+    "locked": true,
     "margin": -0.09,
     "total": 44.1,
     "marginSd": 3.89,
@@ -2417,30 +2437,8 @@ window.NFL_WEEK_DATA = {
     "at": "2026-11-29T13:00:00-08:00",
     "source": "National Weather Service"
    },
-   "leanFrom": {
-    "home": {
-     "prob": 0.4976,
-     "bar": 0.1064,
-     "price": 156
-    },
-    "away": {
-     "prob": 0.5024,
-     "bar": 0.1064,
-     "price": 153
-    }
-   },
-   "board": {
-    "eventId": "d68dced0b26726890b9c79bd19a5ffe5",
-    "pricedAt": "2026-11-29T20:36:15.455Z",
-    "home": {
-     "odds": 102,
-     "book": "DraftKings"
-    },
-    "away": {
-     "odds": -115,
-     "book": "Bovada"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": null,
    "result": null
   },
@@ -2449,10 +2447,13 @@ window.NFL_WEEK_DATA = {
    "week": 12,
    "kickoff": "2026-11-29T21:25Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "11/29 - 4:25 PM EST",
-   "score": null,
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
+   "detail": "10:25 - 2nd",
+   "score": {
+    "home": 0,
+    "away": 7
+   },
    "home": {
     "id": "22",
     "abbr": "ARI",
@@ -2479,7 +2480,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-11-29T20:37:07.198Z",
-    "locked": false,
+    "locked": true,
     "margin": -2.72,
     "total": 46,
     "marginSd": 3.94,
@@ -2603,30 +2604,8 @@ window.NFL_WEEK_DATA = {
     }
    },
    "weather": null,
-   "leanFrom": {
-    "home": {
-     "prob": 0.4252,
-     "bar": 0.1056,
-     "price": 213
-    },
-    "away": {
-     "prob": 0.5748,
-     "bar": 0.1057,
-     "price": 114
-    }
-   },
-   "board": {
-    "eventId": "69a1dbe9de3d3212c3a7a55be5d204ab",
-    "pricedAt": "2026-11-29T20:36:15.455Z",
-    "home": {
-     "odds": 260,
-     "book": "FanDuel"
-    },
-    "away": {
-     "odds": -280,
-     "book": "Bovada"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": {
     "id": "69a1dbe9de-h2h-Arizona-Cardinals",
     "pick": "Arizona Cardinals ML",

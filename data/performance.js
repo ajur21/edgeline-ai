@@ -6,13 +6,13 @@ window.PERF_DATA = {
   "windowDays": 30,
   "record": {
     "wins": 55,
-    "losses": 44,
+    "losses": 46,
     "pushes": 0
   },
-  "units": 24.69,
-  "roi": 24.9,
-  "avgEdge": 8.4,
-  "graded": 99,
+  "units": 22.69,
+  "roi": 22.5,
+  "avgEdge": 8.5,
+  "graded": 101,
   "daily": [
     {
       "date": "2026-11-05",
@@ -104,7 +104,7 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-29",
-      "units": 24.69
+      "units": 22.69
     }
   ],
   "bySport": [
@@ -125,11 +125,41 @@ window.PERF_DATA = {
     },
     {
       "sport": "NFL",
-      "units": -0.55,
-      "record": "2-5"
+      "units": -2.55,
+      "record": "2-7"
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "event": "New York Jets @ Miami Dolphins",
+      "pick": "Miami Dolphins ML",
+      "odds": 230,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0231,
+      "closeOdds": 243,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "event": "New York Giants @ Indianapolis Colts",
+      "pick": "Indianapolis Colts ML",
+      "odds": 225,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0381,
+      "closeOdds": 178,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-11-29",
       "sport": "Soccer",
@@ -278,36 +308,6 @@ window.PERF_DATA = {
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "NHL",
-      "event": "Montréal Canadiens @ Vegas Golden Knights",
-      "pick": "Vegas Golden Knights -1.5",
-      "odds": 210,
-      "result": "Win",
-      "units": 2.1,
-      "clv": 0.0084,
-      "closeOdds": 190,
-      "closeLine": -1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "Soccer",
-      "event": "Ipswich Town vs. Aston Villa",
-      "pick": "Under 3 goals",
-      "odds": -105,
-      "result": "Loss",
-      "units": -1,
-      "clv": null,
-      "closeOdds": 135,
-      "closeLine": 2.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "toward",
       "basis": "game"
     }
   ],
@@ -468,20 +468,30 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-29",
-      "units": 3.97,
+      "units": 1.97,
       "wins": 3,
-      "losses": 1,
+      "losses": 3,
       "pushes": 0
     }
   ],
   "potd": {
-    "wins": 7,
+    "wins": 8,
     "losses": 14,
     "pushes": 0,
-    "units": -7.59,
-    "n": 21,
-    "props": 5,
+    "units": -6.8,
+    "n": 22,
+    "props": 6,
     "recent": [
+      {
+        "date": "2026-11-29",
+        "kind": "prop",
+        "sport": "NFL",
+        "event": "Tennessee Titans @ Jacksonville Jaguars",
+        "pick": "Chris Rodriguez Jr. under 18.5 carries",
+        "odds": -127,
+        "result": "Win",
+        "units": 0.79
+      },
       {
         "date": "2026-11-27",
         "kind": "lean",
@@ -571,16 +581,6 @@ window.PERF_DATA = {
         "odds": 115,
         "result": "Win",
         "units": 1.15
-      },
-      {
-        "date": "2026-11-17",
-        "kind": "prop",
-        "sport": "NBA",
-        "event": "Utah Jazz @ LA Clippers",
-        "pick": "Mo Bamba under 9.5 rebounds",
-        "odds": 102,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
@@ -592,25 +592,25 @@ window.PERF_DATA = {
     "n": 22
   },
   "clv": {
-    "n": 88,
-    "avg": -0.82,
-    "beat": 30,
-    "beatPct": 34.1,
-    "graded": 99,
+    "n": 90,
+    "avg": -0.79,
+    "beat": 31,
+    "beatPct": 34.4,
+    "graded": 101,
     "lineToward": 3,
     "lineAway": 8,
-    "espnCloses": 99,
+    "espnCloses": 101,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 55,
-      "losses": 44,
+      "losses": 46,
       "pushes": 0,
-      "units": 24.69,
-      "n": 99,
-      "roi": 24.9,
-      "pending": 5,
+      "units": 22.69,
+      "n": 101,
+      "roi": 22.5,
+      "pending": 3,
       "since": "2026-11-05"
     },
     "price": {

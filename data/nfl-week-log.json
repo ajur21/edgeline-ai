@@ -992,7 +992,13 @@
     "marginSd": 3.98
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 28,
+    "away": 14,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   },
    "lockedAt": "2026-11-29T18:00Z"
   },
   "401873085": {
@@ -1016,7 +1022,13 @@
     "marginSd": 3.92
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 26,
+    "away": 23,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   },
    "lockedAt": "2026-11-29T18:00Z"
   },
   "401873086": {
@@ -1063,7 +1075,13 @@
     "marginSd": 3.98
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 19,
+    "away": 9,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   },
    "lockedAt": "2026-11-29T18:00Z"
   },
   "401873088": {
@@ -1087,7 +1105,13 @@
     "marginSd": 3.93
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 30,
+    "away": 34,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   },
    "lockedAt": "2026-11-29T18:00Z"
   },
   "401873089": {
@@ -1111,7 +1135,13 @@
     "marginSd": 3.86
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 12,
+    "away": 23,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   },
    "lockedAt": "2026-11-29T18:00Z"
   },
   "401873090": {
@@ -1135,7 +1165,13 @@
     "marginSd": 3.89
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 37,
+    "away": 20,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-11-29T22:05:42.398Z"
+   },
    "lockedAt": "2026-11-29T18:00Z"
   },
   "401873091": {
@@ -1158,8 +1194,9 @@
     "model": "nflverse",
     "marginSd": 3.89
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-11-29T21:25Z"
   },
   "401873092": {
    "id": "401873092",
@@ -1181,8 +1218,9 @@
     "model": "nflverse",
     "marginSd": 3.94
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-11-29T21:25Z"
   },
   "401873093": {
    "id": "401873093",
@@ -1204,8 +1242,9 @@
     "model": "nflverse",
     "marginSd": 3.98
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-11-29T21:05Z"
   },
   "401873094": {
    "id": "401873094",
