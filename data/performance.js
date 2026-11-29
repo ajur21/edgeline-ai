@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-11-29",
   "windowDays": 30,
   "record": {
-    "wins": 53,
-    "losses": 43,
+    "wins": 55,
+    "losses": 44,
     "pushes": 0
   },
-  "units": 21.61,
-  "roi": 22.5,
-  "avgEdge": 8.2,
-  "graded": 96,
+  "units": 24.69,
+  "roi": 24.9,
+  "avgEdge": 8.4,
+  "graded": 99,
   "daily": [
     {
       "date": "2026-11-05",
@@ -104,7 +104,7 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-29",
-      "units": 21.61
+      "units": 24.69
     }
   ],
   "bySport": [
@@ -120,8 +120,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 14.23,
-      "record": "14-10"
+      "units": 17.31,
+      "record": "16-11"
     },
     {
       "sport": "NFL",
@@ -130,6 +130,51 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-29",
+      "sport": "Soccer",
+      "event": "Brighton and Hove Albion vs. Newcastle United",
+      "pick": "Under 3 goals",
+      "odds": -102,
+      "result": "Win",
+      "units": 0.98,
+      "clv": null,
+      "closeOdds": -155,
+      "closeLine": 3.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-29",
+      "sport": "Soccer",
+      "event": "Sunderland vs. Tottenham Hotspur",
+      "pick": "Sunderland ML",
+      "odds": 330,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0173,
+      "closeOdds": 280,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-29",
+      "sport": "Soccer",
+      "event": "Crystal Palace vs. Hull City",
+      "pick": "Hull City ML",
+      "odds": 310,
+      "result": "Win",
+      "units": 3.1,
+      "clv": -0.0053,
+      "closeOdds": 300,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-11-29",
       "sport": "Soccer",
@@ -263,51 +308,6 @@ window.PERF_DATA = {
       "closeLine": 2.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": "toward",
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "Soccer",
-      "event": "Charlotte FC vs. Chicago Fire",
-      "pick": "Charlotte FC ML",
-      "odds": 168,
-      "result": "Win",
-      "units": 1.68,
-      "clv": -0.0368,
-      "closeOdds": 175,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "Soccer",
-      "event": "Manchester United vs. Brentford",
-      "pick": "Brentford ML",
-      "odds": 220,
-      "result": "Win",
-      "units": 2.2,
-      "clv": 0.0171,
-      "closeOdds": 190,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-27",
-      "sport": "Soccer",
-      "event": "Columbus Crew SC vs. Inter Miami CF",
-      "pick": "Columbus Crew SC ML",
-      "odds": 163,
-      "result": "Win",
-      "units": 1.63,
-      "clv": 0.0288,
-      "closeOdds": 125,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
       "basis": "game"
     }
   ],
@@ -468,9 +468,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-29",
-      "units": 0.89,
-      "wins": 1,
-      "losses": 0,
+      "units": 3.97,
+      "wins": 3,
+      "losses": 1,
       "pushes": 0
     }
   ],
@@ -592,25 +592,25 @@ window.PERF_DATA = {
     "n": 22
   },
   "clv": {
-    "n": 86,
-    "avg": -0.85,
-    "beat": 29,
-    "beatPct": 33.7,
-    "graded": 96,
+    "n": 88,
+    "avg": -0.82,
+    "beat": 30,
+    "beatPct": 34.1,
+    "graded": 99,
     "lineToward": 3,
-    "lineAway": 7,
-    "espnCloses": 96,
+    "lineAway": 8,
+    "espnCloses": 99,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 53,
-      "losses": 43,
+      "wins": 55,
+      "losses": 44,
       "pushes": 0,
-      "units": 21.61,
-      "n": 96,
-      "roi": 22.5,
-      "pending": 6,
+      "units": 24.69,
+      "n": 99,
+      "roi": 24.9,
+      "pending": 5,
       "since": "2026-11-05"
     },
     "price": {

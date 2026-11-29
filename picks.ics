@@ -1826,95 +1826,96 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e12585885a-h2h-Hull-City@edgeline
-DTSTAMP:20261129T140725Z
+DTSTAMP:20261129T203615Z
 DTSTART:20261129T140500Z
 DTEND:20261129T170500Z
-SUMMARY:Hull City ML +310 at BetRivers · in play
+SUMMARY:Hull City ML +310 at BetRivers · Won +3.10u
 DESCRIPTION:Soccer · Crystal Palace vs. Hull City · Sun Nov 29\, 9:05 AM 
- ET\nMoneyline: Hull City ML at +310 (BetRivers). Our probability 51.0% fro
- m game data\, the price implies 24.4%\, edge +26.6 pts\, EV +109.1% per un
- it. Confidence: High.\nOur probability is 51.0%\, from the game data: this
-  season's results and margins\, recent form\, rest\, the injury report and
-  home edge (projected margin -0.6 for the home side). BetRivers offers +31
- 0\, which implies only 24.4%. Its bar is 11.2 points: the model's own marg
- in of error on this side\, with 11 games behind the thinner team (±0.51 g
- oals on the margin). It clears it by 15.4. Not graded against other books'
-  prices\; for reference the market makes it 24.6%.\nWhat supports it:\n- C
- rystal Palace rate -0.7 a game over 11 (2-8)\, Hull City +0.1 over 11 (3-3
- )\; last season -0.3 and none a game.\n- Crystal Palace trending: last fiv
- e -2.4 vs -1.4 on the season.\n- Hull City are rested (7 days).\n- Project
- ed margin +0.6 for Hull City.\nWhat could go wrong:\n- Home edge +0.2 for 
- Crystal Palace.\n- Crystal Palace are rested (8 days).\nVerdict: The game 
- data lines up behind this side at this price.\nPrices: BetRivers +310\, Fa
- nDuel +300\, BetOnline.ag +295\, DraftKings +285\, Bovada +285 and 2 more.
- \nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#e1258588
- 5a-h2h-Hull-City
+ ET\nMoneyline: Hull City ML at +310 (BetRivers). Won +3.10u.\nFinal: 3-2\n
+ Closing line value: -0.5 pts (closed +300\, DraftKings close (ESPN)).\nRec
+ ord and every graded lean: https://ajur21.github.io/edgeline-ai/performanc
+ e.html
 LOCATION:Selhurst Park\, London
-URL:https://ajur21.github.io/edgeline-ai/picks.html#e12585885a-h2h-Hull-Cit
- y
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261129T140725Z
+LAST-MODIFIED:20261129T203615Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:09bb0ba9a9-h2h-Sunderland@edgeline
-DTSTAMP:20261129T140725Z
+DTSTAMP:20261129T203615Z
 DTSTART:20261129T140500Z
 DTEND:20261129T170500Z
-SUMMARY:Sunderland ML +330 at BetOnline.ag · in play
+SUMMARY:Sunderland ML +330 at BetOnline.ag · Lost -1.00u
 DESCRIPTION:Soccer · Sunderland vs. Tottenham Hotspur · Sun Nov 29\, 9:05
-  AM ET\nMoneyline: Sunderland ML at +330 (BetOnline.ag). Our probability 3
- 4.8% from game data\, the price implies 23.3%\, edge +11.5 pts\, EV +49.6%
-  per unit. Confidence: Lean.\nOur probability is 34.8%\, from the game dat
- a: this season's results and margins\, recent form\, rest\, the injury rep
- ort and home edge (projected margin -0.2 for the home side). BetOnline.ag 
- offers +330\, which implies only 23.3%. Its bar is 9.6 points: the model's
-  own margin of error on this side\, with 11 games behind the thinner team 
- (±0.47 goals on the margin). It clears it by 1.9. Not graded against othe
- r books' prices\; for reference the market makes it 22.7%.\nWhat supports 
- it:\n- Home edge +0.2 for Sunderland.\n- Sunderland are rested (8 days).\n
- What could go wrong:\n- Sunderland rate -0.4 a game over 11 (2-6)\, Totten
- ham Hotspur 0 over 11 (4-4)\; last season -0.2 and -0.2 a game.\n- Tottenh
- am Hotspur trending: last five +1.4 vs +0.1 on the season.\n- Tottenham Ho
- tspur are rested (8 days).\n- Projected margin -0.2 for Sunderland.\nVerdi
- ct: More working against this one than for it\; size down.\nPrices: BetOnl
- ine.ag +330\, FanDuel +310\, DraftKings +300\, Bovada +300\, theScore Bet 
- +300 and 2 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pic
- ks.html#09bb0ba9a9-h2h-Sunderland
+  AM ET\nMoneyline: Sunderland ML at +330 (BetOnline.ag). Lost -1.00u.\nFin
+ al: 2-0\nClosing line value: +1.7 pts (closed +280\, DraftKings close (ESP
+ N)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/p
+ erformance.html
 LOCATION:Stadium of Light\, Sunderland
-URL:https://ajur21.github.io/edgeline-ai/picks.html#09bb0ba9a9-h2h-Sunderla
- nd
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261129T140725Z
+LAST-MODIFIED:20261129T203615Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9c2b74eca-totals-Under@edgeline
-DTSTAMP:20261129T140725Z
+DTSTAMP:20261129T203615Z
 DTSTART:20261129T140500Z
 DTEND:20261129T170500Z
-SUMMARY:Under 3 goals -102 at Bovada · in play
+SUMMARY:Under 3 goals -102 at Bovada · Won +0.98u
 DESCRIPTION:Soccer · Brighton and Hove Albion vs. Newcastle United · Sun 
- Nov 29\, 9:05 AM ET\nTotal: Under 3 goals at -102 (Bovada). Our probabilit
- y 56.2% from game data\, the price implies 50.5%\, edge +5.7 pts\, EV +11.
- 3% per unit. Confidence: Lean.\nOur probability at 3 is 56.2%\, from the g
- ame data: this season's results and margins\, recent form\, rest\, the inj
- ury report and home edge (projected total 2.9). Bovada offers -102\, which
-  implies only 50.5%. Its bar is 5.7 points: the model's own margin of erro
- r on this side\, with 11 games behind the thinner team (±0.18 goals on th
- e total). It clears it by 0.1. Not graded against other books' prices\; fo
- r reference the market makes it 48.1%.\nWhat supports it:\n- Combined scor
- ing 3.2 a game in Brighton and Hove Albion's games\, 3 in Newcastle United
- 's (league average 2.8).\n- Projected total 2.9 against 3.\nVerdict: The g
- ame data lines up behind this side at this price.\nPrices: Bovada -102\, B
- etOnline.ag -102.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pi
- cks.html#e9c2b74eca-totals-Under
+ Nov 29\, 9:05 AM ET\nTotal: Under 3 goals at -102 (Bovada). Won +0.98u.\nF
+ inal: 1-0\nThe line moved away the lean before close.\nRecord and every gr
+ aded lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:American Express Stadium\, Falmer
-URL:https://ajur21.github.io/edgeline-ai/picks.html#e9c2b74eca-totals-Under
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261129T140725Z
+LAST-MODIFIED:20261129T203615Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-11-29@edgeline
+DTSTAMP:20261129T203615Z
+DTSTART:20261129T180000Z
+DTEND:20261130T002500Z
+SUMMARY:Parlay lean of the day: 2 legs +254 at Caesars
+DESCRIPTION:All legs priced at Caesars. Fair 34.8%\, implied 28.2%\, EV +23
+ .2% per unit.\n- NFL: Chris Rodriguez Jr. under 18.5 carries -130 · Tenne
+ ssee Titans @ Jacksonville Jaguars\n- NFL: Rachaad White over 10.5 rushing
+  yards +100 · Washington Commanders @ Arizona Cardinals\n\nEvery parlay: 
+ https://ajur21.github.io/edgeline-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261129T203615Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +254 at Caesars
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prop-NFL-401873090-4362619-car-under-18.5@edgeline
+DTSTAMP:20261129T140943Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:Lean of the day: Chris Rodriguez Jr. under 18.5 carries -127 at Dra
+ ftKings · in play
+DESCRIPTION:NFL · Tennessee Titans @ Jacksonville Jaguars · Sun Nov 29\, 
+ 1:00 PM ET\nPlayer prop: Chris Rodriguez Jr. under 18.5 carries at -127 (D
+ raftKings). Our chance 59.7% (the model's own 86.4%\, cut to the 27% of an
+  edge that graded props have borne out)\, the price implies 55.9%\, EV +6.
+ 7% per unit. Grade: High.\n- Stayed under 18.5 in 10 of the last 10\n- Pro
+ jects 9.4 (8.9 carries a game\, +3% at home\; season 6.3)\nEvery prop\, ra
+ nked: https://ajur21.github.io/edgeline-ai/props.html
+URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+CATEGORIES:NFL,Prop
+LAST-MODIFIED:20261129T140943Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1923,7 +1924,7 @@ UID:e9da808e36-h2h-Indianapolis-Colts@edgeline
 DTSTAMP:20261129T140725Z
 DTSTART:20261129T180000Z
 DTEND:20261129T210000Z
-SUMMARY:Indianapolis Colts ML +225 at theScore Bet · High
+SUMMARY:Indianapolis Colts ML +225 at theScore Bet · in play
 DESCRIPTION:NFL · New York Giants @ Indianapolis Colts · Sun Nov 29\, 1:0
  0 PM ET\nMoneyline: Indianapolis Colts ML at +225 (theScore Bet). Our prob
  ability 47.3% from game data\, the price implies 30.8%\, edge +16.5 pts\, 
@@ -1956,18 +1957,13 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261129T140725Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Indianapolis Colts ML +225 at theScore Bet · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ea0e3ea59-h2h-Miami-Dolphins@edgeline
 DTSTAMP:20261129T140725Z
 DTSTART:20261129T180000Z
 DTEND:20261129T210000Z
-SUMMARY:Miami Dolphins ML +230 at theScore Bet · Low
+SUMMARY:Miami Dolphins ML +230 at theScore Bet · in play
 DESCRIPTION:NFL · New York Jets @ Miami Dolphins · Sun Nov 29\, 1:00 PM E
  T\nMoneyline: Miami Dolphins ML at +230 (theScore Bet). Our probability 41
  .9% from game data\, the price implies 30.3%\, edge +11.6 pts\, EV +38.3% 
@@ -1998,63 +1994,10 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261129T140725Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Miami Dolphins ML +230 at theScore Bet · Low
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-11-29@edgeline
-DTSTAMP:20261129T140725Z
-DTSTART:20261129T180000Z
-DTEND:20261130T002500Z
-SUMMARY:Parlay lean of the day: 2 legs +254 at Caesars
-DESCRIPTION:All legs priced at Caesars. Fair 34.8%\, implied 28.2%\, EV +23
- .2% per unit.\n- NFL: Chris Rodriguez Jr. under 18.5 carries -130 · Tenne
- ssee Titans @ Jacksonville Jaguars\n- NFL: Rachaad White over 10.5 rushing
-  yards +100 · Washington Commanders @ Arizona Cardinals\n\nEvery parlay: 
- https://ajur21.github.io/edgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261129T140725Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +254 at Caesars
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:prop-NFL-401873090-4362619-car-under-18.5@edgeline
-DTSTAMP:20261129T140943Z
-DTSTART:20261129T180000Z
-DTEND:20261129T210000Z
-SUMMARY:Lean of the day: Chris Rodriguez Jr. under 18.5 carries -127 at Dra
- ftKings · High
-DESCRIPTION:NFL · Tennessee Titans @ Jacksonville Jaguars · Sun Nov 29\, 
- 1:00 PM ET\nPlayer prop: Chris Rodriguez Jr. under 18.5 carries at -127 (D
- raftKings). Our chance 59.7% (the model's own 86.4%\, cut to the 27% of an
-  edge that graded props have borne out)\, the price implies 55.9%\, EV +6.
- 7% per unit. Grade: High.\n- Stayed under 18.5 in 10 of the last 10\n- Pro
- jects 9.4 (8.9 carries a game\, +3% at home\; season 6.3)\nEvery prop\, ra
- nked: https://ajur21.github.io/edgeline-ai/props.html
-URL:https://ajur21.github.io/edgeline-ai/index.html#plays
-CATEGORIES:NFL,Prop
-LAST-MODIFIED:20261129T140943Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Chris Rodriguez Jr. under 18.5 carries -127 at
-  DraftKings · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:69a1dbe9de-h2h-Arizona-Cardinals@edgeline
-DTSTAMP:20261129T140725Z
+DTSTAMP:20261129T203615Z
 DTSTART:20261129T212500Z
 DTEND:20261130T002500Z
 SUMMARY:Arizona Cardinals ML +276 at DraftKings · High
@@ -2075,19 +2018,103 @@ DESCRIPTION:NFL · Washington Commanders @ Arizona Cardinals · Sun Nov 29\
  a play -0.06 and -0.02 net of defence (nflverse).\n- Arizona Cardinals wit
  hout Jon Gaines II (G)\, Jeremiyah Love (RB) (-0.9).\n- Projected margin -
  2.7 for Arizona Cardinals.\nVerdict: More working against this one than fo
- r it\; size down.\nPrices: BetOnline.ag +270\, DraftKings +267\, Caesars +
- 265\, Unibet +265\, FanDuel +260 and 6 more.\nFull breakdown: https://ajur
- 21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-Cardinals
+ r it\; size down.\nPrices: BetOnline.ag +270\, FanDuel +260\, BetRivers +2
+ 60\, PointsBet +260\, DraftKings +251 and 6 more.\nFull breakdown: https:/
+ /ajur21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-Cardinals
 LOCATION:State Farm Stadium\, Glendale
 URL:https://ajur21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-
  Cardinals
 CATEGORIES:NFL
-LAST-MODIFIED:20261129T140725Z
+LAST-MODIFIED:20261129T203615Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Arizona Cardinals ML +276 at DraftKings · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:99e180a053-h2h-Minnesota-Timberwolves@edgeline
+DTSTAMP:20261129T203615Z
+DTSTART:20261130T021000Z
+DTEND:20261130T051000Z
+SUMMARY:Minnesota Timberwolves ML -350 at Bovada · Medium
+DESCRIPTION:NBA · Minnesota Timberwolves @ Sacramento Kings · Sun Nov 29\
+ , 9:10 PM ET\nMoneyline: Minnesota Timberwolves ML at -350 (Bovada). Our p
+ robability 86.8% from game data\, the price implies 77.8%\, edge +9.0 pts\
+ , EV +11.6% per unit. Confidence: Medium.\nOur probability is 86.8%\, from
+  the game data: this season's results and margins\, recent form\, rest\, t
+ he injury report and home edge (projected margin -13.6 for the home side).
+  Bovada offers -350\, which implies only 77.8%. Its bar is 6.3 points: the
+  model's own margin of error on this side\, with 18 games behind the thinn
+ er team (±3.76 points on the margin). It clears it by 2.7. Not graded aga
+ inst other books' prices\; for reference the market makes it 75.4%.\nWhat 
+ supports it:\n- Sacramento Kings rate -10.3 a game over 18 (2-16)\, Minnes
+ ota Timberwolves +6.9 over 20 (14-6)\; last season -10 and +3.4 a game.\n-
+  Sacramento Kings without Zach LaVine (G)\, Jonathan Mogbo (F) (-2.3)\, ou
+ t per the 3:30 PM ET official report.\n- Projected margin +13.6 for Minnes
+ ota Timberwolves.\nWhat could go wrong:\n- Home edge +1.9 for Sacramento K
+ ings.\n- Sacramento Kings are rested (4 days).\n- Minnesota Timberwolves w
+ ithout LaMelo Ball (G)\, Jaylen Clark (G)\, Anthony Edwards (G) (+3.5)\, o
+ ut per the 3:30 PM ET official report.\n- Minnesota Timberwolves have Rudy
+  Gobert (C) questionable per the 3:30 PM ET official report.\nVerdict: Mor
+ e working against this one than for it\; size down.\nPrices: Bovada -350\,
+  PointsBet -370\, FanDuel -375\, BetMGM -375\, DraftKings -380 and 6 more.
+ \nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#99e180a0
+ 53-h2h-Minnesota-Timberwolves
+LOCATION:Golden 1 Center\, Sacramento
+URL:https://ajur21.github.io/edgeline-ai/picks.html#99e180a053-h2h-Minnesot
+ a-Timberwolves
+CATEGORIES:NBA
+LAST-MODIFIED:20261129T203615Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Minnesota Timberwolves ML -350 at Bovada · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e50f9ea415-h2h-Chicago-Blackhawks@edgeline
+DTSTAMP:20261129T203615Z
+DTSTART:20261201T003000Z
+DTEND:20261201T033000Z
+SUMMARY:Chicago Blackhawks ML +250 at Bovada · Low
+DESCRIPTION:NHL · Chicago Blackhawks @ Winnipeg Jets · Mon Nov 30\, 7:30 
+ PM ET\nMoneyline: Chicago Blackhawks ML at +250 (Bovada). Our probability 
+ 37.0% from game data\, the price implies 28.6%\, edge +8.4 pts\, EV +29.5%
+  per unit. Confidence: Lean.\nOur probability is 37.0%\, from the game dat
+ a: this season's results and margins\, recent form\, rest\, the injury rep
+ ort and home edge (projected margin +0.8 for the home side). Bovada offers
+  +250\, which implies only 28.6%. Its bar is 6.6 points: the model's own m
+ argin of error on this side\, with 26 games behind the thinner team (±0.4
+ 1 goals on the margin). It clears it by 1.8. Not graded against other book
+ s' prices\; for reference the market makes it 29.0%.\nWhat supports it:\n-
+  Chicago Blackhawks trending: last five +1 vs -1.1 on the season.\n- Chica
+ go Blackhawks are rested (3 days).\n- Winnipeg Jets without Dylan DeMelo (
+ D)\, Isak Rosen (RW)\, Vladislav Namestnikov (C) (-0.2).\n- Winnipeg Jets 
+ have Josh Morrissey (D) listed day-to-day or questionable.\nWhat could go 
+ wrong:\n- Winnipeg Jets rate 0 a game over 28 (14-14)\, Chicago Blackhawks
+  -0.5 over 26 (10-16)\; last season -0.4 and -0.8 a game.\n- Winnipeg Jets
+  trending: last five +0.8 vs -0.1 on the season.\n- Home edge +0.2 for Win
+ nipeg Jets.\n- Chicago Blackhawks without Tyler Bertuzzi (LW)\, Jordan Gre
+ enway (LW)\, Patrick Kane (RW) and 2 more (+0.4).\n- Projected margin -0.8
+  for Chicago Blackhawks.\nVerdict: More working against this one than for 
+ it\; size down.\nPrices: Bovada +250\, DraftKings +230\, BetRivers +230\, 
+ BetMGM +230\, FanDuel +225 and 3 more.\nFull breakdown: https://ajur21.git
+ hub.io/edgeline-ai/picks.html#e50f9ea415-h2h-Chicago-Blackhawks
+LOCATION:Canada Life Centre\, Winnipeg
+URL:https://ajur21.github.io/edgeline-ai/picks.html#e50f9ea415-h2h-Chicago-
+ Blackhawks
+CATEGORIES:NHL
+LAST-MODIFIED:20261129T203615Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chicago Blackhawks ML +250 at Bovada · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

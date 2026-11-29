@@ -5,9 +5,57 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 14:07:25 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 20:36:15 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Sun Nov 29 slate: 3 leans tonight from 132 priced sides</title>
+<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
+<guid isPermaLink="false">slate-2026-11-29T20:36:15.455Z</guid>
+<pubDate>Sun, 29 Nov 2026 20:36:15 GMT</pubDate>
+<category>Slate</category>
+<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Chicago Blackhawks +1.5 -105 at theScore Bet (+7.7 pts against a bar of +6.3 pts) · Chicago Blackhawks @ Winnipeg Jets&lt;/li&gt;&lt;li&gt;NBA: Detroit Pistons ML -175 at theScore Bet (+9.9 pts against a bar of +10.0 pts) · Orlando Magic @ Detroit Pistons&lt;/li&gt;&lt;li&gt;NHL: Over 6 -101 at BetOnline.ag (+2.5 pts against a bar of +3.0 pts) · Ottawa Senators @ Nashville Predators&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
+</item>
+<item>
+<title>NBA: Minnesota Timberwolves ML -350 at Bovada (Medium, +9.0 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#99e180a053-h2h-Minnesota-Timberwolves</link>
+<guid isPermaLink="false">99e180a053-h2h-Minnesota-Timberwolves</guid>
+<pubDate>Sun, 29 Nov 2026 20:36:15 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Minnesota Timberwolves @ Sacramento Kings · Sun Nov 29, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Minnesota Timberwolves ML at -350 (Bovada). Our probability 86.8% from game data, the price implies 77.8%, edge +9.0 pts, EV +11.6% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 86.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -13.6 for the home side). Bovada offers -350, which implies only 77.8%. Its bar is 6.3 points: the model's own margin of error on this side, with 18 games behind the thinner team (±3.76 points on the margin). It clears it by 2.7. Not graded against other books' prices; for reference the market makes it 75.4%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Sacramento Kings rate -10.3 a game over 18 (2-16), Minnesota Timberwolves +6.9 over 20 (14-6); last season -10 and +3.4 a game.&lt;/li&gt;&lt;li&gt;Sacramento Kings without Zach LaVine (G), Jonathan Mogbo (F) (-2.3), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Projected margin +13.6 for Minnesota Timberwolves.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +1.9 for Sacramento Kings.&lt;/li&gt;&lt;li&gt;Sacramento Kings are rested (4 days).&lt;/li&gt;&lt;li&gt;Minnesota Timberwolves without LaMelo Ball (G), Jaylen Clark (G), Anthony Edwards (G) (+3.5), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Minnesota Timberwolves have Rudy Gobert (C) questionable per the 3:30 PM ET official report.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: Bovada -350, PointsBet -370, FanDuel -375, BetMGM -375, DraftKings -380 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#99e180a053-h2h-Minnesota-Timberwolves&lt;/p&gt;</description>
+</item>
+<item>
+<title>NHL: Chicago Blackhawks ML +250 at Bovada (Low, +8.4 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#e50f9ea415-h2h-Chicago-Blackhawks</link>
+<guid isPermaLink="false">e50f9ea415-h2h-Chicago-Blackhawks</guid>
+<pubDate>Sun, 29 Nov 2026 20:36:15 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Chicago Blackhawks @ Winnipeg Jets · Mon Nov 30, 7:30 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Chicago Blackhawks ML at +250 (Bovada). Our probability 37.0% from game data, the price implies 28.6%, edge +8.4 pts, EV +29.5% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability is 37.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.8 for the home side). Bovada offers +250, which implies only 28.6%. Its bar is 6.6 points: the model's own margin of error on this side, with 26 games behind the thinner team (±0.41 goals on the margin). It clears it by 1.8. Not graded against other books' prices; for reference the market makes it 29.0%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Chicago Blackhawks trending: last five +1 vs -1.1 on the season.&lt;/li&gt;&lt;li&gt;Chicago Blackhawks are rested (3 days).&lt;/li&gt;&lt;li&gt;Winnipeg Jets without Dylan DeMelo (D), Isak Rosen (RW), Vladislav Namestnikov (C) (-0.2).&lt;/li&gt;&lt;li&gt;Winnipeg Jets have Josh Morrissey (D) listed day-to-day or questionable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Winnipeg Jets rate 0 a game over 28 (14-14), Chicago Blackhawks -0.5 over 26 (10-16); last season -0.4 and -0.8 a game.&lt;/li&gt;&lt;li&gt;Winnipeg Jets trending: last five +0.8 vs -0.1 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Winnipeg Jets.&lt;/li&gt;&lt;li&gt;Chicago Blackhawks without Tyler Bertuzzi (LW), Jordan Greenway (LW), Patrick Kane (RW) and 2 more (+0.4).&lt;/li&gt;&lt;li&gt;Projected margin -0.8 for Chicago Blackhawks.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: Bovada +250, DraftKings +230, BetRivers +230, BetMGM +230, FanDuel +225 and 3 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#e50f9ea415-h2h-Chicago-Blackhawks&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Hull City ML +310 · Won +3.10u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">e12585885a-h2h-Hull-City#graded</guid>
+<pubDate>Sun, 29 Nov 2026 20:36:15 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Crystal Palace vs. Hull City · Sun Nov 29, 9:05 AM ET&lt;/p&gt;&lt;p&gt;Moneyline: Hull City ML at +310 (BetRivers). Won +3.10u.&lt;/p&gt;&lt;p&gt;Final: 3-2&lt;/p&gt;&lt;p&gt;Closing line value: -0.5 pts (closed +300, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Sunderland ML +330 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">09bb0ba9a9-h2h-Sunderland#graded</guid>
+<pubDate>Sun, 29 Nov 2026 20:36:15 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Sunderland vs. Tottenham Hotspur · Sun Nov 29, 9:05 AM ET&lt;/p&gt;&lt;p&gt;Moneyline: Sunderland ML at +330 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 2-0&lt;/p&gt;&lt;p&gt;Closing line value: +1.7 pts (closed +280, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Under 3 goals -102 · Won +0.98u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">e9c2b74eca-totals-Under#graded</guid>
+<pubDate>Sun, 29 Nov 2026 20:36:15 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Brighton and Hove Albion vs. Newcastle United · Sun Nov 29, 9:05 AM ET&lt;/p&gt;&lt;p&gt;Total: Under 3 goals at -102 (Bovada). Won +0.98u.&lt;/p&gt;&lt;p&gt;Final: 1-0&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
 <item>
 <title>Parlay lean of the day: 2 legs +254 at Caesars</title>
 <link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
@@ -17,28 +65,12 @@
 <description>&lt;p&gt;All legs priced at Caesars. Fair 34.8%, implied 28.2%, EV +23.2% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NFL: Chris Rodriguez Jr. under 18.5 carries -130 · Tennessee Titans @ Jacksonville Jaguars&lt;/li&gt;&lt;li&gt;NFL: Rachaad White over 10.5 rushing yards +100 · Washington Commanders @ Arizona Cardinals&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
 </item>
 <item>
-<title>Lean of the day: Chris Rodriguez Jr. under 18.5 carries -127 at DraftKings (High, 59.7% to hit)</title>
+<title>Lean of the day: Chris Rodriguez Jr. under 18.5 carries -127 at DraftKings (High, 59.7% to hit) · in play</title>
 <link>https://ajur21.github.io/edgeline-ai/index.html#plays</link>
 <guid isPermaLink="false">prop-NFL-401873090-4362619-car-under-18.5</guid>
 <pubDate>Sun, 29 Nov 2026 14:09:43 GMT</pubDate>
 <category>NFL</category>
 <description>&lt;p&gt;NFL · Tennessee Titans @ Jacksonville Jaguars · Sun Nov 29, 1:00 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Chris Rodriguez Jr. under 18.5 carries at -127 (DraftKings). Our chance 59.7% (the model's own 86.4%, cut to the 27% of an edge that graded props have borne out), the price implies 55.9%, EV +6.7% per unit. Grade: High.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Stayed under 18.5 in 10 of the last 10&lt;/li&gt;&lt;li&gt;Projects 9.4 (8.9 carries a game, +3% at home; season 6.3)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every prop, ranked: https://ajur21.github.io/edgeline-ai/props.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Sun Nov 29 slate: 3 leans tonight from 131 priced sides</title>
-<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
-<guid isPermaLink="false">slate-2026-11-29T14:07:25.522Z</guid>
-<pubDate>Sun, 29 Nov 2026 14:07:25 GMT</pubDate>
-<category>Slate</category>
-<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Chicago Blackhawks ML +225 at BetRivers (+4.6 pts against a bar of +6.6 pts) · Minnesota Wild @ Chicago Blackhawks&lt;/li&gt;&lt;li&gt;NHL: Over 6 -110 at BetOnline.ag (+0.9 pts against a bar of +3.0 pts) · Minnesota Wild @ Chicago Blackhawks&lt;/li&gt;&lt;li&gt;NHL: Chicago Blackhawks +1.5 -114 at BetRivers (+4.0 pts against a bar of +6.4 pts) · Minnesota Wild @ Chicago Blackhawks&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
-</item>
-<item>
-<title>NFL: Miami Dolphins ML +230 at theScore Bet (Low, +11.6 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#5ea0e3ea59-h2h-Miami-Dolphins</link>
-<guid isPermaLink="false">5ea0e3ea59-h2h-Miami-Dolphins</guid>
-<pubDate>Sun, 29 Nov 2026 14:07:25 GMT</pubDate>
-<category>NFL</category>
-<description>&lt;p&gt;NFL · New York Jets @ Miami Dolphins · Sun Nov 29, 1:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Miami Dolphins ML at +230 (theScore Bet). Our probability 41.9% from game data, the price implies 30.3%, edge +11.6 pts, EV +38.3% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability is 41.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.9 for the home side). theScore Bet offers +230, which implies only 30.3%. Its bar is 10.3 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.86 points on the margin). It clears it by 1.3. Not graded against other books' prices; for reference the market makes it 29.3%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Miami Dolphins rate -4.2 and New York Jets -4.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.08 and -0.04 net of defence (nflverse).&lt;/li&gt;&lt;li&gt;Home edge +2.1 for Miami Dolphins.&lt;/li&gt;&lt;li&gt;New York Jets without Omar Cooper Jr. (WR) (+0.6).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Kyle McCord starts for Miami Dolphins: -0.14 EPA a dropback against -0.02 behind their numbers (-3.4 points).&lt;/li&gt;&lt;li&gt;Geno Smith starts for New York Jets: -0.02 EPA a dropback against -0.06 behind their numbers (+1.3 points).&lt;/li&gt;&lt;li&gt;Miami Dolphins without Bradley Pinion (P), Jared Wayne (WR), JuJu Brents (CB) (-1.1).&lt;/li&gt;&lt;li&gt;Projected margin -2.9 for Miami Dolphins.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: theScore Bet +230, ESPN BET +230, DraftKings +227, BetOnline.ag +226, FanDuel +225 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#5ea0e3ea59-h2h-Miami-Dolphins&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Under 3 goals -112 · Won +0.89u</title>
@@ -47,6 +79,14 @@
 <pubDate>Sun, 29 Nov 2026 14:07:25 GMT</pubDate>
 <category>Soccer</category>
 <description>&lt;p&gt;Soccer · Everton vs. Liverpool · Sun Nov 29, 7:00 AM ET&lt;/p&gt;&lt;p&gt;Total: Under 3 goals at -112 (Bovada). Won +0.89u.&lt;/p&gt;&lt;p&gt;Final: 1-1&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>NFL: Miami Dolphins ML +230 at theScore Bet (Low, +11.6 pts) · in play</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#5ea0e3ea59-h2h-Miami-Dolphins</link>
+<guid isPermaLink="false">5ea0e3ea59-h2h-Miami-Dolphins</guid>
+<pubDate>Sun, 29 Nov 2026 14:07:25 GMT</pubDate>
+<category>NFL</category>
+<description>&lt;p&gt;NFL · New York Jets @ Miami Dolphins · Sun Nov 29, 1:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Miami Dolphins ML at +230 (theScore Bet). Our probability 41.9% from game data, the price implies 30.3%, edge +11.6 pts, EV +38.3% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability is 41.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.9 for the home side). theScore Bet offers +230, which implies only 30.3%. Its bar is 10.3 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.86 points on the margin). It clears it by 1.3. Not graded against other books' prices; for reference the market makes it 29.3%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Miami Dolphins rate -4.2 and New York Jets -4.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.08 and -0.04 net of defence (nflverse).&lt;/li&gt;&lt;li&gt;Home edge +2.1 for Miami Dolphins.&lt;/li&gt;&lt;li&gt;New York Jets without Omar Cooper Jr. (WR) (+0.6).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Kyle McCord starts for Miami Dolphins: -0.14 EPA a dropback against -0.02 behind their numbers (-3.4 points).&lt;/li&gt;&lt;li&gt;Geno Smith starts for New York Jets: -0.02 EPA a dropback against -0.06 behind their numbers (+1.3 points).&lt;/li&gt;&lt;li&gt;Miami Dolphins without Bradley Pinion (P), Jared Wayne (WR), JuJu Brents (CB) (-1.1).&lt;/li&gt;&lt;li&gt;Projected margin -2.9 for Miami Dolphins.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: theScore Bet +230, ESPN BET +230, DraftKings +227, BetOnline.ag +226, FanDuel +225 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#5ea0e3ea59-h2h-Miami-Dolphins&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Winnipeg Jets +1.5 -135 · Won +0.74u</title>
@@ -65,20 +105,20 @@
 <description>&lt;p&gt;NHL · Toronto Maple Leafs @ Pittsburgh Penguins · Sat Nov 28, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Under 6.5 at +117 (BetOnline.ag). Won +1.17u.&lt;/p&gt;&lt;p&gt;Final: 2-3&lt;/p&gt;&lt;p&gt;Closing line value: -1.2 pts (closed +114, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
-<title>Graded: Under 6.5 +117 · Won +1.17u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">13c3edd2c9-totals-Under#graded</guid>
-<pubDate>Sun, 29 Nov 2026 03:36:26 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Washington Capitals @ St Louis Blues · Sat Nov 28, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Under 6.5 at +117 (BetOnline.ag). Won +1.17u.&lt;/p&gt;&lt;p&gt;Final: 4-1&lt;/p&gt;&lt;p&gt;Closing line value: -4.4 pts (closed +130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
 <title>Graded: Over 5.5 -117 · Lost -1.00u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
 <guid isPermaLink="false">2b6e5d5ff4-totals-Over#graded</guid>
 <pubDate>Sun, 29 Nov 2026 03:36:26 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · New York Islanders @ Philadelphia Flyers · Sat Nov 28, 7:40 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -117 (BetRivers). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 2-1&lt;/p&gt;&lt;p&gt;Closing line value: -1.3 pts (closed -122, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Under 6.5 +117 · Won +1.17u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">13c3edd2c9-totals-Under#graded</guid>
+<pubDate>Sun, 29 Nov 2026 03:36:26 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Washington Capitals @ St Louis Blues · Sat Nov 28, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Under 6.5 at +117 (BetOnline.ag). Won +1.17u.&lt;/p&gt;&lt;p&gt;Final: 4-1&lt;/p&gt;&lt;p&gt;Closing line value: -4.4 pts (closed +130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Draw +350 · Lost -1.00u</title>
@@ -89,28 +129,20 @@
 <description>&lt;p&gt;Soccer · Los Angeles FC vs. St. Louis City SC · Sat Nov 28, 8:30 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Draw at +350 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 1-4&lt;/p&gt;&lt;p&gt;Closing line value: +0.4 pts (closed +310, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
-<title>NFL: Indianapolis Colts ML +225 at theScore Bet (High, +16.5 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianapolis-Colts</link>
-<guid isPermaLink="false">e9da808e36-h2h-Indianapolis-Colts</guid>
-<pubDate>Sun, 29 Nov 2026 01:30:16 GMT</pubDate>
-<category>NFL</category>
-<description>&lt;p&gt;NFL · New York Giants @ Indianapolis Colts · Sun Nov 29, 1:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Indianapolis Colts ML at +225 (theScore Bet). Our probability 47.3% from game data, the price implies 30.8%, edge +16.5 pts, EV +53.8% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 47.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -1 for the home side). theScore Bet offers +225, which implies only 30.8%. Its bar is 10.7 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.93 points on the margin). It clears it by 5.8. Not graded against other books' prices; for reference the market makes it 29.4%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;J.J. McCarthy starts for New York Giants: -0.1 EPA a dropback against -0.04 behind their numbers (-1.8 points).&lt;/li&gt;&lt;li&gt;Home edge +2.1 for Indianapolis Colts.&lt;/li&gt;&lt;li&gt;Indianapolis Colts rested longer (10 days against 7, +0.5).&lt;/li&gt;&lt;li&gt;New York Giants without Elijah Campbell (S), Shelby Harris (DT), Greg Newsome II (CB) (+1.7).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Indianapolis Colts rate -2.9 and New York Giants -1.1 points a game against their schedules (this season's results, last season carried over); EPA a play -0.09 and -0.02 net of defence (nflverse).&lt;/li&gt;&lt;li&gt;Anthony Richardson starts for Indianapolis Colts: -0.11 EPA a dropback against -0.06 behind their numbers (-1.6 points).&lt;/li&gt;&lt;li&gt;Indianapolis Colts without Jerry Tillery (DT), Jalen Travis (OT), Will Mallory (TE) and 3 more (-2.9).&lt;/li&gt;&lt;li&gt;Projected margin -1 for Indianapolis Colts.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: theScore Bet +225, BetOnline.ag +219, FanDuel +210, ESPN BET +210, DraftKings +208 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianapolis-Colts&lt;/p&gt;</description>
-</item>
-<item>
 <title>NFL: Arizona Cardinals ML +276 at DraftKings (High, +16.0 pts)</title>
 <link>https://ajur21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-Cardinals</link>
 <guid isPermaLink="false">69a1dbe9de-h2h-Arizona-Cardinals</guid>
 <pubDate>Sun, 29 Nov 2026 01:30:16 GMT</pubDate>
 <category>NFL</category>
-<description>&lt;p&gt;NFL · Washington Commanders @ Arizona Cardinals · Sun Nov 29, 4:25 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Arizona Cardinals ML at +276 (DraftKings). Our probability 42.6% from game data, the price implies 26.6%, edge +16.0 pts, EV +60.0% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 42.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.7 for the home side). DraftKings offers +276, which implies only 26.6%. Its bar is 10.6 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.94 points on the margin). It clears it by 5.4. Not graded against other books' prices; for reference the market makes it 27.8%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +2.1 for Arizona Cardinals.&lt;/li&gt;&lt;li&gt;Washington Commanders without Amik Robertson (CB) (+0.5).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Arizona Cardinals rate -5.2 and Washington Commanders -1.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.06 and -0.02 net of defence (nflverse).&lt;/li&gt;&lt;li&gt;Arizona Cardinals without Jon Gaines II (G), Jeremiyah Love (RB) (-0.9).&lt;/li&gt;&lt;li&gt;Projected margin -2.7 for Arizona Cardinals.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag +270, DraftKings +267, Caesars +265, Unibet +265, FanDuel +260 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-Cardinals&lt;/p&gt;</description>
+<description>&lt;p&gt;NFL · Washington Commanders @ Arizona Cardinals · Sun Nov 29, 4:25 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Arizona Cardinals ML at +276 (DraftKings). Our probability 42.6% from game data, the price implies 26.6%, edge +16.0 pts, EV +60.0% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 42.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.7 for the home side). DraftKings offers +276, which implies only 26.6%. Its bar is 10.6 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.94 points on the margin). It clears it by 5.4. Not graded against other books' prices; for reference the market makes it 27.8%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +2.1 for Arizona Cardinals.&lt;/li&gt;&lt;li&gt;Washington Commanders without Amik Robertson (CB) (+0.5).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Arizona Cardinals rate -5.2 and Washington Commanders -1.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.06 and -0.02 net of defence (nflverse).&lt;/li&gt;&lt;li&gt;Arizona Cardinals without Jon Gaines II (G), Jeremiyah Love (RB) (-0.9).&lt;/li&gt;&lt;li&gt;Projected margin -2.7 for Arizona Cardinals.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag +270, FanDuel +260, BetRivers +260, PointsBet +260, DraftKings +251 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-Cardinals&lt;/p&gt;</description>
 </item>
 <item>
-<title>Graded: Vegas Golden Knights -1.5 +210 · Won +2.10u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">6a172659dc-spreads-Vegas-Golden-Knights#graded</guid>
+<title>NFL: Indianapolis Colts ML +225 at theScore Bet (High, +16.5 pts) · in play</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianapolis-Colts</link>
+<guid isPermaLink="false">e9da808e36-h2h-Indianapolis-Colts</guid>
 <pubDate>Sun, 29 Nov 2026 01:30:16 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Montréal Canadiens @ Vegas Golden Knights · Sat Nov 28, 4:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: Vegas Golden Knights -1.5 at +210 (BetRivers). Won +2.10u.&lt;/p&gt;&lt;p&gt;Final: 2-6&lt;/p&gt;&lt;p&gt;Closing line value: +0.8 pts (closed +190, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+<category>NFL</category>
+<description>&lt;p&gt;NFL · New York Giants @ Indianapolis Colts · Sun Nov 29, 1:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Indianapolis Colts ML at +225 (theScore Bet). Our probability 47.3% from game data, the price implies 30.8%, edge +16.5 pts, EV +53.8% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 47.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -1 for the home side). theScore Bet offers +225, which implies only 30.8%. Its bar is 10.7 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.93 points on the margin). It clears it by 5.8. Not graded against other books' prices; for reference the market makes it 29.4%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;J.J. McCarthy starts for New York Giants: -0.1 EPA a dropback against -0.04 behind their numbers (-1.8 points).&lt;/li&gt;&lt;li&gt;Home edge +2.1 for Indianapolis Colts.&lt;/li&gt;&lt;li&gt;Indianapolis Colts rested longer (10 days against 7, +0.5).&lt;/li&gt;&lt;li&gt;New York Giants without Elijah Campbell (S), Shelby Harris (DT), Greg Newsome II (CB) (+1.7).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Indianapolis Colts rate -2.9 and New York Giants -1.1 points a game against their schedules (this season's results, last season carried over); EPA a play -0.09 and -0.02 net of defence (nflverse).&lt;/li&gt;&lt;li&gt;Anthony Richardson starts for Indianapolis Colts: -0.11 EPA a dropback against -0.06 behind their numbers (-1.6 points).&lt;/li&gt;&lt;li&gt;Indianapolis Colts without Jerry Tillery (DT), Jalen Travis (OT), Will Mallory (TE) and 3 more (-2.9).&lt;/li&gt;&lt;li&gt;Projected margin -1 for Indianapolis Colts.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: theScore Bet +225, BetOnline.ag +219, FanDuel +210, ESPN BET +210, DraftKings +208 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianapolis-Colts&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: New England Revolution ML +460 · Lost -1.00u</title>
@@ -121,28 +153,12 @@
 <description>&lt;p&gt;Soccer · Philadelphia Union vs. New England Revolution · Sat Nov 28, 4:30 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: New England Revolution ML at +460 (BetRivers). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 0-1&lt;/p&gt;&lt;p&gt;Closing line value: +2.7 pts (closed +350, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
-<title>Soccer: Hull City ML +310 at BetRivers (High, +26.6 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#e12585885a-h2h-Hull-City</link>
-<guid isPermaLink="false">e12585885a-h2h-Hull-City</guid>
+<title>Graded: Vegas Golden Knights -1.5 +210 · Won +2.10u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">6a172659dc-spreads-Vegas-Golden-Knights#graded</guid>
 <pubDate>Sun, 29 Nov 2026 01:30:16 GMT</pubDate>
-<category>Soccer</category>
-<description>&lt;p&gt;Soccer · Crystal Palace vs. Hull City · Sun Nov 29, 9:05 AM ET&lt;/p&gt;&lt;p&gt;Moneyline: Hull City ML at +310 (BetRivers). Our probability 51.0% from game data, the price implies 24.4%, edge +26.6 pts, EV +109.1% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 51.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.6 for the home side). BetRivers offers +310, which implies only 24.4%. Its bar is 11.2 points: the model's own margin of error on this side, with 11 games behind the thinner team (±0.51 goals on the margin). It clears it by 15.4. Not graded against other books' prices; for reference the market makes it 24.6%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Crystal Palace rate -0.7 a game over 11 (2-8), Hull City +0.1 over 11 (3-3); last season -0.3 and none a game.&lt;/li&gt;&lt;li&gt;Crystal Palace trending: last five -2.4 vs -1.4 on the season.&lt;/li&gt;&lt;li&gt;Hull City are rested (7 days).&lt;/li&gt;&lt;li&gt;Projected margin +0.6 for Hull City.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +0.2 for Crystal Palace.&lt;/li&gt;&lt;li&gt;Crystal Palace are rested (8 days).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetRivers +310, FanDuel +300, BetOnline.ag +295, DraftKings +285, Bovada +285 and 2 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#e12585885a-h2h-Hull-City&lt;/p&gt;</description>
-</item>
-<item>
-<title>Soccer: Sunderland ML +330 at BetOnline.ag (Low, +11.5 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#09bb0ba9a9-h2h-Sunderland</link>
-<guid isPermaLink="false">09bb0ba9a9-h2h-Sunderland</guid>
-<pubDate>Sun, 29 Nov 2026 01:30:16 GMT</pubDate>
-<category>Soccer</category>
-<description>&lt;p&gt;Soccer · Sunderland vs. Tottenham Hotspur · Sun Nov 29, 9:05 AM ET&lt;/p&gt;&lt;p&gt;Moneyline: Sunderland ML at +330 (BetOnline.ag). Our probability 34.8% from game data, the price implies 23.3%, edge +11.5 pts, EV +49.6% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability is 34.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.2 for the home side). BetOnline.ag offers +330, which implies only 23.3%. Its bar is 9.6 points: the model's own margin of error on this side, with 11 games behind the thinner team (±0.47 goals on the margin). It clears it by 1.9. Not graded against other books' prices; for reference the market makes it 22.7%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +0.2 for Sunderland.&lt;/li&gt;&lt;li&gt;Sunderland are rested (8 days).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Sunderland rate -0.4 a game over 11 (2-6), Tottenham Hotspur 0 over 11 (4-4); last season -0.2 and -0.2 a game.&lt;/li&gt;&lt;li&gt;Tottenham Hotspur trending: last five +1.4 vs +0.1 on the season.&lt;/li&gt;&lt;li&gt;Tottenham Hotspur are rested (8 days).&lt;/li&gt;&lt;li&gt;Projected margin -0.2 for Sunderland.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag +330, FanDuel +310, DraftKings +300, Bovada +300, theScore Bet +300 and 2 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#09bb0ba9a9-h2h-Sunderland&lt;/p&gt;</description>
-</item>
-<item>
-<title>Soccer: Under 3 goals -102 at Bovada (Low, +5.7 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#e9c2b74eca-totals-Under</link>
-<guid isPermaLink="false">e9c2b74eca-totals-Under</guid>
-<pubDate>Sun, 29 Nov 2026 01:30:16 GMT</pubDate>
-<category>Soccer</category>
-<description>&lt;p&gt;Soccer · Brighton and Hove Albion vs. Newcastle United · Sun Nov 29, 9:05 AM ET&lt;/p&gt;&lt;p&gt;Total: Under 3 goals at -102 (Bovada). Our probability 56.2% from game data, the price implies 50.5%, edge +5.7 pts, EV +11.3% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 3 is 56.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.9). Bovada offers -102, which implies only 50.5%. Its bar is 5.7 points: the model's own margin of error on this side, with 11 games behind the thinner team (±0.18 goals on the total). It clears it by 0.1. Not graded against other books' prices; for reference the market makes it 48.1%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 3.2 a game in Brighton and Hove Albion's games, 3 in Newcastle United's (league average 2.8).&lt;/li&gt;&lt;li&gt;Projected total 2.9 against 3.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: Bovada -102, BetOnline.ag -102.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#e9c2b74eca-totals-Under&lt;/p&gt;</description>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Montréal Canadiens @ Vegas Golden Knights · Sat Nov 28, 4:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: Vegas Golden Knights -1.5 at +210 (BetRivers). Won +2.10u.&lt;/p&gt;&lt;p&gt;Final: 2-6&lt;/p&gt;&lt;p&gt;Closing line value: +0.8 pts (closed +190, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Charlotte FC ML +168 · Won +1.68u</title>
@@ -631,22 +647,6 @@
 <pubDate>Sat, 14 Nov 2026 05:40:10 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · New York Rangers @ Vancouver Canucks · Fri Nov 13, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: Vancouver Canucks +1.5 at -130 (BetMGM). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 5-1&lt;/p&gt;&lt;p&gt;Closing line value: -1.4 pts (closed -135, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Atlanta Hawks ML -260 · Lost -1.00u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">80ffc963f8-h2h-Atlanta-Hawks#graded</guid>
-<pubDate>Sat, 14 Nov 2026 05:40:10 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · Atlanta Hawks @ Chicago Bulls · Fri Nov 13, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Atlanta Hawks ML at -260 (Bovada). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 117-125&lt;/p&gt;&lt;p&gt;Closing line value: -3.1 pts (closed -257, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Over 5.5 -117 · Won +0.85u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">2df9328781-totals-Over#graded</guid>
-<pubDate>Fri, 13 Nov 2026 14:16:38 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · New York Islanders @ Los Angeles Kings · Thu Nov 12, 10:00 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -117 (BetRivers). Won +0.85u.&lt;/p&gt;&lt;p&gt;Final: 5-2&lt;/p&gt;&lt;p&gt;Closing line value: +1.2 pts (closed -135, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
