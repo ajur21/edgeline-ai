@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-11-28",
   "windowDays": 30,
   "record": {
-    "wins": 49,
-    "losses": 41,
+    "wins": 52,
+    "losses": 43,
     "pushes": 0
   },
-  "units": 19.64,
+  "units": 20.72,
   "roi": 21.8,
-  "avgEdge": 8.4,
-  "graded": 90,
+  "avgEdge": 8.2,
+  "graded": 95,
   "daily": [
     {
       "date": "2026-11-05",
@@ -100,14 +100,14 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-28",
-      "units": 19.64
+      "units": 20.72
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 8.97,
-      "record": "32-23"
+      "units": 11.05,
+      "record": "35-24"
     },
     {
       "sport": "NBA",
@@ -116,8 +116,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 14.34,
-      "record": "13-9"
+      "units": 13.34,
+      "record": "13-10"
     },
     {
       "sport": "NFL",
@@ -126,6 +126,81 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-28",
+      "sport": "Soccer",
+      "event": "Los Angeles FC vs. St. Louis City SC",
+      "pick": "Draw",
+      "odds": 350,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0036,
+      "closeOdds": 310,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-28",
+      "sport": "NHL",
+      "event": "New York Islanders @ Philadelphia Flyers",
+      "pick": "Over 5.5",
+      "odds": -117,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0131,
+      "closeOdds": -122,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-28",
+      "sport": "NHL",
+      "event": "Washington Capitals @ St Louis Blues",
+      "pick": "Under 6.5",
+      "odds": 117,
+      "result": "Win",
+      "units": 1.17,
+      "clv": -0.0438,
+      "closeOdds": 130,
+      "closeLine": 6.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-28",
+      "sport": "NHL",
+      "event": "Toronto Maple Leafs @ Pittsburgh Penguins",
+      "pick": "Under 6.5",
+      "odds": 117,
+      "result": "Win",
+      "units": 1.17,
+      "clv": -0.0122,
+      "closeOdds": 114,
+      "closeLine": 6.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-28",
+      "sport": "NHL",
+      "event": "Winnipeg Jets @ New Jersey Devils",
+      "pick": "Winnipeg Jets +1.5",
+      "odds": -135,
+      "result": "Win",
+      "units": 0.74,
+      "clv": 0.0189,
+      "closeOdds": -162,
+      "closeLine": 1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-11-28",
       "sport": "Soccer",
@@ -227,81 +302,6 @@ window.PERF_DATA = {
       "clv": -0.0086,
       "closeOdds": 150,
       "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-27",
-      "sport": "NHL",
-      "event": "Dallas Stars @ St Louis Blues",
-      "pick": "Over 5.5",
-      "odds": -117,
-      "result": "Win",
-      "units": 0.85,
-      "clv": -0.0284,
-      "closeOdds": -115,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-27",
-      "sport": "NHL",
-      "event": "Utah Mammoth @ Nashville Predators",
-      "pick": "Nashville Predators ML",
-      "odds": 100,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0174,
-      "closeOdds": -102,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-26",
-      "sport": "NFL",
-      "event": "Chicago Bears @ Detroit Lions",
-      "pick": "Detroit Lions ML",
-      "odds": 105,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0265,
-      "closeOdds": 108,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-25",
-      "sport": "NHL",
-      "event": "Montréal Canadiens @ Colorado Avalanche",
-      "pick": "Colorado Avalanche ML",
-      "odds": -115,
-      "result": "Win",
-      "units": 0.87,
-      "clv": -0.0132,
-      "closeOdds": -120,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-25",
-      "sport": "NHL",
-      "event": "Utah Mammoth @ Minnesota Wild",
-      "pick": "Minnesota Wild -1.5",
-      "odds": 176,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0008,
-      "closeOdds": 164,
-      "closeLine": -1.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -457,9 +457,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-28",
-      "units": 3.98,
-      "wins": 3,
-      "losses": 2,
+      "units": 5.06,
+      "wins": 6,
+      "losses": 4,
       "pushes": 0
     }
   ],
@@ -575,31 +575,31 @@ window.PERF_DATA = {
   },
   "parlays": {
     "wins": 3,
-    "losses": 18,
+    "losses": 19,
     "pushes": 0,
-    "units": -10.1,
-    "n": 21
+    "units": -11.1,
+    "n": 22
   },
   "clv": {
-    "n": 81,
+    "n": 86,
     "avg": -0.85,
-    "beat": 27,
-    "beatPct": 33.3,
-    "graded": 90,
+    "beat": 29,
+    "beatPct": 33.7,
+    "graded": 95,
     "lineToward": 3,
     "lineAway": 6,
-    "espnCloses": 90,
+    "espnCloses": 95,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 49,
-      "losses": 41,
+      "wins": 52,
+      "losses": 43,
       "pushes": 0,
-      "units": 19.64,
-      "n": 90,
+      "units": 20.72,
+      "n": 95,
       "roi": 21.8,
-      "pending": 11,
+      "pending": 6,
       "since": "2026-11-05"
     },
     "price": {
