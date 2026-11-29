@@ -3,54 +3,16 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-11-29T01:30:16.096Z",
-  "trackedAt": "2026-11-29T03:36:26.100Z",
+  "trackedAt": "2026-11-29T06:32:06.241Z",
   "playOfDay": null,
-  "parlayOfDay": {
-    "id": "parlay-2026-11-28",
-    "date": "2026-11-28",
-    "book": "Bovada",
-    "odds": 230,
-    "decimal": 3.2989,
-    "fairProb": 0.3878,
-    "ev": 0.2793,
-    "status": "graded",
-    "result": "Loss",
-    "units": -1,
-    "lockedAt": "2026-11-28T14:09:59.569Z",
-    "legs": [
-      {
-        "id": "274d3542bf-spreads-Winnipeg-Jets",
-        "kind": "lean",
-        "pick": "Winnipeg Jets +1.5",
-        "event": "Winnipeg Jets @ New Jersey Devils",
-        "sport": "NHL",
-        "price": -145,
-        "commence": "2026-11-29T00:10:00Z",
-        "started": true,
-        "result": "Win",
-        "void": false
-      },
-      {
-        "id": "9d23f6ad21-totals-Under",
-        "kind": "lean",
-        "pick": "Under 3 goals",
-        "event": "Ipswich Town vs. Aston Villa",
-        "sport": "Soccer",
-        "price": -105,
-        "commence": "2026-11-28T17:30:00Z",
-        "started": true,
-        "result": "Loss",
-        "void": false
-      }
-    ]
-  },
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-11-28",
-    "lockAt": "2026-11-28T20:30:00.000Z",
+    "date": "2026-11-29",
+    "lockAt": "2026-11-29T20:30:00.000Z",
     "playLocked": false,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-11-29T01:33:18.776Z",
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
         "date": "2026-11-27",
@@ -64,9 +26,9 @@ window.PICKS_DATA = {
         "units": -1
       },
       "parlay": {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "legs": 2,
-        "odds": 269,
+        "odds": 230,
         "status": "graded",
         "result": "Loss",
         "units": -1
@@ -88,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T14:05:00Z",
-      "start": "Tomorrow 9:05 AM ET",
+      "start": "Today 9:05 AM ET",
       "market": "Moneyline",
       "pick": "Hull City ML",
       "odds": 310,
@@ -168,7 +130,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 24.6% (+0.2 points against the best price). For reference only.",
-          "Market: DraftKings opened +295, now +285, moving toward this side since the open.",
+          "Market: DraftKings opened +295, now +275, moving toward this side since the open.",
           "Weather at kickoff: Clear, 51°F, wind 7 mph, 0% rain.",
           "Records: Hull City 3-5-3 · Crystal Palace 2-1-8 · Selhurst Park, London."
         ],
@@ -233,7 +195,7 @@ window.PICKS_DATA = {
             },
             "ml": {
               "home": -105,
-              "away": 285
+              "away": 275
             },
             "draw": 265
           },
@@ -266,11 +228,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 285,
-          "fair": 0.24833949411096037
+          "odds": 275,
+          "fair": 0.2532845325491358
         },
         "moved": "toward",
-        "label": "DraftKings opened +295, now +285"
+        "label": "DraftKings opened +295, now +275"
       },
       "dkHistory": [
         {
@@ -278,6 +240,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 285,
           "fair": 0.2483
+        },
+        {
+          "at": "2026-11-29T06:32:06.241Z",
+          "line": null,
+          "odds": 275,
+          "fair": 0.2533
         }
       ],
       "mkt": null,
@@ -317,25 +285,25 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T18:00:00Z",
-      "start": "Tomorrow 1:00 PM ET",
+      "start": "Today 1:00 PM ET",
       "market": "Moneyline",
       "pick": "Indianapolis Colts ML",
       "odds": 225,
       "book": "theScore Bet",
       "prices": {
-        "DraftKings": 216,
+        "DraftKings": 206,
         "FanDuel": 205,
         "BetRivers": 205,
         "BetOnline.ag": 219,
         "BetMGM": 210,
         "theScore Bet": 225,
-        "Bovada": 225,
+        "Bovada": 215,
         "Caesars": 205,
         "Unibet": 205,
         "PointsBet": 210,
-        "ESPN BET": 225
+        "ESPN BET": 215
       },
-      "pricesAt": "2026-11-29T01:30:16.096Z",
+      "pricesAt": "2026-11-29T06:32:06.241Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.4731,
@@ -413,8 +381,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 29.4% (-1.4 points against the best price). For reference only.",
-          "Market: DraftKings opened -135, now +210, moving against this side since the open.",
-          "Market: The market (8 books) opened -148, now +221, the consensus moving against this side since the open.",
+          "Market: DraftKings opened -135, now +206, moving against this side since the open.",
+          "Market: The market (8 books) opened -148, now +219, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: New York Giants 6-3-1 · Indianapolis Colts 3-8 · Lucas Oil Stadium, Indianapolis."
         ],
@@ -622,10 +590,10 @@ window.PICKS_DATA = {
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": 5.5,
+            "spread": 4.5,
             "spreadOdds": {
-              "home": -112,
-              "away": -107
+              "home": -105,
+              "away": -115
             },
             "total": 41.5,
             "totalOdds": {
@@ -633,8 +601,8 @@ window.PICKS_DATA = {
               "under": -108
             },
             "ml": {
-              "home": 210,
-              "away": -252
+              "home": 206,
+              "away": -246
             },
             "draw": null
           },
@@ -667,11 +635,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 210,
-          "fair": 0.31062477938581007
+          "odds": 206,
+          "fair": 0.3149004332156249
         },
         "moved": "away",
-        "label": "DraftKings opened -135, now +210"
+        "label": "DraftKings opened -135, now +206"
       },
       "dkHistory": [
         {
@@ -685,6 +653,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 210,
           "fair": 0.3106
+        },
+        {
+          "at": "2026-11-29T06:32:06.241Z",
+          "line": null,
+          "odds": 206,
+          "fair": 0.3149
         }
       ],
       "mkt": {
@@ -696,27 +670,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 221
+          "odds": 219
         },
         "moved": "away",
-        "label": "The market (8 books) opened -148, now +221"
+        "label": "The market (8 books) opened -148, now +219"
       },
       "sgo": {
-        "at": "2026-11-29T01:30:16.096Z",
+        "at": "2026-11-29T06:32:06.241Z",
         "n": 8,
         "best": {
           "book": "ESPN BET",
-          "odds": 225
+          "odds": 215
         },
-        "fair": 0.3073,
-        "vendorFair": 0.3115,
+        "fair": 0.311,
+        "vendorFair": 0.3135,
         "open": {
           "line": null,
           "odds": -148
         },
         "now": {
           "line": null,
-          "odds": 221
+          "odds": 219
         }
       },
       "sgoHistory": [
@@ -727,6 +701,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 221,
           "best": 225,
+          "n": 8
+        },
+        {
+          "at": "2026-11-29T06:32:06.241Z",
+          "fair": 0.311,
+          "vendorFair": 0.3135,
+          "line": null,
+          "odds": 219,
+          "best": 215,
           "n": 8
         }
       ],
@@ -764,7 +747,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T21:25:00Z",
-      "start": "Tomorrow 4:25 PM ET",
+      "start": "Today 4:25 PM ET",
       "market": "Moneyline",
       "pick": "Arizona Cardinals ML",
       "odds": 276,
@@ -854,7 +837,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 27.8% (+1.3 points against the best price). For reference only.",
-          "Market: DraftKings opened +180, now +277, moving against this side since the open.",
+          "Market: DraftKings opened +180, now +265, moving against this side since the open.",
           "Market: The market (8 books) opened +176, now +277, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: Washington Commanders 4-5-1 · Arizona Cardinals 3-8 · State Farm Stadium, Glendale."
@@ -1014,8 +997,8 @@ window.PICKS_DATA = {
               "under": -110
             },
             "ml": {
-              "home": 277,
-              "away": -344
+              "home": 265,
+              "away": -326
             },
             "draw": null
           },
@@ -1048,11 +1031,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 277,
-          "fair": 0.25504342631312904
+          "odds": 265,
+          "fair": 0.2636301751345999
         },
         "moved": "away",
-        "label": "DraftKings opened +180, now +277"
+        "label": "DraftKings opened +180, now +265"
       },
       "dkHistory": [
         {
@@ -1066,6 +1049,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 277,
           "fair": 0.255
+        },
+        {
+          "at": "2026-11-29T06:32:06.241Z",
+          "line": null,
+          "odds": 265,
+          "fair": 0.2636
         }
       ],
       "mkt": {
@@ -1145,7 +1134,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T14:05:00Z",
-      "start": "Tomorrow 9:05 AM ET",
+      "start": "Today 9:05 AM ET",
       "market": "Moneyline",
       "pick": "Sunderland ML",
       "odds": 330,
@@ -1225,7 +1214,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 22.8% (-0.5 points against the best price). For reference only.",
-          "Market: DraftKings opened +220, now +300, moving against this side since the open.",
+          "Market: DraftKings opened +220, now +310, moving against this side since the open.",
           "Weather at kickoff: Partly cloudy, 46°F, wind 11 mph, 16% rain.",
           "Records: Tottenham Hotspur 4-3-4 · Sunderland 2-3-6 · Stadium of Light, Sunderland."
         ],
@@ -1281,18 +1270,18 @@ window.PICKS_DATA = {
             "spread": 0.5,
             "spreadOdds": {
               "home": -120,
-              "away": -120
+              "away": -115
             },
             "total": 2.5,
             "totalOdds": {
-              "over": -105,
-              "under": -120
+              "over": 105,
+              "under": -130
             },
             "ml": {
-              "home": 300,
-              "away": -105
+              "home": 310,
+              "away": -110
             },
-            "draw": 245
+            "draw": 250
           },
           "open": {
             "spread": 0.5,
@@ -1323,11 +1312,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 300,
-          "fair": 0.2376312473750525
+          "odds": 310,
+          "fair": 0.23153252480705622
         },
         "moved": "away",
-        "label": "DraftKings opened +220, now +300"
+        "label": "DraftKings opened +220, now +310"
       },
       "dkHistory": [
         {
@@ -1335,6 +1324,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 300,
           "fair": 0.2376
+        },
+        {
+          "at": "2026-11-29T06:32:06.241Z",
+          "line": null,
+          "odds": 310,
+          "fair": 0.2315
         }
       ],
       "mkt": null,
@@ -1374,7 +1369,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-11-29T12:00:00Z",
-      "start": "Tomorrow 7:00 AM ET",
+      "start": "Today 7:00 AM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": -112,
@@ -1440,7 +1435,7 @@ window.PICKS_DATA = {
         "risks": [],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 49.5% (-3.3 points against the best price). For reference only.",
-          "Market: DraftKings opened 2.5 (+110), now 3.5 (-170), moving against this side since the open.",
+          "Market: DraftKings opened 2.5 (+110), now 2.5 (+130), moving against this side since the open.",
           "Records: Liverpool 6-3-2 · Everton 4-4-3 · Hill Dickinson Stadium, Liverpool."
         ],
         "verdict": "The game data lines up behind this side at this price."
@@ -1495,18 +1490,18 @@ window.PICKS_DATA = {
             "spread": 0.5,
             "spreadOdds": {
               "home": 105,
-              "away": -145
+              "away": -150
             },
-            "total": 3.5,
+            "total": 2.5,
             "totalOdds": {
-              "over": 135,
-              "under": -170
+              "over": -165,
+              "under": 130
             },
             "ml": {
-              "home": 350,
-              "away": -135
+              "home": 370,
+              "away": -140
             },
-            "draw": 300
+            "draw": 295
           },
           "open": {
             "spread": 0.5,
@@ -1536,12 +1531,12 @@ window.PICKS_DATA = {
           "fair": 0.4424778761061947
         },
         "now": {
-          "line": 3.5,
-          "odds": -170,
-          "fair": 0.5967139656460044
+          "line": 2.5,
+          "odds": 130,
+          "fair": 0.4111714507370054
         },
         "moved": "away",
-        "label": "DraftKings opened 2.5 (+110), now 3.5 (-170)"
+        "label": "DraftKings opened 2.5 (+110), now 2.5 (+130)"
       },
       "dkHistory": [
         {
@@ -1555,6 +1550,12 @@ window.PICKS_DATA = {
           "line": 3.5,
           "odds": -170,
           "fair": 0.5967
+        },
+        {
+          "at": "2026-11-29T06:32:06.241Z",
+          "line": 2.5,
+          "odds": 130,
+          "fair": 0.4112
         }
       ],
       "mkt": null,
@@ -1594,7 +1595,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-11-29T14:05:00Z",
-      "start": "Tomorrow 9:05 AM ET",
+      "start": "Today 9:05 AM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": -102,
@@ -1659,7 +1660,7 @@ window.PICKS_DATA = {
         "risks": [],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 48.1% (-2.4 points against the best price). For reference only.",
-          "Market: DraftKings opened 3.5 (-175), now 3.5 (-165), moving against this side since the open.",
+          "Market: DraftKings opened 3.5 (-175), now 3.5 (-160), moving against this side since the open.",
           "Weather at kickoff: Clear, 50°F, wind 9 mph, 0% rain.",
           "Records: Newcastle United 3-4-4 · Brighton and Hove Albion 7-1-3 · American Express Stadium, Falmer."
         ],
@@ -1714,19 +1715,19 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 140,
-              "away": -200
+              "home": 125,
+              "away": -175
             },
             "total": 3.5,
             "totalOdds": {
-              "over": 135,
-              "under": -165
+              "over": 130,
+              "under": -160
             },
             "ml": {
-              "home": -180,
-              "away": 450
+              "home": -190,
+              "away": 475
             },
-            "draw": 350
+            "draw": 360
           },
           "open": {
             "spread": -1.5,
@@ -1757,11 +1758,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 3.5,
-          "odds": -165,
-          "fair": 0.5940252776713902
+          "odds": -160,
+          "fair": 0.5859872611464969
         },
         "moved": "away",
-        "label": "DraftKings opened 3.5 (-175), now 3.5 (-165)"
+        "label": "DraftKings opened 3.5 (-175), now 3.5 (-160)"
       },
       "dkHistory": [
         {
@@ -1769,6 +1770,12 @@ window.PICKS_DATA = {
           "line": 3.5,
           "odds": -165,
           "fair": 0.594
+        },
+        {
+          "at": "2026-11-29T06:32:06.241Z",
+          "line": 3.5,
+          "odds": -160,
+          "fair": 0.586
         }
       ],
       "mkt": null,
@@ -1808,7 +1815,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-28T15:00:00Z",
-      "start": "Today 10:00 AM ET",
+      "start": "Yesterday 10:00 AM ET",
       "market": "Moneyline",
       "pick": "Brentford ML",
       "odds": 220,
@@ -2052,7 +2059,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-28T17:30:00Z",
-      "start": "Today 12:30 PM ET",
+      "start": "Yesterday 12:30 PM ET",
       "market": "Moneyline",
       "pick": "Charlotte FC ML",
       "odds": 168,
@@ -2340,7 +2347,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-11-28T17:30:00Z",
-      "start": "Today 12:30 PM ET",
+      "start": "Yesterday 12:30 PM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": -105,
@@ -2563,7 +2570,7 @@ window.PICKS_DATA = {
         "point": -1.5
       },
       "commence": "2026-11-28T21:10:00Z",
-      "start": "Today 4:10 PM ET",
+      "start": "Yesterday 4:10 PM ET",
       "market": "Puck line",
       "pick": "Vegas Golden Knights -1.5",
       "odds": 210,
@@ -2958,7 +2965,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-28T21:30:00Z",
-      "start": "Today 4:30 PM ET",
+      "start": "Yesterday 4:30 PM ET",
       "market": "Moneyline",
       "pick": "New England Revolution ML",
       "odds": 460,
@@ -3237,7 +3244,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-11-29T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Puck line",
       "pick": "Winnipeg Jets +1.5",
       "odds": -135,
@@ -3687,7 +3694,7 @@ window.PICKS_DATA = {
         "point": 6.5
       },
       "commence": "2026-11-29T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Total",
       "pick": "Under 6.5",
       "odds": 117,
@@ -4198,7 +4205,7 @@ window.PICKS_DATA = {
         "point": 6.5
       },
       "commence": "2026-11-29T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Total",
       "pick": "Under 6.5",
       "odds": 117,
@@ -4604,7 +4611,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2026-11-29T00:40:00Z",
-      "start": "Today 7:40 PM ET",
+      "start": "Yesterday 7:40 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -117,
@@ -4981,7 +4988,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T01:30:00Z",
-      "start": "Today 8:30 PM ET",
+      "start": "Yesterday 8:30 PM ET",
       "market": "Moneyline",
       "pick": "Draw",
       "odds": 350,

@@ -1647,28 +1647,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-11-28@edgeline
-DTSTAMP:20261129T033626Z
-DTSTART:20261128T173000Z
-DTEND:20261129T031000Z
-SUMMARY:Parlay lean of the day: 2 legs +230 at Bovada · Lost -1.00u
-DESCRIPTION:All legs priced at Bovada. Fair 38.8%\, implied 30.3%\, EV +27.
- 9% per unit.\n- NHL: Winnipeg Jets +1.5 -145 · Winnipeg Jets @ New Jersey
-  Devils\n- Soccer: Under 3 goals -105 · Ipswich Town vs. Aston Villa\nRes
- ult: Lost -1.00u\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks
- .html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261129T033626Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +230 at Bovada · Lost -1.00u
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e98180af14-h2h-Charlotte-FC@edgeline
 DTSTAMP:20261128T220437Z
 DTSTART:20261128T173000Z
@@ -1974,7 +1952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e9da808e36-h2h-Indianapolis-Colts@edgeline
-DTSTAMP:20261129T013016Z
+DTSTAMP:20261129T063206Z
 DTSTART:20261129T180000Z
 DTEND:20261129T210000Z
 SUMMARY:Indianapolis Colts ML +225 at theScore Bet · High
@@ -2000,14 +1978,14 @@ DESCRIPTION:NFL · New York Giants @ Indianapolis Colts · Sun Nov 29\, 1:0
  (-1.6 points).\n- Indianapolis Colts without Jerry Tillery (DT)\, Jalen Tr
  avis (OT)\, Will Mallory (TE) and 3 more (-2.9).\n- Projected margin -1 fo
  r Indianapolis Colts.\nVerdict: The game data lines up behind this side at
-  this price.\nPrices: theScore Bet +225\, Bovada +225\, ESPN BET +225\, Be
- tOnline.ag +219\, DraftKings +216 and 6 more.\nFull breakdown: https://aju
- r21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianapolis-Colts
+  this price.\nPrices: theScore Bet +225\, BetOnline.ag +219\, Bovada +215\
+ , ESPN BET +215\, BetMGM +210 and 6 more.\nFull breakdown: https://ajur21.
+ github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianapolis-Colts
 LOCATION:Lucas Oil Stadium\, Indianapolis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianap
  olis-Colts
 CATEGORIES:NFL
-LAST-MODIFIED:20261129T013016Z
+LAST-MODIFIED:20261129T063206Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -44642,7 +44642,7 @@
      },
      "ml": {
       "home": -105,
-      "away": 285
+      "away": 275
      },
      "draw": 265
     },
@@ -44671,6 +44671,12 @@
     "line": null,
     "odds": 285,
     "fair": 0.2483
+   },
+   {
+    "at": "2026-11-29T06:32:06.241Z",
+    "line": null,
+    "odds": 275,
+    "fair": 0.2533
    }
   ],
   "dk": {
@@ -44682,11 +44688,11 @@
    },
    "now": {
     "line": null,
-    "odds": 285,
-    "fair": 0.24833949411096037
+    "odds": 275,
+    "fair": 0.2532845325491358
    },
    "moved": "toward",
-   "label": "DraftKings opened +295, now +285"
+   "label": "DraftKings opened +295, now +275"
   },
   "mkt": null,
   "breakdown": {
@@ -44705,7 +44711,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 24.6% (+0.2 points against the best price). For reference only.",
-    "Market: DraftKings opened +295, now +285, moving toward this side since the open.",
+    "Market: DraftKings opened +295, now +275, moving toward this side since the open.",
     "Weather at kickoff: Clear, 51°F, wind 7 mph, 0% rain.",
     "Records: Hull City 3-5-3 · Crystal Palace 2-1-8 · Selhurst Park, London."
    ],
@@ -44735,17 +44741,17 @@
   "odds": 225,
   "book": "theScore Bet",
   "prices": {
-   "DraftKings": 216,
+   "DraftKings": 206,
    "FanDuel": 205,
    "BetRivers": 205,
    "BetOnline.ag": 219,
    "BetMGM": 210,
    "theScore Bet": 225,
-   "Bovada": 225,
+   "Bovada": 215,
    "Caesars": 205,
    "Unibet": 205,
    "PointsBet": 210,
-   "ESPN BET": 225
+   "ESPN BET": 215
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -45040,10 +45046,10 @@
    "odds": {
     "provider": "DraftKings",
     "now": {
-     "spread": 5.5,
+     "spread": 4.5,
      "spreadOdds": {
-      "home": -112,
-      "away": -107
+      "home": -105,
+      "away": -115
      },
      "total": 41.5,
      "totalOdds": {
@@ -45051,8 +45057,8 @@
       "under": -108
      },
      "ml": {
-      "home": 210,
-      "away": -252
+      "home": 206,
+      "away": -246
      },
      "draw": null
     },
@@ -45087,6 +45093,12 @@
     "line": null,
     "odds": 210,
     "fair": 0.3106
+   },
+   {
+    "at": "2026-11-29T06:32:06.241Z",
+    "line": null,
+    "odds": 206,
+    "fair": 0.3149
    }
   ],
   "dk": {
@@ -45098,11 +45110,11 @@
    },
    "now": {
     "line": null,
-    "odds": 210,
-    "fair": 0.31062477938581007
+    "odds": 206,
+    "fair": 0.3149004332156249
    },
    "moved": "away",
-   "label": "DraftKings opened -135, now +210"
+   "label": "DraftKings opened -135, now +206"
   },
   "mkt": {
    "book": "Market consensus",
@@ -45113,10 +45125,10 @@
    },
    "now": {
     "line": null,
-    "odds": 221
+    "odds": 219
    },
    "moved": "away",
-   "label": "The market (8 books) opened -148, now +221"
+   "label": "The market (8 books) opened -148, now +219"
   },
   "breakdown": {
    "tier": "High",
@@ -45136,8 +45148,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 29.4% (-1.4 points against the best price). For reference only.",
-    "Market: DraftKings opened -135, now +210, moving against this side since the open.",
-    "Market: The market (8 books) opened -148, now +221, the consensus moving against this side since the open.",
+    "Market: DraftKings opened -135, now +206, moving against this side since the open.",
+    "Market: The market (8 books) opened -148, now +219, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: New York Giants 6-3-1 · Indianapolis Colts 3-8 · Lucas Oil Stadium, Indianapolis."
    ],
@@ -45147,28 +45159,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "szII4SJPRf0n9MDFbYHs",
-   "at": "2026-11-29T01:30:16.096Z",
+   "at": "2026-11-29T06:32:06.241Z",
    "books": {
-    "DraftKings": 216,
+    "DraftKings": 206,
     "Caesars": 205,
     "FanDuel": 205,
     "Unibet": 205,
     "PointsBet": 210,
     "BetMGM": 210,
-    "ESPN BET": 225,
-    "Bovada": 225
+    "ESPN BET": 215,
+    "Bovada": 215
    },
    "n": 8,
    "best": {
     "book": "ESPN BET",
-    "odds": 225
+    "odds": 215
    },
-   "fair": 0.3073,
+   "fair": 0.311,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": 221,
-    "fair": 0.3115,
+    "odds": 219,
+    "fair": 0.3135,
     "sameLine": true
    },
    "open": {
@@ -45177,12 +45189,12 @@
    },
    "now": {
     "line": null,
-    "odds": 221
+    "odds": 219
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-11-29T01:30:16.096Z",
+  "pricesAt": "2026-11-29T06:32:06.241Z",
   "sgoHistory": [
    {
     "at": "2026-11-29T01:30:16.096Z",
@@ -45191,6 +45203,15 @@
     "line": null,
     "odds": 221,
     "best": 225,
+    "n": 8
+   },
+   {
+    "at": "2026-11-29T06:32:06.241Z",
+    "fair": 0.311,
+    "vendorFair": 0.3135,
+    "line": null,
+    "odds": 219,
+    "best": 215,
     "n": 8
    }
   ]
@@ -45471,8 +45492,8 @@
       "under": -110
      },
      "ml": {
-      "home": 277,
-      "away": -344
+      "home": 265,
+      "away": -326
      },
      "draw": null
     },
@@ -45507,6 +45528,12 @@
     "line": null,
     "odds": 277,
     "fair": 0.255
+   },
+   {
+    "at": "2026-11-29T06:32:06.241Z",
+    "line": null,
+    "odds": 265,
+    "fair": 0.2636
    }
   ],
   "dk": {
@@ -45518,11 +45545,11 @@
    },
    "now": {
     "line": null,
-    "odds": 277,
-    "fair": 0.25504342631312904
+    "odds": 265,
+    "fair": 0.2636301751345999
    },
    "moved": "away",
-   "label": "DraftKings opened +180, now +277"
+   "label": "DraftKings opened +180, now +265"
   },
   "mkt": {
    "book": "Market consensus",
@@ -45553,7 +45580,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 27.8% (+1.3 points against the best price). For reference only.",
-    "Market: DraftKings opened +180, now +277, moving against this side since the open.",
+    "Market: DraftKings opened +180, now +265, moving against this side since the open.",
     "Market: The market (8 books) opened +176, now +277, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: Washington Commanders 4-5-1 · Arizona Cardinals 3-8 · State Farm Stadium, Glendale."
@@ -45764,18 +45791,18 @@
      "spread": 0.5,
      "spreadOdds": {
       "home": 105,
-      "away": -145
+      "away": -150
      },
-     "total": 3.5,
+     "total": 2.5,
      "totalOdds": {
-      "over": 135,
-      "under": -170
+      "over": -165,
+      "under": 130
      },
      "ml": {
-      "home": 350,
-      "away": -135
+      "home": 370,
+      "away": -140
      },
-     "draw": 300
+     "draw": 295
     },
     "open": {
      "spread": 0.5,
@@ -45808,6 +45835,12 @@
     "line": 3.5,
     "odds": -170,
     "fair": 0.5967
+   },
+   {
+    "at": "2026-11-29T06:32:06.241Z",
+    "line": 2.5,
+    "odds": 130,
+    "fair": 0.4112
    }
   ],
   "dk": {
@@ -45818,12 +45851,12 @@
     "fair": 0.4424778761061947
    },
    "now": {
-    "line": 3.5,
-    "odds": -170,
-    "fair": 0.5967139656460044
+    "line": 2.5,
+    "odds": 130,
+    "fair": 0.4111714507370054
    },
    "moved": "away",
-   "label": "DraftKings opened 2.5 (+110), now 3.5 (-170)"
+   "label": "DraftKings opened 2.5 (+110), now 2.5 (+130)"
   },
   "mkt": null,
   "breakdown": {
@@ -45838,7 +45871,7 @@
    "risks": [],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 49.5% (-3.3 points against the best price). For reference only.",
-    "Market: DraftKings opened 2.5 (+110), now 3.5 (-170), moving against this side since the open.",
+    "Market: DraftKings opened 2.5 (+110), now 2.5 (+130), moving against this side since the open.",
     "Records: Liverpool 6-3-2 · Everton 4-4-3 · Hill Dickinson Stadium, Liverpool."
    ],
    "verdict": "The game data lines up behind this side at this price."
@@ -46006,18 +46039,18 @@
      "spread": 0.5,
      "spreadOdds": {
       "home": -120,
-      "away": -120
+      "away": -115
      },
      "total": 2.5,
      "totalOdds": {
-      "over": -105,
-      "under": -120
+      "over": 105,
+      "under": -130
      },
      "ml": {
-      "home": 300,
-      "away": -105
+      "home": 310,
+      "away": -110
      },
-     "draw": 245
+     "draw": 250
     },
     "open": {
      "spread": 0.5,
@@ -46044,6 +46077,12 @@
     "line": null,
     "odds": 300,
     "fair": 0.2376
+   },
+   {
+    "at": "2026-11-29T06:32:06.241Z",
+    "line": null,
+    "odds": 310,
+    "fair": 0.2315
    }
   ],
   "dk": {
@@ -46055,11 +46094,11 @@
    },
    "now": {
     "line": null,
-    "odds": 300,
-    "fair": 0.2376312473750525
+    "odds": 310,
+    "fair": 0.23153252480705622
    },
    "moved": "away",
-   "label": "DraftKings opened +220, now +300"
+   "label": "DraftKings opened +220, now +310"
   },
   "mkt": null,
   "breakdown": {
@@ -46078,7 +46117,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 22.8% (-0.5 points against the best price). For reference only.",
-    "Market: DraftKings opened +220, now +300, moving against this side since the open.",
+    "Market: DraftKings opened +220, now +310, moving against this side since the open.",
     "Weather at kickoff: Partly cloudy, 46°F, wind 11 mph, 16% rain.",
     "Records: Tottenham Hotspur 4-3-4 · Sunderland 2-3-6 · Stadium of Light, Sunderland."
    ],
@@ -46236,19 +46275,19 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 140,
-      "away": -200
+      "home": 125,
+      "away": -175
      },
      "total": 3.5,
      "totalOdds": {
-      "over": 135,
-      "under": -165
+      "over": 130,
+      "under": -160
      },
      "ml": {
-      "home": -180,
-      "away": 450
+      "home": -190,
+      "away": 475
      },
-     "draw": 350
+     "draw": 360
     },
     "open": {
      "spread": -1.5,
@@ -46275,6 +46314,12 @@
     "line": 3.5,
     "odds": -165,
     "fair": 0.594
+   },
+   {
+    "at": "2026-11-29T06:32:06.241Z",
+    "line": 3.5,
+    "odds": -160,
+    "fair": 0.586
    }
   ],
   "dk": {
@@ -46286,11 +46331,11 @@
    },
    "now": {
     "line": 3.5,
-    "odds": -165,
-    "fair": 0.5940252776713902
+    "odds": -160,
+    "fair": 0.5859872611464969
    },
    "moved": "away",
-   "label": "DraftKings opened 3.5 (-175), now 3.5 (-165)"
+   "label": "DraftKings opened 3.5 (-175), now 3.5 (-160)"
   },
   "mkt": null,
   "breakdown": {
@@ -46304,7 +46349,7 @@
    "risks": [],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 48.1% (-2.4 points against the best price). For reference only.",
-    "Market: DraftKings opened 3.5 (-175), now 3.5 (-165), moving against this side since the open.",
+    "Market: DraftKings opened 3.5 (-175), now 3.5 (-160), moving against this side since the open.",
     "Weather at kickoff: Clear, 50°F, wind 9 mph, 0% rain.",
     "Records: Newcastle United 3-4-4 · Brighton and Hove Albion 7-1-3 · American Express Stadium, Falmer."
    ],
