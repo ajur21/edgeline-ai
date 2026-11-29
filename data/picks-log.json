@@ -44741,17 +44741,17 @@
   "odds": 225,
   "book": "theScore Bet",
   "prices": {
-   "DraftKings": 206,
-   "FanDuel": 205,
+   "DraftKings": 208,
+   "FanDuel": 210,
    "BetRivers": 205,
    "BetOnline.ag": 219,
-   "BetMGM": 210,
+   "BetMGM": 200,
    "theScore Bet": 225,
-   "Bovada": 215,
+   "Bovada": 205,
    "Caesars": 205,
-   "Unibet": 205,
-   "PointsBet": 210,
-   "ESPN BET": 215
+   "Unibet": 190,
+   "PointsBet": 200,
+   "ESPN BET": 210
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -44829,11 +44829,11 @@
   "loggedAt": "2026-11-29T01:30:16.096Z",
   "availability": null,
   "current": {
-   "at": "2026-11-29T01:30:16.096Z",
-   "odds": 225,
-   "book": "theScore Bet",
-   "fair": 0.294,
-   "edge": 0.1654,
+   "at": "2026-11-29T14:07:25.522Z",
+   "odds": 210,
+   "book": "FanDuel",
+   "fair": 0.3159,
+   "edge": 0.1505,
    "modelProb": 0.4731,
    "bar": 0.1072
   },
@@ -44842,6 +44842,11 @@
     "at": "2026-11-29T01:30:16.096Z",
     "odds": 225,
     "fair": 0.294
+   },
+   {
+    "at": "2026-11-29T14:07:25.522Z",
+    "odds": 210,
+    "fair": 0.3159
    }
   ],
   "context": {
@@ -44974,6 +44979,18 @@
     ],
     "New York Giants": [
      {
+      "name": "Elijah Campbell",
+      "pos": "S",
+      "athleteId": "3932901",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3932901.png",
+      "status": "Out",
+      "type": "Hamstring",
+      "detail": "Not Specified",
+      "returnDate": "2026-12-06",
+      "date": "2026-11-29T01:38Z",
+      "note": "Campbell (hamstring) has been ruled out for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports."
+     },
+     {
       "name": "Dru Phillips",
       "pos": "CB",
       "athleteId": "4431321",
@@ -44984,18 +45001,6 @@
       "returnDate": "2026-11-29",
       "date": "2026-11-29T00:53Z",
       "note": "Phillips (neck) has been downgraded to questionable for Sunday's matchup against Indianapolis, Dan Salomone of the Giants' official site reports."
-     },
-     {
-      "name": "Elijah Campbell",
-      "pos": "S",
-      "athleteId": "3932901",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3932901.png",
-      "status": "Out",
-      "type": "Hamstring",
-      "detail": "Not Specified",
-      "returnDate": "2026-12-06",
-      "date": "2026-11-28T19:16Z",
-      "note": "out"
      },
      {
       "name": "Shelby Harris",
@@ -45048,17 +45053,17 @@
     "now": {
      "spread": 4.5,
      "spreadOdds": {
-      "home": -105,
-      "away": -115
+      "home": -103,
+      "away": -117
      },
      "total": 41.5,
      "totalOdds": {
-      "over": -111,
-      "under": -108
+      "over": -112,
+      "under": -107
      },
      "ml": {
-      "home": 206,
-      "away": -246
+      "home": 207,
+      "away": -251
      },
      "draw": null
     },
@@ -45099,6 +45104,12 @@
     "line": null,
     "odds": 206,
     "fair": 0.3149
+   },
+   {
+    "at": "2026-11-29T14:07:25.522Z",
+    "line": null,
+    "odds": 207,
+    "fair": 0.313
    }
   ],
   "dk": {
@@ -45110,11 +45121,11 @@
    },
    "now": {
     "line": null,
-    "odds": 206,
-    "fair": 0.3149004332156249
+    "odds": 207,
+    "fair": 0.3129541624686823
    },
    "moved": "away",
-   "label": "DraftKings opened -135, now +206"
+   "label": "DraftKings opened -135, now +207"
   },
   "mkt": {
    "book": "Market consensus",
@@ -45125,10 +45136,10 @@
    },
    "now": {
     "line": null,
-    "odds": 219
+    "odds": 214
    },
    "moved": "away",
-   "label": "The market (8 books) opened -148, now +219"
+   "label": "The market (8 books) opened -148, now +214"
   },
   "breakdown": {
    "tier": "High",
@@ -45148,8 +45159,9 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 29.4% (-1.4 points against the best price). For reference only.",
-    "Market: DraftKings opened -135, now +206, moving against this side since the open.",
-    "Market: The market (8 books) opened -148, now +219, the consensus moving against this side since the open.",
+    "Market: the sharp line has moved toward this side since it was logged (29.4% → 31.6%).",
+    "Market: DraftKings opened -135, now +207, moving against this side since the open.",
+    "Market: The market (8 books) opened -148, now +214, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: New York Giants 6-3-1 · Indianapolis Colts 3-8 · Lucas Oil Stadium, Indianapolis."
    ],
@@ -45159,28 +45171,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "szII4SJPRf0n9MDFbYHs",
-   "at": "2026-11-29T06:32:06.241Z",
+   "at": "2026-11-29T14:07:25.522Z",
    "books": {
-    "DraftKings": 206,
+    "DraftKings": 208,
     "Caesars": 205,
-    "FanDuel": 205,
-    "Unibet": 205,
-    "PointsBet": 210,
-    "BetMGM": 210,
-    "ESPN BET": 215,
-    "Bovada": 215
+    "FanDuel": 210,
+    "Unibet": 190,
+    "PointsBet": 200,
+    "BetMGM": 200,
+    "ESPN BET": 210,
+    "Bovada": 205
    },
    "n": 8,
    "best": {
-    "book": "ESPN BET",
-    "odds": 215
+    "book": "FanDuel",
+    "odds": 210
    },
-   "fair": 0.311,
+   "fair": 0.3164,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": 219,
-    "fair": 0.3135,
+    "odds": 214,
+    "fair": 0.3185,
     "sameLine": true
    },
    "open": {
@@ -45189,12 +45201,12 @@
    },
    "now": {
     "line": null,
-    "odds": 219
+    "odds": 214
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-11-29T06:32:06.241Z",
+  "pricesAt": "2026-11-29T14:07:25.522Z",
   "sgoHistory": [
    {
     "at": "2026-11-29T01:30:16.096Z",
@@ -45213,8 +45225,38 @@
     "odds": 219,
     "best": 215,
     "n": 8
+   },
+   {
+    "at": "2026-11-29T14:07:25.522Z",
+    "fair": 0.3164,
+    "vendorFair": 0.3185,
+    "line": null,
+    "odds": 214,
+    "best": 210,
+    "n": 8
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": 225,
+   "loggedFair": 0.4731,
+   "currentOdds": 210,
+   "currentBook": "FanDuel",
+   "currentFair": 0.3159,
+   "currentEdge": 0.1505,
+   "checkedAt": "2026-11-29T14:07:25.522Z",
+   "history": [
+    {
+     "at": "2026-11-29T01:30:16.096Z",
+     "odds": 225,
+     "fair": 0.294
+    },
+    {
+     "at": "2026-11-29T14:07:25.522Z",
+     "odds": 210,
+     "fair": 0.3159
+    }
+   ]
+  }
  },
  {
   "key": "69a1dbe9de3d3212c3a7a55be5d204ab|h2h|Arizona Cardinals|null",
@@ -45239,17 +45281,17 @@
   "odds": 276,
   "book": "DraftKings",
   "prices": {
-   "DraftKings": 276,
+   "DraftKings": 267,
    "FanDuel": 260,
    "BetRivers": 260,
    "BetOnline.ag": 270,
    "BetMGM": 260,
    "theScore Bet": 250,
-   "Bovada": 245,
+   "Bovada": 250,
    "Caesars": 265,
-   "Unibet": 260,
+   "Unibet": 265,
    "PointsBet": 260,
-   "ESPN BET": 250
+   "ESPN BET": 260
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -45324,11 +45366,11 @@
   "loggedAt": "2026-11-29T01:30:16.096Z",
   "availability": null,
   "current": {
-   "at": "2026-11-29T01:30:16.096Z",
-   "odds": 276,
+   "at": "2026-11-29T14:07:25.522Z",
+   "odds": 267,
    "book": "DraftKings",
-   "fair": 0.2784,
-   "edge": 0.1596,
+   "fair": 0.2746,
+   "edge": 0.1531,
    "modelProb": 0.4256,
    "bar": 0.1056
   },
@@ -45337,6 +45379,11 @@
     "at": "2026-11-29T01:30:16.096Z",
     "odds": 276,
     "fair": 0.2784
+   },
+   {
+    "at": "2026-11-29T14:07:25.522Z",
+    "odds": 267,
+    "fair": 0.2746
    }
   ],
   "context": {
@@ -45474,7 +45521,7 @@
    },
    "weather": {
     "summary": "Mostly sunny",
-    "tempF": 76,
+    "tempF": 75,
     "source": "ESPN"
    },
    "broadcast": "Fox",
@@ -45483,17 +45530,17 @@
     "now": {
      "spread": 6.5,
      "spreadOdds": {
-      "home": -106,
-      "away": -113
+      "home": -103,
+      "away": -116
      },
      "total": 41.5,
      "totalOdds": {
-      "over": -109,
-      "under": -110
+      "over": -111,
+      "under": -108
      },
      "ml": {
-      "home": 265,
-      "away": -326
+      "home": 267,
+      "away": -332
      },
      "draw": null
     },
@@ -45534,6 +45581,12 @@
     "line": null,
     "odds": 265,
     "fair": 0.2636
+   },
+   {
+    "at": "2026-11-29T14:07:25.522Z",
+    "line": null,
+    "odds": 267,
+    "fair": 0.2617
    }
   ],
   "dk": {
@@ -45545,11 +45598,11 @@
    },
    "now": {
     "line": null,
-    "odds": 265,
-    "fair": 0.2636301751345999
+    "odds": 267,
+    "fair": 0.2617483822495819
    },
    "moved": "away",
-   "label": "DraftKings opened +180, now +265"
+   "label": "DraftKings opened +180, now +267"
   },
   "mkt": {
    "book": "Market consensus",
@@ -45560,10 +45613,10 @@
    },
    "now": {
     "line": null,
-    "odds": 277
+    "odds": 270
    },
    "moved": "away",
-   "label": "The market (8 books) opened +176, now +277"
+   "label": "The market (8 books) opened +176, now +270"
   },
   "breakdown": {
    "tier": "High",
@@ -45580,8 +45633,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 27.8% (+1.3 points against the best price). For reference only.",
-    "Market: DraftKings opened +180, now +265, moving against this side since the open.",
-    "Market: The market (8 books) opened +176, now +277, the consensus moving against this side since the open.",
+    "Market: DraftKings opened +180, now +267, moving against this side since the open.",
+    "Market: The market (8 books) opened +176, now +270, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: Washington Commanders 4-5-1 · Arizona Cardinals 3-8 · State Farm Stadium, Glendale."
    ],
@@ -45591,28 +45644,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "Mmk0DUNlM5ZoRus4k9bN",
-   "at": "2026-11-29T01:30:16.096Z",
+   "at": "2026-11-29T14:07:25.522Z",
    "books": {
     "Caesars": 265,
-    "DraftKings": 276,
+    "DraftKings": 267,
     "FanDuel": 260,
-    "Unibet": 260,
+    "Unibet": 265,
     "PointsBet": 260,
     "BetMGM": 260,
-    "ESPN BET": 250,
-    "Bovada": 245
+    "ESPN BET": 260,
+    "Bovada": 250
    },
    "n": 8,
    "best": {
     "book": "DraftKings",
-    "odds": 276
+    "odds": 267
    },
-   "fair": 0.267,
+   "fair": 0.2657,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": 277,
-    "fair": 0.2653,
+    "odds": 270,
+    "fair": 0.2703,
     "sameLine": true
    },
    "open": {
@@ -45621,12 +45674,12 @@
    },
    "now": {
     "line": null,
-    "odds": 277
+    "odds": 270
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-11-29T01:30:16.096Z",
+  "pricesAt": "2026-11-29T14:07:25.522Z",
   "sgoHistory": [
    {
     "at": "2026-11-29T01:30:16.096Z",
@@ -45636,8 +45689,38 @@
     "odds": 277,
     "best": 276,
     "n": 8
+   },
+   {
+    "at": "2026-11-29T14:07:25.522Z",
+    "fair": 0.2657,
+    "vendorFair": 0.2703,
+    "line": null,
+    "odds": 270,
+    "best": 267,
+    "n": 8
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": 276,
+   "loggedFair": 0.4256,
+   "currentOdds": 267,
+   "currentBook": "DraftKings",
+   "currentFair": 0.2746,
+   "currentEdge": 0.1531,
+   "checkedAt": "2026-11-29T14:07:25.522Z",
+   "history": [
+    {
+     "at": "2026-11-29T01:30:16.096Z",
+     "odds": 276,
+     "fair": 0.2784
+    },
+    {
+     "at": "2026-11-29T14:07:25.522Z",
+     "odds": 267,
+     "fair": 0.2746
+    }
+   ]
+  }
  },
  {
   "key": "f45e9062c2f755b977c98d496c22697b|totals|Under|3",
@@ -45721,8 +45804,8 @@
    "Edge 8.8 points over the price, 3.2 past its bar of 5.6",
    "Market reference 49.5%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.89,
   "loggedAt": "2026-11-29T01:30:16.096Z",
   "availability": null,
   "current": {
@@ -45875,7 +45958,30 @@
     "Records: Liverpool 6-3-2 · Everton 4-4-3 · Hill Dickinson Stadium, Liverpool."
    ],
    "verdict": "The game data lines up behind this side at this price."
-  }
+  },
+  "result": "Win",
+  "score": "1-1",
+  "finalScore": {
+   "home": 1,
+   "away": 1
+  },
+  "gradedAt": "2026-11-29T14:07:25.522Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401879229",
+   "line": 3.5,
+   "odds": -160,
+   "fair": null,
+   "moved": "away",
+   "open": {
+    "line": 2.5,
+    "odds": 110,
+    "fair": 0.4425
+   },
+   "samples": 1
+  },
+  "clv": null,
+  "lineMove": "away"
  },
  {
   "key": "09bb0ba9a9025d64fed410375c0c8f80|h2h|Sunderland|null",
@@ -46355,5 +46461,576 @@
    ],
    "verdict": "The game data lines up behind this side at this price."
   }
+ },
+ {
+  "key": "5ea0e3ea5944b0ad5169f21c0787b331|h2h|Miami Dolphins|null",
+  "id": "5ea0e3ea59-h2h-Miami-Dolphins",
+  "date": "2026-11-29",
+  "commence": "2026-11-29T18:00:00Z",
+  "sport": "NFL",
+  "league": "NFL",
+  "sportKey": "americanfootball_nfl",
+  "eventId": "5ea0e3ea5944b0ad5169f21c0787b331",
+  "home": "Miami Dolphins",
+  "away": "New York Jets",
+  "event": "New York Jets @ Miami Dolphins",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "outcome": {
+   "name": "Miami Dolphins",
+   "point": null
+  },
+  "threeWay": false,
+  "pick": "Miami Dolphins ML",
+  "odds": 230,
+  "book": "theScore Bet",
+  "prices": {
+   "DraftKings": 227,
+   "FanDuel": 225,
+   "BetRivers": 215,
+   "BetOnline.ag": 226,
+   "BetMGM": 225,
+   "theScore Bet": 230,
+   "Bovada": 225,
+   "Caesars": 225,
+   "Unibet": 215,
+   "PointsBet": 220,
+   "ESPN BET": 230
+  },
+  "books": 8,
+  "anchor": "Pinnacle",
+  "anchorNote": null,
+  "anchorShift": 0,
+  "modelProb": 0.419,
+  "edge": 0.116,
+  "ev": 0.3827,
+  "confidence": "Lean",
+  "bar": 0.1032,
+  "past": 0.0128,
+  "barParts": {
+   "error": 0.1032,
+   "units": 3.86,
+   "unit": "points",
+   "gp": 10,
+   "floor": 0.03
+  },
+  "basis": "game",
+  "model": {
+   "margin": -2.9,
+   "total": 42.5,
+   "sd": 13.3,
+   "sdTotal": 13.4,
+   "gp": 10,
+   "gpHome": 10,
+   "gpAway": 11,
+   "thin": false,
+   "parts": {
+    "ratingHome": -4.2,
+    "ratingAway": -4.8,
+    "lastHome": -4.5,
+    "lastAway": -11.9,
+    "homeEdge": 2.146,
+    "rest": 0,
+    "injuriesHome": -1.1,
+    "injuriesAway": 0.6,
+    "scoringOut": 1.6,
+    "pace": 43,
+    "model": "nflverse",
+    "epaHome": -0.079,
+    "epaAway": -0.038,
+    "epaPoints": -0.5,
+    "qbPoints": -4.7,
+    "qbHome": "Kyle McCord",
+    "qbAway": "Geno Smith",
+    "marginSd": 3.86
+   },
+   "reasons": {
+    "for": [
+     "Miami Dolphins rate -4.2 and New York Jets -4.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.08 and -0.04 net of defence (nflverse)",
+     "Home edge +2.1 for Miami Dolphins",
+     "New York Jets without Omar Cooper Jr. (WR) (+0.6)"
+    ],
+    "against": [
+     "Kyle McCord starts for Miami Dolphins: -0.14 EPA a dropback against -0.02 behind their numbers (-3.4 points)",
+     "Geno Smith starts for New York Jets: -0.02 EPA a dropback against -0.06 behind their numbers (+1.3 points)",
+     "Miami Dolphins without Bradley Pinion (P), Jared Wayne (WR), JuJu Brents (CB) (-1.1)",
+     "Projected margin -2.9 for Miami Dolphins"
+    ]
+   }
+  },
+  "marketFair": 0.2928,
+  "marketEdge": -0.0102,
+  "rationale": "Our probability is 41.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.9 for the home side). theScore Bet offers +230, which implies only 30.3%. Its bar is 10.3 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.86 points on the margin). It clears it by 1.3. Not graded against other books' prices; for reference the market makes it 29.3%.",
+  "factors": [
+   "Best price +230 at theScore Bet",
+   "Probability 41.9% from game data, not other books",
+   "Edge 11.6 points over the price, 1.3 past its bar of 10.3",
+   "Market reference 29.3%"
+  ],
+  "status": "pending",
+  "units": 0,
+  "loggedAt": "2026-11-29T14:07:25.522Z",
+  "availability": null,
+  "current": {
+   "at": "2026-11-29T14:07:25.522Z",
+   "odds": 230,
+   "book": "theScore Bet",
+   "fair": 0.2928,
+   "edge": 0.116,
+   "modelProb": 0.419,
+   "bar": 0.1032
+  },
+  "history": [
+   {
+    "at": "2026-11-29T14:07:25.522Z",
+    "odds": 230,
+    "fair": 0.2928
+   }
+  ],
+  "context": {
+   "espnEventId": "401873089",
+   "venue": "Hard Rock Stadium, Miami Gardens",
+   "indoor": false,
+   "records": {
+    "Miami Dolphins": {
+     "overall": "1-9",
+     "home": "0-4",
+     "away": "1-5"
+    },
+    "New York Jets": {
+     "overall": "3-8",
+     "home": "1-4",
+     "away": "2-4"
+    }
+   },
+   "probables": {},
+   "injuries": {
+    "Miami Dolphins": [
+     {
+      "name": "Ronnie Harrison Jr.",
+      "pos": "LB",
+      "athleteId": "3859006",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3859006.png",
+      "status": "Questionable",
+      "type": "Hamstring",
+      "detail": "Not Specified",
+      "returnDate": "2026-11-29",
+      "date": "2026-11-29T01:41Z",
+      "note": "The Dolphins activated Harrison (hamstring) from injured reserve Saturday."
+     },
+     {
+      "name": "Bradley Pinion",
+      "pos": "P",
+      "athleteId": "2977680",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2977680.png",
+      "status": "Out",
+      "type": "Groin",
+      "detail": "Not Specified",
+      "returnDate": "2026-12-06",
+      "date": "2026-11-28T02:23Z",
+      "note": "Pinion (groin) has been ruled out for Sunday's game against the Jets."
+     },
+     {
+      "name": "Jared Wayne",
+      "pos": "WR",
+      "athleteId": "4430681",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430681.png",
+      "status": "Out",
+      "type": "Quadriceps",
+      "detail": "Not Specified",
+      "returnDate": "2026-12-06",
+      "date": "2026-11-28T00:50Z",
+      "note": "Wayne (quadriceps) has been ruled out for Sunday's game against the Jets."
+     },
+     {
+      "name": "JuJu Brents",
+      "pos": "CB",
+      "athleteId": "4360488",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360488.png",
+      "status": "Out",
+      "type": "Neck",
+      "detail": "Not Specified",
+      "returnDate": "2026-12-06",
+      "date": "2026-11-27T23:09Z",
+      "note": "Brents (neck/shoulder) has been ruled out for Sunday's game against the Jets, Barry Jackson of the Miami Herald reports."
+     },
+     {
+      "name": "Malik Willis",
+      "pos": "QB",
+      "athleteId": "4242512",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242512.png",
+      "status": "Injured Reserve",
+      "type": "Abdomen",
+      "detail": "Not Specified",
+      "returnDate": "2026-12-13",
+      "date": "2026-11-23T17:19Z",
+      "note": "Head coach Jeff Hafley said Monday that, at this time, surgery to address Willis' groin/core injury is not foreseen, Joe Schad of The Palm Beach Post reports."
+     }
+    ],
+    "New York Jets": [
+     {
+      "name": "David Onyemata",
+      "pos": "DT",
+      "athleteId": "4002046",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4002046.png",
+      "status": "Injured Reserve",
+      "type": "Abdomen",
+      "detail": "Surgery",
+      "returnDate": "2026-12-13",
+      "date": "2026-11-29T00:43Z",
+      "note": "Onyemata (abdomen, IR) has been downgraded to out for for Sunday's Week 12 battle against the Broncos."
+     },
+     {
+      "name": "Harrison Phillips",
+      "pos": "DT",
+      "athleteId": "3117255",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117255.png",
+      "status": "Questionable",
+      "type": "Ankle",
+      "detail": "Not Specified",
+      "returnDate": "2026-11-29",
+      "date": "2026-11-28T02:08Z",
+      "note": "Phillips (ankle) is questionable for Sunday's game against the Dolphins."
+     },
+     {
+      "name": "Omar Cooper Jr.",
+      "pos": "WR",
+      "athleteId": "4723820",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4723820.png",
+      "status": "Out",
+      "type": "Ankle",
+      "detail": "Not Specified",
+      "returnDate": "2026-12-13",
+      "date": "2026-11-27T15:56Z",
+      "note": "Head coach Aaron Glenn announced Friday that Cooper (ankle/groin) will remain out for Sunday's game against the Dolphins, Brian Costello of the New York Post re"
+     }
+    ]
+   },
+   "rest": {
+    "Miami Dolphins": {
+     "restDays": 7,
+     "b2b": false,
+     "lastGame": "2026-11-22",
+     "gamesLast7": 1
+    },
+    "New York Jets": {
+     "restDays": 7,
+     "b2b": false,
+     "lastGame": "2026-11-22",
+     "gamesLast7": 1
+    }
+   },
+   "weather": {
+    "summary": "Overcast",
+    "tempF": 76,
+    "source": "Open-Meteo",
+    "city": "Miami Gardens, FL, USA",
+    "windMph": 6,
+    "precipPct": 3
+   },
+   "broadcast": "CBS",
+   "odds": {
+    "provider": "DraftKings",
+    "now": {
+     "spread": 6,
+     "spreadOdds": {
+      "home": -111,
+      "away": -108
+     },
+     "total": 39.5,
+     "totalOdds": {
+      "over": -116,
+      "under": -104
+     },
+     "ml": {
+      "home": 227,
+      "away": -278
+     },
+     "draw": null
+    },
+    "open": {
+     "spread": -1.5,
+     "spreadOdds": {
+      "home": -110,
+      "away": -110
+     },
+     "total": 41.5,
+     "totalOdds": {
+      "over": -110,
+      "under": -110
+     },
+     "ml": {
+      "home": -125,
+      "away": 105
+     },
+     "draw": null
+    }
+   }
+  },
+  "dkHistory": [
+   {
+    "at": "2026-11-29T14:07:25.522Z",
+    "line": null,
+    "odds": 227,
+    "fair": 0.2937
+   }
+  ],
+  "dk": {
+   "book": "DraftKings",
+   "open": {
+    "line": null,
+    "odds": -125,
+    "fair": 0.5324675324675325
+   },
+   "now": {
+    "line": null,
+    "odds": 227,
+    "fair": 0.2936926017435084
+   },
+   "moved": "away",
+   "label": "DraftKings opened -125, now +227"
+  },
+  "mkt": {
+   "book": "Market consensus",
+   "n": 8,
+   "open": {
+    "line": null,
+    "odds": -108
+   },
+   "now": {
+    "line": null,
+    "odds": 235
+   },
+   "moved": "away",
+   "label": "The market (8 books) opened -108, now +235"
+  },
+  "breakdown": {
+   "tier": "Lean",
+   "tierWhy": "Our probability for this side is 41.9%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at theScore Bet implies 30.3%, so the edge is 11.6 points. Its bar is 10.3 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.86 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 1.3 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+   "price": "Our probability is 41.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.9 for the home side). theScore Bet offers +230, which implies only 30.3%. Its bar is 10.3 points: the model's own margin of error on this side, with 10 games behind the thinner team (±3.86 points on the margin). It clears it by 1.3. Not graded against other books' prices; for reference the market makes it 29.3%.",
+   "support": [
+    "Miami Dolphins rate -4.2 and New York Jets -4.8 points a game against their schedules (this season's results, last season carried over); EPA a play -0.08 and -0.04 net of defence (nflverse).",
+    "Home edge +2.1 for Miami Dolphins.",
+    "New York Jets without Omar Cooper Jr. (WR) (+0.6)."
+   ],
+   "risks": [
+    "Kyle McCord starts for Miami Dolphins: -0.14 EPA a dropback against -0.02 behind their numbers (-3.4 points).",
+    "Geno Smith starts for New York Jets: -0.02 EPA a dropback against -0.06 behind their numbers (+1.3 points).",
+    "Miami Dolphins without Bradley Pinion (P), Jared Wayne (WR), JuJu Brents (CB) (-1.1).",
+    "Projected margin -2.9 for Miami Dolphins."
+   ],
+   "notes": [
+    "Where the market sits: Pinnacle's de-vigged price makes this side 29.3% (-1.0 points against the best price). For reference only.",
+    "Market: DraftKings opened -125, now +227, moving against this side since the open.",
+    "Market: The market (8 books) opened -108, now +235, the consensus moving against this side since the open.",
+    "Weather at kickoff: Overcast, 76°F, wind 6 mph, 3% rain.",
+    "Records: New York Jets 3-8 · Miami Dolphins 1-9 · Hard Rock Stadium, Miami Gardens."
+   ],
+   "verdict": "More working against this one than for it; size down."
+  },
+  "sgoEventId": "qq04D5nYNcizlIDcwATw",
+  "sgo": {
+   "source": "SportsGameOdds",
+   "eventId": "qq04D5nYNcizlIDcwATw",
+   "at": "2026-11-29T14:07:25.522Z",
+   "books": {
+    "Caesars": 225,
+    "DraftKings": 227,
+    "FanDuel": 225,
+    "Unibet": 215,
+    "PointsBet": 220,
+    "BetMGM": 225,
+    "ESPN BET": 230,
+    "Bovada": 225
+   },
+   "n": 8,
+   "best": {
+    "book": "ESPN BET",
+    "odds": 230
+   },
+   "fair": 0.2959,
+   "fairBooks": 8,
+   "vendor": {
+    "line": null,
+    "odds": 235,
+    "fair": 0.2985,
+    "sameLine": true
+   },
+   "open": {
+    "line": null,
+    "odds": -108
+   },
+   "now": {
+    "line": null,
+    "odds": 235
+   },
+   "finished": false,
+   "score": null
+  },
+  "pricesAt": "2026-11-29T14:07:25.522Z",
+  "sgoHistory": [
+   {
+    "at": "2026-11-29T14:07:25.522Z",
+    "fair": 0.2959,
+    "vendorFair": 0.2985,
+    "line": null,
+    "odds": 235,
+    "best": 230,
+    "n": 8
+   }
+  ]
+ },
+ {
+  "type": "prop",
+  "id": "prop-NFL-401873090-4362619-car-under-18.5",
+  "date": "2026-11-29",
+  "sport": "NFL",
+  "league": "NFL",
+  "sportKey": "americanfootball_nfl",
+  "event": "Tennessee Titans @ Jacksonville Jaguars",
+  "home": "Jacksonville Jaguars",
+  "away": "Tennessee Titans",
+  "gameId": "401873090",
+  "commence": "2026-11-29T18:00:00.000Z",
+  "pick": "Chris Rodriguez Jr. under 18.5 carries",
+  "market": "Carries",
+  "player": {
+   "id": "4362619",
+   "name": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "teamId": "30",
+   "teamAbbr": "JAX",
+   "oppAbbr": "TEN",
+   "home": true,
+   "headshot": null
+  },
+  "stat": "car",
+  "statLabel": "Carries",
+  "statShort": "CAR",
+  "side": "under",
+  "line": 18.5,
+  "prob": 0.5968,
+  "stated": 0.8643,
+  "keep": 0.2658,
+  "checkedOn": 541,
+  "tier": "High",
+  "odds": -127,
+  "book": "DraftKings",
+  "prices": {
+   "FanDuel": -130,
+   "DraftKings": -127,
+   "Caesars": -130,
+   "Bovada": -130,
+   "BetMGM": -135
+  },
+  "ev": 0.0668,
+  "reasons": [
+   "Stayed under 18.5 in 10 of the last 10",
+   "Projects 9.4 (8.9 carries a game, +3% at home; season 6.3)"
+  ],
+  "l10": [
+   10,
+   10
+  ],
+  "proj": 9.4,
+  "linesAt": "2026-11-29T14:08:46.510Z",
+  "status": "pending",
+  "actual": null,
+  "result": null,
+  "units": 0,
+  "lockedAt": "2026-11-29T14:09:43.216Z",
+  "potd": "2026-11-29",
+  "potdAt": "2026-11-29T14:09:43.216Z"
+ },
+ {
+  "type": "prop",
+  "id": "prop-NFL-401873092-4697815-rushYds-over-10.5",
+  "date": "2026-11-29",
+  "sport": "NFL",
+  "league": "NFL",
+  "sportKey": "americanfootball_nfl",
+  "event": "Washington Commanders @ Arizona Cardinals",
+  "home": "Arizona Cardinals",
+  "away": "Washington Commanders",
+  "gameId": "401873092",
+  "commence": "2026-11-29T21:25:00.000Z",
+  "pick": "Rachaad White over 10.5 rushing yards",
+  "market": "Rushing yards",
+  "player": {
+   "id": "4697815",
+   "name": "Rachaad White",
+   "pos": "RB",
+   "teamId": "28",
+   "teamAbbr": "WSH",
+   "oppAbbr": "ARI",
+   "home": false,
+   "headshot": null
+  },
+  "stat": "rushYds",
+  "statLabel": "Rushing yards",
+  "statShort": "RUSH YDS",
+  "side": "over",
+  "line": 10.5,
+  "prob": 0.5832,
+  "stated": 0.8129,
+  "keep": 0.2658,
+  "checkedOn": 541,
+  "tier": "High",
+  "odds": 100,
+  "book": "Caesars",
+  "prices": {
+   "FanDuel": -113,
+   "Caesars": 100,
+   "DraftKings": -110,
+   "Bovada": -114
+  },
+  "ev": 0.1664,
+  "reasons": [
+   "Cleared 10.5 in 8 of the last 8",
+   "Projects 35.2 (8.3 carries a game at 4.2 yards a carry, -3% on the road; season 34.4)",
+   "ARI allows 113.5 rushing yards to backs a game, 6th most (+5%)"
+  ],
+  "l10": [
+   8,
+   8
+  ],
+  "proj": 35.2,
+  "linesAt": "2026-11-29T14:08:46.510Z",
+  "status": "pending",
+  "actual": null,
+  "result": null,
+  "units": 0,
+  "lockedAt": "2026-11-29T14:09:43.216Z"
+ },
+ {
+  "type": "parlay",
+  "id": "parlay-2026-11-29",
+  "date": "2026-11-29",
+  "status": "pending",
+  "units": 0,
+  "loggedAt": "2026-11-29T14:09:43.216Z",
+  "book": "Caesars",
+  "legs": [
+   "prop-NFL-401873090-4362619-car-under-18.5",
+   "prop-NFL-401873092-4697815-rushYds-over-10.5"
+  ],
+  "legPrices": [
+   -130,
+   100
+  ],
+  "decimal": 3.5385,
+  "odds": 254,
+  "fairProb": 0.3481,
+  "ev": 0.2316
+ },
+ {
+  "type": "day",
+  "id": "day-2026-11-29",
+  "date": "2026-11-29",
+  "checkedAt": "2026-11-29T14:09:43.216Z",
+  "closedAt": null,
+  "candidates": 89,
+  "leans": 3,
+  "props": 86
  }
 ]

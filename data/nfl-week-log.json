@@ -980,7 +980,7 @@
    "home": "MIN",
    "away": "ATL",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "home",
     "team": "MIN",
     "prob": 0.749,
@@ -1003,7 +1003,7 @@
    "home": "HOU",
    "away": "BAL",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "home",
     "team": "HOU",
     "prob": 0.7304,
@@ -1026,7 +1026,7 @@
    "home": "CLE",
    "away": "LV",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "home",
     "team": "CLE",
     "prob": 0.7441,
@@ -1049,7 +1049,7 @@
    "home": "CIN",
    "away": "NO",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "home",
     "team": "CIN",
     "prob": 0.756,
@@ -1072,7 +1072,7 @@
    "home": "IND",
    "away": "NYG",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "away",
     "team": "NYG",
     "prob": 0.5269,
@@ -1095,7 +1095,7 @@
    "home": "MIA",
    "away": "NYJ",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "away",
     "team": "NYJ",
     "prob": 0.581,
@@ -1118,13 +1118,13 @@
    "home": "JAX",
    "away": "TEN",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "home",
     "team": "JAX",
-    "prob": 0.8726,
-    "margin": 16.34,
+    "prob": 0.8748,
+    "margin": 16.49,
     "total": 46.8,
-    "home": 31.6,
+    "home": 31.7,
     "away": 15.2,
     "model": "nflverse",
     "marginSd": 3.89
@@ -1141,7 +1141,7 @@
    "home": "SF",
    "away": "SEA",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "away",
     "team": "SEA",
     "prob": 0.5176,
@@ -1164,7 +1164,7 @@
    "home": "ARI",
    "away": "WSH",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "away",
     "team": "WSH",
     "prob": 0.5744,
@@ -1187,7 +1187,7 @@
    "home": "LAC",
    "away": "NE",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "away",
     "team": "NE",
     "prob": 0.6364,
@@ -1210,7 +1210,7 @@
    "home": "TB",
    "away": "CAR",
    "forecast": {
-    "at": "2026-11-29T01:31:25.279Z",
+    "at": "2026-11-29T14:07:53.102Z",
     "winner": "home",
     "team": "TB",
     "prob": 0.6469,

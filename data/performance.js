@@ -2,17 +2,17 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "windowDays": 30,
   "record": {
-    "wins": 52,
+    "wins": 53,
     "losses": 43,
     "pushes": 0
   },
-  "units": 20.72,
-  "roi": 21.8,
+  "units": 21.61,
+  "roi": 22.5,
   "avgEdge": 8.2,
-  "graded": 95,
+  "graded": 96,
   "daily": [
     {
       "date": "2026-11-05",
@@ -101,6 +101,10 @@ window.PERF_DATA = {
     {
       "date": "2026-11-28",
       "units": 20.72
+    },
+    {
+      "date": "2026-11-29",
+      "units": 21.61
     }
   ],
   "bySport": [
@@ -116,8 +120,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 13.34,
-      "record": "13-10"
+      "units": 14.23,
+      "record": "14-10"
     },
     {
       "sport": "NFL",
@@ -126,6 +130,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-29",
+      "sport": "Soccer",
+      "event": "Everton vs. Liverpool",
+      "pick": "Under 3 goals",
+      "odds": -112,
+      "result": "Win",
+      "units": 0.89,
+      "clv": null,
+      "closeOdds": -160,
+      "closeLine": 3.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
     {
       "date": "2026-11-28",
       "sport": "Soccer",
@@ -290,21 +309,6 @@ window.PERF_DATA = {
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
-    },
-    {
-      "date": "2026-11-27",
-      "sport": "NHL",
-      "event": "New York Rangers @ Chicago Blackhawks",
-      "pick": "Chicago Blackhawks ML",
-      "odds": 155,
-      "result": "Win",
-      "units": 1.55,
-      "clv": -0.0086,
-      "closeOdds": 150,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
     }
   ],
   "byDate": [
@@ -461,6 +465,13 @@ window.PERF_DATA = {
       "wins": 6,
       "losses": 4,
       "pushes": 0
+    },
+    {
+      "date": "2026-11-29",
+      "units": 0.89,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0
     }
   ],
   "potd": {
@@ -585,20 +596,20 @@ window.PERF_DATA = {
     "avg": -0.85,
     "beat": 29,
     "beatPct": 33.7,
-    "graded": 95,
+    "graded": 96,
     "lineToward": 3,
-    "lineAway": 6,
-    "espnCloses": 95,
+    "lineAway": 7,
+    "espnCloses": 96,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 52,
+      "wins": 53,
       "losses": 43,
       "pushes": 0,
-      "units": 20.72,
-      "n": 95,
-      "roi": 21.8,
+      "units": 21.61,
+      "n": 96,
+      "roi": 22.5,
       "pending": 6,
       "since": "2026-11-05"
     },
