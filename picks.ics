@@ -1648,7 +1648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-11-28@edgeline
-DTSTAMP:20261128T220437Z
+DTSTAMP:20261129T013016Z
 DTSTART:20261128T173000Z
 DTEND:20261129T031000Z
 SUMMARY:Parlay lean of the day: 2 legs +230 at Bovada
@@ -1658,7 +1658,7 @@ DESCRIPTION:All legs priced at Bovada. Fair 38.8%\, implied 30.3%\, EV +27.
  very parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261128T220437Z
+LAST-MODIFIED:20261129T013016Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1704,74 +1704,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6a172659dc-spreads-Vegas-Golden-Knights@edgeline
-DTSTAMP:20261128T140715Z
+DTSTAMP:20261129T013016Z
 DTSTART:20261128T211000Z
 DTEND:20261129T001000Z
-SUMMARY:Vegas Golden Knights -1.5 +210 at BetRivers · in play
+SUMMARY:Vegas Golden Knights -1.5 +210 at BetRivers · Won +2.10u
 DESCRIPTION:NHL · Montréal Canadiens @ Vegas Golden Knights · Sat Nov 28
- \, 4:10 PM ET\nPuck line: Vegas Golden Knights -1.5 at +210 (BetRivers). O
- ur probability 39.7% from game data\, the price implies 32.3%\, edge +7.4 
- pts\, EV +23.1% per unit. Confidence: Lean.\nOur probability at -1.5 is 39
- .7%\, from the game data: this season's results and margins\, recent form\
- , rest\, the injury report and home edge (projected margin +0.7 for the ho
- me side). BetRivers offers +210\, which implies only 32.3%. Its bar is 6.3
-  points: the model's own margin of error on this side\, with 26 games behi
- nd the thinner team (±0.42 goals on the margin). It clears it by 1.1. Not
-  graded against other books' prices\; for reference the market makes it 32
- .3%.\nWhat supports it:\n- Vegas Golden Knights rate +0.2 a game over 26 (
- 15-11)\, Montréal Canadiens 0 over 26 (14-12)\; last season +0.2 and +0.3
-  a game.\n- Montréal Canadiens trending: last five -1.2 vs 0 on the seaso
- n.\n- Home edge +0.2 for Vegas Golden Knights.\n- Vegas Golden Knights are
-  rested (4 days).\n- Montréal Canadiens without Kaiden Guhle (D)\, Mike M
- atheson (D)\, Josh Anderson (RW) and 1 more (+0.3).\n- Projected margin +0
- .7 for Vegas Golden Knights against -1.5.\n- A better price is available n
- ow: +215 at Bovada.\nWhat could go wrong:\n- Vegas Golden Knights trending
- : last five -0.4 vs +0.5 on the season.\n- Montréal Canadiens are rested 
- (3 days).\n- Vegas Golden Knights have Marc Gatcomb (C) listed day-to-day 
- or questionable.\n- At current prices our edge is 4.2 points\, under its b
- ar of 6.0 points\; the pick stays posted and is graded at the price it was
-  posted at.\nVerdict: The game data lines up behind this side at this pric
- e.\nPrices: Bovada +215\, BetRivers +210\, FanDuel +210\, DraftKings +205\
- , ESPN BET +200 and 3 more.\nFull breakdown: https://ajur21.github.io/edge
- line-ai/picks.html#6a172659dc-spreads-Vegas-Golden-Knights
+ \, 4:10 PM ET\nPuck line: Vegas Golden Knights -1.5 at +210 (BetRivers). W
+ on +2.10u.\nFinal: 2-6\nClosing line value: +0.8 pts (closed +190\, DraftK
+ ings close (ESPN)).\nRecord and every graded lean: https://ajur21.github.i
+ o/edgeline-ai/performance.html
 LOCATION:T-Mobile Arena\, Las Vegas
-URL:https://ajur21.github.io/edgeline-ai/picks.html#6a172659dc-spreads-Vega
- s-Golden-Knights
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261128T140715Z
+LAST-MODIFIED:20261129T013016Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:43752672d2-h2h-New-England-Revolution@edgeline
-DTSTAMP:20261128T140715Z
+DTSTAMP:20261129T013016Z
 DTSTART:20261128T213000Z
 DTEND:20261129T003000Z
-SUMMARY:New England Revolution ML +460 at BetRivers · in play
+SUMMARY:New England Revolution ML +460 at BetRivers · Lost -1.00u
 DESCRIPTION:Soccer · Philadelphia Union vs. New England Revolution · Sat 
  Nov 28\, 4:30 PM ET\nMoneyline: New England Revolution ML at +460 (BetRive
- rs). Our probability 25.2% from game data\, the price implies 17.9%\, edge
-  +7.4 pts\, EV +41.2% per unit. Confidence: Lean.\nOur probability is 25.2
- %\, from the game data: this season's results and margins\, recent form\, 
- rest\, the injury report and home edge (projected margin +0.6 for the home
-  side). BetRivers offers +460\, which implies only 17.9%. Its bar is 5.8 p
- oints: the model's own margin of error on this side\, with 35 games behind
-  the thinner team (±0.31 goals on the margin). It clears it by 1.5. Not g
- raded against other books' prices\; for reference the market makes it 18.3
- %.\nWhat supports it:\n- Philadelphia Union trending: last five -0.2 vs +0
- .3 on the season.\nWhat could go wrong:\n- Philadelphia Union rate +0.2 a 
- game over 35 (14-13)\, New England Revolution +0.2 over 35 (19-12)\; last 
- season +0.6 and -0.2 a game.\n- Home edge +0.5 for Philadelphia Union.\n- 
- Projected margin -0.6 for New England Revolution.\nVerdict: More working a
- gainst this one than for it\; size down.\nPrices: BetRivers +460\, Unibet 
- +460\, BetOnline.ag +435\, Bovada +420\, FanDuel +410 and 5 more.\nFull br
- eakdown: https://ajur21.github.io/edgeline-ai/picks.html#43752672d2-h2h-Ne
- w-England-Revolution
+ rs). Lost -1.00u.\nFinal: 0-1\nClosing line value: +2.7 pts (closed +350\,
+  DraftKings close (ESPN)).\nRecord and every graded lean: https://ajur21.g
+ ithub.io/edgeline-ai/performance.html
 LOCATION:Subaru Park\, Chester\, Pennsylvania
-URL:https://ajur21.github.io/edgeline-ai/picks.html#43752672d2-h2h-New-Engl
- and-Revolution
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261128T140715Z
+LAST-MODIFIED:20261129T013016Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1780,7 +1743,7 @@ UID:274d3542bf-spreads-Winnipeg-Jets@edgeline
 DTSTAMP:20261128T220437Z
 DTSTART:20261129T001000Z
 DTEND:20261129T031000Z
-SUMMARY:Winnipeg Jets +1.5 -135 at DraftKings · Medium
+SUMMARY:Winnipeg Jets +1.5 -135 at DraftKings · in play
 DESCRIPTION:NHL · Winnipeg Jets @ New Jersey Devils · Sat Nov 28\, 7:10 P
  M ET\nPuck line: Winnipeg Jets +1.5 at -135 (DraftKings). Our probability 
  67.8% from game data\, the price implies 57.4%\, edge +10.3 pts\, EV +17.9
@@ -1811,18 +1774,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Winnipeg Jets +1.5 -135 at DraftKings · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2eb8dba3fd-totals-Under@edgeline
 DTSTAMP:20261128T220437Z
 DTSTART:20261129T001000Z
 DTEND:20261129T031000Z
-SUMMARY:Under 6.5 +117 at BetOnline.ag · Low
+SUMMARY:Under 6.5 +117 at BetOnline.ag · in play
 DESCRIPTION:NHL · Toronto Maple Leafs @ Pittsburgh Penguins · Sat Nov 28\
  , 7:10 PM ET\nTotal: Under 6.5 at +117 (BetOnline.ag). Our probability 50.
  7% from game data\, the price implies 46.1%\, edge +4.6 pts\, EV +10.1% pe
@@ -1848,18 +1806,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 6.5 +117 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:13c3edd2c9-totals-Under@edgeline
 DTSTAMP:20261128T220437Z
 DTSTART:20261129T001000Z
 DTEND:20261129T031000Z
-SUMMARY:Under 6.5 +117 at BetOnline.ag · Low
+SUMMARY:Under 6.5 +117 at BetOnline.ag · in play
 DESCRIPTION:NHL · Washington Capitals @ St Louis Blues · Sat Nov 28\, 7:1
  0 PM ET\nTotal: Under 6.5 at +117 (BetOnline.ag). Our probability 49.3% fr
  om game data\, the price implies 46.1%\, edge +3.2 pts\, EV +6.9% per unit
@@ -1886,18 +1839,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 6.5 +117 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b6e5d5ff4-totals-Over@edgeline
 DTSTAMP:20261128T220437Z
 DTSTART:20261129T004000Z
 DTEND:20261129T034000Z
-SUMMARY:Over 5.5 -117 at BetRivers · Low
+SUMMARY:Over 5.5 -117 at BetRivers · in play
 DESCRIPTION:NHL · New York Islanders @ Philadelphia Flyers · Sat Nov 28\,
   7:40 PM ET\nTotal: Over 5.5 at -117 (BetRivers). Our probability 57.9% fr
  om game data\, the price implies 53.9%\, edge +4.0 pts\, EV +7.4% per unit
@@ -1924,18 +1872,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 5.5 -117 at BetRivers · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0ee85d9195-h2h-Draw@edgeline
 DTSTAMP:20261128T220437Z
 DTSTART:20261129T013000Z
 DTEND:20261129T043000Z
-SUMMARY:Draw +350 at FanDuel · Low
+SUMMARY:Draw +350 at FanDuel · in play
 DESCRIPTION:Soccer · Los Angeles FC vs. St. Louis City SC · Sat Nov 28\, 
  8:30 PM ET\nMoneyline: Draw at +350 (FanDuel). Our probability 25.4% from 
  game data\, the price implies 22.2%\, edge +3.2 pts\, EV +14.2% per unit. 
@@ -1959,9 +1902,230 @@ CATEGORIES:Soccer
 LAST-MODIFIED:20261128T220437Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f45e9062c2-totals-Under@edgeline
+DTSTAMP:20261129T013016Z
+DTSTART:20261129T120000Z
+DTEND:20261129T150000Z
+SUMMARY:Under 3 goals -112 at Bovada · Medium
+DESCRIPTION:Soccer · Everton vs. Liverpool · Sun Nov 29\, 7:00 AM ET\nTot
+ al: Under 3 goals at -112 (Bovada). Our probability 61.7% from game data\,
+  the price implies 52.8%\, edge +8.8 pts\, EV +16.7% per unit. Confidence:
+  Medium.\nOur probability at 3 is 61.7%\, from the game data: this season'
+ s results and margins\, recent form\, rest\, the injury report and home ed
+ ge (projected total 2.7). Bovada offers -112\, which implies only 52.8%. I
+ ts bar is 5.6 points: the model's own margin of error on this side\, with 
+ 11 games behind the thinner team (±0.18 goals on the total). It clears it
+  by 3.2. Not graded against other books' prices\; for reference the market
+  makes it 49.5%.\nWhat supports it:\n- Combined scoring 2.4 a game in Ever
+ ton's games\, 2.5 in Liverpool's (league average 2.8).\n- Projected total 
+ 2.7 against 3.\n- Weather at kickoff: Overcast\, 45°F\, wind 9 mph\, 90% 
+ rain. Wind\, rain or cold suppresses scoring.\nVerdict: The game data line
+ s up behind this side at this price.\nPrices: Bovada -112\, BetOnline.ag -
+ 113.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#f45e
+ 9062c2-totals-Under
+LOCATION:Hill Dickinson Stadium\, Liverpool
+URL:https://ajur21.github.io/edgeline-ai/picks.html#f45e9062c2-totals-Under
+CATEGORIES:Soccer
+LAST-MODIFIED:20261129T013016Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Draw +350 at FanDuel · Low
+DESCRIPTION:Under 3 goals -112 at Bovada · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e12585885a-h2h-Hull-City@edgeline
+DTSTAMP:20261129T013016Z
+DTSTART:20261129T140500Z
+DTEND:20261129T170500Z
+SUMMARY:Hull City ML +310 at BetRivers · High
+DESCRIPTION:Soccer · Crystal Palace vs. Hull City · Sun Nov 29\, 9:05 AM 
+ ET\nMoneyline: Hull City ML at +310 (BetRivers). Our probability 51.0% fro
+ m game data\, the price implies 24.4%\, edge +26.6 pts\, EV +109.1% per un
+ it. Confidence: High.\nOur probability is 51.0%\, from the game data: this
+  season's results and margins\, recent form\, rest\, the injury report and
+  home edge (projected margin -0.6 for the home side). BetRivers offers +31
+ 0\, which implies only 24.4%. Its bar is 11.2 points: the model's own marg
+ in of error on this side\, with 11 games behind the thinner team (±0.51 g
+ oals on the margin). It clears it by 15.4. Not graded against other books'
+  prices\; for reference the market makes it 24.6%.\nWhat supports it:\n- C
+ rystal Palace rate -0.7 a game over 11 (2-8)\, Hull City +0.1 over 11 (3-3
+ )\; last season -0.3 and none a game.\n- Crystal Palace trending: last fiv
+ e -2.4 vs -1.4 on the season.\n- Hull City are rested (7 days).\n- Project
+ ed margin +0.6 for Hull City.\nWhat could go wrong:\n- Home edge +0.2 for 
+ Crystal Palace.\n- Crystal Palace are rested (8 days).\nVerdict: The game 
+ data lines up behind this side at this price.\nPrices: BetRivers +310\, Fa
+ nDuel +300\, BetOnline.ag +295\, DraftKings +285\, Bovada +285 and 2 more.
+ \nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#e1258588
+ 5a-h2h-Hull-City
+LOCATION:Selhurst Park\, London
+URL:https://ajur21.github.io/edgeline-ai/picks.html#e12585885a-h2h-Hull-Cit
+ y
+CATEGORIES:Soccer
+LAST-MODIFIED:20261129T013016Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hull City ML +310 at BetRivers · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:09bb0ba9a9-h2h-Sunderland@edgeline
+DTSTAMP:20261129T013016Z
+DTSTART:20261129T140500Z
+DTEND:20261129T170500Z
+SUMMARY:Sunderland ML +330 at BetOnline.ag · Low
+DESCRIPTION:Soccer · Sunderland vs. Tottenham Hotspur · Sun Nov 29\, 9:05
+  AM ET\nMoneyline: Sunderland ML at +330 (BetOnline.ag). Our probability 3
+ 4.8% from game data\, the price implies 23.3%\, edge +11.5 pts\, EV +49.6%
+  per unit. Confidence: Lean.\nOur probability is 34.8%\, from the game dat
+ a: this season's results and margins\, recent form\, rest\, the injury rep
+ ort and home edge (projected margin -0.2 for the home side). BetOnline.ag 
+ offers +330\, which implies only 23.3%. Its bar is 9.6 points: the model's
+  own margin of error on this side\, with 11 games behind the thinner team 
+ (±0.47 goals on the margin). It clears it by 1.9. Not graded against othe
+ r books' prices\; for reference the market makes it 22.7%.\nWhat supports 
+ it:\n- Home edge +0.2 for Sunderland.\n- Sunderland are rested (8 days).\n
+ What could go wrong:\n- Sunderland rate -0.4 a game over 11 (2-6)\, Totten
+ ham Hotspur 0 over 11 (4-4)\; last season -0.2 and -0.2 a game.\n- Tottenh
+ am Hotspur trending: last five +1.4 vs +0.1 on the season.\n- Tottenham Ho
+ tspur are rested (8 days).\n- Projected margin -0.2 for Sunderland.\nVerdi
+ ct: More working against this one than for it\; size down.\nPrices: BetOnl
+ ine.ag +330\, FanDuel +310\, DraftKings +300\, Bovada +300\, theScore Bet 
+ +300 and 2 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pic
+ ks.html#09bb0ba9a9-h2h-Sunderland
+LOCATION:Stadium of Light\, Sunderland
+URL:https://ajur21.github.io/edgeline-ai/picks.html#09bb0ba9a9-h2h-Sunderla
+ nd
+CATEGORIES:Soccer
+LAST-MODIFIED:20261129T013016Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunderland ML +330 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9c2b74eca-totals-Under@edgeline
+DTSTAMP:20261129T013016Z
+DTSTART:20261129T140500Z
+DTEND:20261129T170500Z
+SUMMARY:Under 3 goals -102 at Bovada · Low
+DESCRIPTION:Soccer · Brighton and Hove Albion vs. Newcastle United · Sun 
+ Nov 29\, 9:05 AM ET\nTotal: Under 3 goals at -102 (Bovada). Our probabilit
+ y 56.2% from game data\, the price implies 50.5%\, edge +5.7 pts\, EV +11.
+ 3% per unit. Confidence: Lean.\nOur probability at 3 is 56.2%\, from the g
+ ame data: this season's results and margins\, recent form\, rest\, the inj
+ ury report and home edge (projected total 2.9). Bovada offers -102\, which
+  implies only 50.5%. Its bar is 5.7 points: the model's own margin of erro
+ r on this side\, with 11 games behind the thinner team (±0.18 goals on th
+ e total). It clears it by 0.1. Not graded against other books' prices\; fo
+ r reference the market makes it 48.1%.\nWhat supports it:\n- Combined scor
+ ing 3.2 a game in Brighton and Hove Albion's games\, 3 in Newcastle United
+ 's (league average 2.8).\n- Projected total 2.9 against 3.\nVerdict: The g
+ ame data lines up behind this side at this price.\nPrices: Bovada -102\, B
+ etOnline.ag -102.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pi
+ cks.html#e9c2b74eca-totals-Under
+LOCATION:American Express Stadium\, Falmer
+URL:https://ajur21.github.io/edgeline-ai/picks.html#e9c2b74eca-totals-Under
+CATEGORIES:Soccer
+LAST-MODIFIED:20261129T013016Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 3 goals -102 at Bovada · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9da808e36-h2h-Indianapolis-Colts@edgeline
+DTSTAMP:20261129T013016Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:Indianapolis Colts ML +225 at theScore Bet · High
+DESCRIPTION:NFL · New York Giants @ Indianapolis Colts · Sun Nov 29\, 1:0
+ 0 PM ET\nMoneyline: Indianapolis Colts ML at +225 (theScore Bet). Our prob
+ ability 47.3% from game data\, the price implies 30.8%\, edge +16.5 pts\, 
+ EV +53.8% per unit. Confidence: High.\nOur probability is 47.3%\, from the
+  game data: this season's results and margins\, recent form\, rest\, the i
+ njury report and home edge (projected margin -1 for the home side). theSco
+ re Bet offers +225\, which implies only 30.8%. Its bar is 10.7 points: the
+  model's own margin of error on this side\, with 10 games behind the thinn
+ er team (±3.93 points on the margin). It clears it by 5.8. Not graded aga
+ inst other books' prices\; for reference the market makes it 29.4%.\nWhat 
+ supports it:\n- J.J. McCarthy starts for New York Giants: -0.1 EPA a dropb
+ ack against -0.04 behind their numbers (-1.8 points).\n- Home edge +2.1 fo
+ r Indianapolis Colts.\n- Indianapolis Colts rested longer (10 days against
+  7\, +0.5).\n- New York Giants without Elijah Campbell (S)\, Shelby Harris
+  (DT)\, Greg Newsome II (CB) (+1.7).\nWhat could go wrong:\n- Indianapolis
+  Colts rate -2.9 and New York Giants -1.1 points a game against their sche
+ dules (this season's results\, last season carried over)\; EPA a play -0.0
+ 9 and -0.02 net of defence (nflverse).\n- Anthony Richardson starts for In
+ dianapolis Colts: -0.11 EPA a dropback against -0.06 behind their numbers 
+ (-1.6 points).\n- Indianapolis Colts without Jerry Tillery (DT)\, Jalen Tr
+ avis (OT)\, Will Mallory (TE) and 3 more (-2.9).\n- Projected margin -1 fo
+ r Indianapolis Colts.\nVerdict: The game data lines up behind this side at
+  this price.\nPrices: theScore Bet +225\, Bovada +225\, ESPN BET +225\, Be
+ tOnline.ag +219\, DraftKings +216 and 6 more.\nFull breakdown: https://aju
+ r21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianapolis-Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis
+URL:https://ajur21.github.io/edgeline-ai/picks.html#e9da808e36-h2h-Indianap
+ olis-Colts
+CATEGORIES:NFL
+LAST-MODIFIED:20261129T013016Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indianapolis Colts ML +225 at theScore Bet · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69a1dbe9de-h2h-Arizona-Cardinals@edgeline
+DTSTAMP:20261129T013016Z
+DTSTART:20261129T212500Z
+DTEND:20261130T002500Z
+SUMMARY:Arizona Cardinals ML +276 at DraftKings · High
+DESCRIPTION:NFL · Washington Commanders @ Arizona Cardinals · Sun Nov 29\
+ , 4:25 PM ET\nMoneyline: Arizona Cardinals ML at +276 (DraftKings). Our pr
+ obability 42.6% from game data\, the price implies 26.6%\, edge +16.0 pts\
+ , EV +60.0% per unit. Confidence: High.\nOur probability is 42.6%\, from t
+ he game data: this season's results and margins\, recent form\, rest\, the
+  injury report and home edge (projected margin -2.7 for the home side). Dr
+ aftKings offers +276\, which implies only 26.6%. Its bar is 10.6 points: t
+ he model's own margin of error on this side\, with 10 games behind the thi
+ nner team (±3.94 points on the margin). It clears it by 5.4. Not graded a
+ gainst other books' prices\; for reference the market makes it 27.8%.\nWha
+ t supports it:\n- Home edge +2.1 for Arizona Cardinals.\n- Washington Comm
+ anders without Amik Robertson (CB) (+0.5).\nWhat could go wrong:\n- Arizon
+ a Cardinals rate -5.2 and Washington Commanders -1.8 points a game against
+  their schedules (this season's results\, last season carried over)\; EPA 
+ a play -0.06 and -0.02 net of defence (nflverse).\n- Arizona Cardinals wit
+ hout Jon Gaines II (G)\, Jeremiyah Love (RB) (-0.9).\n- Projected margin -
+ 2.7 for Arizona Cardinals.\nVerdict: More working against this one than fo
+ r it\; size down.\nPrices: DraftKings +276\, BetOnline.ag +270\, Caesars +
+ 265\, FanDuel +260\, BetRivers +260 and 6 more.\nFull breakdown: https://a
+ jur21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-Cardinals
+LOCATION:State Farm Stadium\, Glendale
+URL:https://ajur21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-
+ Cardinals
+CATEGORIES:NFL
+LAST-MODIFIED:20261129T013016Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arizona Cardinals ML +276 at DraftKings · High
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

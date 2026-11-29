@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-11-28",
   "windowDays": 30,
   "record": {
-    "wins": 48,
-    "losses": 40,
+    "wins": 49,
+    "losses": 41,
     "pushes": 0
   },
-  "units": 18.54,
-  "roi": 21.1,
+  "units": 19.64,
+  "roi": 21.8,
   "avgEdge": 8.4,
-  "graded": 88,
+  "graded": 90,
   "daily": [
     {
       "date": "2026-11-05",
@@ -100,14 +100,14 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-28",
-      "units": 18.54
+      "units": 19.64
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 6.87,
-      "record": "31-23"
+      "units": 8.97,
+      "record": "32-23"
     },
     {
       "sport": "NBA",
@@ -116,8 +116,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 15.34,
-      "record": "13-8"
+      "units": 14.34,
+      "record": "13-9"
     },
     {
       "sport": "NFL",
@@ -126,6 +126,36 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-28",
+      "sport": "Soccer",
+      "event": "Philadelphia Union vs. New England Revolution",
+      "pick": "New England Revolution ML",
+      "odds": 460,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0269,
+      "closeOdds": 350,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-11-28",
+      "sport": "NHL",
+      "event": "Montréal Canadiens @ Vegas Golden Knights",
+      "pick": "Vegas Golden Knights -1.5",
+      "odds": 210,
+      "result": "Win",
+      "units": 2.1,
+      "clv": 0.0084,
+      "closeOdds": 190,
+      "closeLine": -1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-11-28",
       "sport": "Soccer",
@@ -272,36 +302,6 @@ window.PERF_DATA = {
       "clv": 0.0008,
       "closeOdds": 164,
       "closeLine": -1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-25",
-      "sport": "NHL",
-      "event": "Ottawa Senators @ Florida Panthers",
-      "pick": "Over 5.5",
-      "odds": -117,
-      "result": "Win",
-      "units": 0.85,
-      "clv": -0.0435,
-      "closeOdds": -108,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-25",
-      "sport": "NHL",
-      "event": "St Louis Blues @ New York Islanders",
-      "pick": "Over 5.5",
-      "odds": -114,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0187,
-      "closeOdds": -135,
-      "closeLine": 5.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -457,9 +457,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-28",
-      "units": 2.88,
-      "wins": 2,
-      "losses": 1,
+      "units": 3.98,
+      "wins": 3,
+      "losses": 2,
       "pushes": 0
     }
   ],
@@ -581,25 +581,25 @@ window.PERF_DATA = {
     "n": 21
   },
   "clv": {
-    "n": 79,
-    "avg": -0.91,
-    "beat": 25,
-    "beatPct": 31.6,
-    "graded": 88,
+    "n": 81,
+    "avg": -0.85,
+    "beat": 27,
+    "beatPct": 33.3,
+    "graded": 90,
     "lineToward": 3,
     "lineAway": 6,
-    "espnCloses": 88,
+    "espnCloses": 90,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 48,
-      "losses": 40,
+      "wins": 49,
+      "losses": 41,
       "pushes": 0,
-      "units": 18.54,
-      "n": 88,
-      "roi": 21.1,
-      "pending": 7,
+      "units": 19.64,
+      "n": 90,
+      "roi": 21.8,
+      "pending": 11,
       "since": "2026-11-05"
     },
     "price": {
