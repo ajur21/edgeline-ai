@@ -5,9 +5,17 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 04:03:39 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 07:12:50 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Graded: Minnesota Timberwolves ML -350 · Won +0.29u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">99e180a053-h2h-Minnesota-Timberwolves#graded</guid>
+<pubDate>Mon, 30 Nov 2026 07:12:50 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Minnesota Timberwolves @ Sacramento Kings · Sun Nov 29, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Minnesota Timberwolves ML at -350 (Bovada). Won +0.29u.&lt;/p&gt;&lt;p&gt;Final: 116-98&lt;/p&gt;&lt;p&gt;Closing line value: -1.1 pts (closed -396, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Arizona Cardinals ML +276 · Lost -1.00u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -79,22 +87,6 @@
 <pubDate>Sun, 29 Nov 2026 20:36:15 GMT</pubDate>
 <category>Soccer</category>
 <description>&lt;p&gt;Soccer · Brighton and Hove Albion vs. Newcastle United · Sun Nov 29, 9:05 AM ET&lt;/p&gt;&lt;p&gt;Total: Under 3 goals at -102 (Bovada). Won +0.98u.&lt;/p&gt;&lt;p&gt;Final: 1-0&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>NBA: Minnesota Timberwolves ML -350 at Bovada (Medium, +9.0 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#99e180a053-h2h-Minnesota-Timberwolves</link>
-<guid isPermaLink="false">99e180a053-h2h-Minnesota-Timberwolves</guid>
-<pubDate>Sun, 29 Nov 2026 20:36:15 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · Minnesota Timberwolves @ Sacramento Kings · Sun Nov 29, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Minnesota Timberwolves ML at -350 (Bovada). Our probability 86.8% from game data, the price implies 77.8%, edge +9.0 pts, EV +11.6% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 86.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -13.6 for the home side). Bovada offers -350, which implies only 77.8%. Its bar is 6.3 points: the model's own margin of error on this side, with 18 games behind the thinner team (±3.76 points on the margin). It clears it by 2.7. Not graded against other books' prices; for reference the market makes it 75.4%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Sacramento Kings rate -10.3 a game over 18 (2-16), Minnesota Timberwolves +6.9 over 20 (14-6); last season -10 and +3.4 a game.&lt;/li&gt;&lt;li&gt;Sacramento Kings without Zach LaVine (G), Jonathan Mogbo (F) (-2.3), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Projected margin +13.6 for Minnesota Timberwolves.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +1.9 for Sacramento Kings.&lt;/li&gt;&lt;li&gt;Sacramento Kings are rested (4 days).&lt;/li&gt;&lt;li&gt;Minnesota Timberwolves without LaMelo Ball (G), Jaylen Clark (G), Anthony Edwards (G) (+3.5), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Minnesota Timberwolves have Rudy Gobert (C) questionable per the 3:30 PM ET official report.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: PointsBet -370, FanDuel -375, BetMGM -375, DraftKings -380, BetOnline.ag -380 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#99e180a053-h2h-Minnesota-Timberwolves&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parlay lean of the day: 2 legs +254 at Caesars</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
-<guid isPermaLink="false">parlay-2026-11-29</guid>
-<pubDate>Sun, 29 Nov 2026 14:09:43 GMT</pubDate>
-<category>Parlay</category>
-<description>&lt;p&gt;All legs priced at Caesars. Fair 34.8%, implied 28.2%, EV +23.2% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NFL: Chris Rodriguez Jr. under 18.5 carries -130 · Tennessee Titans @ Jacksonville Jaguars&lt;/li&gt;&lt;li&gt;NFL: Rachaad White over 10.5 rushing yards +100 · Washington Commanders @ Arizona Cardinals&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Result: Won +2.54u&lt;/p&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Under 3 goals -112 · Won +0.89u</title>
@@ -647,6 +639,14 @@
 <pubDate>Sat, 14 Nov 2026 05:40:10 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · New York Rangers @ Vancouver Canucks · Fri Nov 13, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: Vancouver Canucks +1.5 at -130 (BetMGM). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 5-1&lt;/p&gt;&lt;p&gt;Closing line value: -1.4 pts (closed -135, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Atlanta Hawks ML -260 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">80ffc963f8-h2h-Atlanta-Hawks#graded</guid>
+<pubDate>Sat, 14 Nov 2026 05:40:10 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Atlanta Hawks @ Chicago Bulls · Fri Nov 13, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Atlanta Hawks ML at -260 (Bovada). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 117-125&lt;/p&gt;&lt;p&gt;Closing line value: -3.1 pts (closed -257, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

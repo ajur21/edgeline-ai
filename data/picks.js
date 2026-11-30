@@ -3,179 +3,35 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-11-29T20:36:15.455Z",
-  "trackedAt": "2026-11-30T04:03:39.105Z",
-  "playOfDay": {
-    "kind": "prop",
-    "id": "prop-NFL-401873090-4362619-car-under-18.5",
-    "sport": "NFL",
-    "league": "NFL",
-    "sportKey": "americanfootball_nfl",
-    "event": "Tennessee Titans @ Jacksonville Jaguars",
-    "home": "Jacksonville Jaguars",
-    "away": "Tennessee Titans",
-    "gameId": "401873090",
-    "commence": "2026-11-29T18:00:00.000Z",
-    "start": "Today 1:00 PM ET",
-    "market": "Carries",
-    "pick": "Chris Rodriguez Jr. under 18.5 carries",
-    "odds": -127,
-    "book": "DraftKings",
-    "prices": {
-      "FanDuel": -130,
-      "DraftKings": -127,
-      "Caesars": -130,
-      "Bovada": -130,
-      "BetMGM": -135
-    },
-    "pricesAt": "2026-11-29T14:08:46.510Z",
-    "modelProb": 0.5968,
-    "statedProb": 0.8643,
-    "keep": 0.2658,
-    "checkedOn": 541,
-    "ev": 0.0668,
-    "confidence": "High",
-    "basis": "game",
-    "player": {
-      "id": "4362619",
-      "name": "Chris Rodriguez Jr.",
-      "pos": "RB",
-      "teamId": "30",
-      "teamAbbr": "JAX",
-      "oppAbbr": "TEN",
-      "home": true,
-      "headshot": null
-    },
-    "stat": "car",
-    "statLabel": "Carries",
-    "statShort": "CAR",
-    "side": "under",
-    "line": 18.5,
-    "l10": [
-      10,
-      10
-    ],
-    "proj": 9.4,
-    "reasons": [
-      "Stayed under 18.5 in 10 of the last 10",
-      "Projects 9.4 (8.9 carries a game, +3% at home; season 6.3)"
-    ],
-    "status": "graded",
-    "started": true,
-    "result": "Win",
-    "units": 0.79,
-    "actual": 12,
-    "voidReason": null,
-    "score": null,
-    "loggedAt": "2026-11-29T14:09:43.216Z",
-    "lockedAt": "2026-11-29T14:09:43.216Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-11-29",
-    "date": "2026-11-29",
-    "book": "Caesars",
-    "odds": 254,
-    "decimal": 3.5385,
-    "fairProb": 0.3481,
-    "ev": 0.2316,
-    "status": "graded",
-    "result": "Win",
-    "units": 2.54,
-    "lockedAt": "2026-11-29T14:09:43.216Z",
-    "legs": [
-      {
-        "id": "prop-NFL-401873090-4362619-car-under-18.5",
-        "kind": "prop",
-        "pick": "Chris Rodriguez Jr. under 18.5 carries",
-        "event": "Tennessee Titans @ Jacksonville Jaguars",
-        "sport": "NFL",
-        "price": -130,
-        "commence": "2026-11-29T18:00:00.000Z",
-        "started": true,
-        "result": "Win",
-        "void": false,
-        "league": "NFL",
-        "sportKey": "americanfootball_nfl",
-        "home": "Jacksonville Jaguars",
-        "away": "Tennessee Titans",
-        "gameId": "401873090",
-        "player": {
-          "id": "4362619",
-          "name": "Chris Rodriguez Jr.",
-          "pos": "RB",
-          "teamId": "30",
-          "teamAbbr": "JAX",
-          "oppAbbr": "TEN",
-          "home": true,
-          "headshot": null
-        },
-        "stat": "car",
-        "statShort": "CAR",
-        "side": "under",
-        "line": 18.5,
-        "modelProb": 0.5968,
-        "actual": 12
-      },
-      {
-        "id": "prop-NFL-401873092-4697815-rushYds-over-10.5",
-        "kind": "prop",
-        "pick": "Rachaad White over 10.5 rushing yards",
-        "event": "Washington Commanders @ Arizona Cardinals",
-        "sport": "NFL",
-        "price": 100,
-        "commence": "2026-11-29T21:25:00.000Z",
-        "started": true,
-        "result": "Win",
-        "void": false,
-        "league": "NFL",
-        "sportKey": "americanfootball_nfl",
-        "home": "Arizona Cardinals",
-        "away": "Washington Commanders",
-        "gameId": "401873092",
-        "player": {
-          "id": "4697815",
-          "name": "Rachaad White",
-          "pos": "RB",
-          "teamId": "28",
-          "teamAbbr": "WSH",
-          "oppAbbr": "ARI",
-          "home": false,
-          "headshot": null
-        },
-        "stat": "rushYds",
-        "statShort": "RUSH YDS",
-        "side": "over",
-        "line": 10.5,
-        "modelProb": 0.5832,
-        "actual": 12
-      }
-    ]
-  },
+  "trackedAt": "2026-11-30T07:12:50.436Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-11-29",
-    "lockAt": "2026-11-29T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-11-29T20:38:54.206Z",
+    "date": "2026-11-30",
+    "lockAt": "2026-11-30T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-11-27",
-        "kind": "lean",
-        "sport": "NHL",
-        "event": "Utah Mammoth @ Nashville Predators",
-        "pick": "Nashville Predators ML",
-        "odds": 100,
+        "date": "2026-11-29",
+        "kind": "prop",
+        "sport": "NFL",
+        "event": "Tennessee Titans @ Jacksonville Jaguars",
+        "pick": "Chris Rodriguez Jr. under 18.5 carries",
+        "odds": -127,
         "status": "graded",
-        "result": "Loss",
-        "units": -1
+        "result": "Win",
+        "units": 0.79
       },
       "parlay": {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "legs": 2,
-        "odds": 230,
+        "odds": 254,
         "status": "graded",
-        "result": "Loss",
-        "units": -1
+        "result": "Win",
+        "units": 2.54
       }
     }
   },
@@ -194,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-01T00:30:00Z",
-      "start": "Tomorrow 7:30 PM ET",
+      "start": "Today 7:30 PM ET",
       "market": "Moneyline",
       "pick": "Chicago Blackhawks ML",
       "odds": 250,
@@ -565,235 +421,6 @@ window.PICKS_DATA = {
       "availability": null
     },
     {
-      "id": "f45e9062c2-totals-Under",
-      "sport": "Soccer",
-      "league": "Premier League",
-      "sportKey": "soccer_epl",
-      "event": "Everton vs. Liverpool",
-      "home": "Everton",
-      "away": "Liverpool",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Under",
-        "point": 3
-      },
-      "commence": "2026-11-29T12:00:00Z",
-      "start": "Today 7:00 AM ET",
-      "market": "Total",
-      "pick": "Under 3 goals",
-      "odds": -112,
-      "book": "Bovada",
-      "prices": {
-        "Bovada": -112,
-        "BetOnline.ag": -113
-      },
-      "pricesAt": "2026-11-29T01:30:16.096Z",
-      "books": 3,
-      "anchor": "Pinnacle",
-      "modelProb": 0.6167,
-      "ev": 0.1673,
-      "confidence": "Medium",
-      "basis": "game",
-      "model": {
-        "margin": -0.4,
-        "total": 2.7,
-        "sd": 1.7,
-        "sdTotal": 1.6,
-        "gp": 11,
-        "gpHome": 11,
-        "gpAway": 11,
-        "thin": false,
-        "parts": {
-          "ratingHome": -0.1,
-          "ratingAway": 0.5,
-          "lastHome": -0.1,
-          "lastAway": 0.3,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0,
-          "scoringOut": 0,
-          "pace": 2.5
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 2.4 a game in Everton's games, 2.5 in Liverpool's (league average 2.8)",
-            "Projected total 2.7 against 3"
-          ],
-          "against": []
-        }
-      },
-      "marketFair": 0.4954,
-      "marketEdge": -0.0329,
-      "rationale": "Our probability at 3 is 61.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.7). Bovada offers -112, which implies only 52.8%. Its bar is 5.6 points: the model's own margin of error on this side, with 11 games behind the thinner team (±0.18 goals on the total). It clears it by 3.2. Not graded against other books' prices; for reference the market makes it 49.5%.",
-      "factors": [
-        "Best price -112 at Bovada",
-        "Probability 61.7% from game data, not other books",
-        "Edge 8.8 points over the price, 3.2 past its bar of 5.6",
-        "Market reference 49.5%"
-      ],
-      "breakdown": {
-        "tier": "Medium",
-        "tierWhy": "Our probability for this side is 61.7%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at Bovada implies 52.8%, so the edge is 8.8 points. Its bar is 5.6 points: the model's own margin of error on this side, with 11 games behind the thinner team (±0.18 goals on the total); it falls as the season fills in and never drops under 3.0 points. It clears it by 3.2 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 3 is 61.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.7). Bovada offers -112, which implies only 52.8%. Its bar is 5.6 points: the model's own margin of error on this side, with 11 games behind the thinner team (±0.18 goals on the total). It clears it by 3.2. Not graded against other books' prices; for reference the market makes it 49.5%.",
-        "support": [
-          "Combined scoring 2.4 a game in Everton's games, 2.5 in Liverpool's (league average 2.8).",
-          "Projected total 2.7 against 3.",
-          "Weather at kickoff: Overcast, 45°F, wind 9 mph, 90% rain. Wind, rain or cold suppresses scoring."
-        ],
-        "risks": [],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 49.5% (-3.3 points against the best price). For reference only.",
-          "Market: DraftKings opened 2.5 (+110), now 2.5 (+130), moving against this side since the open.",
-          "Records: Liverpool 6-3-2 · Everton 4-4-3 · Hill Dickinson Stadium, Liverpool."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401879229",
-        "venue": "Hill Dickinson Stadium, Liverpool",
-        "indoor": false,
-        "records": {
-          "Everton": {
-            "overall": "4-4-3",
-            "home": null,
-            "away": null
-          },
-          "Liverpool": {
-            "overall": "6-3-2",
-            "home": null,
-            "away": null
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Everton": [],
-          "Liverpool": []
-        },
-        "rest": {
-          "Everton": {
-            "restDays": 6,
-            "b2b": false,
-            "lastGame": "2026-11-23",
-            "gamesLast7": 1
-          },
-          "Liverpool": {
-            "restDays": 7,
-            "b2b": false,
-            "lastGame": "2026-11-22",
-            "gamesLast7": 1
-          }
-        },
-        "weather": {
-          "city": "Liverpool, England",
-          "tempF": 45,
-          "windMph": 9,
-          "precipPct": 90,
-          "summary": "Overcast",
-          "source": "Open-Meteo"
-        },
-        "broadcast": "USA Net, Universo",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": 105,
-              "away": -150
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": -165,
-              "under": 130
-            },
-            "ml": {
-              "home": 370,
-              "away": -140
-            },
-            "draw": 295
-          },
-          "open": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": -140,
-              "away": -110
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": -150,
-              "under": 110
-            },
-            "ml": {
-              "home": 240,
-              "away": 105
-            },
-            "draw": 255
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 2.5,
-          "odds": 110,
-          "fair": 0.4424778761061947
-        },
-        "now": {
-          "line": 2.5,
-          "odds": 130,
-          "fair": 0.4111714507370054
-        },
-        "moved": "away",
-        "label": "DraftKings opened 2.5 (+110), now 2.5 (+130)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-11-29T01:30:16.096Z",
-          "line": 2.5,
-          "odds": 140,
-          "fair": 0.3957
-        },
-        {
-          "at": "2026-11-29T03:36:26.100Z",
-          "line": 3.5,
-          "odds": -170,
-          "fair": 0.5967
-        },
-        {
-          "at": "2026-11-29T06:32:06.241Z",
-          "line": 2.5,
-          "odds": 130,
-          "fair": 0.4112
-        }
-      ],
-      "mkt": null,
-      "sgo": null,
-      "sgoHistory": [],
-      "status": "graded",
-      "started": true,
-      "result": "Win",
-      "units": 0.89,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "loggedAt": "2026-11-29T01:30:16.096Z",
-      "valueTo": -127,
-      "bar": 0.056,
-      "past": 0.0324,
-      "barParts": {
-        "error": 0.056,
-        "units": 0.18,
-        "unit": "goals",
-        "gp": 11,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
       "id": "e12585885a-h2h-Hull-City",
       "sport": "Soccer",
       "league": "Premier League",
@@ -807,7 +434,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T14:05:00Z",
-      "start": "Today 9:05 AM ET",
+      "start": "Yesterday 9:05 AM ET",
       "market": "Moneyline",
       "pick": "Hull City ML",
       "odds": 310,
@@ -1045,7 +672,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T14:05:00Z",
-      "start": "Today 9:05 AM ET",
+      "start": "Yesterday 9:05 AM ET",
       "market": "Moneyline",
       "pick": "Sunderland ML",
       "odds": 330,
@@ -1283,7 +910,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-11-29T14:05:00Z",
-      "start": "Today 9:05 AM ET",
+      "start": "Yesterday 9:05 AM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": -102,
@@ -1506,7 +1133,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T18:00:00Z",
-      "start": "Today 1:00 PM ET",
+      "start": "Yesterday 1:00 PM ET",
       "market": "Moneyline",
       "pick": "Indianapolis Colts ML",
       "odds": 225,
@@ -2014,7 +1641,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T18:00:00Z",
-      "start": "Today 1:00 PM ET",
+      "start": "Yesterday 1:00 PM ET",
       "market": "Moneyline",
       "pick": "Miami Dolphins ML",
       "odds": 230,
@@ -2399,7 +2026,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-29T21:25:00Z",
-      "start": "Today 4:25 PM ET",
+      "start": "Yesterday 4:25 PM ET",
       "market": "Moneyline",
       "pick": "Arizona Cardinals ML",
       "odds": 276,
@@ -2924,7 +2551,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-11-30T02:10:00Z",
-      "start": "Today 9:10 PM ET",
+      "start": "Yesterday 9:10 PM ET",
       "market": "Moneyline",
       "pick": "Minnesota Timberwolves ML",
       "odds": -350,
@@ -3278,11 +2905,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.29,
+      "score": {
+        "home": 98,
+        "away": 116
+      },
       "loggedAt": "2026-11-29T20:36:15.455Z",
       "valueTo": -411,
       "bar": 0.0635,

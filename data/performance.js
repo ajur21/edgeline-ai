@@ -2,17 +2,17 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "windowDays": 30,
   "record": {
-    "wins": 55,
+    "wins": 56,
     "losses": 47,
     "pushes": 0
   },
-  "units": 21.69,
+  "units": 21.98,
   "roi": 21.3,
   "avgEdge": 8.6,
-  "graded": 102,
+  "graded": 103,
   "daily": [
     {
       "date": "2026-11-05",
@@ -104,7 +104,7 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-29",
-      "units": 21.69
+      "units": 21.98
     }
   ],
   "bySport": [
@@ -115,8 +115,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "NBA",
-      "units": -3.12,
-      "record": "2-4"
+      "units": -2.83,
+      "record": "3-4"
     },
     {
       "sport": "Soccer",
@@ -130,6 +130,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-29",
+      "sport": "NBA",
+      "event": "Minnesota Timberwolves @ Sacramento Kings",
+      "pick": "Minnesota Timberwolves ML",
+      "odds": -350,
+      "result": "Win",
+      "units": 0.29,
+      "clv": -0.0109,
+      "closeOdds": -396,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-11-29",
       "sport": "NFL",
@@ -294,21 +309,6 @@ window.PERF_DATA = {
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "NHL",
-      "event": "Winnipeg Jets @ New Jersey Devils",
-      "pick": "Winnipeg Jets +1.5",
-      "odds": -135,
-      "result": "Win",
-      "units": 0.74,
-      "clv": 0.0189,
-      "closeOdds": -162,
-      "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
     }
   ],
   "byDate": [
@@ -468,8 +468,8 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-29",
-      "units": 0.97,
-      "wins": 3,
+      "units": 1.26,
+      "wins": 4,
       "losses": 4,
       "pushes": 0
     }
@@ -592,25 +592,25 @@ window.PERF_DATA = {
     "n": 23
   },
   "clv": {
-    "n": 91,
-    "avg": -0.77,
+    "n": 92,
+    "avg": -0.78,
     "beat": 32,
-    "beatPct": 35.2,
-    "graded": 102,
+    "beatPct": 34.8,
+    "graded": 103,
     "lineToward": 3,
     "lineAway": 8,
-    "espnCloses": 102,
+    "espnCloses": 103,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 55,
+      "wins": 56,
       "losses": 47,
       "pushes": 0,
-      "units": 21.69,
-      "n": 102,
+      "units": 21.98,
+      "n": 103,
       "roi": 21.3,
-      "pending": 2,
+      "pending": 1,
       "since": "2026-11-05"
     },
     "price": {
