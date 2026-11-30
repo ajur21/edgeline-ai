@@ -3,8 +3,8 @@ window.NFL_WEEK_DATA = {
  "sample": false,
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
- "generatedAt": "2026-11-29T20:37:07.198Z",
- "checkedAt": "2026-11-30T07:12:52.446Z",
+ "generatedAt": "2026-11-30T20:37:07.458Z",
+ "checkedAt": null,
  "season": 2026,
  "week": {
   "type": 2,
@@ -1003,14 +1003,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "MIN",
     "name": "Minnesota Vikings",
     "short": "Vikings",
-    "record": "7-3"
+    "record": "8-3"
    },
    "away": {
     "id": "1",
     "abbr": "ATL",
     "name": "Atlanta Falcons",
     "short": "Falcons",
-    "record": "3-7"
+    "record": "3-8"
    },
    "venue": {
     "name": "U.S. Bank Stadium",
@@ -1182,14 +1182,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "HOU",
     "name": "Houston Texans",
     "short": "Texans",
-    "record": "4-6"
+    "record": "5-6"
    },
    "away": {
     "id": "33",
     "abbr": "BAL",
     "name": "Baltimore Ravens",
     "short": "Ravens",
-    "record": "4-7"
+    "record": "4-8"
    },
    "venue": {
     "name": "Reliant Stadium",
@@ -1355,14 +1355,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "CIN",
     "name": "Cincinnati Bengals",
     "short": "Bengals",
-    "record": "7-3"
+    "record": "8-3"
    },
    "away": {
     "id": "18",
     "abbr": "NO",
     "name": "New Orleans Saints",
     "short": "Saints",
-    "record": "3-7"
+    "record": "3-8"
    },
    "venue": {
     "name": "Paycor Stadium",
@@ -1543,14 +1543,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "IND",
     "name": "Indianapolis Colts",
     "short": "Colts",
-    "record": "3-8"
+    "record": "3-9"
    },
    "away": {
     "id": "19",
     "abbr": "NYG",
     "name": "New York Giants",
     "short": "Giants",
-    "record": "6-3-1"
+    "record": "7-3-1"
    },
    "venue": {
     "name": "Lucas Oil Stadium",
@@ -1731,14 +1731,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "MIA",
     "name": "Miami Dolphins",
     "short": "Dolphins",
-    "record": "1-9"
+    "record": "1-10"
    },
    "away": {
     "id": "20",
     "abbr": "NYJ",
     "name": "New York Jets",
     "short": "Jets",
-    "record": "3-8"
+    "record": "4-8"
    },
    "venue": {
     "name": "Hard Rock Stadium",
@@ -1922,14 +1922,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "JAX",
     "name": "Jacksonville Jaguars",
     "short": "Jaguars",
-    "record": "7-3"
+    "record": "8-3"
    },
    "away": {
     "id": "10",
     "abbr": "TEN",
     "name": "Tennessee Titans",
     "short": "Titans",
-    "record": "1-9"
+    "record": "1-10"
    },
    "venue": {
     "name": "EverBank Stadium",
@@ -2104,14 +2104,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "LAC",
     "name": "Los Angeles Chargers",
     "short": "Chargers",
-    "record": "1-9"
+    "record": "1-10"
    },
    "away": {
     "id": "17",
     "abbr": "NE",
     "name": "New England Patriots",
     "short": "Patriots",
-    "record": "5-5"
+    "record": "6-5"
    },
    "venue": {
     "name": "SoFi Stadium",
@@ -2283,14 +2283,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "SF",
     "name": "San Francisco 49ers",
     "short": "49ers",
-    "record": "9-1"
+    "record": "10-1"
    },
    "away": {
     "id": "26",
     "abbr": "SEA",
     "name": "Seattle Seahawks",
     "short": "Seahawks",
-    "record": "6-4"
+    "record": "6-5"
    },
    "venue": {
     "name": "Levi's Stadium",
@@ -2471,14 +2471,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "ARI",
     "name": "Arizona Cardinals",
     "short": "Cardinals",
-    "record": "3-8"
+    "record": "3-9"
    },
    "away": {
     "id": "28",
     "abbr": "WSH",
     "name": "Washington Commanders",
     "short": "Commanders",
-    "record": "4-5-1"
+    "record": "5-5-1"
    },
    "venue": {
     "name": "State Farm Stadium",
@@ -2653,14 +2653,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "CLE",
     "name": "Cleveland Browns",
     "short": "Browns",
-    "record": "6-4"
+    "record": "6-5"
    },
    "away": {
     "id": "13",
     "abbr": "LV",
     "name": "Las Vegas Raiders",
     "short": "Raiders",
-    "record": "4-7"
+    "record": "5-7"
    },
    "venue": {
     "name": "Huntington Bank Field",
@@ -2852,17 +2852,17 @@ window.NFL_WEEK_DATA = {
    "tv": "ESPN",
    "projection": {
     "model": "nflverse",
-    "at": "2026-11-29T20:37:07.198Z",
+    "at": "2026-11-30T20:37:07.458Z",
     "locked": false,
-    "margin": 5.44,
-    "total": 47.3,
+    "margin": 5.19,
+    "total": 47.2,
     "marginSd": 3.89,
-    "home": 26.4,
-    "away": 20.9,
+    "home": 26.2,
+    "away": 21,
     "winner": "home",
-    "prob": 0.6469,
-    "probHome": 0.6469,
-    "probAway": 0.3531,
+    "prob": 0.6405,
+    "probHome": 0.6405,
+    "probAway": 0.3595,
     "games": {
      "home": 10,
      "away": 10
@@ -2874,7 +2874,7 @@ window.NFL_WEEK_DATA = {
      "epa": -0.44,
      "qb": 0.73,
      "rest": 0,
-     "injuries": 0.08
+     "injuries": -0.17
     },
     "ratings": {
      "home": 0.78,
@@ -2978,41 +2978,41 @@ window.NFL_WEEK_DATA = {
        "played": 3
       }
      ],
-     "more": 3,
-     "points": 1.8
+     "more": 2,
+     "points": 1.5
     }
    },
    "weather": {
     "mph": 3,
-    "dir": "NNW",
-    "temp": 66,
+    "dir": "N",
+    "temp": 68,
     "unit": "F",
-    "precip": 9,
-    "text": "Mostly Cloudy",
+    "precip": 16,
+    "text": "Slight Chance Rain Showers",
     "at": "2026-11-30T20:00:00-05:00",
     "source": "National Weather Service"
    },
    "leanFrom": {
     "home": {
-     "prob": 0.6469,
-     "bar": 0.0989,
-     "price": -121
+     "prob": 0.6405,
+     "bar": 0.0995,
+     "price": -117
     },
     "away": {
-     "prob": 0.3531,
-     "bar": 0.0989,
-     "price": 294
+     "prob": 0.3595,
+     "bar": 0.0996,
+     "price": 285
     }
    },
    "board": {
     "eventId": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-    "pricedAt": "2026-11-29T20:36:15.455Z",
+    "pricedAt": "2026-11-30T20:36:12.616Z",
     "home": {
-     "odds": -162,
-     "book": "BetRivers"
+     "odds": -176,
+     "book": "FanDuel"
     },
     "away": {
-     "odds": 149,
+     "odds": 165,
      "book": "BetOnline.ag"
     }
    },
