@@ -45407,8 +45407,8 @@
    "Edge 16.0 points over the price, 5.4 past its bar of 10.6",
    "Market reference 27.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-11-29T01:30:16.096Z",
   "availability": null,
   "current": {
@@ -45864,7 +45864,30 @@
      "fair": 0.2887
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "27-17",
+  "finalScore": {
+   "home": 17,
+   "away": 27
+  },
+  "gradedAt": "2026-11-30T04:03:39.105Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401873092",
+   "line": null,
+   "odds": 257,
+   "fair": 0.2693,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 180,
+    "fair": 0.3425
+   },
+   "samples": 3
+  },
+  "clv": 0.0033,
+  "lineMove": null
  },
  {
   "key": "f45e9062c2f755b977c98d496c22697b|totals|Under|3",
@@ -47210,18 +47233,19 @@
   ],
   "proj": 35.2,
   "linesAt": "2026-11-29T14:08:46.510Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-11-29T14:09:43.216Z"
+  "status": "graded",
+  "actual": 12,
+  "result": "Win",
+  "units": 1,
+  "lockedAt": "2026-11-29T14:09:43.216Z",
+  "gradedAt": "2026-11-30T04:03:39.105Z"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-11-29",
   "date": "2026-11-29",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 2.54,
   "loggedAt": "2026-11-29T14:09:43.216Z",
   "book": "Caesars",
   "legs": [
@@ -47235,7 +47259,9 @@
   "decimal": 3.5385,
   "odds": 254,
   "fairProb": 0.3481,
-  "ev": 0.2316
+  "ev": 0.2316,
+  "gradedAt": "2026-11-30T04:03:39.105Z",
+  "result": "Win"
  },
  {
   "type": "day",
@@ -48140,8 +48166,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -110,
-      "away": -110
+      "home": -105,
+      "away": -115
      },
      "total": 6.5,
      "totalOdds": {

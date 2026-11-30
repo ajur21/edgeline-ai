@@ -6,13 +6,13 @@ window.PERF_DATA = {
   "windowDays": 30,
   "record": {
     "wins": 55,
-    "losses": 46,
+    "losses": 47,
     "pushes": 0
   },
-  "units": 22.69,
-  "roi": 22.5,
-  "avgEdge": 8.5,
-  "graded": 101,
+  "units": 21.69,
+  "roi": 21.3,
+  "avgEdge": 8.6,
+  "graded": 102,
   "daily": [
     {
       "date": "2026-11-05",
@@ -104,7 +104,7 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-29",
-      "units": 22.69
+      "units": 21.69
     }
   ],
   "bySport": [
@@ -125,11 +125,26 @@ window.PERF_DATA = {
     },
     {
       "sport": "NFL",
-      "units": -2.55,
-      "record": "2-7"
+      "units": -3.55,
+      "record": "2-8"
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "event": "Washington Commanders @ Arizona Cardinals",
+      "pick": "Arizona Cardinals ML",
+      "odds": 276,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0033,
+      "closeOdds": 257,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-11-29",
       "sport": "NFL",
@@ -294,21 +309,6 @@ window.PERF_DATA = {
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "Soccer",
-      "event": "Philadelphia Union vs. New England Revolution",
-      "pick": "New England Revolution ML",
-      "odds": 460,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0269,
-      "closeOdds": 350,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
     }
   ],
   "byDate": [
@@ -468,9 +468,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-11-29",
-      "units": 1.97,
+      "units": 0.97,
       "wins": 3,
-      "losses": 3,
+      "losses": 4,
       "pushes": 0
     }
   ],
@@ -585,32 +585,32 @@ window.PERF_DATA = {
     ]
   },
   "parlays": {
-    "wins": 3,
+    "wins": 4,
     "losses": 19,
     "pushes": 0,
-    "units": -11.1,
-    "n": 22
+    "units": -8.56,
+    "n": 23
   },
   "clv": {
-    "n": 90,
-    "avg": -0.79,
-    "beat": 31,
-    "beatPct": 34.4,
-    "graded": 101,
+    "n": 91,
+    "avg": -0.77,
+    "beat": 32,
+    "beatPct": 35.2,
+    "graded": 102,
     "lineToward": 3,
     "lineAway": 8,
-    "espnCloses": 101,
+    "espnCloses": 102,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 55,
-      "losses": 46,
+      "losses": 47,
       "pushes": 0,
-      "units": 22.69,
-      "n": 101,
-      "roi": 22.5,
-      "pending": 3,
+      "units": 21.69,
+      "n": 102,
+      "roi": 21.3,
+      "pending": 2,
       "since": "2026-11-05"
     },
     "price": {

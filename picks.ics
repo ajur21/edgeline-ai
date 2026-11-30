@@ -1879,23 +1879,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-11-29@edgeline
-DTSTAMP:20261129T220525Z
+DTSTAMP:20261130T040339Z
 DTSTART:20261129T180000Z
 DTEND:20261130T002500Z
-SUMMARY:Parlay lean of the day: 2 legs +254 at Caesars
+SUMMARY:Parlay lean of the day: 2 legs +254 at Caesars · Won +2.54u
 DESCRIPTION:All legs priced at Caesars. Fair 34.8%\, implied 28.2%\, EV +23
  .2% per unit.\n- NFL: Chris Rodriguez Jr. under 18.5 carries -130 · Tenne
  ssee Titans @ Jacksonville Jaguars\n- NFL: Rachaad White over 10.5 rushing
-  yards +100 · Washington Commanders @ Arizona Cardinals\n\nEvery parlay: 
- https://ajur21.github.io/edgeline-ai/picks.html#parlays
+  yards +100 · Washington Commanders @ Arizona Cardinals\nResult: Won +2.5
+ 4u\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261129T220525Z
+LAST-MODIFIED:20261130T040339Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +254 at Caesars
+DESCRIPTION:Parlay lean of the day: 2 legs +254 at Caesars · Won +2.54u
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -1957,35 +1957,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:69a1dbe9de-h2h-Arizona-Cardinals@edgeline
-DTSTAMP:20261129T203615Z
+DTSTAMP:20261130T040339Z
 DTSTART:20261129T212500Z
 DTEND:20261130T002500Z
-SUMMARY:Arizona Cardinals ML +276 at DraftKings · in play
+SUMMARY:Arizona Cardinals ML +276 at DraftKings · Lost -1.00u
 DESCRIPTION:NFL · Washington Commanders @ Arizona Cardinals · Sun Nov 29\
- , 4:25 PM ET\nMoneyline: Arizona Cardinals ML at +276 (DraftKings). Our pr
- obability 42.6% from game data\, the price implies 26.6%\, edge +16.0 pts\
- , EV +60.0% per unit. Confidence: High.\nOur probability is 42.6%\, from t
- he game data: this season's results and margins\, recent form\, rest\, the
-  injury report and home edge (projected margin -2.7 for the home side). Dr
- aftKings offers +276\, which implies only 26.6%. Its bar is 10.6 points: t
- he model's own margin of error on this side\, with 10 games behind the thi
- nner team (±3.94 points on the margin). It clears it by 5.4. Not graded a
- gainst other books' prices\; for reference the market makes it 27.8%.\nWha
- t supports it:\n- Home edge +2.1 for Arizona Cardinals.\n- Washington Comm
- anders without Amik Robertson (CB) (+0.5).\nWhat could go wrong:\n- Arizon
- a Cardinals rate -5.2 and Washington Commanders -1.8 points a game against
-  their schedules (this season's results\, last season carried over)\; EPA 
- a play -0.06 and -0.02 net of defence (nflverse).\n- Arizona Cardinals wit
- hout Jon Gaines II (G)\, Jeremiyah Love (RB) (-0.9).\n- Projected margin -
- 2.7 for Arizona Cardinals.\nVerdict: More working against this one than fo
- r it\; size down.\nPrices: BetOnline.ag +270\, FanDuel +260\, BetRivers +2
- 60\, PointsBet +260\, DraftKings +251 and 6 more.\nFull breakdown: https:/
- /ajur21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-Cardinals
+ , 4:25 PM ET\nMoneyline: Arizona Cardinals ML at +276 (DraftKings). Lost -
+ 1.00u.\nFinal: 27-17\nClosing line value: +0.3 pts (closed +257\, DraftKin
+ gs close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/
+ edgeline-ai/performance.html
 LOCATION:State Farm Stadium\, Glendale
-URL:https://ajur21.github.io/edgeline-ai/picks.html#69a1dbe9de-h2h-Arizona-
- Cardinals
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL
-LAST-MODIFIED:20261129T203615Z
+LAST-MODIFIED:20261130T040339Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1994,7 +1978,7 @@ UID:99e180a053-h2h-Minnesota-Timberwolves@edgeline
 DTSTAMP:20261129T220525Z
 DTSTART:20261130T021000Z
 DTEND:20261130T051000Z
-SUMMARY:Minnesota Timberwolves ML -350 at Bovada · Medium
+SUMMARY:Minnesota Timberwolves ML -350 at Bovada · in play
 DESCRIPTION:NBA · Minnesota Timberwolves @ Sacramento Kings · Sun Nov 29\
  , 9:10 PM ET\nMoneyline: Minnesota Timberwolves ML at -350 (Bovada). Our p
  robability 86.8% from game data\, the price implies 77.8%\, edge +9.0 pts\
@@ -2025,11 +2009,6 @@ CATEGORIES:NBA
 LAST-MODIFIED:20261129T220525Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Minnesota Timberwolves ML -350 at Bovada · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e50f9ea415-h2h-Chicago-Blackhawks@edgeline

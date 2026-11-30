@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-11-29T20:36:15.455Z",
-  "trackedAt": "2026-11-29T22:05:25.865Z",
+  "trackedAt": "2026-11-30T04:03:39.105Z",
   "playOfDay": {
     "kind": "prop",
     "id": "prop-NFL-401873090-4362619-car-under-18.5",
@@ -77,9 +77,9 @@ window.PICKS_DATA = {
     "decimal": 3.5385,
     "fairProb": 0.3481,
     "ev": 0.2316,
-    "status": "pending",
-    "result": null,
-    "units": null,
+    "status": "graded",
+    "result": "Win",
+    "units": 2.54,
     "lockedAt": "2026-11-29T14:09:43.216Z",
     "legs": [
       {
@@ -124,7 +124,7 @@ window.PICKS_DATA = {
         "price": 100,
         "commence": "2026-11-29T21:25:00.000Z",
         "started": true,
-        "result": null,
+        "result": "Win",
         "void": false,
         "league": "NFL",
         "sportKey": "americanfootball_nfl",
@@ -146,7 +146,7 @@ window.PICKS_DATA = {
         "side": "over",
         "line": 10.5,
         "modelProb": 0.5832,
-        "actual": null
+        "actual": 12
       }
     ]
   },
@@ -180,488 +180,6 @@ window.PICKS_DATA = {
     }
   },
   "picks": [
-    {
-      "id": "99e180a053-h2h-Minnesota-Timberwolves",
-      "sport": "NBA",
-      "league": "NBA",
-      "sportKey": "basketball_nba",
-      "event": "Minnesota Timberwolves @ Sacramento Kings",
-      "home": "Sacramento Kings",
-      "away": "Minnesota Timberwolves",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Minnesota Timberwolves",
-        "point": null
-      },
-      "commence": "2026-11-30T02:10:00Z",
-      "start": "Today 9:10 PM ET",
-      "market": "Moneyline",
-      "pick": "Minnesota Timberwolves ML",
-      "odds": -350,
-      "book": "Bovada",
-      "prices": {
-        "FanDuel": -375,
-        "DraftKings": -380,
-        "BetMGM": -375,
-        "theScore Bet": -400,
-        "BetOnline.ag": -380,
-        "BetRivers": -400,
-        "Bovada": -390,
-        "Unibet": -417,
-        "Caesars": -450,
-        "PointsBet": -370,
-        "ESPN BET": -400
-      },
-      "pricesAt": "2026-11-29T22:05:25.865Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.8681,
-      "ev": 0.1161,
-      "confidence": "Medium",
-      "basis": "game",
-      "model": {
-        "margin": -13.6,
-        "total": 224.5,
-        "sd": 14.3,
-        "sdTotal": 19,
-        "gp": 18,
-        "gpHome": 18,
-        "gpAway": 20,
-        "thin": false,
-        "parts": {
-          "ratingHome": -10.3,
-          "ratingAway": 6.9,
-          "lastHome": -10,
-          "lastAway": 3.4,
-          "homeEdge": 1.9,
-          "rest": 0.5,
-          "injuriesHome": -2.3,
-          "injuriesAway": 3.5,
-          "scoringOut": 0,
-          "pace": 224.5
-        },
-        "reasons": {
-          "for": [
-            "Sacramento Kings rate -10.3 a game over 18 (2-16), Minnesota Timberwolves +6.9 over 20 (14-6); last season -10 and +3.4 a game",
-            "Sacramento Kings without Zach LaVine (G), Jonathan Mogbo (F) (-2.3), out per the 3:30 PM ET official report",
-            "Projected margin +13.6 for Minnesota Timberwolves"
-          ],
-          "against": [
-            "Home edge +1.9 for Sacramento Kings",
-            "Sacramento Kings are rested (4 days)",
-            "Minnesota Timberwolves without LaMelo Ball (G), Jaylen Clark (G), Anthony Edwards (G) (+3.5), out per the 3:30 PM ET official report",
-            "Minnesota Timberwolves have Rudy Gobert (C) questionable per the 3:30 PM ET official report"
-          ]
-        }
-      },
-      "marketFair": 0.7538,
-      "marketEdge": -0.0239,
-      "rationale": "Our probability is 86.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -13.6 for the home side). Bovada offers -350, which implies only 77.8%. Its bar is 6.3 points: the model's own margin of error on this side, with 18 games behind the thinner team (±3.76 points on the margin). It clears it by 2.7. Not graded against other books' prices; for reference the market makes it 75.4%.",
-      "factors": [
-        "Best price -350 at Bovada",
-        "Probability 86.8% from game data, not other books",
-        "Edge 9.0 points over the price, 2.7 past its bar of 6.3",
-        "Market reference 75.4%"
-      ],
-      "breakdown": {
-        "tier": "Medium",
-        "tierWhy": "Our probability for this side is 86.8%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at Bovada implies 77.8%, so the edge is 9.0 points. Its bar is 6.3 points: the model's own margin of error on this side, with 18 games behind the thinner team (±3.76 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 2.7 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 86.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -13.6 for the home side). Bovada offers -350, which implies only 77.8%. Its bar is 6.3 points: the model's own margin of error on this side, with 18 games behind the thinner team (±3.76 points on the margin). It clears it by 2.7. Not graded against other books' prices; for reference the market makes it 75.4%.",
-        "support": [
-          "Sacramento Kings rate -10.3 a game over 18 (2-16), Minnesota Timberwolves +6.9 over 20 (14-6); last season -10 and +3.4 a game.",
-          "Sacramento Kings without Zach LaVine (G), Jonathan Mogbo (F) (-2.3), out per the 3:30 PM ET official report.",
-          "Projected margin +13.6 for Minnesota Timberwolves."
-        ],
-        "risks": [
-          "Home edge +1.9 for Sacramento Kings.",
-          "Sacramento Kings are rested (4 days).",
-          "Minnesota Timberwolves without LaMelo Ball (G), Jaylen Clark (G), Anthony Edwards (G) (+3.5), out per the 3:30 PM ET official report.",
-          "Minnesota Timberwolves have Rudy Gobert (C) questionable per the 3:30 PM ET official report."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 75.4% (-2.4 points against the best price). For reference only.",
-          "Market: DraftKings opened -356, now -380, moving toward this side since the open.",
-          "Market: The market (8 books) opened -967, now -319, the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Records: Minnesota Timberwolves 14-6 · Sacramento Kings 2-16 · Golden 1 Center, Sacramento."
-        ],
-        "verdict": "More working against this one than for it; size down."
-      },
-      "context": {
-        "espnEventId": "401910060",
-        "venue": "Golden 1 Center, Sacramento",
-        "indoor": true,
-        "records": {
-          "Sacramento Kings": {
-            "overall": "2-16",
-            "home": "1-10",
-            "away": "1-6"
-          },
-          "Minnesota Timberwolves": {
-            "overall": "14-6",
-            "home": "9-4",
-            "away": "5-2"
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Sacramento Kings": [
-            {
-              "name": "Zach LaVine",
-              "pos": "G",
-              "athleteId": "3064440",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064440.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "Soreness",
-              "returnDate": "2026-11-30",
-              "date": "2026-11-29T19:50Z",
-              "note": "LaVine (knee) has been ruled out for Sunday's game against Minnesota."
-            },
-            {
-              "name": "Maxime Raynaud",
-              "pos": "C",
-              "athleteId": "4898371",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4898371.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "Dislocated",
-              "returnDate": "2026-12-02",
-              "date": "2026-11-25T21:38Z",
-              "note": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports."
-            },
-            {
-              "name": "Ben Simmons",
-              "pos": "G",
-              "athleteId": "3907387",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3907387.png",
-              "status": "Out",
-              "type": "Achilles",
-              "detail": "Surgery",
-              "returnDate": "2027-10-01",
-              "date": "2026-10-21T04:22Z",
-              "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
-            }
-          ],
-          "Minnesota Timberwolves": [
-            {
-              "name": "Jaylen Clark",
-              "pos": "G",
-              "athleteId": "4432247",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432247.png",
-              "status": "Out",
-              "type": "Hamstring",
-              "detail": "Strain",
-              "returnDate": "2026-12-10",
-              "date": "2026-11-29T19:07Z",
-              "note": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days."
-            },
-            {
-              "name": "Rocco Zikarsky",
-              "pos": "C",
-              "athleteId": "5157587",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png",
-              "status": "Day-To-Day",
-              "type": "Ankle",
-              "detail": "Sprain",
-              "returnDate": "2026-12-04",
-              "date": "2026-11-29T16:43Z",
-              "note": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat."
-            },
-            {
-              "name": "Rudy Gobert",
-              "pos": "C",
-              "athleteId": "3032976",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032976.png",
-              "status": "Day-To-Day",
-              "type": "Foot",
-              "detail": "Soreness",
-              "returnDate": "2026-11-29",
-              "date": "2026-11-29T01:19Z",
-              "note": "Gobert (foot) is questionable for Sunday's game against the Kings."
-            },
-            {
-              "name": "LaMelo Ball",
-              "pos": "G",
-              "athleteId": "4432816",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png",
-              "status": "Out",
-              "type": "Ankle",
-              "detail": "",
-              "returnDate": "2026-12-01",
-              "date": "2026-11-29T01:13Z",
-              "note": "Ball (ankle) is out for Sunday's game against the Kings."
-            },
-            {
-              "name": "Donte DiVincenzo",
-              "pos": "G",
-              "athleteId": "3934673",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934673.png",
-              "status": "Out",
-              "type": "Achilles",
-              "detail": "Surgery",
-              "returnDate": "2027-01-03",
-              "date": "2026-11-24T17:10Z",
-              "note": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic repor"
-            },
-            {
-              "name": "Anthony Edwards",
-              "pos": "G",
-              "athleteId": "4594268",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4594268.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "Surgery",
-              "returnDate": "2026-12-21",
-              "date": "2026-10-29T18:33Z",
-              "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced."
-            }
-          ]
-        },
-        "rest": {
-          "Sacramento Kings": {
-            "restDays": 4,
-            "b2b": false,
-            "lastGame": "2026-11-26",
-            "gamesLast7": 2
-          },
-          "Minnesota Timberwolves": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-11-28",
-            "gamesLast7": 3
-          }
-        },
-        "weather": null,
-        "broadcast": "DAZN MIN",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 9.5,
-            "spreadOdds": {
-              "home": -112,
-              "away": -108
-            },
-            "total": 220.5,
-            "totalOdds": {
-              "over": -110,
-              "under": -110
-            },
-            "ml": {
-              "home": 301,
-              "away": -380
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": 7.5,
-            "spreadOdds": {
-              "home": -110,
-              "away": -110
-            },
-            "total": 220.5,
-            "totalOdds": {
-              "over": -110,
-              "under": -110
-            },
-            "ml": {
-              "home": 284,
-              "away": -356
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": -356,
-          "fair": 0.7498683517640863
-        },
-        "now": {
-          "line": null,
-          "odds": -380,
-          "fair": 0.7604551352430383
-        },
-        "moved": "toward",
-        "label": "DraftKings opened -356, now -380"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-11-29T20:36:15.455Z",
-          "line": null,
-          "odds": -380,
-          "fair": 0.7605
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 8,
-        "open": {
-          "line": null,
-          "odds": -967
-        },
-        "now": {
-          "line": null,
-          "odds": -319
-        },
-        "moved": "away",
-        "label": "The market (8 books) opened -967, now -319"
-      },
-      "sgo": {
-        "at": "2026-11-29T22:05:25.865Z",
-        "n": 8,
-        "best": {
-          "book": "PointsBet",
-          "odds": -370
-        },
-        "fair": 0.7626,
-        "vendorFair": 0.7613,
-        "open": {
-          "line": null,
-          "odds": -967
-        },
-        "now": {
-          "line": null,
-          "odds": -319
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-11-29T20:36:15.455Z",
-          "fair": 0.7602,
-          "vendorFair": 0.7608,
-          "line": null,
-          "odds": -318,
-          "best": -350,
-          "n": 8
-        },
-        {
-          "at": "2026-11-29T22:05:25.865Z",
-          "fair": 0.7626,
-          "vendorFair": 0.7613,
-          "line": null,
-          "odds": -319,
-          "best": -370,
-          "n": 8
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-11-29T20:36:15.455Z",
-      "valueTo": -411,
-      "bar": 0.0635,
-      "past": 0.0268,
-      "barParts": {
-        "error": 0.0635,
-        "units": 3.76,
-        "unit": "points",
-        "gp": 18,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": {
-        "changed": false,
-        "note": null,
-        "swing": null,
-        "changes": [],
-        "checkedAt": "2026-11-29T22:05:25.865Z",
-        "posted": {
-          "read": "2026-11-29T20:36:15.455Z",
-          "report": {
-            "source": "NBA official injury report",
-            "label": "3:30 PM ET",
-            "at": "2026-11-29T20:30:00.000Z",
-            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_30PM.pdf"
-          },
-          "players": [
-            {
-              "side": "home",
-              "name": "Zach LaVine",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Jonathan Mogbo",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Sean Pedulla",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Maxime Raynaud",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Ben Simmons",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "LaMelo Ball",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Jaylen Clark",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Donte DiVincenzo",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Anthony Edwards",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Rudy Gobert",
-              "status": "Questionable",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Rocco Zikarsky",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-11-29T20:30:00.000Z"
-            }
-          ]
-        }
-      }
-    },
     {
       "id": "e50f9ea415-h2h-Chicago-Blackhawks",
       "sport": "NHL",
@@ -926,8 +444,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -110,
-              "away": -110
+              "home": -105,
+              "away": -115
             },
             "total": 6.5,
             "totalOdds": {
@@ -3362,11 +2880,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 17,
+        "away": 27
+      },
       "loggedAt": "2026-11-29T01:30:16.096Z",
       "valueTo": 213,
       "bar": 0.1056,
@@ -3388,6 +2909,488 @@ window.PICKS_DATA = {
       },
       "standing": "clears",
       "availability": null
+    },
+    {
+      "id": "99e180a053-h2h-Minnesota-Timberwolves",
+      "sport": "NBA",
+      "league": "NBA",
+      "sportKey": "basketball_nba",
+      "event": "Minnesota Timberwolves @ Sacramento Kings",
+      "home": "Sacramento Kings",
+      "away": "Minnesota Timberwolves",
+      "marketKey": "h2h",
+      "outcome": {
+        "name": "Minnesota Timberwolves",
+        "point": null
+      },
+      "commence": "2026-11-30T02:10:00Z",
+      "start": "Today 9:10 PM ET",
+      "market": "Moneyline",
+      "pick": "Minnesota Timberwolves ML",
+      "odds": -350,
+      "book": "Bovada",
+      "prices": {
+        "FanDuel": -375,
+        "DraftKings": -380,
+        "BetMGM": -375,
+        "theScore Bet": -400,
+        "BetOnline.ag": -380,
+        "BetRivers": -400,
+        "Bovada": -390,
+        "Unibet": -417,
+        "Caesars": -450,
+        "PointsBet": -370,
+        "ESPN BET": -400
+      },
+      "pricesAt": "2026-11-29T22:05:25.865Z",
+      "books": 8,
+      "anchor": "Pinnacle",
+      "modelProb": 0.8681,
+      "ev": 0.1161,
+      "confidence": "Medium",
+      "basis": "game",
+      "model": {
+        "margin": -13.6,
+        "total": 224.5,
+        "sd": 14.3,
+        "sdTotal": 19,
+        "gp": 18,
+        "gpHome": 18,
+        "gpAway": 20,
+        "thin": false,
+        "parts": {
+          "ratingHome": -10.3,
+          "ratingAway": 6.9,
+          "lastHome": -10,
+          "lastAway": 3.4,
+          "homeEdge": 1.9,
+          "rest": 0.5,
+          "injuriesHome": -2.3,
+          "injuriesAway": 3.5,
+          "scoringOut": 0,
+          "pace": 224.5
+        },
+        "reasons": {
+          "for": [
+            "Sacramento Kings rate -10.3 a game over 18 (2-16), Minnesota Timberwolves +6.9 over 20 (14-6); last season -10 and +3.4 a game",
+            "Sacramento Kings without Zach LaVine (G), Jonathan Mogbo (F) (-2.3), out per the 3:30 PM ET official report",
+            "Projected margin +13.6 for Minnesota Timberwolves"
+          ],
+          "against": [
+            "Home edge +1.9 for Sacramento Kings",
+            "Sacramento Kings are rested (4 days)",
+            "Minnesota Timberwolves without LaMelo Ball (G), Jaylen Clark (G), Anthony Edwards (G) (+3.5), out per the 3:30 PM ET official report",
+            "Minnesota Timberwolves have Rudy Gobert (C) questionable per the 3:30 PM ET official report"
+          ]
+        }
+      },
+      "marketFair": 0.7538,
+      "marketEdge": -0.0239,
+      "rationale": "Our probability is 86.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -13.6 for the home side). Bovada offers -350, which implies only 77.8%. Its bar is 6.3 points: the model's own margin of error on this side, with 18 games behind the thinner team (±3.76 points on the margin). It clears it by 2.7. Not graded against other books' prices; for reference the market makes it 75.4%.",
+      "factors": [
+        "Best price -350 at Bovada",
+        "Probability 86.8% from game data, not other books",
+        "Edge 9.0 points over the price, 2.7 past its bar of 6.3",
+        "Market reference 75.4%"
+      ],
+      "breakdown": {
+        "tier": "Medium",
+        "tierWhy": "Our probability for this side is 86.8%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at Bovada implies 77.8%, so the edge is 9.0 points. Its bar is 6.3 points: the model's own margin of error on this side, with 18 games behind the thinner team (±3.76 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 2.7 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability is 86.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -13.6 for the home side). Bovada offers -350, which implies only 77.8%. Its bar is 6.3 points: the model's own margin of error on this side, with 18 games behind the thinner team (±3.76 points on the margin). It clears it by 2.7. Not graded against other books' prices; for reference the market makes it 75.4%.",
+        "support": [
+          "Sacramento Kings rate -10.3 a game over 18 (2-16), Minnesota Timberwolves +6.9 over 20 (14-6); last season -10 and +3.4 a game.",
+          "Sacramento Kings without Zach LaVine (G), Jonathan Mogbo (F) (-2.3), out per the 3:30 PM ET official report.",
+          "Projected margin +13.6 for Minnesota Timberwolves."
+        ],
+        "risks": [
+          "Home edge +1.9 for Sacramento Kings.",
+          "Sacramento Kings are rested (4 days).",
+          "Minnesota Timberwolves without LaMelo Ball (G), Jaylen Clark (G), Anthony Edwards (G) (+3.5), out per the 3:30 PM ET official report.",
+          "Minnesota Timberwolves have Rudy Gobert (C) questionable per the 3:30 PM ET official report."
+        ],
+        "notes": [
+          "Where the market sits: Pinnacle's de-vigged price makes this side 75.4% (-2.4 points against the best price). For reference only.",
+          "Market: DraftKings opened -356, now -380, moving toward this side since the open.",
+          "Market: The market (8 books) opened -967, now -319, the consensus moving against this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Records: Minnesota Timberwolves 14-6 · Sacramento Kings 2-16 · Golden 1 Center, Sacramento."
+        ],
+        "verdict": "More working against this one than for it; size down."
+      },
+      "context": {
+        "espnEventId": "401910060",
+        "venue": "Golden 1 Center, Sacramento",
+        "indoor": true,
+        "records": {
+          "Sacramento Kings": {
+            "overall": "2-16",
+            "home": "1-10",
+            "away": "1-6"
+          },
+          "Minnesota Timberwolves": {
+            "overall": "14-6",
+            "home": "9-4",
+            "away": "5-2"
+          }
+        },
+        "probables": {},
+        "injuries": {
+          "Sacramento Kings": [
+            {
+              "name": "Zach LaVine",
+              "pos": "G",
+              "athleteId": "3064440",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064440.png",
+              "status": "Out",
+              "type": "Knee",
+              "detail": "Soreness",
+              "returnDate": "2026-11-30",
+              "date": "2026-11-29T19:50Z",
+              "note": "LaVine (knee) has been ruled out for Sunday's game against Minnesota."
+            },
+            {
+              "name": "Maxime Raynaud",
+              "pos": "C",
+              "athleteId": "4898371",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4898371.png",
+              "status": "Out",
+              "type": "Knee",
+              "detail": "Dislocated",
+              "returnDate": "2026-12-02",
+              "date": "2026-11-25T21:38Z",
+              "note": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports."
+            },
+            {
+              "name": "Ben Simmons",
+              "pos": "G",
+              "athleteId": "3907387",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3907387.png",
+              "status": "Out",
+              "type": "Achilles",
+              "detail": "Surgery",
+              "returnDate": "2027-10-01",
+              "date": "2026-10-21T04:22Z",
+              "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
+            }
+          ],
+          "Minnesota Timberwolves": [
+            {
+              "name": "Jaylen Clark",
+              "pos": "G",
+              "athleteId": "4432247",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432247.png",
+              "status": "Out",
+              "type": "Hamstring",
+              "detail": "Strain",
+              "returnDate": "2026-12-10",
+              "date": "2026-11-29T19:07Z",
+              "note": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days."
+            },
+            {
+              "name": "Rocco Zikarsky",
+              "pos": "C",
+              "athleteId": "5157587",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png",
+              "status": "Day-To-Day",
+              "type": "Ankle",
+              "detail": "Sprain",
+              "returnDate": "2026-12-04",
+              "date": "2026-11-29T16:43Z",
+              "note": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat."
+            },
+            {
+              "name": "Rudy Gobert",
+              "pos": "C",
+              "athleteId": "3032976",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032976.png",
+              "status": "Day-To-Day",
+              "type": "Foot",
+              "detail": "Soreness",
+              "returnDate": "2026-11-29",
+              "date": "2026-11-29T01:19Z",
+              "note": "Gobert (foot) is questionable for Sunday's game against the Kings."
+            },
+            {
+              "name": "LaMelo Ball",
+              "pos": "G",
+              "athleteId": "4432816",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png",
+              "status": "Out",
+              "type": "Ankle",
+              "detail": "",
+              "returnDate": "2026-12-01",
+              "date": "2026-11-29T01:13Z",
+              "note": "Ball (ankle) is out for Sunday's game against the Kings."
+            },
+            {
+              "name": "Donte DiVincenzo",
+              "pos": "G",
+              "athleteId": "3934673",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934673.png",
+              "status": "Out",
+              "type": "Achilles",
+              "detail": "Surgery",
+              "returnDate": "2027-01-03",
+              "date": "2026-11-24T17:10Z",
+              "note": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic repor"
+            },
+            {
+              "name": "Anthony Edwards",
+              "pos": "G",
+              "athleteId": "4594268",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4594268.png",
+              "status": "Out",
+              "type": "Knee",
+              "detail": "Surgery",
+              "returnDate": "2026-12-21",
+              "date": "2026-10-29T18:33Z",
+              "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced."
+            }
+          ]
+        },
+        "rest": {
+          "Sacramento Kings": {
+            "restDays": 4,
+            "b2b": false,
+            "lastGame": "2026-11-26",
+            "gamesLast7": 2
+          },
+          "Minnesota Timberwolves": {
+            "restDays": 2,
+            "b2b": false,
+            "lastGame": "2026-11-28",
+            "gamesLast7": 3
+          }
+        },
+        "weather": null,
+        "broadcast": "DAZN MIN",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": 9.5,
+            "spreadOdds": {
+              "home": -112,
+              "away": -108
+            },
+            "total": 220.5,
+            "totalOdds": {
+              "over": -110,
+              "under": -110
+            },
+            "ml": {
+              "home": 301,
+              "away": -380
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": 7.5,
+            "spreadOdds": {
+              "home": -110,
+              "away": -110
+            },
+            "total": 220.5,
+            "totalOdds": {
+              "over": -110,
+              "under": -110
+            },
+            "ml": {
+              "home": 284,
+              "away": -356
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": null,
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": null,
+          "odds": -356,
+          "fair": 0.7498683517640863
+        },
+        "now": {
+          "line": null,
+          "odds": -380,
+          "fair": 0.7604551352430383
+        },
+        "moved": "toward",
+        "label": "DraftKings opened -356, now -380"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-11-29T20:36:15.455Z",
+          "line": null,
+          "odds": -380,
+          "fair": 0.7605
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 8,
+        "open": {
+          "line": null,
+          "odds": -967
+        },
+        "now": {
+          "line": null,
+          "odds": -319
+        },
+        "moved": "away",
+        "label": "The market (8 books) opened -967, now -319"
+      },
+      "sgo": {
+        "at": "2026-11-29T22:05:25.865Z",
+        "n": 8,
+        "best": {
+          "book": "PointsBet",
+          "odds": -370
+        },
+        "fair": 0.7626,
+        "vendorFair": 0.7613,
+        "open": {
+          "line": null,
+          "odds": -967
+        },
+        "now": {
+          "line": null,
+          "odds": -319
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-11-29T20:36:15.455Z",
+          "fair": 0.7602,
+          "vendorFair": 0.7608,
+          "line": null,
+          "odds": -318,
+          "best": -350,
+          "n": 8
+        },
+        {
+          "at": "2026-11-29T22:05:25.865Z",
+          "fair": 0.7626,
+          "vendorFair": 0.7613,
+          "line": null,
+          "odds": -319,
+          "best": -370,
+          "n": 8
+        }
+      ],
+      "status": "pending",
+      "started": true,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-11-29T20:36:15.455Z",
+      "valueTo": -411,
+      "bar": 0.0635,
+      "past": 0.0268,
+      "barParts": {
+        "error": 0.0635,
+        "units": 3.76,
+        "unit": "points",
+        "gp": 18,
+        "floor": 0.03
+      },
+      "now": null,
+      "standing": null,
+      "availability": {
+        "changed": false,
+        "note": null,
+        "swing": null,
+        "changes": [],
+        "checkedAt": "2026-11-29T22:05:25.865Z",
+        "posted": {
+          "read": "2026-11-29T20:36:15.455Z",
+          "report": {
+            "source": "NBA official injury report",
+            "label": "3:30 PM ET",
+            "at": "2026-11-29T20:30:00.000Z",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_30PM.pdf"
+          },
+          "players": [
+            {
+              "side": "home",
+              "name": "Zach LaVine",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "home",
+              "name": "Jonathan Mogbo",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "home",
+              "name": "Sean Pedulla",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "home",
+              "name": "Maxime Raynaud",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "home",
+              "name": "Ben Simmons",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "away",
+              "name": "LaMelo Ball",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "away",
+              "name": "Jaylen Clark",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "away",
+              "name": "Donte DiVincenzo",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "away",
+              "name": "Anthony Edwards",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "away",
+              "name": "Rudy Gobert",
+              "status": "Questionable",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            },
+            {
+              "side": "away",
+              "name": "Rocco Zikarsky",
+              "status": "Out",
+              "source": "official",
+              "at": "2026-11-29T20:30:00.000Z"
+            }
+          ]
+        }
+      }
     }
   ]
 };

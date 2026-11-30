@@ -1051,8 +1051,9 @@
     "model": "nflverse",
     "marginSd": 3.95
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-11-30T01:20Z"
   },
   "401873087": {
    "id": "401873087",
@@ -1195,7 +1196,13 @@
     "marginSd": 3.89
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 20,
+    "away": 17,
+    "winner": "home",
+    "call": "Loss",
+    "gradedAt": "2026-11-30T04:03:44.707Z"
+   },
    "lockedAt": "2026-11-29T21:25Z"
   },
   "401873092": {
@@ -1219,7 +1226,13 @@
     "marginSd": 3.94
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 17,
+    "away": 27,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-11-30T04:03:44.707Z"
+   },
    "lockedAt": "2026-11-29T21:25Z"
   },
   "401873093": {
@@ -1243,7 +1256,13 @@
     "marginSd": 3.98
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 10,
+    "away": 35,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-11-30T04:03:44.707Z"
+   },
    "lockedAt": "2026-11-29T21:05Z"
   },
   "401873094": {
