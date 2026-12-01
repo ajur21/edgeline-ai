@@ -2009,7 +2009,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8cc194f857-totals-Over@edgeline
-DTSTAMP:20261130T203612Z
+DTSTAMP:20261201T140823Z
 DTSTART:20261202T001000Z
 DTEND:20261202T031000Z
 SUMMARY:Over 5.5 -115 at BetOnline.ag · Low
@@ -2024,16 +2024,18 @@ DESCRIPTION:NHL · Florida Panthers @ New York Islanders · Tue Dec 1\, 7:1
  ooks' prices\; for reference the market makes it 51.7%.\nWhat supports it:
  \n- Combined scoring 5.8 a game in New York Islanders's games\, 6 in Flori
  da Panthers's (league average 6.4).\n- Projected total 6.3 against 5.5.\nW
- hat could go wrong:\n- Scorers out: Anthony Duclair (LW)\, lower body\; Ky
- le Palmieri (C)\, knee\; Ryan Pulock (D)\, shoulder and 1 more. Fewer heal
- thy scorers leans under.\nVerdict: The game data lines up behind this side
-  at this price.\nPrices: BetOnline.ag -115\, FanDuel -115\, DraftKings -11
- 8\, BetMGM -118\, theScore Bet -120 and 3 more.\nFull breakdown: https://a
- jur21.github.io/edgeline-ai/picks.html#8cc194f857-totals-Over
+ hat could go wrong:\n- At current prices our edge is 3.0 points\, under it
+ s bar of 3.0 points\; the pick stays posted and is graded at the price it 
+ was posted at.\n- Scorers out: Anthony Duclair (LW)\, lower body\; Kyle Pa
+ lmieri (C)\, knee\; Ryan Pulock (D)\, shoulder and 3 more. Fewer healthy s
+ corers leans under.\nVerdict: The game data lines up behind this side at t
+ his price.\nPrices: BetOnline.ag -115\, DraftKings -118\, FanDuel -118\, B
+ etMGM -118\, theScore Bet -120 and 6 more.\nFull breakdown: https://ajur21
+ .github.io/edgeline-ai/picks.html#8cc194f857-totals-Over
 LOCATION:UBS Arena\, Elmont
 URL:https://ajur21.github.io/edgeline-ai/picks.html#8cc194f857-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261130T203612Z
+LAST-MODIFIED:20261201T140823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2044,7 +2046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f20ffee436-totals-Over@edgeline
-DTSTAMP:20261130T203612Z
+DTSTAMP:20261201T140823Z
 DTSTART:20261202T025000Z
 DTEND:20261202T055000Z
 SUMMARY:Over 5.5 -118 at FanDuel · Low
@@ -2058,17 +2060,19 @@ DESCRIPTION:NHL · Dallas Stars @ Seattle Kraken · Tue Dec 1\, 9:50 PM ET\
  maller). It clears it by 0.3. Not graded against other books' prices\; for
   reference the market makes it 52.6%.\nWhat supports it:\n- Combined scori
  ng 6.6 a game in Seattle Kraken's games\, 5.5 in Dallas Stars's (league av
- erage 6.4).\n- Projected total 6.3 against 5.5.\nWhat could go wrong:\n- S
- corers out: Bobby McMann (C)\, upper body\; Berkly Catton (C)\, lower body
- \; Philipp Grubauer (G)\, upper body and 4 more. Fewer healthy scorers lea
- ns under.\nVerdict: The game data lines up behind this side at this price.
- \nPrices: FanDuel -118\, BetMGM -120\, DraftKings -122\, BetOnline.ag -122
- \, Caesars -124 and 3 more.\nFull breakdown: https://ajur21.github.io/edge
- line-ai/picks.html#f20ffee436-totals-Over
+ erage 6.4).\n- Projected total 6.3 against 5.5.\nWhat could go wrong:\n- A
+ t current prices our edge is 2.2 points\, under its bar of 3.0 points\; th
+ e pick stays posted and is graded at the price it was posted at.\n- Scorer
+ s out: Bobby McMann (C)\, upper body\; Berkly Catton (C)\, lower body\; Ph
+ ilipp Grubauer (G)\, upper body and 5 more. Fewer healthy scorers leans un
+ der.\nVerdict: The game data lines up behind this side at this price.\nPri
+ ces: BetMGM -120\, DraftKings -122\, BetOnline.ag -122\, BetRivers -125\, 
+ theScore Bet -125 and 5 more.\nFull breakdown: https://ajur21.github.io/ed
+ geline-ai/picks.html#f20ffee436-totals-Over
 LOCATION:Climate Pledge Arena\, Seattle
 URL:https://ajur21.github.io/edgeline-ai/picks.html#f20ffee436-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261130T203612Z
+LAST-MODIFIED:20261201T140823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

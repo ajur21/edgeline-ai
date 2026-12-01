@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-11-30T20:36:12.616Z",
-  "trackedAt": "2026-12-01T05:38:33.039Z",
+  "generatedAt": "2026-12-01T14:08:23.941Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-01T14:10:10.546Z",
     "last": {
       "play": {
         "date": "2026-11-30",
@@ -58,14 +57,17 @@ window.PICKS_DATA = {
       "prices": {
         "DraftKings": -118,
         "BetOnline.ag": -115,
-        "FanDuel": -115,
+        "FanDuel": -118,
         "BetRivers": -122,
         "BetMGM": -118,
         "theScore Bet": -120,
         "Caesars": -120,
-        "ESPN BET": -120
+        "ESPN BET": -120,
+        "Bovada": -120,
+        "PointsBet": -120,
+        "Unibet": -122
       },
-      "pricesAt": "2026-11-30T20:36:12.616Z",
+      "pricesAt": "2026-12-01T14:08:23.941Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5694,
@@ -119,11 +121,12 @@ window.PICKS_DATA = {
           "Projected total 6.3 against 5.5."
         ],
         "risks": [
-          "Scorers out: Anthony Duclair (LW), lower body; Kyle Palmieri (C), knee; Ryan Pulock (D), shoulder and 1 more. Fewer healthy scorers leans under."
+          "At current prices our edge is 3.0 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.",
+          "Scorers out: Anthony Duclair (LW), lower body; Kyle Palmieri (C), knee; Ryan Pulock (D), shoulder and 3 more. Fewer healthy scorers leans under."
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 51.7% (-1.8 points against the best price). For reference only.",
-          "Market: The market (5 books) opened 8.5 (+818), now 6 (+120), the consensus moving against this side since the open.",
+          "Market: The market (8 books) opened 8.5 (+818), now 6 (+117), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Islanders Ilya Sorokin · Panthers Jacob Markstrom.",
           "Records: Florida Panthers 15-9-3 · New York Islanders 13-8-5 · UBS Arena, Elmont."
@@ -187,6 +190,18 @@ window.PICKS_DATA = {
               "returnDate": "2026-12-04",
               "date": "2026-11-24T17:11Z",
               "note": "Pulock (shoulder) is expected to miss 1-2 weeks, Andrew Gross of Newsday reports Tuesday."
+            },
+            {
+              "name": "Alexander Romanov",
+              "pos": "D",
+              "athleteId": "4587854",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4587854.png",
+              "status": "Injured Reserve",
+              "type": "Knee",
+              "detail": "Surgery",
+              "returnDate": "2027-04-08",
+              "date": "2026-10-19T13:56Z",
+              "note": "ir"
             }
           ],
           "Florida Panthers": [
@@ -201,6 +216,18 @@ window.PICKS_DATA = {
               "returnDate": "2026-12-19",
               "date": "2026-11-28T21:05Z",
               "note": "Hathaway (lower body) is expected to miss the next 1-3 weeks, George Richards of Florida Hockey Now reports Saturday."
+            },
+            {
+              "name": "Jonah Gadjovich",
+              "pos": "LW",
+              "athleteId": "4233890",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233890.png",
+              "status": "Injured Reserve",
+              "type": "Neck",
+              "detail": "Surgery",
+              "returnDate": "2026-12-12",
+              "date": "2026-11-19T16:20Z",
+              "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
             }
           ]
         },
@@ -258,7 +285,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": -115,
+        "loggedFair": 0.5694,
+        "currentOdds": -116,
+        "currentBook": "BetOnline.ag",
+        "currentFair": 0.5238,
+        "currentEdge": 0.0297,
+        "checkedAt": "2026-12-01T14:08:23.941Z",
+        "history": [
+          {
+            "at": "2026-11-30T20:36:12.616Z",
+            "odds": -115,
+            "fair": 0.5171
+          },
+          {
+            "at": "2026-12-01T14:08:23.941Z",
+            "odds": -116,
+            "fair": 0.5238
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -284,34 +331,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 5,
+        "n": 8,
         "open": {
           "line": 8.5,
           "odds": 818
         },
         "now": {
           "line": 6,
-          "odds": 120
+          "odds": 117
         },
         "moved": "away",
-        "label": "The market (5 books) opened 8.5 (+818), now 6 (+120)"
+        "label": "The market (8 books) opened 8.5 (+818), now 6 (+117)"
       },
       "sgo": {
-        "at": "2026-11-30T20:36:12.616Z",
-        "n": 5,
+        "at": "2026-12-01T14:08:23.941Z",
+        "n": 8,
         "best": {
-          "book": "FanDuel",
-          "odds": -115
+          "book": "DraftKings",
+          "odds": -118
         },
-        "fair": 0.5168,
-        "vendorFair": 0.4545,
+        "fair": 0.5194,
+        "vendorFair": 0.4608,
         "open": {
           "line": 8.5,
           "odds": 818
         },
         "now": {
           "line": 6,
-          "odds": 120
+          "odds": 117
         }
       },
       "sgoHistory": [
@@ -323,6 +370,15 @@ window.PICKS_DATA = {
           "odds": 120,
           "best": -115,
           "n": 5
+        },
+        {
+          "at": "2026-12-01T14:08:23.941Z",
+          "fair": 0.5194,
+          "vendorFair": 0.4608,
+          "line": 6,
+          "odds": 117,
+          "best": -118,
+          "n": 8
         }
       ],
       "status": "pending",
@@ -341,8 +397,15 @@ window.PICKS_DATA = {
         "gp": 26,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-01T14:08:23.941Z",
+        "odds": -116,
+        "book": "BetOnline.ag",
+        "modelProb": 0.5667,
+        "edge": 0.0297,
+        "bar": 0.03
+      },
+      "standing": "below",
       "availability": null
     },
     {
@@ -367,14 +430,16 @@ window.PICKS_DATA = {
       "prices": {
         "DraftKings": -122,
         "BetOnline.ag": -122,
-        "FanDuel": -118,
+        "FanDuel": -128,
         "BetRivers": -125,
         "theScore Bet": -125,
         "BetMGM": -120,
-        "Caesars": -124,
-        "ESPN BET": -125
+        "Caesars": -125,
+        "ESPN BET": -125,
+        "Unibet": -127,
+        "PointsBet": -125
       },
-      "pricesAt": "2026-11-30T20:36:12.616Z",
+      "pricesAt": "2026-12-01T14:08:23.941Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5742,
@@ -428,11 +493,12 @@ window.PICKS_DATA = {
           "Projected total 6.3 against 5.5."
         ],
         "risks": [
-          "Scorers out: Bobby McMann (C), upper body; Berkly Catton (C), lower body; Philipp Grubauer (G), upper body and 4 more. Fewer healthy scorers leans under."
+          "At current prices our edge is 2.2 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.",
+          "Scorers out: Bobby McMann (C), upper body; Berkly Catton (C), lower body; Philipp Grubauer (G), upper body and 5 more. Fewer healthy scorers leans under."
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 52.6% (-1.5 points against the best price). For reference only.",
-          "Market: The market (5 books) opened 17.5 (+100), now 6 (+118), the consensus moving against this side since the open.",
+          "Market: The market (6 books) opened 17.5 (+100), now 6 (+108), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Kraken Joey Daccord · Stars Jake Oettinger.",
           "Records: Dallas Stars 16-8-2 · Seattle Kraken 12-10-2 · Climate Pledge Arena, Seattle."
@@ -508,6 +574,18 @@ window.PICKS_DATA = {
               "returnDate": "2026-12-10",
               "date": "2026-11-19T20:30Z",
               "note": "The Kraken indicated Thursday that O'Brien (lower body) remains week-to-week, Mike Benton of the Kraken Audio Network reports."
+            },
+            {
+              "name": "Jared McCann",
+              "pos": "LW",
+              "athleteId": "3114777",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3114777.png",
+              "status": "Injured Reserve",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2027-01-02",
+              "date": "2026-10-25T17:08Z",
+              "note": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday."
             }
           ],
           "Dallas Stars": [
@@ -531,7 +609,7 @@ window.PICKS_DATA = {
               "status": "Injured Reserve",
               "type": "Leg",
               "detail": "",
-              "returnDate": "2026-12-01",
+              "returnDate": "2026-12-12",
               "date": "2026-11-14T15:14Z",
               "note": "Capobianco (leg) was moved to long-term injured reserve Saturday."
             },
@@ -615,7 +693,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": -118,
+        "loggedFair": 0.5742,
+        "currentOdds": -122,
+        "currentBook": "DraftKings",
+        "currentFair": 0.5308,
+        "currentEdge": 0.022,
+        "checkedAt": "2026-12-01T14:08:23.941Z",
+        "history": [
+          {
+            "at": "2026-11-30T20:36:12.616Z",
+            "odds": -118,
+            "fair": 0.5258
+          },
+          {
+            "at": "2026-12-01T14:08:23.941Z",
+            "odds": -122,
+            "fair": 0.5308
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -641,34 +739,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 5,
+        "n": 6,
         "open": {
           "line": 17.5,
           "odds": 100
         },
         "now": {
           "line": 6,
-          "odds": 118
+          "odds": 108
         },
         "moved": "away",
-        "label": "The market (5 books) opened 17.5 (+100), now 6 (+118)"
+        "label": "The market (6 books) opened 17.5 (+100), now 6 (+108)"
       },
       "sgo": {
-        "at": "2026-11-30T20:36:12.616Z",
-        "n": 5,
+        "at": "2026-12-01T14:08:23.941Z",
+        "n": 6,
         "best": {
-          "book": "FanDuel",
-          "odds": -118
+          "book": "DraftKings",
+          "odds": -122
         },
-        "fair": 0.5244,
-        "vendorFair": 0.4587,
+        "fair": 0.5307,
+        "vendorFair": 0.4808,
         "open": {
           "line": 17.5,
           "odds": 100
         },
         "now": {
           "line": 6,
-          "odds": 118
+          "odds": 108
         }
       },
       "sgoHistory": [
@@ -680,6 +778,15 @@ window.PICKS_DATA = {
           "odds": 118,
           "best": -118,
           "n": 5
+        },
+        {
+          "at": "2026-12-01T14:08:23.941Z",
+          "fair": 0.5307,
+          "vendorFair": 0.4808,
+          "line": 6,
+          "odds": 108,
+          "best": -122,
+          "n": 6
         }
       ],
       "status": "pending",
@@ -698,8 +805,15 @@ window.PICKS_DATA = {
         "gp": 24,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-01T14:08:23.941Z",
+        "odds": -122,
+        "book": "DraftKings",
+        "modelProb": 0.5715,
+        "edge": 0.022,
+        "bar": 0.03
+      },
+      "standing": "below",
       "availability": null
     },
     {
