@@ -2,17 +2,17 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "windowDays": 30,
   "record": {
-    "wins": 56,
+    "wins": 57,
     "losses": 47,
     "pushes": 0
   },
-  "units": 21.98,
-  "roi": 21.3,
+  "units": 24.48,
+  "roi": 23.5,
   "avgEdge": 8.6,
-  "graded": 103,
+  "graded": 104,
   "daily": [
     {
       "date": "2026-11-05",
@@ -105,13 +105,17 @@ window.PERF_DATA = {
     {
       "date": "2026-11-29",
       "units": 21.98
+    },
+    {
+      "date": "2026-11-30",
+      "units": 24.48
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 11.05,
-      "record": "35-24"
+      "units": 13.55,
+      "record": "36-24"
     },
     {
       "sport": "NBA",
@@ -130,6 +134,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-30",
+      "sport": "NHL",
+      "event": "Chicago Blackhawks @ Winnipeg Jets",
+      "pick": "Chicago Blackhawks ML",
+      "odds": 250,
+      "result": "Win",
+      "units": 2.5,
+      "clv": -0.0037,
+      "closeOdds": 240,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-11-29",
       "sport": "NBA",
@@ -290,21 +309,6 @@ window.PERF_DATA = {
       "units": 1.17,
       "clv": -0.0438,
       "closeOdds": 130,
-      "closeLine": 6.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "NHL",
-      "event": "Toronto Maple Leafs @ Pittsburgh Penguins",
-      "pick": "Under 6.5",
-      "odds": 117,
-      "result": "Win",
-      "units": 1.17,
-      "clv": -0.0122,
-      "closeOdds": 114,
       "closeLine": 6.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
@@ -472,16 +476,33 @@ window.PERF_DATA = {
       "wins": 4,
       "losses": 4,
       "pushes": 0
+    },
+    {
+      "date": "2026-11-30",
+      "units": 2.5,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0
     }
   ],
   "potd": {
     "wins": 8,
-    "losses": 14,
+    "losses": 15,
     "pushes": 0,
-    "units": -6.8,
-    "n": 22,
-    "props": 6,
+    "units": -7.8,
+    "n": 23,
+    "props": 7,
     "recent": [
+      {
+        "date": "2026-11-30",
+        "kind": "prop",
+        "sport": "NBA",
+        "event": "San Antonio Spurs @ Milwaukee Bucks",
+        "pick": "De'Aaron Fox under 16.5 points",
+        "odds": -114,
+        "result": "Loss",
+        "units": -1
+      },
       {
         "date": "2026-11-29",
         "kind": "prop",
@@ -571,46 +592,36 @@ window.PERF_DATA = {
         "odds": -103,
         "result": "Loss",
         "units": -1
-      },
-      {
-        "date": "2026-11-19",
-        "kind": "prop",
-        "sport": "NFL",
-        "event": "Indianapolis Colts @ Houston Texans",
-        "pick": "Deion Burks under 1.5 receptions",
-        "odds": 115,
-        "result": "Win",
-        "units": 1.15
       }
     ]
   },
   "parlays": {
     "wins": 4,
-    "losses": 19,
+    "losses": 20,
     "pushes": 0,
-    "units": -8.56,
-    "n": 23
+    "units": -9.56,
+    "n": 24
   },
   "clv": {
-    "n": 92,
-    "avg": -0.78,
+    "n": 93,
+    "avg": -0.77,
     "beat": 32,
-    "beatPct": 34.8,
-    "graded": 103,
+    "beatPct": 34.4,
+    "graded": 104,
     "lineToward": 3,
     "lineAway": 8,
-    "espnCloses": 103,
+    "espnCloses": 104,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 56,
+      "wins": 57,
       "losses": 47,
       "pushes": 0,
-      "units": 21.98,
-      "n": 103,
-      "roi": 21.3,
-      "pending": 3,
+      "units": 24.48,
+      "n": 104,
+      "roi": 23.5,
+      "pending": 2,
       "since": "2026-11-05"
     },
     "price": {

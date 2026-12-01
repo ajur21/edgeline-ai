@@ -1971,95 +1971,41 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e50f9ea415-h2h-Chicago-Blackhawks@edgeline
-DTSTAMP:20261130T203612Z
+DTSTAMP:20261201T053833Z
 DTSTART:20261201T003000Z
 DTEND:20261201T033000Z
-SUMMARY:Chicago Blackhawks ML +250 at Bovada · Low
+SUMMARY:Chicago Blackhawks ML +250 at Bovada · Won +2.50u
 DESCRIPTION:NHL · Chicago Blackhawks @ Winnipeg Jets · Mon Nov 30\, 7:30 
- PM ET\nMoneyline: Chicago Blackhawks ML at +250 (Bovada). Our probability 
- 37.0% from game data\, the price implies 28.6%\, edge +8.4 pts\, EV +29.5%
-  per unit. Confidence: Lean.\nOur probability is 37.0%\, from the game dat
- a: this season's results and margins\, recent form\, rest\, the injury rep
- ort and home edge (projected margin +0.8 for the home side). Bovada offers
-  +250\, which implies only 28.6%. Its bar is 6.6 points: the model's own m
- argin of error on this side\, with 26 games behind the thinner team (±0.4
- 1 goals on the margin). It clears it by 1.8. Not graded against other book
- s' prices\; for reference the market makes it 29.0%.\nWhat supports it:\n-
-  Chicago Blackhawks trending: last five +1 vs -1.1 on the season.\n- Chica
- go Blackhawks are rested (3 days).\n- Winnipeg Jets without Dylan DeMelo (
- D)\, Isak Rosen (RW)\, Vladislav Namestnikov (C) (-0.2).\n- Winnipeg Jets 
- have Josh Morrissey (D) listed day-to-day or questionable.\nWhat could go 
- wrong:\n- Winnipeg Jets rate 0 a game over 28 (14-14)\, Chicago Blackhawks
-  -0.5 over 26 (10-16)\; last season -0.4 and -0.8 a game.\n- Winnipeg Jets
-  trending: last five +0.8 vs -0.1 on the season.\n- Home edge +0.2 for Win
- nipeg Jets.\n- Chicago Blackhawks without Tyler Bertuzzi (LW)\, Jordan Gre
- enway (LW)\, Patrick Kane (RW) and 2 more (+0.4).\n- Projected margin -0.8
-  for Chicago Blackhawks.\n- At current prices our edge is 3.5 points\, und
- er its bar of 6.4 points\; the pick stays posted and is graded at the pric
- e it was posted at.\nVerdict: More working against this one than for it\; 
- size down.\nPrices: Bovada +235\, DraftKings +230\, BetRivers +230\, ESPN 
- BET +230\, PointsBet +230 and 4 more.\nFull breakdown: https://ajur21.gith
- ub.io/edgeline-ai/picks.html#e50f9ea415-h2h-Chicago-Blackhawks
+ PM ET\nMoneyline: Chicago Blackhawks ML at +250 (Bovada). Won +2.50u.\nFin
+ al: 3-2\nClosing line value: -0.4 pts (closed +240\, DraftKings close (ESP
+ N)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/p
+ erformance.html
 LOCATION:Canada Life Centre\, Winnipeg
-URL:https://ajur21.github.io/edgeline-ai/picks.html#e50f9ea415-h2h-Chicago-
- Blackhawks
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261130T203612Z
+LAST-MODIFIED:20261201T053833Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Chicago Blackhawks ML +250 at Bovada · Low
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-11-30@edgeline
-DTSTAMP:20261130T203612Z
-DTSTART:20261201T010000Z
-DTEND:20261201T041500Z
-SUMMARY:Parlay lean of the day: 2 legs +260 at Bovada
-DESCRIPTION:All legs priced at Bovada. Fair 30.6%\, implied 27.8%\, EV +10.
- 1% per unit.\n- NBA: De'Aaron Fox under 16.5 points -115 · San Antonio Sp
- urs @ Milwaukee Bucks\n- NFL: John Metchie III over 7.5 receiving yards -1
- 08 · Carolina Panthers @ Tampa Bay Buccaneers\n\nEvery parlay: https://aj
- ur21.github.io/edgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261130T203612Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +260 at Bovada
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prop-NBA-401910066-4066259-pts-under-16.5@edgeline
-DTSTAMP:20261130T203837Z
+DTSTAMP:20261201T053833Z
 DTSTART:20261201T010000Z
 DTEND:20261201T040000Z
 SUMMARY:Lean of the day: De'Aaron Fox under 16.5 points -114 at DraftKings 
- · High
+ · Lost -1.00u
 DESCRIPTION:NBA · San Antonio Spurs @ Milwaukee Bucks · Mon Nov 30\, 8:00
   PM ET\nPlayer prop: De'Aaron Fox under 16.5 points at -114 (DraftKings). 
  Our chance 55.5% (the model's own 82.2%\, cut to the 17% of an edge that g
  raded props have borne out)\, the price implies 53.3%\, EV +4.1% per unit.
-  Grade: High.\n- Stayed under 16.5 in 9 of the last 10\n- Projects 9.6 (la
- st 5: 7\, last 10: 9.1\, season: 11.8)\n- Points down 41% last 5\nEvery pr
- op\, ranked: https://ajur21.github.io/edgeline-ai/props.html
-URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+  Grade: High.\nLost -1.00u: finished on 17 points\, graded on the box scor
+ e.\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/per
+ formance.html
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NBA,Prop
-LAST-MODIFIED:20261130T203837Z
+LAST-MODIFIED:20261201T053833Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: De'Aaron Fox under 16.5 points -114 at DraftKi
- ngs · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8cc194f857-totals-Over@edgeline

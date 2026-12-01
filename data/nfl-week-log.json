@@ -1291,8 +1291,15 @@
     "model": "nflverse",
     "marginSd": 3.89
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": {
+    "home": 20,
+    "away": 38,
+    "winner": "away",
+    "call": "Loss",
+    "gradedAt": "2026-12-01T05:38:36.645Z"
+   },
+   "lockedAt": "2026-12-01T01:15Z"
   }
  }
 }
