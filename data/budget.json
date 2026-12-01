@@ -2,9 +2,9 @@
  "sgo": {
   "cycle": "2027-01-01",
   "days": {
-   "2026-12-01": 2
+   "2026-12-01": 3
   },
-  "total": 2,
+  "total": 3,
   "samples": [
    {
     "at": "2026-12-01T05:38:33.039Z",
@@ -24,6 +24,20 @@
    "days": 31,
    "cap": 15,
    "spent": 2
+  },
+  "early": {
+   "at": "2026-12-01T20:38:47.884Z",
+   "slate": "2026-12-03",
+   "daysAhead": 2,
+   "games": 1,
+   "spare": 236,
+   "rate": 36,
+   "days": 31,
+   "cap": 15,
+   "room": 13,
+   "spent": 1,
+   "players": 18,
+   "why": null
   }
  },
  "oddsApi": {
