@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-01T14:08:23.941Z",
+  "trackedAt": "2026-12-01T15:08:28.110Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -65,9 +66,9 @@ window.PICKS_DATA = {
         "ESPN BET": -120,
         "Bovada": -120,
         "PointsBet": -120,
-        "Unibet": -122
+        "Unibet": -123
       },
-      "pricesAt": "2026-12-01T14:08:23.941Z",
+      "pricesAt": "2026-12-01T15:08:28.110Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5694,
@@ -126,7 +127,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 51.7% (-1.8 points against the best price). For reference only.",
-          "Market: The market (8 books) opened 8.5 (+818), now 6 (+117), the consensus moving against this side since the open.",
+          "Market: The market (8 books) opened 8.5 (+818), now 6 (+118), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Islanders Ilya Sorokin · Panthers Jacob Markstrom.",
           "Records: Florida Panthers 15-9-3 · New York Islanders 13-8-5 · UBS Arena, Elmont."
@@ -338,27 +339,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 6,
-          "odds": 117
+          "odds": 118
         },
         "moved": "away",
-        "label": "The market (8 books) opened 8.5 (+818), now 6 (+117)"
+        "label": "The market (8 books) opened 8.5 (+818), now 6 (+118)"
       },
       "sgo": {
-        "at": "2026-12-01T14:08:23.941Z",
+        "at": "2026-12-01T15:08:28.110Z",
         "n": 8,
         "best": {
           "book": "DraftKings",
           "odds": -118
         },
-        "fair": 0.5194,
-        "vendorFair": 0.4608,
+        "fair": 0.5195,
+        "vendorFair": 0.4587,
         "open": {
           "line": 8.5,
           "odds": 818
         },
         "now": {
           "line": 6,
-          "odds": 117
+          "odds": 118
         }
       },
       "sgoHistory": [
@@ -377,6 +378,15 @@ window.PICKS_DATA = {
           "vendorFair": 0.4608,
           "line": 6,
           "odds": 117,
+          "best": -118,
+          "n": 8
+        },
+        {
+          "at": "2026-12-01T15:08:28.110Z",
+          "fair": 0.5195,
+          "vendorFair": 0.4587,
+          "line": 6,
+          "odds": 118,
           "best": -118,
           "n": 8
         }
@@ -430,7 +440,7 @@ window.PICKS_DATA = {
       "prices": {
         "DraftKings": -122,
         "BetOnline.ag": -122,
-        "FanDuel": -128,
+        "FanDuel": -122,
         "BetRivers": -125,
         "theScore Bet": -125,
         "BetMGM": -120,
@@ -439,7 +449,7 @@ window.PICKS_DATA = {
         "Unibet": -127,
         "PointsBet": -125
       },
-      "pricesAt": "2026-12-01T14:08:23.941Z",
+      "pricesAt": "2026-12-01T15:08:28.110Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5742,
@@ -498,7 +508,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 52.6% (-1.5 points against the best price). For reference only.",
-          "Market: The market (6 books) opened 17.5 (+100), now 6 (+108), the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened 17.5 (+100), now 6 (+112), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Kraken Joey Daccord · Stars Jake Oettinger.",
           "Records: Dallas Stars 16-8-2 · Seattle Kraken 12-10-2 · Climate Pledge Arena, Seattle."
@@ -739,34 +749,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 6,
+        "n": 7,
         "open": {
           "line": 17.5,
           "odds": 100
         },
         "now": {
           "line": 6,
-          "odds": 108
+          "odds": 112
         },
         "moved": "away",
-        "label": "The market (6 books) opened 17.5 (+100), now 6 (+108)"
+        "label": "The market (7 books) opened 17.5 (+100), now 6 (+112)"
       },
       "sgo": {
-        "at": "2026-12-01T14:08:23.941Z",
-        "n": 6,
+        "at": "2026-12-01T15:08:28.110Z",
+        "n": 7,
         "best": {
-          "book": "DraftKings",
-          "odds": -122
+          "book": "BetMGM",
+          "odds": -120
         },
-        "fair": 0.5307,
-        "vendorFair": 0.4808,
+        "fair": 0.528,
+        "vendorFair": 0.4717,
         "open": {
           "line": 17.5,
           "odds": 100
         },
         "now": {
           "line": 6,
-          "odds": 108
+          "odds": 112
         }
       },
       "sgoHistory": [
@@ -787,6 +797,15 @@ window.PICKS_DATA = {
           "odds": 108,
           "best": -122,
           "n": 6
+        },
+        {
+          "at": "2026-12-01T15:08:28.110Z",
+          "fair": 0.528,
+          "vendorFair": 0.4717,
+          "line": 6,
+          "odds": 112,
+          "best": -120,
+          "n": 7
         }
       ],
       "status": "pending",

@@ -2009,7 +2009,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8cc194f857-totals-Over@edgeline
-DTSTAMP:20261201T140823Z
+DTSTAMP:20261201T150828Z
 DTSTART:20261202T001000Z
 DTEND:20261202T031000Z
 SUMMARY:Over 5.5 -115 at BetOnline.ag · Low
@@ -2035,7 +2035,7 @@ DESCRIPTION:NHL · Florida Panthers @ New York Islanders · Tue Dec 1\, 7:1
 LOCATION:UBS Arena\, Elmont
 URL:https://ajur21.github.io/edgeline-ai/picks.html#8cc194f857-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261201T140823Z
+LAST-MODIFIED:20261201T150828Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2046,7 +2046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f20ffee436-totals-Over@edgeline
-DTSTAMP:20261201T140823Z
+DTSTAMP:20261201T150828Z
 DTSTART:20261202T025000Z
 DTEND:20261202T055000Z
 SUMMARY:Over 5.5 -118 at FanDuel · Low
@@ -2066,13 +2066,13 @@ DESCRIPTION:NHL · Dallas Stars @ Seattle Kraken · Tue Dec 1\, 9:50 PM ET\
  s out: Bobby McMann (C)\, upper body\; Berkly Catton (C)\, lower body\; Ph
  ilipp Grubauer (G)\, upper body and 5 more. Fewer healthy scorers leans un
  der.\nVerdict: The game data lines up behind this side at this price.\nPri
- ces: BetMGM -120\, DraftKings -122\, BetOnline.ag -122\, BetRivers -125\, 
- theScore Bet -125 and 5 more.\nFull breakdown: https://ajur21.github.io/ed
- geline-ai/picks.html#f20ffee436-totals-Over
+ ces: BetMGM -120\, DraftKings -122\, BetOnline.ag -122\, FanDuel -122\, Be
+ tRivers -125 and 5 more.\nFull breakdown: https://ajur21.github.io/edgelin
+ e-ai/picks.html#f20ffee436-totals-Over
 LOCATION:Climate Pledge Arena\, Seattle
 URL:https://ajur21.github.io/edgeline-ai/picks.html#f20ffee436-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261201T140823Z
+LAST-MODIFIED:20261201T150828Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
