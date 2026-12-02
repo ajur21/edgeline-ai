@@ -49927,7 +49927,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "IzEkQLZ8RtscYbBx0sOe",
-   "at": "2026-12-02T20:36:23.709Z",
+   "at": "2026-12-02T20:51:41.358Z",
    "books": {},
    "n": 0,
    "best": null,
@@ -51041,7 +51041,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "0YTd4ZJuppHEYJeFXBfo",
-   "at": "2026-12-02T20:36:23.709Z",
+   "at": "2026-12-02T20:51:41.358Z",
    "books": {
     "Caesars": 102,
     "BetMGM": -110
@@ -51070,7 +51070,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-02T20:36:23.709Z",
+  "pricesAt": "2026-12-02T20:51:41.358Z",
   "sgoHistory": [
    {
     "at": "2026-12-01T20:36:22.153Z",
@@ -51625,7 +51625,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "5yi3mkE3mUDSOCmumKJK",
-   "at": "2026-12-02T20:36:23.709Z",
+   "at": "2026-12-02T20:51:41.358Z",
    "books": {
     "BetMGM": -108,
     "DraftKings": -110
@@ -51654,7 +51654,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-02T20:36:23.709Z",
+  "pricesAt": "2026-12-02T20:51:41.358Z",
   "sgoHistory": [
    {
     "at": "2026-12-01T20:36:22.153Z",

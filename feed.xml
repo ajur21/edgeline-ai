@@ -5,7 +5,7 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 02 Dec 2026 20:36:23 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 20:51:41 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -57,20 +57,20 @@
 <description>&lt;p&gt;NBA · Indiana Pacers @ Cleveland Cavaliers · Tue Dec 1, 7:00 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Kelly Oubre Jr. over 10.5 points at -120 (FanDuel). Our chance 54.7% (the model's own 77.3%, cut to the 17% of an edge that graded props have borne out), the price implies 54.5%, EV +0.3% per unit. Grade: High.&lt;/p&gt;&lt;p&gt;Won +0.83u: finished on 17 points, graded on the box score.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
-<title>Graded: Over 5.5 -118 · Won +0.85u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">f20ffee436-totals-Over#graded</guid>
-<pubDate>Wed, 02 Dec 2026 13:00:11 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Dallas Stars @ Seattle Kraken · Tue Dec 1, 9:50 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -118 (FanDuel). Won +0.85u.&lt;/p&gt;&lt;p&gt;Final: 4-2&lt;/p&gt;&lt;p&gt;Closing line value: +0.1 pts (closed -130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
 <title>Graded: Over 5.5 -115 · Won +0.87u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
 <guid isPermaLink="false">8cc194f857-totals-Over#graded</guid>
 <pubDate>Wed, 02 Dec 2026 13:00:11 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Florida Panthers @ New York Islanders · Tue Dec 1, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -115 (BetOnline.ag). Won +0.87u.&lt;/p&gt;&lt;p&gt;Final: 6-3&lt;/p&gt;&lt;p&gt;Closing line value: -1.8 pts (closed -118, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Over 5.5 -118 · Won +0.85u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">f20ffee436-totals-Over#graded</guid>
+<pubDate>Wed, 02 Dec 2026 13:00:11 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Dallas Stars @ Seattle Kraken · Tue Dec 1, 9:50 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -118 (FanDuel). Won +0.85u.&lt;/p&gt;&lt;p&gt;Final: 4-2&lt;/p&gt;&lt;p&gt;Closing line value: +0.1 pts (closed -130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Vancouver Canucks +1.5 +130 · Lost -1.00u</title>

@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-02T20:36:23.709Z",
+  "trackedAt": "2026-12-02T20:51:41.358Z",
   "playOfDay": {
     "id": "4e26855561-totals-Over",
     "sport": "Soccer",
@@ -237,7 +238,7 @@ window.PICKS_DATA = {
       "label": "The market (0 books) opened 3.5 (+143), now 3 (+139)"
     },
     "sgo": {
-      "at": "2026-12-02T20:36:23.709Z",
+      "at": "2026-12-02T20:51:41.358Z",
       "n": 0,
       "best": null,
       "fair": null,
@@ -612,7 +613,7 @@ window.PICKS_DATA = {
         "label": "The market (0 books) opened 3.5 (+143), now 3 (+139)"
       },
       "sgo": {
-        "at": "2026-12-02T20:36:23.709Z",
+        "at": "2026-12-02T20:51:41.358Z",
         "n": 0,
         "best": null,
         "fair": null,
@@ -1784,7 +1785,7 @@ window.PICKS_DATA = {
         "Bovada": 100,
         "Caesars": 102
       },
-      "pricesAt": "2026-12-02T20:36:23.709Z",
+      "pricesAt": "2026-12-02T20:51:41.358Z",
       "books": 4,
       "anchor": "Pinnacle",
       "modelProb": 0.5244,
@@ -2120,7 +2121,7 @@ window.PICKS_DATA = {
         "label": "The market (2 books) opened 5.5 (-116), now 6 (+114)"
       },
       "sgo": {
-        "at": "2026-12-02T20:36:23.709Z",
+        "at": "2026-12-02T20:51:41.358Z",
         "n": 2,
         "best": {
           "book": "Caesars",
@@ -2227,7 +2228,7 @@ window.PICKS_DATA = {
         "BetOnline.ag": -128,
         "DraftKings": -110
       },
-      "pricesAt": "2026-12-02T20:36:23.709Z",
+      "pricesAt": "2026-12-02T20:51:41.358Z",
       "books": 4,
       "anchor": "Pinnacle",
       "modelProb": 0.6051,
@@ -2439,7 +2440,7 @@ window.PICKS_DATA = {
         "label": "The market (2 books) opened 2.5 (-134), now 2.5 (+100)"
       },
       "sgo": {
-        "at": "2026-12-02T20:36:23.709Z",
+        "at": "2026-12-02T20:51:41.358Z",
         "n": 2,
         "best": {
           "book": "BetMGM",
@@ -2510,412 +2511,6 @@ window.PICKS_DATA = {
         "bar": 0.0383
       },
       "standing": "clears",
-      "availability": null
-    },
-    {
-      "id": "f20ffee436-totals-Over",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "Dallas Stars @ Seattle Kraken",
-      "home": "Seattle Kraken",
-      "away": "Dallas Stars",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Over",
-        "point": 5.5
-      },
-      "commence": "2026-12-02T02:50:00Z",
-      "start": "Yesterday 9:50 PM ET",
-      "market": "Total",
-      "pick": "Over 5.5",
-      "odds": -118,
-      "book": "FanDuel",
-      "prices": {
-        "DraftKings": -130,
-        "BetOnline.ag": -122,
-        "FanDuel": -130,
-        "BetRivers": -125,
-        "theScore Bet": -125,
-        "BetMGM": -120,
-        "Caesars": -125,
-        "ESPN BET": -130,
-        "Unibet": -128,
-        "PointsBet": -130
-      },
-      "pricesAt": "2026-12-01T20:36:22.153Z",
-      "books": 6,
-      "anchor": null,
-      "modelProb": 0.5742,
-      "ev": 0.0608,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": -0.6,
-        "total": 6.3,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 24,
-        "gpHome": 24,
-        "gpAway": 26,
-        "thin": false,
-        "parts": {
-          "ratingHome": -0.1,
-          "ratingAway": 0.2,
-          "lastHome": -0.5,
-          "lastAway": 0.6,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": -0.6,
-          "injuriesAway": 0.2,
-          "scoringOut": 0,
-          "pace": 6.1
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 6.6 a game in Seattle Kraken's games, 5.5 in Dallas Stars's (league average 6.4)",
-            "Projected total 6.3 against 5.5"
-          ],
-          "against": []
-        }
-      },
-      "marketFair": 0.5258,
-      "marketEdge": -0.0154,
-      "rationale": "Our probability at 5.5 is 57.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). FanDuel offers -118, which implies only 54.1%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.3. Not graded against other books' prices; for reference the market makes it 52.6%.",
-      "factors": [
-        "Best price -118 at FanDuel",
-        "Probability 57.4% from game data, not other books",
-        "Edge 3.3 points over the price, 0.3 past its bar of 3.0",
-        "Market reference 52.6%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 57.4%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 54.1%, so the edge is 3.3 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 0.3 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 5.5 is 57.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). FanDuel offers -118, which implies only 54.1%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.3. Not graded against other books' prices; for reference the market makes it 52.6%.",
-        "support": [
-          "Combined scoring 6.6 a game in Seattle Kraken's games, 5.5 in Dallas Stars's (league average 6.4).",
-          "Projected total 6.3 against 5.5."
-        ],
-        "risks": [
-          "At current prices our edge is 0.8 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.",
-          "Scorers out: Bobby McMann (C), upper body; Berkly Catton (C), lower body; Philipp Grubauer (G), upper body and 3 more. Fewer healthy scorers leans under."
-        ],
-        "notes": [
-          "Where the market sits: the de-vigged consensus of 6 books makes this side 52.6% (-1.5 points against the best price). For reference only.",
-          "Market: the sharp line has moved toward this side since it was logged (52.6% → 54.1%).",
-          "Market: DraftKings opened 5.5 (-122), now 5.5 (-130), moving toward this side since the open.",
-          "Market: The market (5 books) opened 17.5 (+100), now 6 (+107), the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Kraken Joey Daccord · Stars Jake Oettinger.",
-          "Records: Dallas Stars 16-8-2 · Seattle Kraken 12-10-2 · Climate Pledge Arena, Seattle."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892837",
-        "venue": "Climate Pledge Arena, Seattle",
-        "indoor": true,
-        "records": {
-          "Seattle Kraken": {
-            "overall": "12-10-2",
-            "home": "7-5-1",
-            "away": "5-5-1"
-          },
-          "Dallas Stars": {
-            "overall": "16-8-2",
-            "home": "10-6-0",
-            "away": "6-2-2"
-          }
-        },
-        "probables": {
-          "Seattle Kraken": "Joey Daccord",
-          "Dallas Stars": "Jake Oettinger"
-        },
-        "injuries": {
-          "Seattle Kraken": [
-            {
-              "name": "Bobby McMann",
-              "pos": "C",
-              "athleteId": "5048894",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5048894.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-08",
-              "date": "2026-11-30T19:10Z",
-              "note": "ir"
-            },
-            {
-              "name": "Berkly Catton",
-              "pos": "C",
-              "athleteId": "5216877",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216877.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-30T19:10Z",
-              "note": "ir"
-            },
-            {
-              "name": "Philipp Grubauer",
-              "pos": "G",
-              "athleteId": "5657",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5657.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-06",
-              "date": "2026-11-28T17:09Z",
-              "note": "ir"
-            },
-            {
-              "name": "Jake O'Brien",
-              "pos": "C",
-              "athleteId": "5291944",
-              "headshot": null,
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-10",
-              "date": "2026-11-19T20:30Z",
-              "note": "The Kraken indicated Thursday that O'Brien (lower body) remains week-to-week, Mike Benton of the Kraken Audio Network reports."
-            }
-          ],
-          "Dallas Stars": [
-            {
-              "name": "Kyle Capobianco",
-              "pos": "D",
-              "athleteId": "3939716",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3939716.png",
-              "status": "Injured Reserve",
-              "type": "Leg",
-              "detail": "",
-              "returnDate": "2026-12-12",
-              "date": "2026-11-14T15:14Z",
-              "note": "Capobianco (leg) was moved to long-term injured reserve Saturday."
-            },
-            {
-              "name": "Lian Bichsel",
-              "pos": "D",
-              "athleteId": "5080162",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080162.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-09",
-              "date": "2026-11-14T15:10Z",
-              "note": "Bichsel (lower body) was placed on injured reserve Saturday."
-            }
-          ]
-        },
-        "rest": {
-          "Seattle Kraken": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-11-29",
-            "gamesLast7": 3
-          },
-          "Dallas Stars": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-11-29",
-            "gamesLast7": 3
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 1.5,
-            "spreadOdds": {
-              "home": -170,
-              "away": 142
-            },
-            "total": 5.5,
-            "totalOdds": {
-              "over": -130,
-              "under": 110
-            },
-            "ml": {
-              "home": 160,
-              "away": -192
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": 1.5,
-            "spreadOdds": {
-              "home": -170,
-              "away": 142
-            },
-            "total": 5.5,
-            "totalOdds": {
-              "over": -122,
-              "under": 102
-            },
-            "ml": {
-              "home": 142,
-              "away": -170
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": -118,
-        "loggedFair": 0.5742,
-        "currentOdds": -129,
-        "currentBook": "BetRivers",
-        "currentFair": 0.5409,
-        "currentEdge": 0.0082,
-        "checkedAt": "2026-12-01T20:36:22.153Z",
-        "history": [
-          {
-            "at": "2026-11-30T20:36:12.616Z",
-            "odds": -118,
-            "fair": 0.5258
-          },
-          {
-            "at": "2026-12-01T14:08:23.941Z",
-            "odds": -122,
-            "fair": 0.5308
-          },
-          {
-            "at": "2026-12-01T20:36:22.153Z",
-            "odds": -129,
-            "fair": 0.5409
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 5.5,
-          "odds": -122,
-          "fair": 0.5260865852617197
-        },
-        "now": {
-          "line": 5.5,
-          "odds": -130,
-          "fair": 0.5427435387673957
-        },
-        "moved": "toward",
-        "label": "DraftKings opened 5.5 (-122), now 5.5 (-130)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-11-30T20:36:12.616Z",
-          "line": 5.5,
-          "odds": -122,
-          "fair": 0.5261
-        },
-        {
-          "at": "2026-12-01T20:36:22.153Z",
-          "line": 5.5,
-          "odds": -130,
-          "fair": 0.5427
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 5,
-        "open": {
-          "line": 17.5,
-          "odds": 100
-        },
-        "now": {
-          "line": 6,
-          "odds": 107
-        },
-        "moved": "away",
-        "label": "The market (5 books) opened 17.5 (+100), now 6 (+107)"
-      },
-      "sgo": {
-        "at": "2026-12-01T20:36:22.153Z",
-        "n": 5,
-        "best": {
-          "book": "Unibet",
-          "odds": -128
-        },
-        "fair": 0.54,
-        "vendorFair": 0.4831,
-        "open": {
-          "line": 17.5,
-          "odds": 100
-        },
-        "now": {
-          "line": 6,
-          "odds": 107
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-11-30T20:36:12.616Z",
-          "fair": 0.5244,
-          "vendorFair": 0.4587,
-          "line": 6,
-          "odds": 118,
-          "best": -118,
-          "n": 5
-        },
-        {
-          "at": "2026-12-01T14:08:23.941Z",
-          "fair": 0.5307,
-          "vendorFair": 0.4808,
-          "line": 6,
-          "odds": 108,
-          "best": -122,
-          "n": 6
-        },
-        {
-          "at": "2026-12-01T15:08:28.110Z",
-          "fair": 0.528,
-          "vendorFair": 0.4717,
-          "line": 6,
-          "odds": 112,
-          "best": -120,
-          "n": 7
-        },
-        {
-          "at": "2026-12-01T20:36:22.153Z",
-          "fair": 0.54,
-          "vendorFair": 0.4831,
-          "line": 6,
-          "odds": 107,
-          "best": -128,
-          "n": 5
-        }
-      ],
-      "status": "graded",
-      "started": true,
-      "result": "Win",
-      "units": 0.85,
-      "score": {
-        "home": 2,
-        "away": 4
-      },
-      "loggedAt": "2026-11-30T20:36:12.616Z",
-      "valueTo": -119,
-      "bar": 0.03,
-      "past": 0.0029,
-      "barParts": {
-        "error": 0.0267,
-        "units": 0.16,
-        "unit": "goals",
-        "gp": 24,
-        "floor": 0.03
-      },
-      "now": {
-        "at": "2026-12-01T20:36:22.153Z",
-        "odds": -129,
-        "book": "BetRivers",
-        "modelProb": 0.5715,
-        "edge": 0.0082,
-        "bar": 0.03
-      },
-      "standing": "below",
       "availability": null
     },
     {
