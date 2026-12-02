@@ -2,17 +2,17 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "windowDays": 30,
   "record": {
-    "wins": 57,
-    "losses": 47,
+    "wins": 59,
+    "losses": 48,
     "pushes": 0
   },
-  "units": 24.48,
-  "roi": 23.5,
-  "avgEdge": 8.6,
-  "graded": 104,
+  "units": 25.2,
+  "roi": 23.6,
+  "avgEdge": 8.5,
+  "graded": 107,
   "daily": [
     {
       "date": "2026-11-05",
@@ -109,13 +109,17 @@ window.PERF_DATA = {
     {
       "date": "2026-11-30",
       "units": 24.48
+    },
+    {
+      "date": "2026-12-01",
+      "units": 25.2
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 13.55,
-      "record": "36-24"
+      "units": 14.27,
+      "record": "38-25"
     },
     {
       "sport": "NBA",
@@ -134,6 +138,51 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-01",
+      "sport": "NHL",
+      "event": "Dallas Stars @ Seattle Kraken",
+      "pick": "Over 5.5",
+      "odds": -118,
+      "result": "Win",
+      "units": 0.85,
+      "clv": 0.0014,
+      "closeOdds": -130,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-01",
+      "sport": "NHL",
+      "event": "Vancouver Canucks @ Washington Capitals",
+      "pick": "Vancouver Canucks +1.5",
+      "odds": 130,
+      "result": "Loss",
+      "units": -1,
+      "clv": null,
+      "closeOdds": -120,
+      "closeLine": 2.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-01",
+      "sport": "NHL",
+      "event": "Florida Panthers @ New York Islanders",
+      "pick": "Over 5.5",
+      "odds": -115,
+      "result": "Win",
+      "units": 0.87,
+      "clv": -0.0175,
+      "closeOdds": -118,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-11-30",
       "sport": "NHL",
@@ -267,51 +316,6 @@ window.PERF_DATA = {
       "closeLine": 3.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "Soccer",
-      "event": "Los Angeles FC vs. St. Louis City SC",
-      "pick": "Draw",
-      "odds": 350,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0036,
-      "closeOdds": 310,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "NHL",
-      "event": "New York Islanders @ Philadelphia Flyers",
-      "pick": "Over 5.5",
-      "odds": -117,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0131,
-      "closeOdds": -122,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-28",
-      "sport": "NHL",
-      "event": "Washington Capitals @ St Louis Blues",
-      "pick": "Under 6.5",
-      "odds": 117,
-      "result": "Win",
-      "units": 1.17,
-      "clv": -0.0438,
-      "closeOdds": 130,
-      "closeLine": 6.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
       "basis": "game"
     }
   ],
@@ -483,16 +487,33 @@ window.PERF_DATA = {
       "wins": 1,
       "losses": 0,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-01",
+      "units": 0.72,
+      "wins": 2,
+      "losses": 1,
+      "pushes": 0
     }
   ],
   "potd": {
-    "wins": 8,
+    "wins": 9,
     "losses": 15,
     "pushes": 0,
-    "units": -7.8,
-    "n": 23,
-    "props": 7,
+    "units": -6.97,
+    "n": 24,
+    "props": 8,
     "recent": [
+      {
+        "date": "2026-12-01",
+        "kind": "prop",
+        "sport": "NBA",
+        "event": "Indiana Pacers @ Cleveland Cavaliers",
+        "pick": "Kelly Oubre Jr. over 10.5 points",
+        "odds": -120,
+        "result": "Win",
+        "units": 0.83
+      },
       {
         "date": "2026-11-30",
         "kind": "prop",
@@ -582,46 +603,36 @@ window.PERF_DATA = {
         "odds": -120,
         "result": "Win",
         "units": 0.83
-      },
-      {
-        "date": "2026-11-20",
-        "kind": "prop",
-        "sport": "NBA",
-        "event": "Sacramento Kings @ Los Angeles Lakers",
-        "pick": "Walker Kessler over 10.5 rebounds",
-        "odds": -103,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
   "parlays": {
-    "wins": 4,
+    "wins": 5,
     "losses": 20,
     "pushes": 0,
-    "units": -9.56,
-    "n": 24
+    "units": -7.03,
+    "n": 25
   },
   "clv": {
-    "n": 93,
+    "n": 95,
     "avg": -0.77,
-    "beat": 32,
-    "beatPct": 34.4,
-    "graded": 104,
+    "beat": 33,
+    "beatPct": 34.7,
+    "graded": 107,
     "lineToward": 3,
-    "lineAway": 8,
-    "espnCloses": 104,
+    "lineAway": 9,
+    "espnCloses": 107,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 57,
-      "losses": 47,
+      "wins": 59,
+      "losses": 48,
       "pushes": 0,
-      "units": 24.48,
-      "n": 104,
-      "roi": 23.5,
-      "pending": 9,
+      "units": 25.2,
+      "n": 107,
+      "roi": 23.6,
+      "pending": 6,
       "since": "2026-11-05"
     },
     "price": {

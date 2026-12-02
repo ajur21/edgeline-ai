@@ -2008,167 +2008,76 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-12-01@edgeline
-DTSTAMP:20261201T203622Z
-DTSTART:20261202T000000Z
-DTEND:20261202T033000Z
-SUMMARY:Parlay lean of the day: 2 legs +253 at FanDuel
-DESCRIPTION:All legs priced at FanDuel. Fair 29.6%\, implied 28.3%\, EV +4.
- 6% per unit.\n- NBA: Kelly Oubre Jr. over 10.5 points -120 · Indiana Pace
- rs @ Cleveland Cavaliers\n- NBA: Davion Mitchell over 13.5 points -108 · 
- Atlanta Hawks @ Miami Heat\n\nEvery parlay: https://ajur21.github.io/edgel
- ine-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261201T203622Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +253 at FanDuel
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:prop-NBA-401910068-3133603-pts-over-10.5@edgeline
-DTSTAMP:20261201T203942Z
+DTSTAMP:20261202T130011Z
 DTSTART:20261202T000000Z
 DTEND:20261202T030000Z
 SUMMARY:Lean of the day: Kelly Oubre Jr. over 10.5 points -120 at FanDuel 
- · High
+ · Won +0.83u
 DESCRIPTION:NBA · Indiana Pacers @ Cleveland Cavaliers · Tue Dec 1\, 7:00
   PM ET\nPlayer prop: Kelly Oubre Jr. over 10.5 points at -120 (FanDuel). O
  ur chance 54.7% (the model's own 77.3%\, cut to the 17% of an edge that gr
  aded props have borne out)\, the price implies 54.5%\, EV +0.3% per unit. 
- Grade: High.\n- Cleared 10.5 in 9 of the last 10\n- Projects 15.3 (last 5:
-  15.8\, last 10: 15.6\, season: 12.4)\n- CLE allows 117.4 a game\, 7th mos
- t\nEvery prop\, ranked: https://ajur21.github.io/edgeline-ai/props.html
-URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+ Grade: High.\nWon +0.83u: finished on 17 points\, graded on the box score.
+ \nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/perfo
+ rmance.html
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NBA,Prop
-LAST-MODIFIED:20261201T203942Z
+LAST-MODIFIED:20261202T130011Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Kelly Oubre Jr. over 10.5 points -120 at FanDu
- el · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:73f5b6d092-spreads-Vancouver-Canucks@edgeline
-DTSTAMP:20261201T203622Z
+DTSTAMP:20261202T130011Z
 DTSTART:20261202T001000Z
 DTEND:20261202T031000Z
-SUMMARY:Vancouver Canucks +1.5 +130 at DraftKings · Medium
+SUMMARY:Vancouver Canucks +1.5 +130 at DraftKings · Lost -1.00u
 DESCRIPTION:NHL · Vancouver Canucks @ Washington Capitals · Tue Dec 1\, 7
- :10 PM ET\nPuck line: Vancouver Canucks +1.5 at +130 (DraftKings). Our pro
- bability 52.9% from game data\, the price implies 43.5%\, edge +9.5 pts\, 
- EV +21.7% per unit. Confidence: Medium.\nOur probability at +1.5 is 52.9%\
- , from the game data: this season's results and margins\, recent form\, re
- st\, the injury report and home edge (projected margin +1.2 for the home s
- ide). DraftKings offers +130\, which implies only 43.5%. Its bar is 6.6 po
- ints: the model's own margin of error on this side\, with 24 games behind 
- the thinner team (±0.42 goals on the margin). It clears it by 2.8. Not gr
- aded against other books' prices\; for reference the market makes it 42.8%
- .\nWhat supports it:\n- Washington Capitals without Jakob Chychrun (D)\, J
- ordan Kyrou (RW) (-0.2).\nWhat could go wrong:\n- Washington Capitals rate
-  0 a game over 24 (12-12)\, Vancouver Canucks -0.9 over 29 (6-23)\; last s
- eason +0.2 and -1.2 a game.\n- Home edge +0.2 for Washington Capitals.\n- 
- Washington Capitals are rested (3 days).\n- Vancouver Canucks without Fili
- p Chytil (C)\, Elias Pettersson (C)\, Guillaume Brisebois (D) (+0.2).\n- V
- ancouver Canucks have Elias N. Pettersson (D) listed day-to-day or questio
- nable.\n- Projected margin -1.2 for Vancouver Canucks against +1.5.\nVerdi
- ct: More working against this one than for it\; size down.\nPrices: DraftK
- ings +130\, BetOnline.ag +128\, Bovada +125\, FanDuel +124\, BetRivers +11
- 2.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#73f5b6
- d092-spreads-Vancouver-Canucks
+ :10 PM ET\nPuck line: Vancouver Canucks +1.5 at +130 (DraftKings). Lost -1
+ .00u.\nFinal: 0-3\nThe line moved away the lean before close.\nRecord and 
+ every graded lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Capital One Arena\, Washington
-URL:https://ajur21.github.io/edgeline-ai/picks.html#73f5b6d092-spreads-Vanc
- ouver-Canucks
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261201T203622Z
+LAST-MODIFIED:20261202T130011Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Vancouver Canucks +1.5 +130 at DraftKings · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8cc194f857-totals-Over@edgeline
-DTSTAMP:20261201T203622Z
+DTSTAMP:20261202T130011Z
 DTSTART:20261202T001000Z
 DTEND:20261202T031000Z
-SUMMARY:Over 5.5 -115 at BetOnline.ag · Low
+SUMMARY:Over 5.5 -115 at BetOnline.ag · Won +0.87u
 DESCRIPTION:NHL · Florida Panthers @ New York Islanders · Tue Dec 1\, 7:1
- 0 PM ET\nTotal: Over 5.5 at -115 (BetOnline.ag). Our probability 56.9% fro
- m game data\, the price implies 53.5%\, edge +3.5 pts\, EV +6.5% per unit.
-  Confidence: Lean.\nOur probability at 5.5 is 56.9%\, from the game data: 
- this season's results and margins\, recent form\, rest\, the injury report
-  and home edge (projected total 6.3). BetOnline.ag offers -115\, which imp
- lies only 53.5%. Its bar is 3.0 points (the floor: the model's own margin 
- of error here is smaller). It clears it by 0.5. Not graded against other b
- ooks' prices\; for reference the market makes it 51.7%.\nWhat supports it:
- \n- Combined scoring 5.8 a game in New York Islanders's games\, 6 in Flori
- da Panthers's (league average 6.4).\n- Projected total 6.3 against 5.5.\nW
- hat could go wrong:\n- At current prices our edge is 2.5 points\, under it
- s bar of 3.0 points\; the pick stays posted and is graded at the price it 
- was posted at.\n- Scorers out: Anthony Duclair (LW)\, lower body\; Kyle Pa
- lmieri (C)\, knee\; Ryan Pulock (D)\, shoulder and 1 more. Fewer healthy s
- corers leans under.\nVerdict: The game data lines up behind this side at t
- his price.\nPrices: BetOnline.ag -115\, DraftKings -118\, FanDuel -118\, B
- etMGM -118\, theScore Bet -120 and 6 more.\nFull breakdown: https://ajur21
- .github.io/edgeline-ai/picks.html#8cc194f857-totals-Over
+ 0 PM ET\nTotal: Over 5.5 at -115 (BetOnline.ag). Won +0.87u.\nFinal: 6-3\n
+ Closing line value: -1.8 pts (closed -118\, DraftKings close (ESPN)).\nRec
+ ord and every graded lean: https://ajur21.github.io/edgeline-ai/performanc
+ e.html
 LOCATION:UBS Arena\, Elmont
-URL:https://ajur21.github.io/edgeline-ai/picks.html#8cc194f857-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261201T203622Z
+LAST-MODIFIED:20261202T130011Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 5.5 -115 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f20ffee436-totals-Over@edgeline
-DTSTAMP:20261201T203622Z
+DTSTAMP:20261202T130011Z
 DTSTART:20261202T025000Z
 DTEND:20261202T055000Z
-SUMMARY:Over 5.5 -118 at FanDuel · Low
+SUMMARY:Over 5.5 -118 at FanDuel · Won +0.85u
 DESCRIPTION:NHL · Dallas Stars @ Seattle Kraken · Tue Dec 1\, 9:50 PM ET\
- nTotal: Over 5.5 at -118 (FanDuel). Our probability 57.4% from game data\,
-  the price implies 54.1%\, edge +3.3 pts\, EV +6.1% per unit. Confidence: 
- Lean.\nOur probability at 5.5 is 57.4%\, from the game data: this season's
-  results and margins\, recent form\, rest\, the injury report and home edg
- e (projected total 6.3). FanDuel offers -118\, which implies only 54.1%. I
- ts bar is 3.0 points (the floor: the model's own margin of error here is s
- maller). It clears it by 0.3. Not graded against other books' prices\; for
-  reference the market makes it 52.6%.\nWhat supports it:\n- Combined scori
- ng 6.6 a game in Seattle Kraken's games\, 5.5 in Dallas Stars's (league av
- erage 6.4).\n- Projected total 6.3 against 5.5.\nWhat could go wrong:\n- A
- t current prices our edge is 0.8 points\, under its bar of 3.0 points\; th
- e pick stays posted and is graded at the price it was posted at.\n- Scorer
- s out: Bobby McMann (C)\, upper body\; Berkly Catton (C)\, lower body\; Ph
- ilipp Grubauer (G)\, upper body and 3 more. Fewer healthy scorers leans un
- der.\nVerdict: The game data lines up behind this side at this price.\nPri
- ces: BetMGM -120\, BetOnline.ag -122\, BetRivers -125\, theScore Bet -125\
- , Caesars -125 and 5 more.\nFull breakdown: https://ajur21.github.io/edgel
- ine-ai/picks.html#f20ffee436-totals-Over
+ nTotal: Over 5.5 at -118 (FanDuel). Won +0.85u.\nFinal: 4-2\nClosing line 
+ value: +0.1 pts (closed -130\, DraftKings close (ESPN)).\nRecord and every
+  graded lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Climate Pledge Arena\, Seattle
-URL:https://ajur21.github.io/edgeline-ai/picks.html#f20ffee436-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261201T203622Z
+LAST-MODIFIED:20261202T130011Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 5.5 -118 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4bd9a6fe4a-h2h-Hull-City@edgeline
@@ -2316,7 +2225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:81a0c36038-totals-Over@edgeline
-DTSTAMP:20261201T203622Z
+DTSTAMP:20261202T130011Z
 DTSTART:20261203T004000Z
 DTEND:20261203T034000Z
 SUMMARY:Over 6 +109 at BetOnline.ag · Low
@@ -2335,13 +2244,13 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Montréal Canadiens · Wed Dec 2\,
  g:\n- Scorers out: Mike Matheson (D)\, lower body\; Josh Anderson (RW)\, l
  ower body\; Lucas Condotta (LW)\, undisclosed and 6 more. Fewer healthy sc
  orers leans under.\nVerdict: The game data lines up behind this side at th
- is price.\nPrices: BetOnline.ag +109\, Bovada +102\, BetMGM -102\, Caesars
-  -108.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#81
+ is price.\nPrices: BetOnline.ag +109\, BetMGM -102\, Bovada -103\, Caesars
+  -104.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#81
  a0c36038-totals-Over
 LOCATION:Bell Centre\, Montreal
 URL:https://ajur21.github.io/edgeline-ai/picks.html#81a0c36038-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261201T203622Z
+LAST-MODIFIED:20261202T130011Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
