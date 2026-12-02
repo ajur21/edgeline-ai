@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-01T20:36:22.153Z",
-  "trackedAt": "2026-12-02T13:00:11.085Z",
+  "generatedAt": "2026-12-02T14:07:51.878Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-02T14:11:06.856Z",
     "last": {
       "play": {
         "date": "2026-12-01",
@@ -127,7 +126,6 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 24.6% (-0.4 points against the best price). For reference only.",
           "Market: DraftKings opened +270, now +300, moving against this side since the open.",
-          "Weather at kickoff: Clear, 44°F, wind 5 mph, 0% rain.",
           "Records: Nottingham Forest 3-3-6 · Hull City 4-5-3 · The MKM Stadium, Hull."
         ],
         "verdict": "The game data lines up behind this side at this price."
@@ -167,14 +165,7 @@ window.PICKS_DATA = {
             "gamesLast7": 1
           }
         },
-        "weather": {
-          "city": "Hull, England",
-          "tempF": 44,
-          "windMph": 5,
-          "precipPct": 0,
-          "summary": "Clear",
-          "source": "Open-Meteo"
-        },
+        "weather": null,
         "broadcast": "Peacock",
         "odds": {
           "provider": "DraftKings",
@@ -347,8 +338,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 50.2% (-2.2 points against the best price). For reference only.",
           "Market: DraftKings opened 2.5 (-165), now 2.5 (-135), moving against this side since the open.",
-          "Market: The market (0 books) opened 3.5 (+143), now 3 (+137), the consensus moving against this side since the open.",
-          "Weather at kickoff: Clear, 34°F, wind 5 mph, 0% rain."
+          "Market: The market (0 books) opened 3.5 (+143), now 3 (+137), the consensus moving against this side since the open."
         ],
         "verdict": "The game data lines up behind this side at this price."
       },
@@ -387,14 +377,7 @@ window.PICKS_DATA = {
             "gamesLast7": 1
           }
         },
-        "weather": {
-          "city": "Foxborough, Massachusetts, USA",
-          "tempF": 34,
-          "windMph": 5,
-          "precipPct": 0,
-          "summary": "Clear",
-          "source": "Open-Meteo"
-        },
+        "weather": null,
         "broadcast": "Apple TV",
         "odds": {
           "provider": "DraftKings",
@@ -479,7 +462,7 @@ window.PICKS_DATA = {
         "label": "The market (0 books) opened 3.5 (+143), now 3 (+137)"
       },
       "sgo": {
-        "at": "2026-12-02T13:00:11.085Z",
+        "at": "2026-12-02T14:07:51.878Z",
         "n": 0,
         "best": null,
         "fair": null,
@@ -626,7 +609,6 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 25.2% (-0.1 points against the best price). For reference only.",
           "Market: DraftKings opened +310, now +275, moving toward this side since the open.",
-          "Weather at kickoff: Clear, 46°F, wind 3 mph, 0% rain.",
           "Records: Arsenal 9-2-1 · Brentford 5-5-2 · Gtech Community Stadium, Brentford."
         ],
         "verdict": "The game data lines up behind this side at this price."
@@ -666,14 +648,7 @@ window.PICKS_DATA = {
             "gamesLast7": 1
           }
         },
-        "weather": {
-          "city": "Brentford, England",
-          "tempF": 46,
-          "windMph": 3,
-          "precipPct": 0,
-          "summary": "Clear",
-          "source": "Open-Meteo"
-        },
+        "weather": null,
         "broadcast": "Peacock",
         "odds": {
           "provider": "DraftKings",
@@ -685,7 +660,7 @@ window.PICKS_DATA = {
             },
             "total": 2.5,
             "totalOdds": {
-              "over": -120,
+              "over": -125,
               "under": 100
             },
             "ml": {
@@ -859,7 +834,6 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 9.2% (-0.8 points against the best price). For reference only.",
           "Market: DraftKings opened +500, now +900, moving against this side since the open.",
-          "Weather at kickoff: Clear, 45°F, wind 4 mph, 0% rain.",
           "Records: Sunderland 2-3-7 · Liverpool 6-4-2 · Anfield, Liverpool."
         ],
         "verdict": "More working against this one than for it; size down."
@@ -899,14 +873,7 @@ window.PICKS_DATA = {
             "gamesLast7": 1
           }
         },
-        "weather": {
-          "city": "Liverpool, England",
-          "tempF": 45,
-          "windMph": 4,
-          "precipPct": 0,
-          "summary": "Clear",
-          "source": "Open-Meteo"
-        },
+        "weather": null,
         "broadcast": "USA Net, Universo",
         "odds": {
           "provider": "DraftKings",
@@ -1015,10 +982,10 @@ window.PICKS_DATA = {
       "prices": {
         "BetOnline.ag": 109,
         "BetMGM": -102,
-        "Bovada": -103,
+        "Bovada": 100,
         "Caesars": -104
       },
-      "pricesAt": "2026-12-02T13:00:11.085Z",
+      "pricesAt": "2026-12-02T14:07:51.878Z",
       "books": 4,
       "anchor": "Pinnacle",
       "modelProb": 0.5244,
@@ -1077,7 +1044,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 48.6% (+0.8 points against the best price). For reference only.",
           "Market: DraftKings opened 6.5 (+114), now 5.5 (-125), moving against this side since the open.",
-          "Market: The market (3 books) opened 5.5 (-116), now 6 (+106), the consensus moving toward this side since the open.",
+          "Market: The market (3 books) opened 5.5 (-116), now 6 (+109), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Canadiens Jakub Dobes · Lightning Andrei Vasilevskiy.",
           "Records: Tampa Bay Lightning 16-8-2 · Montréal Canadiens 14-9-5 · Bell Centre, Montreal."
@@ -1296,7 +1263,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 109,
+        "loggedFair": 0.5244,
+        "currentOdds": 105,
+        "currentBook": "BetOnline.ag",
+        "currentFair": 0.4862,
+        "currentEdge": 0.0372,
+        "checkedAt": "2026-12-02T14:07:51.878Z",
+        "history": [
+          {
+            "at": "2026-12-01T20:36:22.153Z",
+            "odds": 109,
+            "fair": 0.4864
+          },
+          {
+            "at": "2026-12-02T14:07:51.878Z",
+            "odds": 105,
+            "fair": 0.4862
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -1335,27 +1322,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 6,
-          "odds": 106
+          "odds": 109
         },
         "moved": "toward",
-        "label": "The market (3 books) opened 5.5 (-116), now 6 (+106)"
+        "label": "The market (3 books) opened 5.5 (-116), now 6 (+109)"
       },
       "sgo": {
-        "at": "2026-12-02T13:00:11.085Z",
+        "at": "2026-12-02T14:07:51.878Z",
         "n": 3,
         "best": {
-          "book": "BetMGM",
-          "odds": -102
+          "book": "Bovada",
+          "odds": 100
         },
-        "fair": 0.4835,
-        "vendorFair": 0.4854,
+        "fair": 0.4813,
+        "vendorFair": 0.4785,
         "open": {
           "line": 5.5,
           "odds": -116
         },
         "now": {
           "line": 6,
-          "odds": 106
+          "odds": 109
         }
       },
       "sgoHistory": [
@@ -1376,6 +1363,15 @@ window.PICKS_DATA = {
           "odds": 106,
           "best": -102,
           "n": 3
+        },
+        {
+          "at": "2026-12-02T14:07:51.878Z",
+          "fair": 0.4813,
+          "vendorFair": 0.4785,
+          "line": 6,
+          "odds": 109,
+          "best": 100,
+          "n": 3
         }
       ],
       "status": "pending",
@@ -1394,8 +1390,15 @@ window.PICKS_DATA = {
         "gp": 26,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-02T14:07:51.878Z",
+        "odds": 105,
+        "book": "BetOnline.ag",
+        "modelProb": 0.525,
+        "edge": 0.0372,
+        "bar": 0.0301
+      },
+      "standing": "clears",
       "availability": null
     },
     {
@@ -1418,12 +1421,12 @@ window.PICKS_DATA = {
       "odds": -128,
       "book": "BetOnline.ag",
       "prices": {
-        "BetMGM": -143,
+        "BetMGM": -115,
         "BetRivers": -152,
         "BetOnline.ag": -128,
-        "DraftKings": -135
+        "DraftKings": -110
       },
-      "pricesAt": "2026-12-01T20:36:22.153Z",
+      "pricesAt": "2026-12-02T14:07:51.878Z",
       "books": 4,
       "anchor": "Pinnacle",
       "modelProb": 0.6051,
@@ -1474,14 +1477,14 @@ window.PICKS_DATA = {
         "price": "Our probability at 2.5 is 60.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 3). BetOnline.ag offers -128, which implies only 56.1%. Its bar is 3.8 points: the model's own margin of error on this side, with 36 games behind the thinner team (±0.17 goals on the total). It clears it by 0.5. Not graded against other books' prices; for reference the market makes it 52.8%.",
         "support": [
           "Combined scoring 3.2 a game in San Jose Earthquakes's games, 2.6 in Houston Dynamo's (league average 3.2).",
-          "Projected total 3 against 2.5."
+          "Projected total 3 against 2.5.",
+          "A better price is available now: -110 at DraftKings."
         ],
         "risks": [],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 52.8% (-3.4 points against the best price). For reference only.",
           "Market: DraftKings opened 2.5 (-155), now 2.5 (-105), moving against this side since the open.",
-          "Market: The market (2 books) opened 2.5 (-134), now 3 (+143), the consensus moving toward this side since the open.",
-          "Weather at kickoff: Partly cloudy, 52°F, wind 4 mph, 0% rain."
+          "Market: The market (2 books) opened 2.5 (-134), now 2.5 (-102), the consensus moving against this side since the open."
         ],
         "verdict": "The game data lines up behind this side at this price."
       },
@@ -1520,14 +1523,7 @@ window.PICKS_DATA = {
             "gamesLast7": 1
           }
         },
-        "weather": {
-          "city": "San Jose, California, USA",
-          "tempF": 52,
-          "windMph": 4,
-          "precipPct": 0,
-          "summary": "Partly cloudy",
-          "source": "Open-Meteo"
-        },
+        "weather": null,
         "broadcast": "Apple TV",
         "odds": {
           "provider": "DraftKings",
@@ -1605,28 +1601,28 @@ window.PICKS_DATA = {
           "odds": -134
         },
         "now": {
-          "line": 3,
-          "odds": 143
+          "line": 2.5,
+          "odds": -102
         },
-        "moved": "toward",
-        "label": "The market (2 books) opened 2.5 (-134), now 3 (+143)"
+        "moved": "away",
+        "label": "The market (2 books) opened 2.5 (-134), now 2.5 (-102)"
       },
       "sgo": {
-        "at": "2026-12-01T20:36:22.153Z",
+        "at": "2026-12-02T14:07:51.878Z",
         "n": 2,
         "best": {
           "book": "DraftKings",
-          "odds": -135
+          "odds": -110
         },
-        "fair": 0.5376,
-        "vendorFair": 0.4115,
+        "fair": 0.4893,
+        "vendorFair": 0.505,
         "open": {
           "line": 2.5,
           "odds": -134
         },
         "now": {
-          "line": 3,
-          "odds": 143
+          "line": 2.5,
+          "odds": -102
         }
       },
       "sgoHistory": [
@@ -1637,6 +1633,15 @@ window.PICKS_DATA = {
           "line": 3,
           "odds": 143,
           "best": -135,
+          "n": 2
+        },
+        {
+          "at": "2026-12-02T14:07:51.878Z",
+          "fair": 0.4893,
+          "vendorFair": 0.505,
+          "line": 2.5,
+          "odds": -102,
+          "best": -110,
           "n": 2
         }
       ],

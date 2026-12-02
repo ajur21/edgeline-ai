@@ -2225,7 +2225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:81a0c36038-totals-Over@edgeline
-DTSTAMP:20261202T130011Z
+DTSTAMP:20261202T140751Z
 DTSTART:20261203T004000Z
 DTEND:20261203T034000Z
 SUMMARY:Over 6 +109 at BetOnline.ag · Low
@@ -2244,13 +2244,13 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Montréal Canadiens · Wed Dec 2\,
  g:\n- Scorers out: Mike Matheson (D)\, lower body\; Josh Anderson (RW)\, l
  ower body\; Lucas Condotta (LW)\, undisclosed and 6 more. Fewer healthy sc
  orers leans under.\nVerdict: The game data lines up behind this side at th
- is price.\nPrices: BetOnline.ag +109\, BetMGM -102\, Bovada -103\, Caesars
+ is price.\nPrices: BetOnline.ag +109\, Bovada +100\, BetMGM -102\, Caesars
   -104.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#81
  a0c36038-totals-Over
 LOCATION:Bell Centre\, Montreal
 URL:https://ajur21.github.io/edgeline-ai/picks.html#81a0c36038-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261202T130011Z
+LAST-MODIFIED:20261202T140751Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2261,7 +2261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a6702828a0-totals-Over@edgeline
-DTSTAMP:20261201T203622Z
+DTSTAMP:20261202T140751Z
 DTSTART:20261203T030000Z
 DTEND:20261203T060000Z
 SUMMARY:Over 2.5 goals -128 at BetOnline.ag · Low
@@ -2276,14 +2276,15 @@ DESCRIPTION:Soccer · San Jose Earthquakes vs. Houston Dynamo · Wed Dec 2\
   on the total). It clears it by 0.5. Not graded against other books' price
  s\; for reference the market makes it 52.8%.\nWhat supports it:\n- Combine
  d scoring 3.2 a game in San Jose Earthquakes's games\, 2.6 in Houston Dyna
- mo's (league average 3.2).\n- Projected total 3 against 2.5.\nVerdict: The
-  game data lines up behind this side at this price.\nPrices: BetOnline.ag 
- -128\, DraftKings -135\, BetMGM -143\, BetRivers -152.\nFull breakdown: ht
- tps://ajur21.github.io/edgeline-ai/picks.html#a6702828a0-totals-Over
+ mo's (league average 3.2).\n- Projected total 3 against 2.5.\n- A better p
+ rice is available now: -110 at DraftKings.\nVerdict: The game data lines u
+ p behind this side at this price.\nPrices: DraftKings -110\, BetMGM -115\,
+  BetOnline.ag -128\, BetRivers -152.\nFull breakdown: https://ajur21.githu
+ b.io/edgeline-ai/picks.html#a6702828a0-totals-Over
 LOCATION:PayPal Park\, San Jose\, California
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a6702828a0-totals-Over
 CATEGORIES:Soccer
-LAST-MODIFIED:20261201T203622Z
+LAST-MODIFIED:20261202T140751Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
