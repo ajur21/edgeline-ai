@@ -2185,7 +2185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:235055b997-h2h-Toronto-Maple-Leafs@edgeline
-DTSTAMP:20261203T140729Z
+DTSTAMP:20261203T170738Z
 DTSTART:20261204T001000Z
 DTEND:20261204T031000Z
 SUMMARY:Toronto Maple Leafs ML +133 at Bovada · Low
@@ -2214,7 +2214,7 @@ LOCATION:Scotiabank Arena\, Toronto
 URL:https://ajur21.github.io/edgeline-ai/picks.html#235055b997-h2h-Toronto-
  Maple-Leafs
 CATEGORIES:NHL
-LAST-MODIFIED:20261203T140729Z
+LAST-MODIFIED:20261203T170738Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2225,7 +2225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b41e3393a8-h2h-Calgary-Flames@edgeline
-DTSTAMP:20261203T140729Z
+DTSTAMP:20261203T170738Z
 DTSTART:20261204T011000Z
 DTEND:20261204T041000Z
 SUMMARY:Calgary Flames ML +130 at Bovada · Low
@@ -2244,19 +2244,19 @@ DESCRIPTION:NHL · Buffalo Sabres @ Calgary Flames · Thu Dec 3\, 8:10 PM E
  ak (C) (+0.2).\n- Buffalo Sabres have Zach Benson (LW) listed day-to-day o
  r questionable.\n- Projected margin +0.1 for Calgary Flames.\n- A better p
  rice is now available: +133 at BetRivers.\n- A better price is available n
- ow: +133 at Bovada.\nWhat could go wrong:\n- Calgary Flames rate -0.4 a ga
+ ow: +135 at BetMGM.\nWhat could go wrong:\n- Calgary Flames rate -0.4 a ga
  me over 29 (12-17)\, Buffalo Sabres 0 over 27 (11-16)\; last season -0.6 a
  nd +0.6 a game.\n- Buffalo Sabres trending: last five +0.6 vs -0.4 on the 
  season.\n- Calgary Flames have Brennan Othmann (LW) listed day-to-day or q
  uestionable.\nVerdict: The game data lines up behind this side at this pri
- ce.\nPrices: Bovada +133\, DraftKings +130\, ESPN BET +130\, PointsBet +13
- 0\, FanDuel +128 and 5 more.\nFull breakdown: https://ajur21.github.io/edg
- eline-ai/picks.html#b41e3393a8-h2h-Calgary-Flames
+ ce.\nPrices: BetMGM +135\, Bovada +133\, FanDuel +132\, DraftKings +130\, 
+ ESPN BET +130 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeli
+ ne-ai/picks.html#b41e3393a8-h2h-Calgary-Flames
 LOCATION:Scotiabank Saddledome\, Calgary
 URL:https://ajur21.github.io/edgeline-ai/picks.html#b41e3393a8-h2h-Calgary-
  Flames
 CATEGORIES:NHL
-LAST-MODIFIED:20261203T140729Z
+LAST-MODIFIED:20261203T170738Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2267,7 +2267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dd28115fbb-h2h-Edmonton-Oilers@edgeline
-DTSTAMP:20261203T140729Z
+DTSTAMP:20261203T170738Z
 DTSTART:20261204T011000Z
 DTEND:20261204T041000Z
 SUMMARY:Edmonton Oilers ML -110 at BetOnline.ag · Low
@@ -2292,14 +2292,14 @@ DESCRIPTION:NHL · Washington Capitals @ Edmonton Oilers · Thu Dec 3\, 8:1
  \n- At current prices our edge is 6.0 points\, under its bar of 6.7 points
  \; the pick stays posted and is graded at the price it was posted at.\nVer
  dict: More working against this one than for it\; size down.\nPrices: BetO
- nline.ag -110\, Caesars -113\, DraftKings -118\, BetMGM -118\, theScore Be
- t -120 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/p
+ nline.ag -110\, Caesars -113\, DraftKings -118\, theScore Bet -120\, BetMG
+ M -120 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/p
  icks.html#dd28115fbb-h2h-Edmonton-Oilers
 LOCATION:Rogers Place\, Edmonton
 URL:https://ajur21.github.io/edgeline-ai/picks.html#dd28115fbb-h2h-Edmonton
  -Oilers
 CATEGORIES:NHL
-LAST-MODIFIED:20261203T140729Z
+LAST-MODIFIED:20261203T170738Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

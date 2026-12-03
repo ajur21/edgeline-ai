@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-03T14:07:29.165Z",
+  "trackedAt": "2026-12-03T17:07:38.142Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -58,15 +59,15 @@ window.PICKS_DATA = {
         "DraftKings": 130,
         "BetOnline.ag": 126,
         "BetRivers": 125,
-        "FanDuel": 128,
+        "FanDuel": 132,
         "theScore Bet": 125,
-        "BetMGM": 125,
+        "BetMGM": 135,
         "Bovada": 133,
         "Caesars": 128,
         "ESPN BET": 130,
         "PointsBet": 130
       },
-      "pricesAt": "2026-12-03T14:07:29.165Z",
+      "pricesAt": "2026-12-03T17:07:38.142Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.5174,
@@ -129,7 +130,7 @@ window.PICKS_DATA = {
           "Buffalo Sabres have Zach Benson (LW) listed day-to-day or questionable.",
           "Projected margin +0.1 for Calgary Flames.",
           "A better price is now available: +133 at BetRivers.",
-          "A better price is available now: +133 at Bovada."
+          "A better price is available now: +135 at BetMGM."
         ],
         "risks": [
           "Calgary Flames rate -0.4 a game over 29 (12-17), Buffalo Sabres 0 over 27 (11-16); last season -0.6 and +0.6 a game.",
@@ -139,7 +140,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 42.1% (-1.4 points against the best price). For reference only.",
           "Market: DraftKings opened +120, now +130, moving against this side since the open.",
-          "Market: The market (7 books) opened +4454, now +139, the consensus moving toward this side since the open.",
+          "Market: The market (7 books) opened +4454, now +140, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Flames Dustin Wolf · Sabres Ukko-Pekka Luukkonen.",
           "Records: Buffalo Sabres 11-11-5 · Calgary Flames 12-15-2 · Scotiabank Saddledome, Calgary."
@@ -369,27 +370,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 139
+          "odds": 140
         },
         "moved": "toward",
-        "label": "The market (7 books) opened +4454, now +139"
+        "label": "The market (7 books) opened +4454, now +140"
       },
       "sgo": {
-        "at": "2026-12-03T14:07:29.165Z",
+        "at": "2026-12-03T17:07:38.142Z",
         "n": 7,
         "best": {
-          "book": "Bovada",
-          "odds": 133
+          "book": "BetMGM",
+          "odds": 135
         },
-        "fair": 0.4197,
-        "vendorFair": 0.4184,
+        "fair": 0.4162,
+        "vendorFair": 0.4167,
         "open": {
           "line": null,
           "odds": 4454
         },
         "now": {
           "line": null,
-          "odds": 139
+          "odds": 140
         }
       },
       "sgoHistory": [
@@ -409,6 +410,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 139,
           "best": 133,
+          "n": 7
+        },
+        {
+          "at": "2026-12-03T17:07:38.142Z",
+          "fair": 0.4162,
+          "vendorFair": 0.4167,
+          "line": null,
+          "odds": 140,
+          "best": 135,
           "n": 7
         }
       ],
@@ -470,7 +480,7 @@ window.PICKS_DATA = {
         "ESPN BET": 130,
         "PointsBet": 130
       },
-      "pricesAt": "2026-12-03T14:07:29.165Z",
+      "pricesAt": "2026-12-03T17:07:38.142Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.5035,
@@ -715,8 +725,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": 1.5,
             "spreadOdds": {
-              "home": -185,
-              "away": 154
+              "home": -198,
+              "away": 164
             },
             "total": 6.5,
             "totalOdds": {
@@ -807,7 +817,7 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened +4454, now +139"
       },
       "sgo": {
-        "at": "2026-12-03T14:07:29.165Z",
+        "at": "2026-12-03T17:07:38.142Z",
         "n": 7,
         "best": {
           "book": "Bovada",
@@ -896,13 +906,13 @@ window.PICKS_DATA = {
         "BetRivers": -121,
         "FanDuel": -122,
         "theScore Bet": -120,
-        "BetMGM": -118,
-        "Bovada": -122,
+        "BetMGM": -120,
+        "Bovada": -125,
         "Caesars": -113,
         "ESPN BET": -120,
         "PointsBet": -120
       },
-      "pricesAt": "2026-12-03T14:07:29.165Z",
+      "pricesAt": "2026-12-03T17:07:38.142Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.5967,
@@ -1129,8 +1139,8 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -115,
-              "under": -105
+              "over": -110,
+              "under": -110
             },
             "ml": {
               "home": -118,
@@ -1222,13 +1232,13 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened +2939, now -109"
       },
       "sgo": {
-        "at": "2026-12-03T14:07:29.165Z",
+        "at": "2026-12-03T17:07:38.142Z",
         "n": 7,
         "best": {
           "book": "Caesars",
           "odds": -113
         },
-        "fair": 0.5199,
+        "fair": 0.5214,
         "vendorFair": 0.5215,
         "open": {
           "line": null,
@@ -1252,6 +1262,15 @@ window.PICKS_DATA = {
         {
           "at": "2026-12-03T14:07:29.165Z",
           "fair": 0.5199,
+          "vendorFair": 0.5215,
+          "line": null,
+          "odds": -109,
+          "best": -113,
+          "n": 7
+        },
+        {
+          "at": "2026-12-03T17:07:38.142Z",
+          "fair": 0.5214,
           "vendorFair": 0.5215,
           "line": null,
           "odds": -109,
@@ -1284,234 +1303,6 @@ window.PICKS_DATA = {
         "bar": 0.0672
       },
       "standing": "below",
-      "availability": null
-    },
-    {
-      "id": "5f5235df01-h2h-Brentford",
-      "sport": "Soccer",
-      "league": "Premier League",
-      "sportKey": "soccer_epl",
-      "event": "Brentford vs. Arsenal",
-      "home": "Brentford",
-      "away": "Arsenal",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Brentford",
-        "point": null
-      },
-      "commence": "2026-12-02T20:15:00Z",
-      "start": "Yesterday 3:15 PM ET",
-      "market": "Moneyline",
-      "pick": "Brentford ML",
-      "odds": 295,
-      "book": "BetRivers",
-      "prices": {
-        "FanDuel": 270,
-        "Bovada": 275,
-        "BetRivers": 295,
-        "DraftKings": 285,
-        "theScore Bet": 270
-      },
-      "pricesAt": "2026-12-01T20:36:22.153Z",
-      "books": 6,
-      "anchor": "Pinnacle",
-      "modelProb": 0.3651,
-      "ev": 0.4421,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": -0.1,
-        "total": 2.8,
-        "sd": 1.7,
-        "sdTotal": 1.6,
-        "gp": 12,
-        "gpHome": 12,
-        "gpAway": 12,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0.5,
-          "ratingAway": 0.9,
-          "lastHome": 0.1,
-          "lastAway": 1.2,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0,
-          "scoringOut": 0,
-          "pace": 2.6
-        },
-        "reasons": {
-          "for": [
-            "Brentford trending: last five +1.6 vs +1.1 on the season",
-            "Home edge +0.2 for Brentford",
-            "Brentford are rested (4 days)"
-          ],
-          "against": [
-            "Brentford rate +0.5 a game over 12 (5-2), Arsenal +0.9 over 12 (9-1); last season +0.1 and +1.2 a game",
-            "Arsenal are rested (3 days)",
-            "Projected margin -0.1 for Brentford"
-          ]
-        }
-      },
-      "marketFair": 0.252,
-      "marketEdge": -0.0012,
-      "rationale": "Our probability is 36.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.1 for the home side). BetRivers offers +295, which implies only 25.3%. Its bar is 9.6 points: the model's own margin of error on this side, with 12 games behind the thinner team (±0.46 goals on the margin). It clears it by 1.6. Not graded against other books' prices; for reference the market makes it 25.2%.",
-      "factors": [
-        "Best price +295 at BetRivers",
-        "Probability 36.5% from game data, not other books",
-        "Edge 11.2 points over the price, 1.6 past its bar of 9.6",
-        "Market reference 25.2%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 36.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetRivers implies 25.3%, so the edge is 11.2 points. Its bar is 9.6 points: the model's own margin of error on this side, with 12 games behind the thinner team (±0.46 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 1.6 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 36.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.1 for the home side). BetRivers offers +295, which implies only 25.3%. Its bar is 9.6 points: the model's own margin of error on this side, with 12 games behind the thinner team (±0.46 goals on the margin). It clears it by 1.6. Not graded against other books' prices; for reference the market makes it 25.2%.",
-        "support": [
-          "Brentford trending: last five +1.6 vs +1.1 on the season.",
-          "Home edge +0.2 for Brentford.",
-          "Brentford are rested (4 days)."
-        ],
-        "risks": [
-          "Brentford rate +0.5 a game over 12 (5-2), Arsenal +0.9 over 12 (9-1); last season +0.1 and +1.2 a game.",
-          "Arsenal are rested (3 days).",
-          "Projected margin -0.1 for Brentford."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 25.2% (-0.1 points against the best price). For reference only.",
-          "Market: DraftKings opened +310, now +275, moving toward this side since the open.",
-          "Records: Arsenal 9-2-1 · Brentford 5-5-2 · Gtech Community Stadium, Brentford."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401878750",
-        "venue": "Gtech Community Stadium, Brentford",
-        "indoor": false,
-        "records": {
-          "Brentford": {
-            "overall": "5-5-2",
-            "home": null,
-            "away": null
-          },
-          "Arsenal": {
-            "overall": "9-2-1",
-            "home": null,
-            "away": null
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Brentford": [],
-          "Arsenal": []
-        },
-        "rest": {
-          "Brentford": {
-            "restDays": 4,
-            "b2b": false,
-            "lastGame": "2026-11-28",
-            "gamesLast7": 1
-          },
-          "Arsenal": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-11-29",
-            "gamesLast7": 1
-          }
-        },
-        "weather": null,
-        "broadcast": "Peacock",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": -125,
-              "away": -110
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": -125,
-              "under": 100
-            },
-            "ml": {
-              "home": 275,
-              "away": 100
-            },
-            "draw": 260
-          },
-          "open": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": -110,
-              "away": -140
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": -130,
-              "under": -105
-            },
-            "ml": {
-              "home": 310,
-              "away": -125
-            },
-            "draw": 270
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": 310,
-          "fair": 0.2280041081821294
-        },
-        "now": {
-          "line": null,
-          "odds": 275,
-          "fair": 0.25531914893617025
-        },
-        "moved": "toward",
-        "label": "DraftKings opened +310, now +275"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-01T20:36:22.153Z",
-          "line": null,
-          "odds": 285,
-          "fair": 0.2492
-        },
-        {
-          "at": "2026-12-02T13:00:11.085Z",
-          "line": null,
-          "odds": 275,
-          "fair": 0.2553
-        }
-      ],
-      "mkt": null,
-      "sgo": null,
-      "sgoHistory": [],
-      "status": "graded",
-      "started": true,
-      "result": "Loss",
-      "units": -1,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "loggedAt": "2026-12-01T20:36:22.153Z",
-      "valueTo": 272,
-      "bar": 0.096,
-      "past": 0.0159,
-      "barParts": {
-        "error": 0.096,
-        "units": 0.46,
-        "unit": "goals",
-        "gp": 12,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
       "availability": null
     },
     {

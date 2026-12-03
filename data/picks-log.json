@@ -52029,9 +52029,9 @@
    "DraftKings": 130,
    "BetOnline.ag": 126,
    "BetRivers": 125,
-   "FanDuel": 128,
+   "FanDuel": 132,
    "theScore Bet": 125,
-   "BetMGM": 125,
+   "BetMGM": 135,
    "Bovada": 133,
    "Caesars": 128,
    "ESPN BET": 130,
@@ -52327,10 +52327,10 @@
    },
    "now": {
     "line": null,
-    "odds": 139
+    "odds": 140
    },
    "moved": "toward",
-   "label": "The market (7 books) opened +4454, now +139"
+   "label": "The market (7 books) opened +4454, now +140"
   },
   "breakdown": {
    "tier": "Lean",
@@ -52343,7 +52343,7 @@
     "Buffalo Sabres have Zach Benson (LW) listed day-to-day or questionable.",
     "Projected margin +0.1 for Calgary Flames.",
     "A better price is now available: +133 at BetRivers.",
-    "A better price is available now: +133 at Bovada."
+    "A better price is available now: +135 at BetMGM."
    ],
    "risks": [
     "Calgary Flames rate -0.4 a game over 29 (12-17), Buffalo Sabres 0 over 27 (11-16); last season -0.6 and +0.6 a game.",
@@ -52353,7 +52353,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 42.1% (-1.4 points against the best price). For reference only.",
     "Market: DraftKings opened +120, now +130, moving against this side since the open.",
-    "Market: The market (7 books) opened +4454, now +139, the consensus moving toward this side since the open.",
+    "Market: The market (7 books) opened +4454, now +140, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Flames Dustin Wolf · Sabres Ukko-Pekka Luukkonen.",
     "Records: Buffalo Sabres 11-11-5 · Calgary Flames 12-15-2 · Scotiabank Saddledome, Calgary."
@@ -52364,27 +52364,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "LtH0cCsYyIHiQL45Y0C0",
-   "at": "2026-12-03T14:07:29.165Z",
+   "at": "2026-12-03T17:07:38.142Z",
    "books": {
     "DraftKings": 130,
     "Caesars": 128,
-    "FanDuel": 128,
+    "FanDuel": 132,
     "ESPN BET": 130,
-    "BetMGM": 125,
+    "BetMGM": 135,
     "Bovada": 133,
     "PointsBet": 130
    },
    "n": 7,
    "best": {
-    "book": "Bovada",
-    "odds": 133
+    "book": "BetMGM",
+    "odds": 135
    },
-   "fair": 0.4197,
+   "fair": 0.4162,
    "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 139,
-    "fair": 0.4184,
+    "odds": 140,
+    "fair": 0.4167,
     "sameLine": true
    },
    "open": {
@@ -52393,12 +52393,12 @@
    },
    "now": {
     "line": null,
-    "odds": 139
+    "odds": 140
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-03T14:07:29.165Z",
+  "pricesAt": "2026-12-03T17:07:38.142Z",
   "sgoHistory": [
    {
     "at": "2026-12-02T20:36:23.709Z",
@@ -52416,6 +52416,15 @@
     "line": null,
     "odds": 139,
     "best": 133,
+    "n": 7
+   },
+   {
+    "at": "2026-12-03T17:07:38.142Z",
+    "fair": 0.4162,
+    "vendorFair": 0.4167,
+    "line": null,
+    "odds": 140,
+    "best": 135,
     "n": 7
    }
   ],
@@ -52730,8 +52739,8 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -185,
-      "away": 154
+      "home": -198,
+      "away": 164
      },
      "total": 6.5,
      "totalOdds": {
@@ -52830,7 +52839,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "HRbfNAJGC1FXuJgguzoh",
-   "at": "2026-12-03T14:07:29.165Z",
+   "at": "2026-12-03T17:07:38.142Z",
    "books": {
     "DraftKings": 130,
     "Caesars": 129,
@@ -52864,7 +52873,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-03T14:07:29.165Z",
+  "pricesAt": "2026-12-03T17:07:38.142Z",
   "sgoHistory": [
    {
     "at": "2026-12-02T20:36:23.709Z",
@@ -52935,8 +52944,8 @@
    "BetRivers": -121,
    "FanDuel": -122,
    "theScore Bet": -120,
-   "BetMGM": -118,
-   "Bovada": -122,
+   "BetMGM": -120,
+   "Bovada": -125,
    "Caesars": -113,
    "ESPN BET": -120,
    "PointsBet": -120
@@ -53177,8 +53186,8 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -115,
-      "under": -105
+      "over": -110,
+      "under": -110
      },
      "ml": {
       "home": -118,
@@ -53279,14 +53288,14 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "J9zba0JIusZTe70PuawJ",
-   "at": "2026-12-03T14:07:29.165Z",
+   "at": "2026-12-03T17:07:38.142Z",
    "books": {
     "DraftKings": -118,
     "Caesars": -113,
     "FanDuel": -122,
     "ESPN BET": -120,
-    "BetMGM": -118,
-    "Bovada": -122,
+    "BetMGM": -120,
+    "Bovada": -125,
     "PointsBet": -120
    },
    "n": 7,
@@ -53294,7 +53303,7 @@
     "book": "Caesars",
     "odds": -113
    },
-   "fair": 0.5199,
+   "fair": 0.5214,
    "fairBooks": 7,
    "vendor": {
     "line": null,
@@ -53313,7 +53322,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-03T14:07:29.165Z",
+  "pricesAt": "2026-12-03T17:07:38.142Z",
   "sgoHistory": [
    {
     "at": "2026-12-02T20:36:23.709Z",
@@ -53327,6 +53336,15 @@
    {
     "at": "2026-12-03T14:07:29.165Z",
     "fair": 0.5199,
+    "vendorFair": 0.5215,
+    "line": null,
+    "odds": -109,
+    "best": -113,
+    "n": 7
+   },
+   {
+    "at": "2026-12-03T17:07:38.142Z",
+    "fair": 0.5214,
     "vendorFair": 0.5215,
     "line": null,
     "odds": -109,
