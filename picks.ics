@@ -2255,8 +2255,44 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:218a62ec81-totals-Under@edgeline
+DTSTAMP:20261204T140636Z
+DTSTART:20261205T001000Z
+DTEND:20261205T031000Z
+SUMMARY:Under 6.5 +104 at BetOnline.ag · Low
+DESCRIPTION:NHL · San Jose Sharks @ New York Islanders · Fri Dec 4\, 7:10
+  PM ET\nTotal: Under 6.5 at +104 (BetOnline.ag). Our probability 52.7% fro
+ m game data\, the price implies 49.0%\, edge +3.7 pts\, EV +7.5% per unit.
+  Confidence: Lean.\nOur probability at 6.5 is 52.7%\, from the game data: 
+ this season's results and margins\, recent form\, rest\, the injury report
+  and home edge (projected total 6.3). BetOnline.ag offers +104\, which imp
+ lies only 49.0%. Its bar is 3.0 points (the floor: the model's own margin 
+ of error here is smaller). It clears it by 0.7. Not graded against other b
+ ooks' prices\; for reference the market makes it 47.2%.\nWhat supports it:
+ \n- Combined scoring 5.9 a game in New York Islanders's games\, 6.6 in San
+  Jose Sharks's (league average 6.3).\n- Projected total 6.3 against 6.5.\n
+ - Scorers out: Anthony Duclair (LW)\, lower body\; Kyle Palmieri (C)\, kne
+ e\; Ryan Pulock (D)\, shoulder and 4 more. Fewer healthy scorers leans und
+ er.\n- New York Islanders and San Jose Sharks on a back-to-back\; tired le
+ gs lean under.\nVerdict: The game data lines up behind this side at this p
+ rice.\nPrices: BetOnline.ag +104\, BetMGM +100\, theScore Bet +100\, ESPN 
+ BET +100\, DraftKings -102 and 6 more.\nFull breakdown: https://ajur21.git
+ hub.io/edgeline-ai/picks.html#218a62ec81-totals-Under
+LOCATION:UBS Arena\, Elmont
+URL:https://ajur21.github.io/edgeline-ai/picks.html#218a62ec81-totals-Under
+CATEGORIES:NHL
+LAST-MODIFIED:20261204T140636Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 6.5 +104 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cb7bf8f46c-spreads-Chicago-Blackhawks@edgeline
-DTSTAMP:20261204T133119Z
+DTSTAMP:20261204T140636Z
 DTSTART:20261205T011000Z
 DTEND:20261205T041000Z
 SUMMARY:Chicago Blackhawks +1.5 -112 at DraftKings · Low
@@ -2277,15 +2313,17 @@ DESCRIPTION:NHL · Chicago Blackhawks @ St Louis Blues · Fri Dec 4\, 8:10
  t season -0.3 and -0.8 a game.\n- Home edge +0.2 for St Louis Blues.\n- Ch
  icago Blackhawks without Patrick Kane (RW)\, Connor Bedard (C)\, Bowen Byr
  am (D) (+0.2).\n- Projected margin -0.7 for Chicago Blackhawks against +1.
- 5.\nVerdict: More working against this one than for it\; size down.\nPrice
- s: BetMGM -105\, ESPN BET -105\, FanDuel -108\, Bovada -108\, DraftKings -
- 110 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pick
- s.html#cb7bf8f46c-spreads-Chicago-Blackhawks
+ 5.\n- At current prices our edge is 1.6 points\, under its bar of 6.5 poin
+ ts\; the pick stays posted and is graded at the price it was posted at.\nV
+ erdict: More working against this one than for it\; size down.\nPrices: Be
+ tMGM -105\, ESPN BET -105\, FanDuel -108\, DraftKings -110\, Bovada -110 a
+ nd 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
+ l#cb7bf8f46c-spreads-Chicago-Blackhawks
 LOCATION:Enterprise Center\, St. Louis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#cb7bf8f46c-spreads-Chic
  ago-Blackhawks
 CATEGORIES:NHL
-LAST-MODIFIED:20261204T133119Z
+LAST-MODIFIED:20261204T140636Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-03T20:35:59.649Z",
-  "trackedAt": "2026-12-04T13:31:19.352Z",
+  "generatedAt": "2026-12-04T14:06:36.976Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-04T14:08:47.511Z",
     "last": {
       "play": {
         "date": "2026-12-03",
@@ -63,9 +62,9 @@ window.PICKS_DATA = {
         "theScore Bet": -115,
         "Caesars": -112,
         "ESPN BET": -105,
-        "Bovada": -108
+        "Bovada": -110
       },
-      "pricesAt": "2026-12-04T13:31:19.352Z",
+      "pricesAt": "2026-12-04T14:06:36.976Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.5989,
@@ -128,15 +127,17 @@ window.PICKS_DATA = {
           "St Louis Blues rate 0 a game over 28 (14-14), Chicago Blackhawks -0.4 over 28 (12-16); last season -0.3 and -0.8 a game.",
           "Home edge +0.2 for St Louis Blues.",
           "Chicago Blackhawks without Patrick Kane (RW), Connor Bedard (C), Bowen Byram (D) (+0.2).",
-          "Projected margin -0.7 for Chicago Blackhawks against +1.5."
+          "Projected margin -0.7 for Chicago Blackhawks against +1.5.",
+          "At current prices our edge is 1.6 points, under its bar of 6.5 points; the pick stays posted and is graded at the price it was posted at."
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 51.3% (-1.5 points against the best price). For reference only.",
+          "Market: the sharp line has moved away since it was logged (51.3% → 50.0%).",
           "Market: DraftKings opened +1.5 (-112), now +1.5 (-110), moving against this side since the open.",
-          "Market: The market (6 books) opened +2.5 (-155), now +1.5 (+102), the consensus moving toward this side since the open.",
+          "Market: The market (6 books) opened +2.5 (-155), now +1.5 (+100), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Blues Joel Hofer · Blackhawks Drew Commesso.",
-          "Records: Chicago Blackhawks 12-14-2 · St Louis Blues 14-11-3 · Enterprise Center, St. Louis."
+          "Records: Chicago Blackhawks 12-15-2 · St Louis Blues 14-11-3 · Enterprise Center, St. Louis."
         ],
         "verdict": "More working against this one than for it; size down."
       },
@@ -151,9 +152,9 @@ window.PICKS_DATA = {
             "away": "5-6-2"
           },
           "Chicago Blackhawks": {
-            "overall": "12-14-2",
+            "overall": "12-15-2",
             "home": "8-6-1",
-            "away": "4-8-1"
+            "away": "4-9-1"
           }
         },
         "probables": {
@@ -161,44 +162,7 @@ window.PICKS_DATA = {
           "Chicago Blackhawks": "Drew Commesso"
         },
         "injuries": {
-          "St Louis Blues": [
-            {
-              "name": "Torey Krug",
-              "pos": "D",
-              "athleteId": "2952729",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2952729.png",
-              "status": "Injured Reserve",
-              "type": "Ankle",
-              "detail": "",
-              "returnDate": "2027-07-01",
-              "date": "2026-10-13T01:42Z",
-              "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
-            },
-            {
-              "name": "Dillon Dube",
-              "pos": "C",
-              "athleteId": "4063268",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4063268.png",
-              "status": "Injured Reserve",
-              "type": "Neck",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-04",
-              "date": "2026-10-10T21:13Z",
-              "note": "ir"
-            },
-            {
-              "name": "Tyler Tucker",
-              "pos": "D",
-              "athleteId": "4587904",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4587904.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Surgery",
-              "returnDate": "2026-12-12",
-              "date": "2026-09-30T19:39Z",
-              "note": "Tucker had arthroscopic knee surgery and will be re-assessed in six weeks, the team announced Wednesday."
-            }
-          ],
+          "St Louis Blues": [],
           "Chicago Blackhawks": [
             {
               "name": "Patrick Kane",
@@ -246,10 +210,10 @@ window.PICKS_DATA = {
             "gamesLast7": 2
           },
           "Chicago Blackhawks": {
-            "restDays": 4,
-            "b2b": false,
-            "lastGame": "2026-12-01",
-            "gamesLast7": 2
+            "restDays": 1,
+            "b2b": true,
+            "lastGame": "2026-12-04",
+            "gamesLast7": 3
           }
         },
         "weather": null,
@@ -292,7 +256,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": -112,
+        "loggedFair": 0.5989,
+        "currentOdds": -105,
+        "currentBook": "BetMGM",
+        "currentFair": 0.5,
+        "currentEdge": 0.0161,
+        "checkedAt": "2026-12-04T14:06:36.976Z",
+        "history": [
+          {
+            "at": "2026-12-03T20:35:59.649Z",
+            "odds": -112,
+            "fair": 0.5131
+          },
+          {
+            "at": "2026-12-04T14:06:36.976Z",
+            "odds": -105,
+            "fair": 0.5
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -337,27 +321,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": 102
+          "odds": 100
         },
         "moved": "toward",
-        "label": "The market (6 books) opened +2.5 (-155), now +1.5 (+102)"
+        "label": "The market (6 books) opened +2.5 (-155), now +1.5 (+100)"
       },
       "sgo": {
-        "at": "2026-12-04T13:31:19.352Z",
+        "at": "2026-12-04T14:06:36.976Z",
         "n": 6,
         "best": {
           "book": "BetMGM",
           "odds": -105
         },
-        "fair": 0.496,
-        "vendorFair": 0.495,
+        "fair": 0.4968,
+        "vendorFair": 0.5,
         "open": {
           "line": 2.5,
           "odds": -155
         },
         "now": {
           "line": 1.5,
-          "odds": 102
+          "odds": 100
         }
       },
       "sgoHistory": [
@@ -378,6 +362,15 @@ window.PICKS_DATA = {
           "odds": 102,
           "best": -105,
           "n": 6
+        },
+        {
+          "at": "2026-12-04T14:06:36.976Z",
+          "fair": 0.4968,
+          "vendorFair": 0.5,
+          "line": 1.5,
+          "odds": 100,
+          "best": -105,
+          "n": 6
         }
       ],
       "status": "pending",
@@ -392,6 +385,362 @@ window.PICKS_DATA = {
       "barParts": {
         "error": 0.0625,
         "units": 0.41,
+        "unit": "goals",
+        "gp": 28,
+        "floor": 0.03
+      },
+      "now": {
+        "at": "2026-12-04T14:06:36.976Z",
+        "odds": -105,
+        "book": "BetMGM",
+        "modelProb": 0.5283,
+        "edge": 0.0161,
+        "bar": 0.0653
+      },
+      "standing": "below",
+      "availability": null
+    },
+    {
+      "id": "218a62ec81-totals-Under",
+      "sport": "NHL",
+      "league": "NHL",
+      "sportKey": "icehockey_nhl",
+      "event": "San Jose Sharks @ New York Islanders",
+      "home": "New York Islanders",
+      "away": "San Jose Sharks",
+      "marketKey": "totals",
+      "outcome": {
+        "name": "Under",
+        "point": 6.5
+      },
+      "commence": "2026-12-05T00:10:00Z",
+      "start": "Today 7:10 PM ET",
+      "market": "Total",
+      "pick": "Under 6.5",
+      "odds": 104,
+      "book": "BetOnline.ag",
+      "prices": {
+        "DraftKings": -102,
+        "BetOnline.ag": 104,
+        "BetMGM": 100,
+        "BetRivers": -105,
+        "FanDuel": -102,
+        "theScore Bet": 100,
+        "Bovada": -103,
+        "Caesars": -104,
+        "Unibet": -135,
+        "ESPN BET": 100,
+        "PointsBet": -105
+      },
+      "pricesAt": "2026-12-04T14:06:36.976Z",
+      "books": 8,
+      "anchor": "Pinnacle",
+      "modelProb": 0.527,
+      "ev": 0.0751,
+      "confidence": "Lean",
+      "basis": "game",
+      "model": {
+        "margin": 0.9,
+        "total": 6.3,
+        "sd": 2.4,
+        "sdTotal": 2.3,
+        "gp": 28,
+        "gpHome": 28,
+        "gpAway": 31,
+        "thin": false,
+        "parts": {
+          "ratingHome": 0,
+          "ratingAway": -0.7,
+          "lastHome": -0.1,
+          "lastAway": -0.5,
+          "homeEdge": 0.24,
+          "rest": 0,
+          "injuriesHome": -0.3,
+          "injuriesAway": 0.2,
+          "scoringOut": 0,
+          "pace": 6.3
+        },
+        "reasons": {
+          "for": [
+            "Combined scoring 5.9 a game in New York Islanders's games, 6.6 in San Jose Sharks's (league average 6.3)",
+            "Projected total 6.3 against 6.5"
+          ],
+          "against": []
+        }
+      },
+      "marketFair": 0.4718,
+      "marketEdge": -0.0184,
+      "rationale": "Our probability at 6.5 is 52.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). BetOnline.ag offers +104, which implies only 49.0%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.7. Not graded against other books' prices; for reference the market makes it 47.2%.",
+      "factors": [
+        "Best price +104 at BetOnline.ag",
+        "Probability 52.7% from game data, not other books",
+        "Edge 3.7 points over the price, 0.7 past its bar of 3.0",
+        "Market reference 47.2%"
+      ],
+      "breakdown": {
+        "tier": "Lean",
+        "tierWhy": "Our probability for this side is 52.7%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 49.0%, so the edge is 3.7 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 0.7 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability at 6.5 is 52.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). BetOnline.ag offers +104, which implies only 49.0%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.7. Not graded against other books' prices; for reference the market makes it 47.2%.",
+        "support": [
+          "Combined scoring 5.9 a game in New York Islanders's games, 6.6 in San Jose Sharks's (league average 6.3).",
+          "Projected total 6.3 against 6.5.",
+          "Scorers out: Anthony Duclair (LW), lower body; Kyle Palmieri (C), knee; Ryan Pulock (D), shoulder and 4 more. Fewer healthy scorers leans under.",
+          "New York Islanders and San Jose Sharks on a back-to-back; tired legs lean under."
+        ],
+        "risks": [],
+        "notes": [
+          "Where the market sits: Pinnacle's de-vigged price makes this side 47.2% (-1.8 points against the best price). For reference only.",
+          "Market: DraftKings opened 6.5 (-122), now 6.5 (-102), moving against this side since the open.",
+          "Market: The market (8 books) opened 5.5 (+121), now 6.5 (+107), the consensus moving against this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Probable pitchers: Islanders Semyon Varlamov · Sharks Yaroslav Askarov.",
+          "Records: San Jose Sharks 12-17-2 · New York Islanders 14-9-5 · UBS Arena, Elmont."
+        ],
+        "verdict": "The game data lines up behind this side at this price."
+      },
+      "context": {
+        "espnEventId": "401892855",
+        "venue": "UBS Arena, Elmont",
+        "indoor": true,
+        "records": {
+          "New York Islanders": {
+            "overall": "14-9-5",
+            "home": "6-6-2",
+            "away": "8-3-3"
+          },
+          "San Jose Sharks": {
+            "overall": "12-17-2",
+            "home": "7-7-1",
+            "away": "5-10-1"
+          }
+        },
+        "probables": {
+          "New York Islanders": "Semyon Varlamov",
+          "San Jose Sharks": "Yaroslav Askarov"
+        },
+        "injuries": {
+          "New York Islanders": [
+            {
+              "name": "Anthony Duclair",
+              "pos": "LW",
+              "athleteId": "3042086",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042086.png",
+              "status": "Injured Reserve",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2026-12-30",
+              "date": "2026-11-30T00:38Z",
+              "note": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks."
+            },
+            {
+              "name": "Kyle Palmieri",
+              "pos": "C",
+              "athleteId": "5517",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5517.png",
+              "status": "Injured Reserve",
+              "type": "Knee",
+              "detail": "",
+              "returnDate": "2027-09-15",
+              "date": "2026-11-27T15:49Z",
+              "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
+            },
+            {
+              "name": "Ryan Pulock",
+              "pos": "D",
+              "athleteId": "3042019",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042019.png",
+              "status": "Out",
+              "type": "Shoulder",
+              "detail": "",
+              "returnDate": "2026-12-04",
+              "date": "2026-11-24T17:11Z",
+              "note": "Pulock (shoulder) is expected to miss 1-2 weeks, Andrew Gross of Newsday reports Tuesday."
+            }
+          ],
+          "San Jose Sharks": [
+            {
+              "name": "Kiefer Sherwood",
+              "pos": "LW",
+              "athleteId": "4391255",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4391255.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-04",
+              "date": "2026-12-03T16:03Z",
+              "note": "Sherwood (upper body) is sporting a regular jersey ahead of Thursday's matchup with the Rangers, Max Miller of NHL.com reports."
+            },
+            {
+              "name": "Igor Chernyshov",
+              "pos": "LW",
+              "athleteId": "5216907",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216907.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2026-12-08",
+              "date": "2026-11-15T23:51Z",
+              "note": "Head coach Ryan Warsofsky said Sunday that Chernyshov (upper body) is not close to returning to game action, per Curtis Pashelka of The San Jose Mercury News."
+            },
+            {
+              "name": "Quentin Musty",
+              "pos": "LW",
+              "athleteId": "5149209",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5149209.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2027-01-01",
+              "date": "2026-11-15T23:51Z",
+              "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports."
+            },
+            {
+              "name": "Kyle Keyser",
+              "pos": "G",
+              "athleteId": "4329962",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4329962.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2026-12-29",
+              "date": "2026-09-28T22:10Z",
+              "note": "Keyser (upper body) was placed on non-roster injured reserve by the Sharks on Monday, Curtis Pashelka of The San Jose Mercury News reports."
+            }
+          ]
+        },
+        "rest": {
+          "New York Islanders": {
+            "restDays": 1,
+            "b2b": true,
+            "lastGame": "2026-12-04",
+            "gamesLast7": 4
+          },
+          "San Jose Sharks": {
+            "restDays": 1,
+            "b2b": true,
+            "lastGame": "2026-12-04",
+            "gamesLast7": 3
+          }
+        },
+        "weather": null,
+        "broadcast": "ESPN+",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 136,
+              "away": -162
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -118,
+              "under": -102
+            },
+            "ml": {
+              "home": -180,
+              "away": 150
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 130,
+              "away": -155
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": 102,
+              "under": -122
+            },
+            "ml": {
+              "home": -185,
+              "away": 154
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": null,
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": 6.5,
+          "odds": -122,
+          "fair": 0.5260865852617197
+        },
+        "now": {
+          "line": 6.5,
+          "odds": -102,
+          "fair": 0.4826358742837298
+        },
+        "moved": "away",
+        "label": "DraftKings opened 6.5 (-122), now 6.5 (-102)"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-12-04T14:06:36.976Z",
+          "line": 6.5,
+          "odds": -102,
+          "fair": 0.4826
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 8,
+        "open": {
+          "line": 5.5,
+          "odds": 121
+        },
+        "now": {
+          "line": 6.5,
+          "odds": 107
+        },
+        "moved": "away",
+        "label": "The market (8 books) opened 5.5 (+121), now 6.5 (+107)"
+      },
+      "sgo": {
+        "at": "2026-12-04T14:06:36.976Z",
+        "n": 8,
+        "best": {
+          "book": "BetMGM",
+          "odds": 100
+        },
+        "fair": 0.4907,
+        "vendorFair": 0.4831,
+        "open": {
+          "line": 5.5,
+          "odds": 121
+        },
+        "now": {
+          "line": 6.5,
+          "odds": 107
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-12-04T14:06:36.976Z",
+          "fair": 0.4907,
+          "vendorFair": 0.4831,
+          "line": 6.5,
+          "odds": 107,
+          "best": 100,
+          "n": 8
+        }
+      ],
+      "status": "pending",
+      "started": false,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-12-04T14:06:36.976Z",
+      "valueTo": 102,
+      "bar": 0.03,
+      "past": 0.0068,
+      "barParts": {
+        "error": 0.027,
+        "units": 0.16,
         "unit": "goals",
         "gp": 28,
         "floor": 0.03
