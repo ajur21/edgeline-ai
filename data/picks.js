@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-03T20:35:59.649Z",
-  "trackedAt": "2026-12-04T09:34:09.674Z",
+  "trackedAt": "2026-12-04T13:31:19.352Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -56,15 +56,16 @@ window.PICKS_DATA = {
       "odds": -112,
       "book": "DraftKings",
       "prices": {
-        "DraftKings": -112,
-        "BetMGM": -118,
+        "DraftKings": -110,
+        "BetMGM": -105,
         "BetRivers": -121,
-        "FanDuel": -118,
+        "FanDuel": -108,
         "theScore Bet": -115,
         "Caesars": -112,
-        "ESPN BET": -115
+        "ESPN BET": -105,
+        "Bovada": -108
       },
-      "pricesAt": "2026-12-03T20:35:59.649Z",
+      "pricesAt": "2026-12-04T13:31:19.352Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.5989,
@@ -120,7 +121,8 @@ window.PICKS_DATA = {
         "price": "Our probability at +1.5 is 59.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.7 for the home side). DraftKings offers -112, which implies only 52.8%. Its bar is 6.3 points: the model's own margin of error on this side, with 28 games behind the thinner team (±0.41 goals on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 51.3%.",
         "support": [
           "Chicago Blackhawks trending: last five +1.6 vs -1 on the season.",
-          "Chicago Blackhawks are rested (4 days)."
+          "Chicago Blackhawks are rested (4 days).",
+          "A better price is available now: -105 at BetMGM."
         ],
         "risks": [
           "St Louis Blues rate 0 a game over 28 (14-14), Chicago Blackhawks -0.4 over 28 (12-16); last season -0.3 and -0.8 a game.",
@@ -130,8 +132,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 51.3% (-1.5 points against the best price). For reference only.",
-          "Market: DraftKings opened +1.5 (-112), now +1.5 (-115), moving toward this side since the open.",
-          "Market: The market (5 books) opened +2.5 (-155), now +1.5 (-106), the consensus moving toward this side since the open.",
+          "Market: DraftKings opened +1.5 (-112), now +1.5 (-110), moving against this side since the open.",
+          "Market: The market (6 books) opened +2.5 (-155), now +1.5 (+102), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Blues Joel Hofer · Blackhawks Drew Commesso.",
           "Records: Chicago Blackhawks 12-14-2 · St Louis Blues 14-11-3 · Enterprise Center, St. Louis."
@@ -257,8 +259,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -105,
-              "away": -115
+              "home": -110,
+              "away": -110
             },
             "total": 6.5,
             "totalOdds": {
@@ -300,11 +302,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -115,
-          "fair": 0.5108342361863488
+          "odds": -110,
+          "fair": 0.5
         },
-        "moved": "toward",
-        "label": "DraftKings opened +1.5 (-112), now +1.5 (-115)"
+        "moved": "away",
+        "label": "DraftKings opened +1.5 (-112), now +1.5 (-110)"
       },
       "dkHistory": [
         {
@@ -318,38 +320,44 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": -115,
           "fair": 0.5108
+        },
+        {
+          "at": "2026-12-04T13:31:19.352Z",
+          "line": 1.5,
+          "odds": -110,
+          "fair": 0.5
         }
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 5,
+        "n": 6,
         "open": {
           "line": 2.5,
           "odds": -155
         },
         "now": {
           "line": 1.5,
-          "odds": -106
+          "odds": 102
         },
         "moved": "toward",
-        "label": "The market (5 books) opened +2.5 (-155), now +1.5 (-106)"
+        "label": "The market (6 books) opened +2.5 (-155), now +1.5 (+102)"
       },
       "sgo": {
-        "at": "2026-12-03T20:35:59.649Z",
-        "n": 5,
+        "at": "2026-12-04T13:31:19.352Z",
+        "n": 6,
         "best": {
-          "book": "DraftKings",
-          "odds": -112
+          "book": "BetMGM",
+          "odds": -105
         },
-        "fair": 0.5108,
-        "vendorFair": 0.5146,
+        "fair": 0.496,
+        "vendorFair": 0.495,
         "open": {
           "line": 2.5,
           "odds": -155
         },
         "now": {
           "line": 1.5,
-          "odds": -106
+          "odds": 102
         }
       },
       "sgoHistory": [
@@ -361,6 +369,15 @@ window.PICKS_DATA = {
           "odds": -106,
           "best": -112,
           "n": 5
+        },
+        {
+          "at": "2026-12-04T13:31:19.352Z",
+          "fair": 0.496,
+          "vendorFair": 0.495,
+          "line": 1.5,
+          "odds": 102,
+          "best": -105,
+          "n": 6
         }
       ],
       "status": "pending",

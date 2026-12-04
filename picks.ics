@@ -2256,7 +2256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cb7bf8f46c-spreads-Chicago-Blackhawks@edgeline
-DTSTAMP:20261203T203559Z
+DTSTAMP:20261204T133119Z
 DTSTART:20261205T011000Z
 DTEND:20261205T041000Z
 SUMMARY:Chicago Blackhawks +1.5 -112 at DraftKings · Low
@@ -2271,20 +2271,21 @@ DESCRIPTION:NHL · Chicago Blackhawks @ St Louis Blues · Fri Dec 4\, 8:10
  hinner team (±0.41 goals on the margin). It clears it by 0.8. Not graded 
  against other books' prices\; for reference the market makes it 51.3%.\nWh
  at supports it:\n- Chicago Blackhawks trending: last five +1.6 vs -1 on th
- e season.\n- Chicago Blackhawks are rested (4 days).\nWhat could go wrong:
- \n- St Louis Blues rate 0 a game over 28 (14-14)\, Chicago Blackhawks -0.4
-  over 28 (12-16)\; last season -0.3 and -0.8 a game.\n- Home edge +0.2 for
-  St Louis Blues.\n- Chicago Blackhawks without Patrick Kane (RW)\, Connor 
- Bedard (C)\, Bowen Byram (D) (+0.2).\n- Projected margin -0.7 for Chicago 
- Blackhawks against +1.5.\nVerdict: More working against this one than for 
- it\; size down.\nPrices: DraftKings -112\, Caesars -112\, theScore Bet -11
- 5\, ESPN BET -115\, BetMGM -118 and 2 more.\nFull breakdown: https://ajur2
- 1.github.io/edgeline-ai/picks.html#cb7bf8f46c-spreads-Chicago-Blackhawks
+ e season.\n- Chicago Blackhawks are rested (4 days).\n- A better price is 
+ available now: -105 at BetMGM.\nWhat could go wrong:\n- St Louis Blues rat
+ e 0 a game over 28 (14-14)\, Chicago Blackhawks -0.4 over 28 (12-16)\; las
+ t season -0.3 and -0.8 a game.\n- Home edge +0.2 for St Louis Blues.\n- Ch
+ icago Blackhawks without Patrick Kane (RW)\, Connor Bedard (C)\, Bowen Byr
+ am (D) (+0.2).\n- Projected margin -0.7 for Chicago Blackhawks against +1.
+ 5.\nVerdict: More working against this one than for it\; size down.\nPrice
+ s: BetMGM -105\, ESPN BET -105\, FanDuel -108\, Bovada -108\, DraftKings -
+ 110 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pick
+ s.html#cb7bf8f46c-spreads-Chicago-Blackhawks
 LOCATION:Enterprise Center\, St. Louis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#cb7bf8f46c-spreads-Chic
  ago-Blackhawks
 CATEGORIES:NHL
-LAST-MODIFIED:20261203T203559Z
+LAST-MODIFIED:20261204T133119Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
