@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-04T20:35:46.089Z",
+  "trackedAt": "2026-12-04T22:24:51.817Z",
   "playOfDay": {
     "kind": "prop",
     "id": "prop-NBA-401909451-4845367-ast-over-6.5",
@@ -331,7 +332,7 @@ window.PICKS_DATA = {
             "spread": -1.5,
             "spreadOdds": {
               "home": 100,
-              "away": -140
+              "away": -135
             },
             "total": 2.5,
             "totalOdds": {
@@ -339,7 +340,7 @@ window.PICKS_DATA = {
               "under": 125
             },
             "ml": {
-              "home": -260,
+              "home": -270,
               "away": 700
             },
             "draw": 400
@@ -374,7 +375,7 @@ window.PICKS_DATA = {
         "now": {
           "line": null,
           "odds": 700,
-          "fair": 0.11936339522546419
+          "fair": 0.1185137732222934
         },
         "moved": "away",
         "label": "DraftKings opened +550, now +700"
@@ -1693,16 +1694,16 @@ window.PICKS_DATA = {
       "odds": -112,
       "book": "DraftKings",
       "prices": {
-        "DraftKings": -110,
+        "DraftKings": -105,
         "BetMGM": -102,
         "BetRivers": -121,
         "FanDuel": -106,
         "theScore Bet": -115,
         "Caesars": -102,
         "ESPN BET": -105,
-        "Bovada": -103
+        "Bovada": 100
       },
-      "pricesAt": "2026-12-04T20:35:46.089Z",
+      "pricesAt": "2026-12-04T22:24:51.817Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.5989,
@@ -1759,7 +1760,7 @@ window.PICKS_DATA = {
         "support": [
           "Chicago Blackhawks trending: last five +1.6 vs -1 on the season.",
           "Chicago Blackhawks are rested (4 days).",
-          "A better price is available now: -102 at BetMGM."
+          "A better price is available now: +100 at Bovada."
         ],
         "risks": [
           "St Louis Blues rate 0 a game over 28 (14-14), Chicago Blackhawks -0.4 over 28 (12-16); last season -0.3 and -0.8 a game.",
@@ -1771,8 +1772,8 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 51.3% (-1.5 points against the best price). For reference only.",
           "Market: the sharp line has moved away since it was logged (51.3% → 48.6%).",
-          "Market: DraftKings opened +1.5 (-112), now +1.5 (-110), moving against this side since the open.",
-          "Market: The market (6 books) opened +2.5 (-155), now +1.5 (+102), the consensus moving toward this side since the open.",
+          "Market: DraftKings opened +1.5 (-112), now +1.5 (-105), moving against this side since the open.",
+          "Market: The market (6 books) opened +2.5 (-155), now +1.5 (+104), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Blues Joel Hofer · Blackhawks Drew Commesso.",
           "Records: Chicago Blackhawks 12-15-2 · St Louis Blues 14-11-3 · Enterprise Center, St. Louis."
@@ -1861,13 +1862,13 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -110,
-              "away": -110
+              "home": -115,
+              "away": -105
             },
             "total": 6.5,
             "totalOdds": {
-              "over": 110,
-              "under": -130
+              "over": 114,
+              "under": -135
             },
             "ml": {
               "home": -290,
@@ -1929,11 +1930,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -110,
-          "fair": 0.5
+          "odds": -105,
+          "fair": 0.4891657638136511
         },
         "moved": "away",
-        "label": "DraftKings opened +1.5 (-112), now +1.5 (-110)"
+        "label": "DraftKings opened +1.5 (-112), now +1.5 (-105)"
       },
       "dkHistory": [
         {
@@ -1953,6 +1954,12 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": -110,
           "fair": 0.5
+        },
+        {
+          "at": "2026-12-04T22:24:51.817Z",
+          "line": 1.5,
+          "odds": -105,
+          "fair": 0.4892
         }
       ],
       "mkt": {
@@ -1964,27 +1971,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": 102
+          "odds": 104
         },
         "moved": "toward",
-        "label": "The market (6 books) opened +2.5 (-155), now +1.5 (+102)"
+        "label": "The market (6 books) opened +2.5 (-155), now +1.5 (+104)"
       },
       "sgo": {
-        "at": "2026-12-04T20:35:46.089Z",
+        "at": "2026-12-04T22:24:51.817Z",
         "n": 6,
         "best": {
-          "book": "BetMGM",
-          "odds": -102
+          "book": "Bovada",
+          "odds": 100
         },
-        "fair": 0.4889,
-        "vendorFair": 0.495,
+        "fair": 0.486,
+        "vendorFair": 0.4902,
         "open": {
           "line": 2.5,
           "odds": -155
         },
         "now": {
           "line": 1.5,
-          "odds": 102
+          "odds": 104
         }
       },
       "sgoHistory": [
@@ -2022,6 +2029,15 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": 102,
           "best": -102,
+          "n": 6
+        },
+        {
+          "at": "2026-12-04T22:24:51.817Z",
+          "fair": 0.486,
+          "vendorFair": 0.4902,
+          "line": 1.5,
+          "odds": 104,
+          "best": 100,
           "n": 6
         }
       ],
@@ -2451,19 +2467,19 @@ window.PICKS_DATA = {
       "odds": 104,
       "book": "BetOnline.ag",
       "prices": {
-        "DraftKings": -102,
+        "DraftKings": -105,
         "BetOnline.ag": 104,
         "BetMGM": -102,
         "BetRivers": -105,
         "FanDuel": -102,
         "theScore Bet": 100,
-        "Bovada": 100,
+        "Bovada": -103,
         "Caesars": -102,
-        "Unibet": -133,
+        "Unibet": -135,
         "ESPN BET": -105,
-        "PointsBet": 100
+        "PointsBet": -105
       },
-      "pricesAt": "2026-12-04T20:35:46.089Z",
+      "pricesAt": "2026-12-04T22:24:51.817Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.527,
@@ -2522,8 +2538,8 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 47.2% (-1.8 points against the best price). For reference only.",
           "Market: the sharp line has moved toward this side since it was logged (47.2% → 49.0%).",
-          "Market: DraftKings opened 6.5 (-122), now 6.5 (-102), moving against this side since the open.",
-          "Market: The market (8 books) opened 5.5 (+121), now 6.5 (+107), the consensus moving against this side since the open.",
+          "Market: DraftKings opened 6.5 (-122), now 6.5 (-105), moving against this side since the open.",
+          "Market: The market (8 books) opened 5.5 (+121), now 6.5 (+104), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Islanders Semyon Varlamov · Sharks Yaroslav Askarov.",
           "Records: San Jose Sharks 12-17-2 · New York Islanders 14-9-5 · UBS Arena, Elmont."
@@ -2654,8 +2670,8 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -118,
-              "under": -102
+              "over": -115,
+              "under": -105
             },
             "ml": {
               "home": -162,
@@ -2712,11 +2728,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 6.5,
-          "odds": -102,
-          "fair": 0.4826358742837298
+          "odds": -105,
+          "fair": 0.4891657638136511
         },
         "moved": "away",
-        "label": "DraftKings opened 6.5 (-122), now 6.5 (-102)"
+        "label": "DraftKings opened 6.5 (-122), now 6.5 (-105)"
       },
       "dkHistory": [
         {
@@ -2724,6 +2740,12 @@ window.PICKS_DATA = {
           "line": 6.5,
           "odds": -102,
           "fair": 0.4826
+        },
+        {
+          "at": "2026-12-04T22:24:51.817Z",
+          "line": 6.5,
+          "odds": -105,
+          "fair": 0.4892
         }
       ],
       "mkt": {
@@ -2735,27 +2757,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 6.5,
-          "odds": 107
+          "odds": 104
         },
         "moved": "away",
-        "label": "The market (8 books) opened 5.5 (+121), now 6.5 (+107)"
+        "label": "The market (8 books) opened 5.5 (+121), now 6.5 (+104)"
       },
       "sgo": {
-        "at": "2026-12-04T20:35:46.089Z",
+        "at": "2026-12-04T22:24:51.817Z",
         "n": 8,
         "best": {
-          "book": "Bovada",
-          "odds": 100
+          "book": "BetMGM",
+          "odds": -102
         },
-        "fair": 0.4894,
-        "vendorFair": 0.4831,
+        "fair": 0.4929,
+        "vendorFair": 0.4902,
         "open": {
           "line": 5.5,
           "odds": 121
         },
         "now": {
           "line": 6.5,
-          "odds": 107
+          "odds": 104
         }
       },
       "sgoHistory": [
@@ -2775,6 +2797,15 @@ window.PICKS_DATA = {
           "line": 6.5,
           "odds": 107,
           "best": 100,
+          "n": 8
+        },
+        {
+          "at": "2026-12-04T22:24:51.817Z",
+          "fair": 0.4929,
+          "vendorFair": 0.4902,
+          "line": 6.5,
+          "odds": 104,
+          "best": -102,
           "n": 8
         }
       ],
@@ -2827,17 +2858,17 @@ window.PICKS_DATA = {
       "prices": {
         "DraftKings": 102,
         "BetOnline.ag": 112,
-        "BetMGM": 105,
+        "BetMGM": 100,
         "BetRivers": -106,
         "FanDuel": -102,
         "theScore Bet": 105,
         "Bovada": 107,
         "Caesars": 100,
-        "Unibet": -135,
-        "ESPN BET": 105,
+        "Unibet": -130,
+        "ESPN BET": 100,
         "PointsBet": 100
       },
-      "pricesAt": "2026-12-04T20:35:46.089Z",
+      "pricesAt": "2026-12-04T22:24:51.817Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.5069,
@@ -3118,13 +3149,13 @@ window.PICKS_DATA = {
         "label": "The market (8 books) opened 5.5 (+168), now 6.5 (+109)"
       },
       "sgo": {
-        "at": "2026-12-04T20:35:46.089Z",
+        "at": "2026-12-04T22:24:51.817Z",
         "n": 8,
         "best": {
           "book": "Bovada",
           "odds": 107
         },
-        "fair": 0.4812,
+        "fair": 0.4831,
         "vendorFair": 0.4785,
         "open": {
           "line": 5.5,
@@ -3139,6 +3170,15 @@ window.PICKS_DATA = {
         {
           "at": "2026-12-04T20:35:46.089Z",
           "fair": 0.4812,
+          "vendorFair": 0.4785,
+          "line": 6.5,
+          "odds": 109,
+          "best": 107,
+          "n": 8
+        },
+        {
+          "at": "2026-12-04T22:24:51.817Z",
+          "fair": 0.4831,
           "vendorFair": 0.4785,
           "line": 6.5,
           "odds": 109,

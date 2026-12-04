@@ -2256,7 +2256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-04@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261204T222451Z
 DTSTART:20261205T000000Z
 DTEND:20261205T053000Z
 SUMMARY:Parlay lean of the day: 2 legs +289 at Caesars
@@ -2267,7 +2267,7 @@ DESCRIPTION:All legs priced at Caesars. Fair 29.1%\, implied 25.7%\, EV +13
  21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261204T222451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2278,7 +2278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:218a62ec81-totals-Under@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261204T222451Z
 DTSTART:20261205T001000Z
 DTEND:20261205T031000Z
 SUMMARY:Under 6.5 +104 at BetOnline.ag · Low
@@ -2297,13 +2297,13 @@ DESCRIPTION:NHL · San Jose Sharks @ New York Islanders · Fri Dec 4\, 7:10
  ody\; Kyle Palmieri (C)\, knee and 3 more. Fewer healthy scorers leans und
  er.\n- New York Islanders and San Jose Sharks on a back-to-back\; tired le
  gs lean under.\nVerdict: The game data lines up behind this side at this p
- rice.\nPrices: BetOnline.ag +104\, theScore Bet +100\, Bovada +100\, Point
- sBet +100\, DraftKings -102 and 6 more.\nFull breakdown: https://ajur21.gi
- thub.io/edgeline-ai/picks.html#218a62ec81-totals-Under
+ rice.\nPrices: BetOnline.ag +104\, theScore Bet +100\, BetMGM -102\, FanDu
+ el -102\, Caesars -102 and 6 more.\nFull breakdown: https://ajur21.github.
+ io/edgeline-ai/picks.html#218a62ec81-totals-Under
 LOCATION:UBS Arena\, Elmont
 URL:https://ajur21.github.io/edgeline-ai/picks.html#218a62ec81-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261204T222451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2314,7 +2314,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb7bf8f46c-spreads-Chicago-Blackhawks@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261204T222451Z
 DTSTART:20261205T011000Z
 DTEND:20261205T041000Z
 SUMMARY:Chicago Blackhawks +1.5 -112 at DraftKings · Low
@@ -2330,22 +2330,22 @@ DESCRIPTION:NHL · Chicago Blackhawks @ St Louis Blues · Fri Dec 4\, 8:10
  against other books' prices\; for reference the market makes it 51.3%.\nWh
  at supports it:\n- Chicago Blackhawks trending: last five +1.6 vs -1 on th
  e season.\n- Chicago Blackhawks are rested (4 days).\n- A better price is 
- available now: -102 at BetMGM.\nWhat could go wrong:\n- St Louis Blues rat
+ available now: +100 at Bovada.\nWhat could go wrong:\n- St Louis Blues rat
  e 0 a game over 28 (14-14)\, Chicago Blackhawks -0.4 over 28 (12-16)\; las
  t season -0.3 and -0.8 a game.\n- Home edge +0.2 for St Louis Blues.\n- Ch
  icago Blackhawks without Patrick Kane (RW)\, Connor Bedard (C)\, Bowen Byr
  am (D) (+0.2).\n- Projected margin -0.7 for Chicago Blackhawks against +1.
  5.\n- At current prices our edge is 2.3 points\, under its bar of 6.5 poin
  ts\; the pick stays posted and is graded at the price it was posted at.\nV
- erdict: More working against this one than for it\; size down.\nPrices: Be
- tMGM -102\, Caesars -102\, Bovada -103\, ESPN BET -105\, FanDuel -106 and 
- 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#c
- b7bf8f46c-spreads-Chicago-Blackhawks
+ erdict: More working against this one than for it\; size down.\nPrices: Bo
+ vada +100\, BetMGM -102\, Caesars -102\, DraftKings -105\, ESPN BET -105 a
+ nd 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
+ l#cb7bf8f46c-spreads-Chicago-Blackhawks
 LOCATION:Enterprise Center\, St. Louis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#cb7bf8f46c-spreads-Chic
  ago-Blackhawks
 CATEGORIES:NHL
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261204T222451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2356,7 +2356,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5752b61ba3-totals-Under@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261204T222451Z
 DTSTART:20261205T021000Z
 DTEND:20261205T051000Z
 SUMMARY:Under 6.5 +112 at BetOnline.ag · Low
@@ -2375,13 +2375,13 @@ DESCRIPTION:NHL · Buffalo Sabres @ Vancouver Canucks · Fri Dec 4\, 9:10 P
  as Pettersson (C)\, upper body and 4 more. Fewer healthy scorers leans und
  er.\n- Buffalo Sabres on a back-to-back\; tired legs lean under.\nVerdict:
   The game data lines up behind this side at this price.\nPrices: BetOnline
- .ag +112\, Bovada +107\, BetMGM +105\, theScore Bet +105\, ESPN BET +105 a
- nd 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
- l#5752b61ba3-totals-Under
+ .ag +112\, Bovada +107\, theScore Bet +105\, DraftKings +102\, BetMGM +100
+  and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.h
+ tml#5752b61ba3-totals-Under
 LOCATION:Rogers Arena\, Vancouver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#5752b61ba3-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261204T222451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
