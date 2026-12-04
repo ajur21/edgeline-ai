@@ -52032,9 +52032,9 @@
    "FanDuel": 128,
    "theScore Bet": 125,
    "BetMGM": 130,
-   "Bovada": 127,
-   "Caesars": 128,
-   "ESPN BET": 125,
+   "Bovada": 133,
+   "Caesars": 130,
+   "ESPN BET": 135,
    "PointsBet": 130
   },
   "books": 8,
@@ -52347,7 +52347,8 @@
     "Buffalo Sabres without Noah Ostlund (C), Tyson Kozak (C) (+0.2).",
     "Buffalo Sabres have Zach Benson (LW) listed day-to-day or questionable.",
     "Projected margin +0.1 for Calgary Flames.",
-    "A better price is now available: +132 at BetRivers."
+    "A better price is now available: +132 at BetRivers.",
+    "A better price is available now: +135 at ESPN BET."
    ],
    "risks": [
     "Calgary Flames rate -0.4 a game over 29 (12-17), Buffalo Sabres 0 over 27 (11-16); last season -0.6 and +0.6 a game.",
@@ -52368,22 +52369,22 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "LtH0cCsYyIHiQL45Y0C0",
-   "at": "2026-12-03T20:35:59.649Z",
+   "at": "2026-12-04T00:30:01.136Z",
    "books": {
     "DraftKings": 130,
-    "Caesars": 128,
+    "Caesars": 130,
     "FanDuel": 128,
-    "ESPN BET": 125,
+    "ESPN BET": 135,
     "BetMGM": 130,
-    "Bovada": 127,
+    "Bovada": 133,
     "PointsBet": 130
    },
    "n": 7,
    "best": {
-    "book": "DraftKings",
-    "odds": 130
+    "book": "ESPN BET",
+    "odds": 135
    },
-   "fair": 0.4214,
+   "fair": 0.4163,
    "fairBooks": 7,
    "vendor": {
     "line": null,
@@ -52402,7 +52403,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-03T20:35:59.649Z",
+  "pricesAt": "2026-12-04T00:30:01.136Z",
   "sgoHistory": [
    {
     "at": "2026-12-02T20:36:23.709Z",
@@ -52438,6 +52439,15 @@
     "line": null,
     "odds": 139,
     "best": 130,
+    "n": 7
+   },
+   {
+    "at": "2026-12-04T00:30:01.136Z",
+    "fair": 0.4163,
+    "vendorFair": 0.4184,
+    "line": null,
+    "odds": 139,
+    "best": 135,
     "n": 7
    }
   ],
@@ -52984,8 +52994,8 @@
    "FanDuel": -122,
    "theScore Bet": -120,
    "BetMGM": -120,
-   "Bovada": -125,
-   "Caesars": -120,
+   "Bovada": -120,
+   "Caesars": -122,
    "ESPN BET": -120,
    "PointsBet": -120
   },
@@ -53225,13 +53235,13 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 205,
-      "away": -250
+      "home": 195,
+      "away": -238
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -108,
-      "under": -112
+      "over": -110,
+      "under": -110
      },
      "ml": {
       "home": -118,
@@ -53296,10 +53306,10 @@
    },
    "now": {
     "line": null,
-    "odds": -110
+    "odds": -109
    },
    "moved": "toward",
-   "label": "The market (7 books) opened +2939, now -110"
+   "label": "The market (7 books) opened +2939, now -109"
   },
   "breakdown": {
    "tier": "Lean",
@@ -53321,7 +53331,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 52.2% (-0.2 points against the best price). For reference only.",
     "Market: DraftKings opened -142, now -118, moving against this side since the open.",
-    "Market: The market (7 books) opened +2939, now -110, the consensus moving toward this side since the open.",
+    "Market: The market (7 books) opened +2939, now -109, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Oilers Devon Levi · Capitals Logan Thompson.",
     "Records: Washington Capitals 13-12-0 · Edmonton Oilers 19-7-4 · Rogers Place, Edmonton."
@@ -53332,14 +53342,14 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "J9zba0JIusZTe70PuawJ",
-   "at": "2026-12-03T20:35:59.649Z",
+   "at": "2026-12-04T00:30:01.136Z",
    "books": {
     "DraftKings": -118,
-    "Caesars": -120,
+    "Caesars": -122,
     "FanDuel": -122,
     "ESPN BET": -120,
     "BetMGM": -120,
-    "Bovada": -125,
+    "Bovada": -120,
     "PointsBet": -120
    },
    "n": 7,
@@ -53347,12 +53357,12 @@
     "book": "DraftKings",
     "odds": -118
    },
-   "fair": 0.5234,
+   "fair": 0.5229,
    "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": -110,
-    "fair": 0.5238,
+    "odds": -109,
+    "fair": 0.5215,
     "sameLine": true
    },
    "open": {
@@ -53361,12 +53371,12 @@
    },
    "now": {
     "line": null,
-    "odds": -110
+    "odds": -109
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-03T20:35:59.649Z",
+  "pricesAt": "2026-12-04T00:30:01.136Z",
   "sgoHistory": [
    {
     "at": "2026-12-02T20:36:23.709Z",
@@ -53401,6 +53411,15 @@
     "vendorFair": 0.5238,
     "line": null,
     "odds": -110,
+    "best": -118,
+    "n": 7
+   },
+   {
+    "at": "2026-12-04T00:30:01.136Z",
+    "fair": 0.5229,
+    "vendorFair": 0.5215,
+    "line": null,
+    "odds": -109,
     "best": -118,
     "n": 7
    }

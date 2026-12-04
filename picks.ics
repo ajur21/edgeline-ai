@@ -2184,11 +2184,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:parlay-2026-12-03@edgeline
+DTSTAMP:20261204T003001Z
+DTSTART:20261204T001000Z
+DTEND:20261204T041500Z
+SUMMARY:Parlay lean of the day: 2 legs +232 at FanDuel
+DESCRIPTION:All legs priced at FanDuel. Fair 34.4%\, implied 30.1%\, EV +14
+ .1% per unit.\n- NHL: Over 5.5 -114 · New Jersey Devils @ Ottawa Senators
+ \n- NFL: Kyren Williams over 9.5 carries -130 · Kansas City Chiefs @ Los 
+ Angeles Rams\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.h
+ tml#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261204T003001Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +232 at FanDuel
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:235055b997-h2h-Toronto-Maple-Leafs@edgeline
 DTSTAMP:20261203T203559Z
 DTSTART:20261204T001000Z
 DTEND:20261204T031000Z
-SUMMARY:Toronto Maple Leafs ML +133 at Bovada · Low
+SUMMARY:Toronto Maple Leafs ML +133 at Bovada · in play
 DESCRIPTION:NHL · Florida Panthers @ Toronto Maple Leafs · Thu Dec 3\, 7:
  10 PM ET\nMoneyline: Toronto Maple Leafs ML at +133 (Bovada). Our probabil
  ity 50.3% from game data\, the price implies 42.9%\, edge +7.4 pts\, EV +1
@@ -2219,18 +2241,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261203T203559Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Toronto Maple Leafs ML +133 at Bovada · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0375b6f5d1-totals-Over@edgeline
 DTSTAMP:20261203T203559Z
 DTSTART:20261204T001000Z
 DTEND:20261204T031000Z
-SUMMARY:Lean of the day: Over 5.5 -114 at FanDuel · Medium
+SUMMARY:Over 5.5 -114 at FanDuel · in play
 DESCRIPTION:NHL · New Jersey Devils @ Ottawa Senators · Thu Dec 3\, 7:10 
  PM ET\nTotal: Over 5.5 at -114 (FanDuel). Our probability 58.8% from game 
  data\, the price implies 53.3%\, edge +5.6 pts\, EV +10.4% per unit. Confi
@@ -2254,37 +2271,10 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261203T203559Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Over 5.5 -114 at FanDuel · Medium
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-12-03@edgeline
-DTSTAMP:20261203T203559Z
-DTSTART:20261204T001000Z
-DTEND:20261204T041500Z
-SUMMARY:Parlay lean of the day: 2 legs +232 at FanDuel
-DESCRIPTION:All legs priced at FanDuel. Fair 34.4%\, implied 30.1%\, EV +14
- .1% per unit.\n- NHL: Over 5.5 -114 · New Jersey Devils @ Ottawa Senators
- \n- NFL: Kyren Williams over 9.5 carries -130 · Kansas City Chiefs @ Los 
- Angeles Rams\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.h
- tml#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261203T203559Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +232 at FanDuel
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b41e3393a8-h2h-Calgary-Flames@edgeline
-DTSTAMP:20261203T203559Z
+DTSTAMP:20261204T003001Z
 DTSTART:20261204T011000Z
 DTEND:20261204T041000Z
 SUMMARY:Calgary Flames ML +130 at Bovada · Low
@@ -2302,19 +2292,20 @@ DESCRIPTION:NHL · Buffalo Sabres @ Calgary Flames · Thu Dec 3\, 8:10 PM E
  for Calgary Flames.\n- Buffalo Sabres without Noah Ostlund (C)\, Tyson Koz
  ak (C) (+0.2).\n- Buffalo Sabres have Zach Benson (LW) listed day-to-day o
  r questionable.\n- Projected margin +0.1 for Calgary Flames.\n- A better p
- rice is now available: +132 at BetRivers.\nWhat could go wrong:\n- Calgary
-  Flames rate -0.4 a game over 29 (12-17)\, Buffalo Sabres 0 over 27 (11-16
- )\; last season -0.6 and +0.6 a game.\n- Buffalo Sabres trending: last fiv
- e +0.6 vs -0.4 on the season.\n- Calgary Flames have Brennan Othmann (LW) 
- listed day-to-day or questionable.\nVerdict: The game data lines up behind
-  this side at this price.\nPrices: DraftKings +130\, BetMGM +130\, PointsB
- et +130\, FanDuel +128\, Caesars +128 and 5 more.\nFull breakdown: https:/
- /ajur21.github.io/edgeline-ai/picks.html#b41e3393a8-h2h-Calgary-Flames
+ rice is now available: +132 at BetRivers.\n- A better price is available n
+ ow: +135 at ESPN BET.\nWhat could go wrong:\n- Calgary Flames rate -0.4 a 
+ game over 29 (12-17)\, Buffalo Sabres 0 over 27 (11-16)\; last season -0.6
+  and +0.6 a game.\n- Buffalo Sabres trending: last five +0.6 vs -0.4 on th
+ e season.\n- Calgary Flames have Brennan Othmann (LW) listed day-to-day or
+  questionable.\nVerdict: The game data lines up behind this side at this p
+ rice.\nPrices: ESPN BET +135\, Bovada +133\, DraftKings +130\, BetMGM +130
+ \, Caesars +130 and 5 more.\nFull breakdown: https://ajur21.github.io/edge
+ line-ai/picks.html#b41e3393a8-h2h-Calgary-Flames
 LOCATION:Scotiabank Saddledome\, Calgary
 URL:https://ajur21.github.io/edgeline-ai/picks.html#b41e3393a8-h2h-Calgary-
  Flames
 CATEGORIES:NHL
-LAST-MODIFIED:20261203T203559Z
+LAST-MODIFIED:20261204T003001Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2325,7 +2316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dd28115fbb-h2h-Edmonton-Oilers@edgeline
-DTSTAMP:20261203T203559Z
+DTSTAMP:20261204T003001Z
 DTSTART:20261204T011000Z
 DTEND:20261204T041000Z
 SUMMARY:Edmonton Oilers ML -110 at BetOnline.ag · Low
@@ -2350,14 +2341,14 @@ DESCRIPTION:NHL · Washington Capitals @ Edmonton Oilers · Thu Dec 3\, 8:1
  \n- At current prices our edge is 5.1 points\, under its bar of 6.7 points
  \; the pick stays posted and is graded at the price it was posted at.\nVer
  dict: More working against this one than for it\; size down.\nPrices: BetO
- nline.ag -110\, DraftKings -118\, theScore Bet -120\, BetMGM -120\, Caesar
- s -120 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/p
- icks.html#dd28115fbb-h2h-Edmonton-Oilers
+ nline.ag -110\, DraftKings -118\, theScore Bet -120\, BetMGM -120\, Bovada
+  -120 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pi
+ cks.html#dd28115fbb-h2h-Edmonton-Oilers
 LOCATION:Rogers Place\, Edmonton
 URL:https://ajur21.github.io/edgeline-ai/picks.html#dd28115fbb-h2h-Edmonton
  -Oilers
 CATEGORIES:NHL
-LAST-MODIFIED:20261203T203559Z
+LAST-MODIFIED:20261204T003001Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
