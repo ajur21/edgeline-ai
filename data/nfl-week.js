@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-03T20:36:53.122Z",
- "checkedAt": null,
+ "checkedAt": "2026-12-04T09:34:13.292Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -59,19 +59,19 @@ window.NFL_WEEK_DATA = {
   "week": {
    "label": "Week 13",
    "w": 0,
-   "l": 0,
+   "l": 1,
    "p": 0,
-   "pending": 14,
-   "pct": null,
-   "avgProb": null
+   "pending": 13,
+   "pct": 0,
+   "avgProb": 0.5627
   },
   "season": {
    "w": 27,
-   "l": 16,
+   "l": 17,
    "p": 0,
-   "pending": 14,
-   "pct": 0.6279,
-   "avgProb": 0.6546
+   "pending": 13,
+   "pct": 0.6136,
+   "avgProb": 0.6525
   }
  },
  "games": [
@@ -80,10 +80,13 @@ window.NFL_WEEK_DATA = {
    "week": 13,
    "kickoff": "2026-12-04T01:15Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "12/3 - 8:15 PM EST",
-   "score": null,
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
+   "score": {
+    "home": 10,
+    "away": 17
+   },
    "home": {
     "id": "14",
     "abbr": "LAR",
@@ -110,7 +113,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-12-03T20:36:53.122Z",
-    "locked": false,
+    "locked": true,
     "margin": 2.27,
     "total": 43.5,
     "marginSd": 3.89,
@@ -240,32 +243,16 @@ window.NFL_WEEK_DATA = {
     }
    },
    "weather": null,
-   "leanFrom": {
-    "home": {
-     "prob": 0.5627,
-     "bar": 0.1049,
-     "price": 119
-    },
-    "away": {
-     "prob": 0.4373,
-     "bar": 0.1049,
-     "price": 201
-    }
-   },
-   "board": {
-    "eventId": "06e52a676b516186989e3b181a37c8a7",
-    "pricedAt": "2026-12-03T20:35:59.649Z",
-    "home": {
-     "odds": -102,
-     "book": "BetMGM"
-    },
-    "away": {
-     "odds": -108,
-     "book": "FanDuel"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": null,
-   "result": null
+   "result": {
+    "home": 10,
+    "away": 17,
+    "winner": "away",
+    "call": "Loss",
+    "gradedAt": "2026-12-04T09:34:13.292Z"
+   }
   },
   {
    "id": "401873095",

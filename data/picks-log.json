@@ -52100,8 +52100,8 @@
    "Edge 8.3 points over the price, 1.5 past its bar of 6.8",
    "Market reference 42.1%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-02T20:36:23.709Z",
   "availability": null,
   "current": {
@@ -52476,7 +52476,30 @@
      "fair": 0.4149
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "4-0",
+  "finalScore": {
+   "home": 0,
+   "away": 4
+  },
+  "gradedAt": "2026-12-04T09:34:09.674Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892850",
+   "line": null,
+   "odds": 130,
+   "fair": 0.417,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 120,
+    "fair": 0.4365
+   },
+   "samples": 3
+  },
+  "clv": -0.0178,
+  "lineMove": null
  },
  {
   "key": "235055b9975e567062ba6e5a554560c6|h2h|Toronto Maple Leafs|null",
@@ -52575,8 +52598,8 @@
    "Edge 7.4 points over the price, 0.6 past its bar of 6.8",
    "Market reference 41.7%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-02T20:36:23.709Z",
   "availability": null,
   "current": {
@@ -52963,7 +52986,30 @@
      "fair": 0.4083
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "2-1",
+  "finalScore": {
+   "home": 1,
+   "away": 2
+  },
+  "gradedAt": "2026-12-04T09:34:09.674Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892843",
+   "line": null,
+   "odds": 130,
+   "fair": 0.417,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 124,
+    "fair": 0.4279
+   },
+   "samples": 3
+  },
+  "clv": -0.0122,
+  "lineMove": null
  },
  {
   "key": "dd28115fbbeed2d203efbb2758f54bbe|h2h|Edmonton Oilers|null",
@@ -53062,8 +53108,8 @@
    "Edge 7.3 points over the price, 0.6 past its bar of 6.7",
    "Market reference 52.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.91,
   "loggedAt": "2026-12-02T20:36:23.709Z",
   "availability": null,
   "current": {
@@ -53449,7 +53495,30 @@
      "fair": 0.5284
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-4",
+  "finalScore": {
+   "home": 4,
+   "away": 2
+  },
+  "gradedAt": "2026-12-04T09:34:09.674Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892851",
+   "line": null,
+   "odds": -118,
+   "fair": 0.5174,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -142,
+    "fair": 0.5635
+   },
+   "samples": 3
+  },
+  "clv": -0.0064,
+  "lineMove": null
  },
  {
   "type": "parlay",
@@ -53575,8 +53644,8 @@
    "Edge 5.6 points over the price, 2.6 past its bar of 3.0",
    "Market reference 51.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.88,
   "loggedAt": "2026-12-03T20:35:59.649Z",
   "availability": null,
   "current": {
@@ -53845,7 +53914,30 @@
    }
   ],
   "potd": "2026-12-03",
-  "potdAt": "2026-12-03T20:39:03.575Z"
+  "potdAt": "2026-12-03T20:39:03.575Z",
+  "result": "Win",
+  "score": "5-1",
+  "finalScore": {
+   "home": 1,
+   "away": 5
+  },
+  "gradedAt": "2026-12-04T09:34:09.674Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892844",
+   "line": 5.5,
+   "odds": -115,
+   "fair": 0.5108,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": 114,
+    "fair": 0.4486
+   },
+   "samples": 1
+  },
+  "clv": -0.0219,
+  "lineMove": null
  },
  {
   "key": "cb7bf8f46cd3dc0e96887169dd05f2a4|spreads|Chicago Blackhawks|1.5",
@@ -54078,8 +54170,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -108,
-      "away": -112
+      "home": -105,
+      "away": -115
      },
      "total": 6.5,
      "totalOdds": {
@@ -54087,8 +54179,8 @@
       "under": -130
      },
      "ml": {
-      "home": -250,
-      "away": 205
+      "home": -278,
+      "away": 225
      },
      "draw": null
     },
@@ -54117,6 +54209,12 @@
     "line": 1.5,
     "odds": -112,
     "fair": 0.5043
+   },
+   {
+    "at": "2026-12-04T09:34:09.674Z",
+    "line": 1.5,
+    "odds": -115,
+    "fair": 0.5108
    }
   ],
   "dk": {
@@ -54128,11 +54226,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": -112,
-    "fair": 0.5043297540699688
+    "odds": -115,
+    "fair": 0.5108342361863488
    },
-   "moved": null,
-   "label": "DraftKings opened +1.5 (-112), now +1.5 (-112)"
+   "moved": "toward",
+   "label": "DraftKings opened +1.5 (-112), now +1.5 (-115)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -54164,6 +54262,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 51.3% (-1.5 points against the best price). For reference only.",
+    "Market: DraftKings opened +1.5 (-112), now +1.5 (-115), moving toward this side since the open.",
     "Market: The market (5 books) opened +2.5 (-155), now +1.5 (-106), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Blues Joel Hofer · Blackhawks Drew Commesso.",
@@ -54273,18 +54372,19 @@
   ],
   "proj": 14.1,
   "linesAt": "2026-12-03T20:38:29.419Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-12-03T20:39:03.575Z"
+  "status": "graded",
+  "actual": 4,
+  "result": "Loss",
+  "units": -1,
+  "lockedAt": "2026-12-03T20:39:03.575Z",
+  "gradedAt": "2026-12-04T09:34:09.674Z"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-03",
   "date": "2026-12-03",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-03T20:39:03.575Z",
   "book": "FanDuel",
   "legs": [
@@ -54298,6 +54398,8 @@
   "decimal": 3.3212,
   "odds": 232,
   "fairProb": 0.3435,
-  "ev": 0.1409
+  "ev": 0.1409,
+  "gradedAt": "2026-12-04T09:34:09.674Z",
+  "result": "Loss"
  }
 ]

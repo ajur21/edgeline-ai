@@ -2,17 +2,17 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "windowDays": 30,
   "record": {
-    "wins": 61,
-    "losses": 52,
+    "wins": 63,
+    "losses": 54,
     "pushes": 0
   },
-  "units": 22.89,
-  "roi": 20.3,
-  "avgEdge": 8.7,
-  "graded": 113,
+  "units": 22.68,
+  "roi": 19.4,
+  "avgEdge": 8.6,
+  "graded": 117,
   "daily": [
     {
       "date": "2026-11-05",
@@ -117,13 +117,17 @@ window.PERF_DATA = {
     {
       "date": "2026-12-02",
       "units": 22.89
+    },
+    {
+      "date": "2026-12-03",
+      "units": 22.68
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 13.27,
-      "record": "38-26"
+      "units": 13.06,
+      "record": "40-28"
     },
     {
       "sport": "NBA",
@@ -142,6 +146,66 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-03",
+      "sport": "NHL",
+      "event": "Washington Capitals @ Edmonton Oilers",
+      "pick": "Edmonton Oilers ML",
+      "odds": -110,
+      "result": "Win",
+      "units": 0.91,
+      "clv": -0.0064,
+      "closeOdds": -118,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-03",
+      "sport": "NHL",
+      "event": "Buffalo Sabres @ Calgary Flames",
+      "pick": "Calgary Flames ML",
+      "odds": 130,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0178,
+      "closeOdds": 130,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-03",
+      "sport": "NHL",
+      "event": "New Jersey Devils @ Ottawa Senators",
+      "pick": "Over 5.5",
+      "odds": -114,
+      "result": "Win",
+      "units": 0.88,
+      "clv": -0.0219,
+      "closeOdds": -115,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-03",
+      "sport": "NHL",
+      "event": "Florida Panthers @ Toronto Maple Leafs",
+      "pick": "Toronto Maple Leafs ML",
+      "odds": 133,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0122,
+      "closeOdds": 130,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-02",
       "sport": "Soccer",
@@ -260,66 +324,6 @@ window.PERF_DATA = {
       "closeLine": 2.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-01",
-      "sport": "NHL",
-      "event": "Florida Panthers @ New York Islanders",
-      "pick": "Over 5.5",
-      "odds": -115,
-      "result": "Win",
-      "units": 0.87,
-      "clv": -0.0175,
-      "closeOdds": -118,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-30",
-      "sport": "NHL",
-      "event": "Chicago Blackhawks @ Winnipeg Jets",
-      "pick": "Chicago Blackhawks ML",
-      "odds": 250,
-      "result": "Win",
-      "units": 2.5,
-      "clv": -0.0037,
-      "closeOdds": 240,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-29",
-      "sport": "NBA",
-      "event": "Minnesota Timberwolves @ Sacramento Kings",
-      "pick": "Minnesota Timberwolves ML",
-      "odds": -350,
-      "result": "Win",
-      "units": 0.29,
-      "clv": -0.0109,
-      "closeOdds": -396,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-11-29",
-      "sport": "NFL",
-      "event": "Washington Commanders @ Arizona Cardinals",
-      "pick": "Arizona Cardinals ML",
-      "odds": 276,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0033,
-      "closeOdds": 257,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
       "basis": "game"
     }
   ],
@@ -505,16 +509,33 @@ window.PERF_DATA = {
       "wins": 2,
       "losses": 4,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-03",
+      "units": -0.21,
+      "wins": 2,
+      "losses": 2,
+      "pushes": 0
     }
   ],
   "potd": {
-    "wins": 10,
+    "wins": 11,
     "losses": 15,
     "pushes": 0,
-    "units": -6.06,
-    "n": 25,
+    "units": -5.18,
+    "n": 26,
     "props": 8,
     "recent": [
+      {
+        "date": "2026-12-03",
+        "kind": "lean",
+        "sport": "NHL",
+        "event": "New Jersey Devils @ Ottawa Senators",
+        "pick": "Over 5.5",
+        "odds": -114,
+        "result": "Win",
+        "units": 0.88
+      },
       {
         "date": "2026-12-02",
         "kind": "lean",
@@ -604,46 +625,36 @@ window.PERF_DATA = {
         "odds": -146,
         "result": "Win",
         "units": 0.68
-      },
-      {
-        "date": "2026-11-22",
-        "kind": "prop",
-        "sport": "NFL",
-        "event": "Las Vegas Raiders @ Denver Broncos",
-        "pick": "Mike Washington Jr. under 9.5 receiving yards",
-        "odds": -107,
-        "result": "Win",
-        "units": 0.93
       }
     ]
   },
   "parlays": {
     "wins": 6,
-    "losses": 20,
+    "losses": 21,
     "pushes": 0,
-    "units": -4.78,
-    "n": 26
+    "units": -5.78,
+    "n": 27
   },
   "clv": {
-    "n": 99,
-    "avg": -0.84,
+    "n": 103,
+    "avg": -0.86,
     "beat": 35,
-    "beatPct": 35.4,
-    "graded": 113,
+    "beatPct": 34,
+    "graded": 117,
     "lineToward": 3,
     "lineAway": 11,
-    "espnCloses": 113,
+    "espnCloses": 117,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 61,
-      "losses": 52,
+      "wins": 63,
+      "losses": 54,
       "pushes": 0,
-      "units": 22.89,
-      "n": 113,
-      "roi": 20.3,
-      "pending": 5,
+      "units": 22.68,
+      "n": 117,
+      "roi": 19.4,
+      "pending": 1,
       "since": "2026-11-05"
     },
     "price": {
