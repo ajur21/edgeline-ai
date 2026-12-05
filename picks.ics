@@ -2256,7 +2256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-04@edgeline
-DTSTAMP:20261204T222451Z
+DTSTAMP:20261205T041014Z
 DTSTART:20261205T000000Z
 DTEND:20261205T053000Z
 SUMMARY:Parlay lean of the day: 2 legs +289 at Caesars
@@ -2267,7 +2267,7 @@ DESCRIPTION:All legs priced at Caesars. Fair 29.1%\, implied 25.7%\, EV +13
  21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261204T222451Z
+LAST-MODIFIED:20261205T041014Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2278,88 +2278,46 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:218a62ec81-totals-Under@edgeline
-DTSTAMP:20261204T222451Z
+DTSTAMP:20261205T041014Z
 DTSTART:20261205T001000Z
 DTEND:20261205T031000Z
-SUMMARY:Under 6.5 +104 at BetOnline.ag · Low
+SUMMARY:Under 6.5 +104 at BetOnline.ag · Won +1.04u
 DESCRIPTION:NHL · San Jose Sharks @ New York Islanders · Fri Dec 4\, 7:10
-  PM ET\nTotal: Under 6.5 at +104 (BetOnline.ag). Our probability 52.7% fro
- m game data\, the price implies 49.0%\, edge +3.7 pts\, EV +7.5% per unit.
-  Confidence: Lean.\nOur probability at 6.5 is 52.7%\, from the game data: 
- this season's results and margins\, recent form\, rest\, the injury report
-  and home edge (projected total 6.3). BetOnline.ag offers +104\, which imp
- lies only 49.0%. Its bar is 3.0 points (the floor: the model's own margin 
- of error here is smaller). It clears it by 0.7. Not graded against other b
- ooks' prices\; for reference the market makes it 47.2%.\nWhat supports it:
- \n- Combined scoring 5.9 a game in New York Islanders's games\, 6.6 in San
-  Jose Sharks's (league average 6.3).\n- Projected total 6.3 against 6.5.\n
- - Scorers out: Ryan Pulock (D)\, shoulder\; Anthony Duclair (LW)\, lower b
- ody\; Kyle Palmieri (C)\, knee and 3 more. Fewer healthy scorers leans und
- er.\n- New York Islanders and San Jose Sharks on a back-to-back\; tired le
- gs lean under.\nVerdict: The game data lines up behind this side at this p
- rice.\nPrices: BetOnline.ag +104\, theScore Bet +100\, BetMGM -102\, FanDu
- el -102\, Caesars -102 and 6 more.\nFull breakdown: https://ajur21.github.
- io/edgeline-ai/picks.html#218a62ec81-totals-Under
+  PM ET\nTotal: Under 6.5 at +104 (BetOnline.ag). Won +1.04u.\nFinal: 3-2\n
+ Closing line value: +2.1 pts (closed -115\, DraftKings close (ESPN)).\nRec
+ ord and every graded lean: https://ajur21.github.io/edgeline-ai/performanc
+ e.html
 LOCATION:UBS Arena\, Elmont
-URL:https://ajur21.github.io/edgeline-ai/picks.html#218a62ec81-totals-Under
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261204T222451Z
+LAST-MODIFIED:20261205T041014Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 6.5 +104 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb7bf8f46c-spreads-Chicago-Blackhawks@edgeline
-DTSTAMP:20261204T222451Z
+DTSTAMP:20261205T041014Z
 DTSTART:20261205T011000Z
 DTEND:20261205T041000Z
-SUMMARY:Chicago Blackhawks +1.5 -112 at DraftKings · Low
+SUMMARY:Chicago Blackhawks +1.5 -112 at DraftKings · Lost -1.00u
 DESCRIPTION:NHL · Chicago Blackhawks @ St Louis Blues · Fri Dec 4\, 8:10 
- PM ET\nPuck line: Chicago Blackhawks +1.5 at -112 (DraftKings). Our probab
- ility 59.9% from game data\, the price implies 52.8%\, edge +7.1 pts\, EV 
- +13.4% per unit. Confidence: Lean.\nOur probability at +1.5 is 59.9%\, fro
- m the game data: this season's results and margins\, recent form\, rest\, 
- the injury report and home edge (projected margin +0.7 for the home side).
-  DraftKings offers -112\, which implies only 52.8%. Its bar is 6.3 points:
-  the model's own margin of error on this side\, with 28 games behind the t
- hinner team (±0.41 goals on the margin). It clears it by 0.8. Not graded 
- against other books' prices\; for reference the market makes it 51.3%.\nWh
- at supports it:\n- Chicago Blackhawks trending: last five +1.6 vs -1 on th
- e season.\n- Chicago Blackhawks are rested (4 days).\n- A better price is 
- available now: +100 at Bovada.\nWhat could go wrong:\n- St Louis Blues rat
- e 0 a game over 28 (14-14)\, Chicago Blackhawks -0.4 over 28 (12-16)\; las
- t season -0.3 and -0.8 a game.\n- Home edge +0.2 for St Louis Blues.\n- Ch
- icago Blackhawks without Patrick Kane (RW)\, Connor Bedard (C)\, Bowen Byr
- am (D) (+0.2).\n- Projected margin -0.7 for Chicago Blackhawks against +1.
- 5.\n- At current prices our edge is 2.3 points\, under its bar of 6.5 poin
- ts\; the pick stays posted and is graded at the price it was posted at.\nV
- erdict: More working against this one than for it\; size down.\nPrices: Bo
- vada +100\, BetMGM -102\, Caesars -102\, DraftKings -105\, ESPN BET -105 a
- nd 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
- l#cb7bf8f46c-spreads-Chicago-Blackhawks
+ PM ET\nPuck line: Chicago Blackhawks +1.5 at -112 (DraftKings). Lost -1.00
+ u.\nFinal: 0-3\nClosing line value: -4.6 pts (closed -102\, DraftKings clo
+ se (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeli
+ ne-ai/performance.html
 LOCATION:Enterprise Center\, St. Louis
-URL:https://ajur21.github.io/edgeline-ai/picks.html#cb7bf8f46c-spreads-Chic
- ago-Blackhawks
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261204T222451Z
+LAST-MODIFIED:20261205T041014Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Chicago Blackhawks +1.5 -112 at DraftKings · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5752b61ba3-totals-Under@edgeline
 DTSTAMP:20261204T222451Z
 DTSTART:20261205T021000Z
 DTEND:20261205T051000Z
-SUMMARY:Under 6.5 +112 at BetOnline.ag · Low
+SUMMARY:Under 6.5 +112 at BetOnline.ag · in play
 DESCRIPTION:NHL · Buffalo Sabres @ Vancouver Canucks · Fri Dec 4\, 9:10 P
  M ET\nTotal: Under 6.5 at +112 (BetOnline.ag). Our probability 50.7% from 
  game data\, the price implies 47.2%\, edge +3.5 pts\, EV +7.5% per unit. C
@@ -2384,11 +2342,6 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261204T222451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 6.5 +112 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prop-NBA-401909451-4845367-ast-over-6.5@edgeline
@@ -2396,7 +2349,7 @@ DTSTAMP:20261204T203846Z
 DTSTART:20261205T023000Z
 DTEND:20261205T053000Z
 SUMMARY:Lean of the day: Stephon Castle over 6.5 assists +115 at BetMGM · 
- High
+ in play
 DESCRIPTION:NBA · San Antonio Spurs @ Dallas Mavericks · Fri Dec 4\, 9:30
   PM ET\nPlayer prop: Stephon Castle over 6.5 assists at +115 (BetMGM). Our
   chance 55.1% (the model's own 77.7%\, cut to the 18% of an edge that grad
@@ -2409,12 +2362,6 @@ CATEGORIES:NBA,Prop
 LAST-MODIFIED:20261204T203846Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Stephon Castle over 6.5 assists +115 at BetMGM
-  · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:04d179c8e3-totals-Under@edgeline

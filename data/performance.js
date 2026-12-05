@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-04",
   "windowDays": 30,
   "record": {
-    "wins": 63,
-    "losses": 54,
+    "wins": 64,
+    "losses": 55,
     "pushes": 0
   },
-  "units": 22.68,
-  "roi": 19.4,
+  "units": 22.72,
+  "roi": 19.1,
   "avgEdge": 8.6,
-  "graded": 117,
+  "graded": 119,
   "daily": [
     {
       "date": "2026-11-05",
@@ -121,13 +121,17 @@ window.PERF_DATA = {
     {
       "date": "2026-12-03",
       "units": 22.68
+    },
+    {
+      "date": "2026-12-04",
+      "units": 22.72
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 13.06,
-      "record": "40-28"
+      "units": 13.1,
+      "record": "41-29"
     },
     {
       "sport": "NBA",
@@ -146,6 +150,36 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-04",
+      "sport": "NHL",
+      "event": "Chicago Blackhawks @ St Louis Blues",
+      "pick": "Chicago Blackhawks +1.5",
+      "odds": -112,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0457,
+      "closeOdds": -102,
+      "closeLine": 1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-04",
+      "sport": "NHL",
+      "event": "San Jose Sharks @ New York Islanders",
+      "pick": "Under 6.5",
+      "odds": 104,
+      "result": "Win",
+      "units": 1.04,
+      "clv": 0.0206,
+      "closeOdds": -115,
+      "closeLine": 6.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-03",
       "sport": "NHL",
@@ -294,36 +328,6 @@ window.PERF_DATA = {
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-01",
-      "sport": "NHL",
-      "event": "Dallas Stars @ Seattle Kraken",
-      "pick": "Over 5.5",
-      "odds": -118,
-      "result": "Win",
-      "units": 0.85,
-      "clv": 0.0014,
-      "closeOdds": -130,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-01",
-      "sport": "NHL",
-      "event": "Vancouver Canucks @ Washington Capitals",
-      "pick": "Vancouver Canucks +1.5",
-      "odds": 130,
-      "result": "Loss",
-      "units": -1,
-      "clv": null,
-      "closeOdds": -120,
-      "closeLine": 2.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
       "basis": "game"
     }
   ],
@@ -516,6 +520,13 @@ window.PERF_DATA = {
       "wins": 2,
       "losses": 2,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-04",
+      "units": 0.04,
+      "wins": 1,
+      "losses": 1,
+      "pushes": 0
     }
   ],
   "potd": {
@@ -636,25 +647,25 @@ window.PERF_DATA = {
     "n": 27
   },
   "clv": {
-    "n": 103,
-    "avg": -0.86,
-    "beat": 35,
-    "beatPct": 34,
-    "graded": 117,
+    "n": 105,
+    "avg": -0.87,
+    "beat": 36,
+    "beatPct": 34.3,
+    "graded": 119,
     "lineToward": 3,
     "lineAway": 11,
-    "espnCloses": 117,
+    "espnCloses": 119,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 63,
-      "losses": 54,
+      "wins": 64,
+      "losses": 55,
       "pushes": 0,
-      "units": 22.68,
-      "n": 117,
-      "roi": 19.4,
-      "pending": 11,
+      "units": 22.72,
+      "n": 119,
+      "roi": 19.1,
+      "pending": 9,
       "since": "2026-11-05"
     },
     "price": {

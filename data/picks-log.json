@@ -54032,8 +54032,8 @@
    "Edge 7.1 points over the price, 0.8 past its bar of 6.3",
    "Market reference 51.3%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-03T20:35:59.649Z",
   "availability": null,
   "current": {
@@ -54369,7 +54369,30 @@
      "fair": 0.4862
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "0-3",
+  "finalScore": {
+   "home": 3,
+   "away": 0
+  },
+  "gradedAt": "2026-12-05T04:10:14.997Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892856",
+   "line": 1.5,
+   "odds": -102,
+   "fair": 0.4826,
+   "moved": null,
+   "open": {
+    "line": 1.5,
+    "odds": -112,
+    "fair": 0.5043
+   },
+   "samples": 3
+  },
+  "clv": -0.0457,
+  "lineMove": null
  },
  {
   "type": "prop",
@@ -54545,8 +54568,8 @@
    "Edge 3.7 points over the price, 0.7 past its bar of 3.0",
    "Market reference 47.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.04,
   "loggedAt": "2026-12-04T14:06:36.976Z",
   "availability": null,
   "current": {
@@ -54876,7 +54899,30 @@
      "fair": 0.4898
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "3-2",
+  "finalScore": {
+   "home": 2,
+   "away": 3
+  },
+  "gradedAt": "2026-12-05T04:10:14.997Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892855",
+   "line": 6.5,
+   "odds": -115,
+   "fair": 0.5108,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": -122,
+    "fair": 0.5261
+   },
+   "samples": 2
+  },
+  "clv": 0.0206,
+  "lineMove": null
  },
  {
   "type": "day",
@@ -56089,13 +56135,13 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": 110,
-      "away": -130
+      "home": 120,
+      "away": -142
      },
      "total": 6.5,
      "totalOdds": {
-      "over": 114,
-      "under": -135
+      "over": 110,
+      "under": -130
      },
      "ml": {
       "home": 270,
@@ -56128,6 +56174,12 @@
     "line": 1.5,
     "odds": 110,
     "fair": 0.4573
+   },
+   {
+    "at": "2026-12-05T04:10:14.997Z",
+    "line": 1.5,
+    "odds": 120,
+    "fair": 0.4365
    }
   ],
   "dk": {
@@ -56139,11 +56191,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": 110,
-    "fair": 0.4572564612326044
+    "odds": 120,
+    "fair": 0.43650793650793646
    },
    "moved": "away",
-   "label": "DraftKings opened +1.5 (+105), now +1.5 (+110)"
+   "label": "DraftKings opened +1.5 (+105), now +1.5 (+120)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -56177,7 +56229,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 3 books makes this side 45.9% (-1.3 points against the best price). For reference only.",
-    "Market: DraftKings opened +1.5 (+105), now +1.5 (+110), moving against this side since the open.",
+    "Market: DraftKings opened +1.5 (+105), now +1.5 (+120), moving against this side since the open.",
     "Market: The market (3 books) opened -1.5 (-8174), now +1.5 (+117), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Canucks Kevin Lankinen · Stars Jake Oettinger.",
@@ -56799,16 +56851,16 @@
      "spread": -1.5,
      "spreadOdds": {
       "home": 115,
-      "away": -165
+      "away": -160
      },
      "total": 2.5,
      "totalOdds": {
-      "over": -145,
-      "under": 120
+      "over": -140,
+      "under": 115
      },
      "ml": {
-      "home": -225,
-      "away": 600
+      "home": -230,
+      "away": 650
      },
      "draw": 370
     },
@@ -56837,6 +56889,12 @@
     "line": null,
     "odds": 600,
     "fair": 0.1363
+   },
+   {
+    "at": "2026-12-05T04:10:14.997Z",
+    "line": null,
+    "odds": 650,
+    "fair": 0.1278
    }
   ],
   "dk": {
@@ -56848,11 +56906,11 @@
    },
    "now": {
     "line": null,
-    "odds": 600,
-    "fair": 0.1363230700580098
+    "odds": 650,
+    "fair": 0.12782791445172456
    },
    "moved": "away",
-   "label": "DraftKings opened +475, now +600"
+   "label": "DraftKings opened +475, now +650"
   },
   "mkt": null,
   "breakdown": {
@@ -56870,7 +56928,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 13.1% (-0.6 points against the best price). For reference only.",
-    "Market: DraftKings opened +475, now +600, moving against this side since the open.",
+    "Market: DraftKings opened +475, now +650, moving against this side since the open.",
     "Weather at kickoff: Overcast, 51°F, wind 3 mph, 0% rain.",
     "Records: Ipswich Town 3-3-7 · Leeds United 5-5-3 · Elland Road, Leeds."
    ],
@@ -57796,11 +57854,12 @@
   ],
   "proj": 19.2,
   "linesAt": "2026-12-04T20:38:04.438Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-12-04T20:38:46.379Z"
+  "status": "graded",
+  "actual": 21,
+  "result": "Loss",
+  "units": -1,
+  "lockedAt": "2026-12-04T20:38:46.379Z",
+  "gradedAt": "2026-12-05T04:10:14.997Z"
  },
  {
   "type": "parlay",
