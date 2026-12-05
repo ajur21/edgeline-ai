@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-05",
   "windowDays": 30,
   "record": {
-    "wins": 64,
-    "losses": 56,
-    "pushes": 0
+    "wins": 65,
+    "losses": 58,
+    "pushes": 1
   },
-  "units": 21.72,
-  "roi": 18.1,
-  "avgEdge": 8.5,
-  "graded": 120,
+  "units": 26.89,
+  "roi": 21.7,
+  "avgEdge": 8.6,
+  "graded": 124,
   "daily": [
     {
       "date": "2026-11-05",
@@ -125,6 +125,10 @@ window.PERF_DATA = {
     {
       "date": "2026-12-04",
       "units": 21.72
+    },
+    {
+      "date": "2026-12-05",
+      "units": 26.89
     }
   ],
   "bySport": [
@@ -140,8 +144,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 16,
-      "record": "18-14"
+      "units": 21.17,
+      "record": "19-16"
     },
     {
       "sport": "NFL",
@@ -150,6 +154,66 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-05",
+      "sport": "Soccer",
+      "event": "Leeds United vs. Ipswich Town",
+      "pick": "Ipswich Town ML",
+      "odds": 630,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0097,
+      "closeOdds": 650,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-05",
+      "sport": "Soccer",
+      "event": "Manchester United vs. Coventry City",
+      "pick": "Coventry City ML",
+      "odds": 475,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0086,
+      "closeOdds": 425,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-05",
+      "sport": "Soccer",
+      "event": "Bournemouth vs. Hull City",
+      "pick": "Hull City ML",
+      "odds": 717,
+      "result": "Win",
+      "units": 7.17,
+      "clv": -0.022,
+      "closeOdds": 850,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-05",
+      "sport": "Soccer",
+      "event": "Chelsea vs. Liverpool",
+      "pick": "Under 3 goals",
+      "odds": 110,
+      "result": "Push",
+      "units": 0,
+      "clv": null,
+      "closeOdds": -155,
+      "closeLine": 3.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
     {
       "date": "2026-12-04",
       "sport": "NHL",
@@ -266,66 +330,6 @@ window.PERF_DATA = {
       "clv": -0.0666,
       "closeOdds": -110,
       "closeLine": 2.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-02",
-      "sport": "NHL",
-      "event": "Tampa Bay Lightning @ Montréal Canadiens",
-      "pick": "Over 6",
-      "odds": 109,
-      "result": "Loss",
-      "units": -1,
-      "clv": null,
-      "closeOdds": -120,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-02",
-      "sport": "Soccer",
-      "event": "New England Revolution vs. Philadelphia Union",
-      "pick": "Over 2.75 goals",
-      "odds": -110,
-      "result": "Win",
-      "units": 0.91,
-      "clv": null,
-      "closeOdds": -135,
-      "closeLine": 2.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-02",
-      "sport": "Soccer",
-      "event": "Brentford vs. Arsenal",
-      "pick": "Brentford ML",
-      "odds": 295,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0073,
-      "closeOdds": 265,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-02",
-      "sport": "Soccer",
-      "event": "Liverpool vs. Sunderland",
-      "pick": "Sunderland ML",
-      "odds": 900,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0003,
-      "closeOdds": 850,
-      "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -527,6 +531,13 @@ window.PERF_DATA = {
       "wins": 1,
       "losses": 2,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-05",
+      "units": 5.17,
+      "wins": 1,
+      "losses": 2,
+      "pushes": 1
     }
   ],
   "potd": {
@@ -647,25 +658,25 @@ window.PERF_DATA = {
     "n": 28
   },
   "clv": {
-    "n": 106,
-    "avg": -0.86,
-    "beat": 37,
+    "n": 109,
+    "avg": -0.85,
+    "beat": 38,
     "beatPct": 34.9,
-    "graded": 120,
+    "graded": 124,
     "lineToward": 3,
-    "lineAway": 11,
-    "espnCloses": 120,
+    "lineAway": 12,
+    "espnCloses": 124,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 64,
-      "losses": 56,
-      "pushes": 0,
-      "units": 21.72,
-      "n": 120,
-      "roi": 18.1,
-      "pending": 8,
+      "wins": 65,
+      "losses": 58,
+      "pushes": 1,
+      "units": 26.89,
+      "n": 124,
+      "roi": 21.7,
+      "pending": 7,
       "since": "2026-11-05"
     },
     "price": {

@@ -2330,156 +2330,81 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:04d179c8e3-totals-Under@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261205T214741Z
 DTSTART:20261205T123000Z
 DTEND:20261205T153000Z
-SUMMARY:Under 3 goals +110 at Bovada · Medium
+SUMMARY:Under 3 goals +110 at Bovada · Push
 DESCRIPTION:Soccer · Chelsea vs. Liverpool · Sat Dec 5\, 7:30 AM ET\nTota
- l: Under 3 goals at +110 (Bovada). Our probability 56.6% from game data\, 
- the price implies 47.6%\, edge +9.0 pts\, EV +18.9% per unit. Confidence: 
- Medium.\nOur probability at 3 is 56.6%\, from the game data: this season's
-  results and margins\, recent form\, rest\, the injury report and home edg
- e (projected total 2.9). Bovada offers +110\, which implies only 47.6%. It
- s bar is 5.5 points: the model's own margin of error on this side\, with 1
- 3 games behind the thinner team (±0.17 goals on the total). It clears it 
- by 3.5. Not graded against other books' prices\; for reference the market 
- makes it 47.2%.\nWhat supports it:\n- Combined scoring 3.7 a game in Chels
- ea's games\, 2.5 in Liverpool's (league average 2.8).\n- Projected total 2
- .9 against 3.\nVerdict: The game data lines up behind this side at this pr
- ice.\nPrices: Bovada +110\, BetOnline.ag +108.\nFull breakdown: https://aj
- ur21.github.io/edgeline-ai/picks.html#04d179c8e3-totals-Under
+ l: Under 3 goals at +110 (Bovada). Push.\nFinal: 0-3\nThe line moved away 
+ the lean before close.\nRecord and every graded lean: https://ajur21.githu
+ b.io/edgeline-ai/performance.html
 LOCATION:Stamford Bridge\, London
-URL:https://ajur21.github.io/edgeline-ai/picks.html#04d179c8e3-totals-Under
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261205T214741Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 3 goals +110 at Bovada · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:88d3582162-h2h-Hull-City@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261205T214741Z
 DTSTART:20261205T150000Z
 DTEND:20261205T180000Z
-SUMMARY:Hull City ML +717 at BetOnline.ag · High
+SUMMARY:Hull City ML +717 at BetOnline.ag · Won +7.17u
 DESCRIPTION:Soccer · Bournemouth vs. Hull City · Sat Dec 5\, 10:00 AM ET\
- nMoneyline: Hull City ML at +717 (BetOnline.ag). Our probability 31.0% fro
- m game data\, the price implies 12.2%\, edge +18.8 pts\, EV +153.3% per un
- it. Confidence: High.\nOur probability is 31.0%\, from the game data: this
-  season's results and margins\, recent form\, rest\, the injury report and
-  home edge (projected margin +0.3 for the home side). BetOnline.ag offers 
- +717\, which implies only 12.2%. Its bar is 9.5 points: the model's own ma
- rgin of error on this side\, with 13 games behind the thinner team (±0.49
-  goals on the margin). It clears it by 9.2. Not graded against other books
- ' prices\; for reference the market makes it 11.7%.\nWhat supports it:\n- 
- Hull City are rested (3 days).\nWhat could go wrong:\n- Bournemouth rate +
- 0.3 a game over 13 (6-3)\, Hull City +0.2 over 13 (4-3)\; last season +0.1
-  and none a game.\n- Bournemouth trending: last five +1.2 vs +0.4 on the s
- eason.\n- Home edge +0.2 for Bournemouth.\n- Bournemouth are rested (3 day
- s).\n- Projected margin -0.3 for Hull City.\nVerdict: More working against
-  this one than for it\; size down.\nPrices: BetOnline.ag +717\, DraftKings
-  +700\, BetRivers +700\, FanDuel +700\, theScore Bet +700 and 2 more.\nFul
- l breakdown: https://ajur21.github.io/edgeline-ai/picks.html#88d3582162-h2
- h-Hull-City
+ nMoneyline: Hull City ML at +717 (BetOnline.ag). Won +7.17u.\nFinal: 2-0\n
+ Closing line value: -2.2 pts (closed +850\, DraftKings close (ESPN)).\nRec
+ ord and every graded lean: https://ajur21.github.io/edgeline-ai/performanc
+ e.html
 LOCATION:Vitality Stadium\, Bournemouth
-URL:https://ajur21.github.io/edgeline-ai/picks.html#88d3582162-h2h-Hull-Cit
- y
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261205T214741Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hull City ML +717 at BetOnline.ag · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fead8c029f-h2h-Coventry-City@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261205T214741Z
 DTSTART:20261205T150000Z
 DTEND:20261205T180000Z
-SUMMARY:Coventry City ML +475 at BetRivers · High
+SUMMARY:Coventry City ML +475 at BetRivers · Lost -1.00u
 DESCRIPTION:Soccer · Manchester United vs. Coventry City · Sat Dec 5\, 10
- :00 AM ET\nMoneyline: Coventry City ML at +475 (BetRivers). Our probabilit
- y 32.4% from game data\, the price implies 17.4%\, edge +15.0 pts\, EV +86
- .3% per unit. Confidence: High.\nOur probability is 32.4%\, from the game 
- data: this season's results and margins\, recent form\, rest\, the injury 
- report and home edge (projected margin +0.3 for the home side). BetRivers 
- offers +475\, which implies only 17.4%. Its bar is 9.7 points: the model's
-  own margin of error on this side\, with 13 games behind the thinner team 
- (±0.49 goals on the margin). It clears it by 5.3. Not graded against othe
- r books' prices\; for reference the market makes it 18.0%.\nWhat supports 
- it:\n- Manchester United trending: last five -2.2 vs -1.1 on the season.\n
- - Coventry City trending: last five 0 vs -0.7 on the season.\n- Coventry C
- ity are rested (4 days).\nWhat could go wrong:\n- Manchester United rate -
- 0.4 a game over 13 (1-7)\, Coventry City -0.4 over 13 (5-8)\; last season 
- +0.5 and none a game.\n- Home edge +0.2 for Manchester United.\n- Manchest
- er United are rested (3 days).\n- Projected margin -0.3 for Coventry City.
- \nVerdict: More working against this one than for it\; size down.\nPrices:
-  BetRivers +475\, FanDuel +460\, BetOnline.ag +440\, DraftKings +425\, the
- Score Bet +425 and 2 more.\nFull breakdown: https://ajur21.github.io/edgel
- ine-ai/picks.html#fead8c029f-h2h-Coventry-City
+ :00 AM ET\nMoneyline: Coventry City ML at +475 (BetRivers). Lost -1.00u.\n
+ Final: 1-3\nClosing line value: +0.9 pts (closed +425\, DraftKings close (
+ ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-a
+ i/performance.html
 LOCATION:Old Trafford\, Manchester
-URL:https://ajur21.github.io/edgeline-ai/picks.html#fead8c029f-h2h-Coventry
- -City
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261205T214741Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Coventry City ML +475 at BetRivers · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d9b748c229-h2h-Ipswich-Town@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261205T214741Z
 DTSTART:20261205T150000Z
 DTEND:20261205T180000Z
-SUMMARY:Ipswich Town ML +630 at BetOnline.ag · Low
+SUMMARY:Ipswich Town ML +630 at BetOnline.ag · Lost -1.00u
 DESCRIPTION:Soccer · Leeds United vs. Ipswich Town · Sat Dec 5\, 10:00 AM
-  ET\nMoneyline: Ipswich Town ML at +630 (BetOnline.ag). Our probability 22
- .2% from game data\, the price implies 13.7%\, edge +8.5 pts\, EV +61.8% p
- er unit. Confidence: Lean.\nOur probability is 22.2%\, from the game data:
-  this season's results and margins\, recent form\, rest\, the injury repor
- t and home edge (projected margin +0.8 for the home side). BetOnline.ag of
- fers +630\, which implies only 13.7%. Its bar is 8.0 points: the model's o
- wn margin of error on this side\, with 13 games behind the thinner team (
- ±0.49 goals on the margin). It clears it by 0.5. Not graded against other
-  books' prices\; for reference the market makes it 13.1%.\nWhat supports i
- t:\n- Ipswich Town are rested (4 days).\nWhat could go wrong:\n- Leeds Uni
- ted rate +0.1 a game over 13 (5-3)\, Ipswich Town -0.4 over 13 (3-7)\; las
- t season -0.2 and none a game.\n- Home edge +0.2 for Leeds United.\n- Leed
- s United are rested (3 days).\n- Projected margin -0.8 for Ipswich Town.\n
- Verdict: More working against this one than for it\; size down.\nPrices: B
- etOnline.ag +630\, DraftKings +600\, BetRivers +600\, FanDuel +600\, Bovad
- a +575 and 2 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/p
- icks.html#d9b748c229-h2h-Ipswich-Town
+  ET\nMoneyline: Ipswich Town ML at +630 (BetOnline.ag). Lost -1.00u.\nFina
+ l: 1-2\nClosing line value: -1.0 pts (closed +650\, DraftKings close (ESPN
+ )).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/pe
+ rformance.html
 LOCATION:Elland Road\, Leeds
-URL:https://ajur21.github.io/edgeline-ai/picks.html#d9b748c229-h2h-Ipswich-
- Town
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261205T214741Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ipswich Town ML +630 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0914c4bf6d-totals-Under@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261205T214741Z
 DTSTART:20261205T200000Z
 DTEND:20261205T230000Z
-SUMMARY:Under 3 goals +102 at Bovada · Medium
+SUMMARY:Under 3 goals +102 at Bovada · in play
 DESCRIPTION:Soccer · Brentford vs. Manchester City · Sat Dec 5\, 3:00 PM 
  ET\nTotal: Under 3 goals at +102 (Bovada). Our probability 57.4% from game
   data\, the price implies 49.5%\, edge +7.9 pts\, EV +15.9% per unit. Conf
@@ -2498,18 +2423,13 @@ DESCRIPTION:Soccer · Brentford vs. Manchester City · Sat Dec 5\, 3:00 PM
 LOCATION:Gtech Community Stadium\, Brentford
 URL:https://ajur21.github.io/edgeline-ai/picks.html#0914c4bf6d-totals-Under
 CATEGORIES:Soccer
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261205T214741Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 3 goals +102 at Bovada · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b1ae067c63-spreads-Ottawa-Senators@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261205T214741Z
 DTSTART:20261206T000000Z
 DTEND:20261206T030000Z
 SUMMARY:Ottawa Senators -1.5 +205 at Bovada · Low
@@ -2533,14 +2453,14 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Ottawa Senators · Sat Dec 5\, 7:0
   +0.2 over 27 (17-10)\; last season +0.4 and +0.7 a game.\n- Ottawa Senato
  rs trending: last five -0.4 vs +0.3 on the season.\n- Tampa Bay Lightning 
  are rested (3 days).\nVerdict: The game data lines up behind this side at 
- this price.\nPrices: Bovada +205\, DraftKings +195\, FanDuel +194\, Caesar
- s +192\, BetRivers +188.\nFull breakdown: https://ajur21.github.io/edgelin
- e-ai/picks.html#b1ae067c63-spreads-Ottawa-Senators
+ this price.\nPrices: BetRivers +188\, DraftKings +180\, Bovada +173\, Caes
+ ars +170\, FanDuel +168 and 2 more.\nFull breakdown: https://ajur21.github
+ .io/edgeline-ai/picks.html#b1ae067c63-spreads-Ottawa-Senators
 LOCATION:Canadian Tire Centre\, Ottawa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#b1ae067c63-spreads-Otta
  wa-Senators
 CATEGORIES:NHL
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261205T214741Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2551,7 +2471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:61e8f0aa57-totals-Under@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261205T214741Z
 DTSTART:20261206T001000Z
 DTEND:20261206T031000Z
 SUMMARY:Under 6.5 +102 at BetOnline.ag · Low
@@ -2566,16 +2486,19 @@ DESCRIPTION:NHL · Toronto Maple Leafs @ Carolina Hurricanes · Sat Dec 5\,
  her books' prices\; for reference the market makes it 48.3%.\nWhat support
  s it:\n- Combined scoring 6.2 a game in Carolina Hurricanes's games\, 6.4 
  in Toronto Maple Leafs's (league average 6.3).\n- Projected total 6.3 agai
- nst 6.5.\n- Scorers out: Chris Tanev (D)\, lower body\; Cole McWard (D)\, 
- lower body\; Marshall Rifai (D)\, lower body and 3 more. Fewer healthy sco
- rers leans under.\nVerdict: The game data lines up behind this side at thi
- s price.\nPrices: BetOnline.ag +102\, DraftKings -105\, Bovada -105\, FanD
- uel -106\, BetRivers -108 and 2 more.\nFull breakdown: https://ajur21.gith
- ub.io/edgeline-ai/picks.html#61e8f0aa57-totals-Under
+ nst 6.5.\n- Scorers out: Andrei Svechnikov (LW)\, lower body\; Nikolaj Ehl
+ ers (LW)\, lower body\; Chris Tanev (D)\, lower body and 7 more. Fewer hea
+ lthy scorers leans under.\nWhat could go wrong:\n- At current prices our e
+ dge is 0.7 points\, under its bar of 3.0 points\; the pick stays posted an
+ d is graded at the price it was posted at.\nVerdict: The game data lines u
+ p behind this side at this price.\nPrices: BetOnline.ag +102\, BetRivers -
+ 108\, Bovada -108\, DraftKings -110\, FanDuel -110 and 5 more.\nFull break
+ down: https://ajur21.github.io/edgeline-ai/picks.html#61e8f0aa57-totals-Un
+ der
 LOCATION:Lenovo Center\, Raleigh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#61e8f0aa57-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261205T214741Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2586,7 +2509,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1b08f39f06-spreads-Vancouver-Canucks@edgeline
-DTSTAMP:20261204T203546Z
+DTSTAMP:20261205T214741Z
 DTSTART:20261206T031000Z
 DTEND:20261206T061000Z
 SUMMARY:Vancouver Canucks +1.5 +112 at FanDuel · Low
@@ -2602,26 +2525,145 @@ DESCRIPTION:NHL · Dallas Stars @ Vancouver Canucks · Sat Dec 5\, 10:10 PM
  er books' prices\; for reference the market makes it 45.9%.\nWhat supports
   it:\n- Home edge +0.2 for Vancouver Canucks.\n- Vancouver Canucks are res
  ted (4 days).\n- Dallas Stars without Radek Faksa (C)\, Lian Bichsel (D) (
- +0.2).\nWhat could go wrong:\n- Vancouver Canucks rate -0.9 a game over 30
-  (6-24)\, Dallas Stars +0.2 over 28 (17-11)\; last season -1.2 and +0.6 a 
- game.\n- Vancouver Canucks trending: last five -2.8 vs -1.7 on the season.
- \n- Vancouver Canucks without Zeev Buium (D)\, Filip Chytil (C)\, Elias Pe
- ttersson (C) and 1 more (-0.4).\n- Vancouver Canucks have Elias N. Petters
- son (D) listed day-to-day or questionable.\n- Projected margin -1 for Vanc
- ouver Canucks against +1.5.\nVerdict: More working against this one than f
- or it\; size down.\nPrices: FanDuel +112\, DraftKings +110\, Caesars +109\
- , BetRivers +102.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pi
- cks.html#1b08f39f06-spreads-Vancouver-Canucks
+ +0.2).\n- A better price is available now: +121 at Caesars.\nWhat could go
+  wrong:\n- Vancouver Canucks rate -0.9 a game over 30 (6-24)\, Dallas Star
+ s +0.2 over 28 (17-11)\; last season -1.2 and +0.6 a game.\n- Vancouver Ca
+ nucks trending: last five -2.8 vs -1.7 on the season.\n- Vancouver Canucks
+  without Zeev Buium (D)\, Filip Chytil (C)\, Elias Pettersson (C) and 1 mo
+ re (-0.4).\n- Vancouver Canucks have Elias N. Pettersson (D) listed day-to
+ -day or questionable.\n- Projected margin -1 for Vancouver Canucks against
+  +1.5.\n- At current prices our edge is 4.6 points\, under its bar of 6.6 
+ points\; the pick stays posted and is graded at the price it was posted at
+ .\nVerdict: More working against this one than for it\; size down.\nPrices
+ : Caesars +121\, Bovada +120\, DraftKings +114\, FanDuel +114\, BetRivers 
+ +102.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#1b0
+ 8f39f06-spreads-Vancouver-Canucks
 LOCATION:Rogers Arena\, Vancouver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#1b08f39f06-spreads-Vanc
  ouver-Canucks
 CATEGORIES:NHL
-LAST-MODIFIED:20261204T203546Z
+LAST-MODIFIED:20261205T214741Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Vancouver Canucks +1.5 +112 at FanDuel · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4c584428a1-h2h-Los-Angeles-Kings@edgeline
+DTSTAMP:20261205T214741Z
+DTSTART:20261206T031000Z
+DTEND:20261206T061000Z
+SUMMARY:Los Angeles Kings ML -105 at theScore Bet · Low
+DESCRIPTION:NHL · Utah Mammoth @ Los Angeles Kings · Sat Dec 5\, 10:10 PM
+  ET\nMoneyline: Los Angeles Kings ML at -105 (theScore Bet). Our probabili
+ ty 58.8% from game data\, the price implies 51.2%\, edge +7.6 pts\, EV +14
+ .8% per unit. Confidence: Lean.\nOur probability is 58.8%\, from the game 
+ data: this season's results and margins\, recent form\, rest\, the injury 
+ report and home edge (projected margin +0.5 for the home side). theScore B
+ et offers -105\, which implies only 51.2%. Its bar is 6.7 points: the mode
+ l's own margin of error on this side\, with 26 games behind the thinner te
+ am (±0.41 goals on the margin). It clears it by 0.9. Not graded against o
+ ther books' prices\; for reference the market makes it 50.0%.\nWhat suppor
+ ts it:\n- Los Angeles Kings trending: last five +0.6 vs -0.3 on the season
+ .\n- Utah Mammoth trending: last five -1 vs -0.2 on the season.\n- Home ed
+ ge +0.2 for Los Angeles Kings.\n- Utah Mammoth without Kailer Yamamoto (RW
+ )\, Nate Schmidt (D)\, Mikhail Sergachev (D) and 3 more (+0.4).\n- Project
+ ed margin +0.5 for Los Angeles Kings.\nWhat could go wrong:\n- Los Angeles
+  Kings rate -0.1 a game over 26 (11-15)\, Utah Mammoth -0.1 over 31 (16-15
+ )\; last season -0.3 and +0.3 a game.\n- Los Angeles Kings without Erik Gu
+ stafsson (D) (-0.1).\nVerdict: The game data lines up behind this side at 
+ this price.\nPrices: theScore Bet -105\, ESPN BET -105\, Bovada -108\, Bet
+ Rivers -109\, FanDuel -110 and 5 more.\nFull breakdown: https://ajur21.git
+ hub.io/edgeline-ai/picks.html#4c584428a1-h2h-Los-Angeles-Kings
+LOCATION:crypto.com Arena\, Los Angeles
+URL:https://ajur21.github.io/edgeline-ai/picks.html#4c584428a1-h2h-Los-Ange
+ les-Kings
+CATEGORIES:NHL
+LAST-MODIFIED:20261205T214741Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Los Angeles Kings ML -105 at theScore Bet · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b844ec87c4-totals-Under@edgeline
+DTSTAMP:20261205T214741Z
+DTSTART:20261206T201000Z
+DTEND:20261206T231000Z
+SUMMARY:Under 6.5 +108 at FanDuel · Low
+DESCRIPTION:NHL · San Jose Sharks @ Pittsburgh Penguins · Sun Dec 6\, 3:1
+ 0 PM ET\nTotal: Under 6.5 at +108 (FanDuel). Our probability 51.3% from ga
+ me data\, the price implies 48.1%\, edge +3.2 pts\, EV +6.7% per unit. Con
+ fidence: Lean.\nOur probability at 6.5 is 51.3%\, from the game data: this
+  season's results and margins\, recent form\, rest\, the injury report and
+  home edge (projected total 6.4). FanDuel offers +108\, which implies only
+  48.1%. Its bar is 3.0 points (the floor: the model's own margin of error 
+ here is smaller). It clears it by 0.2. Not graded against other books' pri
+ ces\; for reference the market makes it 47.0%.\nWhat supports it:\n- Combi
+ ned scoring 6.6 a game in Pittsburgh Penguins's games\, 6.6 in San Jose Sh
+ arks's (league average 6.3).\n- Projected total 6.4 against 6.5.\n- Scorer
+ s out: Elmer Soderblom (LW)\, upper body\; Egor Chinakhov (RW)\, undisclos
+ ed\; Nick Robertson (LW)\, lower body and 4 more. Fewer healthy scorers le
+ ans under.\nVerdict: The game data lines up behind this side at this price
+ .\nPrices: FanDuel +108\, theScore Bet +105\, BetMGM +105\, ESPN BET +105\
+ , Bovada +102 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeli
+ ne-ai/picks.html#b844ec87c4-totals-Under
+LOCATION:PPG Paints Arena\, Pittsburgh
+URL:https://ajur21.github.io/edgeline-ai/picks.html#b844ec87c4-totals-Under
+CATEGORIES:NHL
+LAST-MODIFIED:20261205T214741Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 6.5 +108 at FanDuel · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e3fc566649-h2h-Ottawa-Senators@edgeline
+DTSTAMP:20261205T214741Z
+DTSTART:20261207T001000Z
+DTEND:20261207T031000Z
+SUMMARY:Ottawa Senators ML +102 at FanDuel · Medium
+DESCRIPTION:NHL · Ottawa Senators @ Montréal Canadiens · Sun Dec 6\, 7:1
+ 0 PM ET\nMoneyline: Ottawa Senators ML at +102 (FanDuel). Our probability 
+ 59.8% from game data\, the price implies 49.5%\, edge +10.3 pts\, EV +20.7
+ % per unit. Confidence: Medium.\nOur probability is 59.8%\, from the game 
+ data: this season's results and margins\, recent form\, rest\, the injury 
+ report and home edge (projected margin -0.6 for the home side). FanDuel of
+ fers +102\, which implies only 49.5%. Its bar is 6.6 points: the model's o
+ wn margin of error on this side\, with 30 games behind the thinner team (
+ ±0.41 goals on the margin). It clears it by 3.7. Not graded against other
+  books' prices\; for reference the market makes it 47.7%.\nWhat supports i
+ t:\n- Montréal Canadiens rate -0.1 a game over 30 (15-15)\, Ottawa Senato
+ rs +0.1 over 30 (18-12)\; last season +0.3 and +0.4 a game.\n- Montréal C
+ anadiens trending: last five -2 vs -0.2 on the season.\n- Montréal Canadi
+ ens are on the second night of a back-to-back.\n- Ottawa Senators are rest
+ ed (3 days).\n- Montréal Canadiens without Zack Bolduc (RW)\, Kaiden Guhl
+ e (D)\, Mike Matheson (D) and 1 more (-0.3).\n- Projected margin +0.6 for 
+ Ottawa Senators.\nWhat could go wrong:\n- Ottawa Senators trending: last f
+ ive -0.4 vs +0.3 on the season.\n- Home edge +0.2 for Montréal Canadiens.
+ \nVerdict: The game data lines up behind this side at this price.\nPrices:
+  FanDuel +102\, BetRivers +102\, DraftKings +100\, Bovada +100\, theScore 
+ Bet +100 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai
+ /picks.html#e3fc566649-h2h-Ottawa-Senators
+LOCATION:Bell Centre\, Montreal
+URL:https://ajur21.github.io/edgeline-ai/picks.html#e3fc566649-h2h-Ottawa-S
+ enators
+CATEGORIES:NHL
+LAST-MODIFIED:20261205T214741Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ottawa Senators ML +102 at FanDuel · Medium
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
