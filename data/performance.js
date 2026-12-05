@@ -2,17 +2,17 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "windowDays": 30,
   "record": {
     "wins": 64,
-    "losses": 55,
+    "losses": 56,
     "pushes": 0
   },
-  "units": 22.72,
-  "roi": 19.1,
-  "avgEdge": 8.6,
-  "graded": 119,
+  "units": 21.72,
+  "roi": 18.1,
+  "avgEdge": 8.5,
+  "graded": 120,
   "daily": [
     {
       "date": "2026-11-05",
@@ -124,14 +124,14 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-04",
-      "units": 22.72
+      "units": 21.72
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 13.1,
-      "record": "41-29"
+      "units": 12.1,
+      "record": "41-30"
     },
     {
       "sport": "NBA",
@@ -150,6 +150,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-04",
+      "sport": "NHL",
+      "event": "Buffalo Sabres @ Vancouver Canucks",
+      "pick": "Under 6.5",
+      "odds": 112,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0022,
+      "closeOdds": 102,
+      "closeLine": 6.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-04",
       "sport": "NHL",
@@ -310,21 +325,6 @@ window.PERF_DATA = {
       "units": -1,
       "clv": 0.0003,
       "closeOdds": 850,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-02",
-      "sport": "Soccer",
-      "event": "Hull City vs. Nottingham Forest",
-      "pick": "Hull City ML",
-      "odds": 300,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0342,
-      "closeOdds": 340,
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
@@ -523,20 +523,30 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-04",
-      "units": 0.04,
+      "units": -0.96,
       "wins": 1,
-      "losses": 1,
+      "losses": 2,
       "pushes": 0
     }
   ],
   "potd": {
     "wins": 11,
-    "losses": 15,
+    "losses": 16,
     "pushes": 0,
-    "units": -5.18,
-    "n": 26,
-    "props": 8,
+    "units": -6.18,
+    "n": 27,
+    "props": 9,
     "recent": [
+      {
+        "date": "2026-12-04",
+        "kind": "prop",
+        "sport": "NBA",
+        "event": "San Antonio Spurs @ Dallas Mavericks",
+        "pick": "Stephon Castle over 6.5 assists",
+        "odds": 115,
+        "result": "Loss",
+        "units": -1
+      },
       {
         "date": "2026-12-03",
         "kind": "lean",
@@ -626,46 +636,36 @@ window.PERF_DATA = {
         "odds": 109,
         "result": "Loss",
         "units": -1
-      },
-      {
-        "date": "2026-11-23",
-        "kind": "lean",
-        "sport": "NBA",
-        "event": "Phoenix Suns @ New Orleans Pelicans",
-        "pick": "Phoenix Suns ML",
-        "odds": -146,
-        "result": "Win",
-        "units": 0.68
       }
     ]
   },
   "parlays": {
     "wins": 6,
-    "losses": 21,
+    "losses": 22,
     "pushes": 0,
-    "units": -5.78,
-    "n": 27
+    "units": -6.78,
+    "n": 28
   },
   "clv": {
-    "n": 105,
-    "avg": -0.87,
-    "beat": 36,
-    "beatPct": 34.3,
-    "graded": 119,
+    "n": 106,
+    "avg": -0.86,
+    "beat": 37,
+    "beatPct": 34.9,
+    "graded": 120,
     "lineToward": 3,
     "lineAway": 11,
-    "espnCloses": 119,
+    "espnCloses": 120,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 64,
-      "losses": 55,
+      "losses": 56,
       "pushes": 0,
-      "units": 22.72,
-      "n": 119,
-      "roi": 19.1,
-      "pending": 9,
+      "units": 21.72,
+      "n": 120,
+      "roi": 18.1,
+      "pending": 8,
       "since": "2026-11-05"
     },
     "price": {

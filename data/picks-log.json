@@ -55342,7 +55342,7 @@
      },
      "total": 3.5,
      "totalOdds": {
-      "over": 115,
+      "over": 120,
       "under": -145
      },
      "ml": {
@@ -55803,10 +55803,10 @@
       "under": -165
      },
      "ml": {
-      "home": 225,
+      "home": 230,
       "away": 105
      },
-     "draw": 295
+     "draw": 285
     },
     "open": {
      "spread": 0.5,
@@ -56375,8 +56375,8 @@
    "Edge 3.5 points over the price, 0.5 past its bar of 3.0",
    "Market reference 46.5%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-04T20:35:46.089Z",
   "availability": null,
   "current": {
@@ -56688,7 +56688,30 @@
     "best": 107,
     "n": 8
    }
-  ]
+  ],
+  "result": "Loss",
+  "score": "6-4",
+  "finalScore": {
+   "home": 4,
+   "away": 6
+  },
+  "gradedAt": "2026-12-05T06:52:15.358Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892857",
+   "line": 6.5,
+   "odds": 102,
+   "fair": 0.4739,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": -105,
+    "fair": 0.4892
+   },
+   "samples": 1
+  },
+  "clv": 0.0022,
+  "lineMove": null
  },
  {
   "key": "d9b748c2294aa4a1c25edef3545c3dc1|h2h|Ipswich Town|null",
@@ -57211,8 +57234,8 @@
       "under": 105
      },
      "ml": {
-      "home": -125,
-      "away": 105
+      "home": -130,
+      "away": 110
      },
      "draw": null
     },
@@ -57596,8 +57619,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -118,
-      "away": -102
+      "home": -115,
+      "away": -105
      },
      "total": 6.5,
      "totalOdds": {
@@ -57791,13 +57814,14 @@
   ],
   "proj": 9,
   "linesAt": "2026-12-04T20:38:04.438Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
+  "status": "graded",
+  "actual": 4,
+  "result": "Loss",
+  "units": -1,
   "lockedAt": "2026-12-04T20:38:46.379Z",
   "potd": "2026-12-04",
-  "potdAt": "2026-12-04T20:38:46.379Z"
+  "potdAt": "2026-12-04T20:38:46.379Z",
+  "gradedAt": "2026-12-05T06:52:15.358Z"
  },
  {
   "type": "prop",
@@ -57865,8 +57889,8 @@
   "type": "parlay",
   "id": "parlay-2026-12-04",
   "date": "2026-12-04",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-04T20:38:46.379Z",
   "book": "Caesars",
   "legs": [
@@ -57880,6 +57904,8 @@
   "decimal": 3.8924,
   "odds": 289,
   "fairProb": 0.2913,
-  "ev": 0.1337
+  "ev": 0.1337,
+  "gradedAt": "2026-12-05T06:52:15.358Z",
+  "result": "Loss"
  }
 ]

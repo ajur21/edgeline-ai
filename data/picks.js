@@ -3,178 +3,32 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-04T20:35:46.089Z",
-  "trackedAt": "2026-12-05T04:10:14.997Z",
-  "playOfDay": {
-    "kind": "prop",
-    "id": "prop-NBA-401909451-4845367-ast-over-6.5",
-    "sport": "NBA",
-    "league": "NBA",
-    "sportKey": "basketball_nba",
-    "event": "San Antonio Spurs @ Dallas Mavericks",
-    "home": "Dallas Mavericks",
-    "away": "San Antonio Spurs",
-    "gameId": "401909451",
-    "commence": "2026-12-05T02:30:00.000Z",
-    "start": "Today 9:30 PM ET",
-    "market": "Assists",
-    "pick": "Stephon Castle over 6.5 assists",
-    "odds": 115,
-    "book": "BetMGM",
-    "prices": {
-      "FanDuel": 100,
-      "ESPN BET": -105,
-      "BetMGM": 115,
-      "Bovada": 100,
-      "DraftKings": -101,
-      "Caesars": 103
-    },
-    "pricesAt": "2026-12-04T20:38:04.438Z",
-    "modelProb": 0.5509,
-    "statedProb": 0.7769,
-    "keep": 0.1839,
-    "checkedOn": 2625,
-    "ev": 0.1845,
-    "confidence": "High",
-    "basis": "game",
-    "player": {
-      "id": "4845367",
-      "name": "Stephon Castle",
-      "pos": "G",
-      "teamId": "24",
-      "teamAbbr": "SA",
-      "oppAbbr": "DAL",
-      "home": false,
-      "headshot": null
-    },
-    "stat": "ast",
-    "statLabel": "Assists",
-    "statShort": "AST",
-    "side": "over",
-    "line": 6.5,
-    "l10": [
-      8,
-      10
-    ],
-    "proj": 9,
-    "reasons": [
-      "Cleared 6.5 in 8 of the last 10",
-      "Projects 9 (last 5: 9.2, last 10: 8.6, season: 6.6)",
-      "Minutes up: 34.8 last 5 vs 30.7 season"
-    ],
-    "status": "pending",
-    "started": true,
-    "result": null,
-    "units": null,
-    "actual": null,
-    "voidReason": null,
-    "score": null,
-    "loggedAt": "2026-12-04T20:38:46.379Z",
-    "lockedAt": "2026-12-04T20:38:46.379Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-04",
-    "date": "2026-12-04",
-    "book": "Caesars",
-    "odds": 289,
-    "decimal": 3.8924,
-    "fairProb": 0.2913,
-    "ev": 0.1337,
-    "status": "pending",
-    "result": null,
-    "units": null,
-    "lockedAt": "2026-12-04T20:38:46.379Z",
-    "legs": [
-      {
-        "id": "prop-NBA-401909451-4845367-ast-over-6.5",
-        "kind": "prop",
-        "pick": "Stephon Castle over 6.5 assists",
-        "event": "San Antonio Spurs @ Dallas Mavericks",
-        "sport": "NBA",
-        "price": 103,
-        "commence": "2026-12-05T02:30:00.000Z",
-        "started": true,
-        "result": null,
-        "void": false,
-        "league": "NBA",
-        "sportKey": "basketball_nba",
-        "home": "Dallas Mavericks",
-        "away": "San Antonio Spurs",
-        "gameId": "401909451",
-        "player": {
-          "id": "4845367",
-          "name": "Stephon Castle",
-          "pos": "G",
-          "teamId": "24",
-          "teamAbbr": "SA",
-          "oppAbbr": "DAL",
-          "home": false,
-          "headshot": null
-        },
-        "stat": "ast",
-        "statShort": "AST",
-        "side": "over",
-        "line": 6.5,
-        "modelProb": 0.5509,
-        "actual": null
-      },
-      {
-        "id": "prop-NBA-401909450-4278039-pts-under-20.5",
-        "kind": "prop",
-        "pick": "Nickeil Alexander-Walker under 20.5 points",
-        "event": "Philadelphia 76ers @ Atlanta Hawks",
-        "sport": "NBA",
-        "price": -109,
-        "commence": "2026-12-05T00:00:00.000Z",
-        "started": true,
-        "result": "Loss",
-        "void": false,
-        "league": "NBA",
-        "sportKey": "basketball_nba",
-        "home": "Atlanta Hawks",
-        "away": "Philadelphia 76ers",
-        "gameId": "401909450",
-        "player": {
-          "id": "4278039",
-          "name": "Nickeil Alexander-Walker",
-          "pos": "G",
-          "teamId": "1",
-          "teamAbbr": "ATL",
-          "oppAbbr": "PHI",
-          "home": true,
-          "headshot": null
-        },
-        "stat": "pts",
-        "statShort": "PTS",
-        "side": "under",
-        "line": 20.5,
-        "modelProb": 0.5287,
-        "actual": 21
-      }
-    ]
-  },
+  "trackedAt": "2026-12-05T06:52:15.358Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-04",
-    "lockAt": "2026-12-04T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-04T20:38:46.379Z",
+    "date": "2026-12-05",
+    "lockAt": "2026-12-05T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-03",
-        "kind": "lean",
-        "sport": "NHL",
-        "event": "New Jersey Devils @ Ottawa Senators",
-        "pick": "Over 5.5",
-        "odds": -114,
+        "date": "2026-12-04",
+        "kind": "prop",
+        "sport": "NBA",
+        "event": "San Antonio Spurs @ Dallas Mavericks",
+        "pick": "Stephon Castle over 6.5 assists",
+        "odds": 115,
         "status": "graded",
-        "result": "Win",
-        "units": 0.88
+        "result": "Loss",
+        "units": -1
       },
       "parlay": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "legs": 2,
-        "odds": 232,
+        "odds": 289,
         "status": "graded",
         "result": "Loss",
         "units": -1
@@ -196,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-05T15:00:00Z",
-      "start": "Tomorrow 10:00 AM ET",
+      "start": "Today 10:00 AM ET",
       "market": "Moneyline",
       "pick": "Hull City ML",
       "odds": 717,
@@ -425,7 +279,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-05T15:00:00Z",
-      "start": "Tomorrow 10:00 AM ET",
+      "start": "Today 10:00 AM ET",
       "market": "Moneyline",
       "pick": "Coventry City ML",
       "odds": 475,
@@ -567,7 +421,7 @@ window.PICKS_DATA = {
             },
             "total": 3.5,
             "totalOdds": {
-              "over": 115,
+              "over": 120,
               "under": -145
             },
             "ml": {
@@ -656,7 +510,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-12-05T12:30:00Z",
-      "start": "Tomorrow 7:30 AM ET",
+      "start": "Today 7:30 AM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": 110,
@@ -869,7 +723,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-05T15:00:00Z",
-      "start": "Tomorrow 10:00 AM ET",
+      "start": "Today 10:00 AM ET",
       "market": "Moneyline",
       "pick": "Ipswich Town ML",
       "odds": 630,
@@ -1102,7 +956,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-06T03:10:00Z",
-      "start": "Tomorrow 10:10 PM ET",
+      "start": "Today 10:10 PM ET",
       "market": "Puck line",
       "pick": "Vancouver Canucks +1.5",
       "odds": 112,
@@ -1486,7 +1340,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-12-05T20:00:00Z",
-      "start": "Tomorrow 3:00 PM ET",
+      "start": "Today 3:00 PM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": 102,
@@ -1615,10 +1469,10 @@ window.PICKS_DATA = {
               "under": -165
             },
             "ml": {
-              "home": 225,
+              "home": 230,
               "away": 105
             },
-            "draw": 295
+            "draw": 285
           },
           "open": {
             "spread": 0.5,
@@ -1700,7 +1554,7 @@ window.PICKS_DATA = {
         "point": -1.5
       },
       "commence": "2026-12-06T00:00:00Z",
-      "start": "Tomorrow 7:00 PM ET",
+      "start": "Today 7:00 PM ET",
       "market": "Puck line",
       "pick": "Ottawa Senators -1.5",
       "odds": 205,
@@ -1954,8 +1808,8 @@ window.PICKS_DATA = {
               "under": 105
             },
             "ml": {
-              "home": -125,
-              "away": 105
+              "home": -130,
+              "away": 110
             },
             "draw": null
           },
@@ -2079,7 +1933,7 @@ window.PICKS_DATA = {
         "point": 6.5
       },
       "commence": "2026-12-06T00:10:00Z",
-      "start": "Tomorrow 7:10 PM ET",
+      "start": "Today 7:10 PM ET",
       "market": "Total",
       "pick": "Under 6.5",
       "odds": 102,
@@ -2301,8 +2155,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -118,
-              "away": -102
+              "home": -115,
+              "away": -105
             },
             "total": 6.5,
             "totalOdds": {
@@ -2435,7 +2289,7 @@ window.PICKS_DATA = {
         "point": 6.5
       },
       "commence": "2026-12-05T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Total",
       "pick": "Under 6.5",
       "odds": 104,
@@ -2827,7 +2681,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-05T01:10:00Z",
-      "start": "Today 8:10 PM ET",
+      "start": "Yesterday 8:10 PM ET",
       "market": "Puck line",
       "pick": "Chicago Blackhawks +1.5",
       "odds": -112,
@@ -3224,7 +3078,7 @@ window.PICKS_DATA = {
         "point": 6.5
       },
       "commence": "2026-12-05T02:10:00Z",
-      "start": "Today 9:10 PM ET",
+      "start": "Yesterday 9:10 PM ET",
       "market": "Total",
       "pick": "Under 6.5",
       "odds": 112,
@@ -3560,11 +3414,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 4,
+        "away": 6
+      },
       "loggedAt": "2026-12-04T20:35:46.089Z",
       "valueTo": 110,
       "bar": 0.03,
