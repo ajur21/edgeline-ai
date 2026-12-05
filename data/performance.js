@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-05",
   "windowDays": 30,
   "record": {
-    "wins": 65,
+    "wins": 66,
     "losses": 58,
     "pushes": 1
   },
-  "units": 26.89,
-  "roi": 21.7,
+  "units": 27.91,
+  "roi": 22.3,
   "avgEdge": 8.6,
-  "graded": 124,
+  "graded": 125,
   "daily": [
     {
       "date": "2026-11-05",
@@ -128,7 +128,7 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-05",
-      "units": 26.89
+      "units": 27.91
     }
   ],
   "bySport": [
@@ -144,8 +144,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 21.17,
-      "record": "19-16"
+      "units": 22.19,
+      "record": "20-16"
     },
     {
       "sport": "NFL",
@@ -154,6 +154,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-05",
+      "sport": "Soccer",
+      "event": "Brentford vs. Manchester City",
+      "pick": "Under 3 goals",
+      "odds": 102,
+      "result": "Win",
+      "units": 1.02,
+      "clv": null,
+      "closeOdds": -145,
+      "closeLine": 3.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
     {
       "date": "2026-12-05",
       "sport": "Soccer",
@@ -315,21 +330,6 @@ window.PERF_DATA = {
       "clv": -0.0122,
       "closeOdds": 130,
       "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-02",
-      "sport": "Soccer",
-      "event": "San Jose Earthquakes vs. Houston Dynamo",
-      "pick": "Over 2.5 goals",
-      "odds": -128,
-      "result": "Win",
-      "units": 0.78,
-      "clv": -0.0666,
-      "closeOdds": -110,
-      "closeLine": 2.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -534,8 +534,8 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-05",
-      "units": 5.17,
-      "wins": 1,
+      "units": 6.19,
+      "wins": 2,
       "losses": 2,
       "pushes": 1
     }
@@ -662,21 +662,21 @@ window.PERF_DATA = {
     "avg": -0.85,
     "beat": 38,
     "beatPct": 34.9,
-    "graded": 124,
+    "graded": 125,
     "lineToward": 3,
-    "lineAway": 12,
-    "espnCloses": 124,
+    "lineAway": 13,
+    "espnCloses": 125,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 65,
+      "wins": 66,
       "losses": 58,
       "pushes": 1,
-      "units": 26.89,
-      "n": 124,
-      "roi": 21.7,
-      "pending": 7,
+      "units": 27.91,
+      "n": 125,
+      "roi": 22.3,
+      "pending": 6,
       "since": "2026-11-05"
     },
     "price": {

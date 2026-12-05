@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-05T21:47:41.255Z",
+  "trackedAt": "2026-12-05T22:14:19.915Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -394,7 +395,7 @@ window.PICKS_DATA = {
         "Caesars": 121,
         "Bovada": 120
       },
-      "pricesAt": "2026-12-05T21:47:41.255Z",
+      "pricesAt": "2026-12-05T22:14:19.915Z",
       "books": 3,
       "anchor": null,
       "modelProb": 0.5516,
@@ -758,7 +759,7 @@ window.PICKS_DATA = {
         "label": "The market (4 books) opened -1.5 (-8174), now +1.5 (+124)"
       },
       "sgo": {
-        "at": "2026-12-05T21:47:41.255Z",
+        "at": "2026-12-05T22:14:19.915Z",
         "n": 4,
         "best": {
           "book": "Caesars",
@@ -853,7 +854,7 @@ window.PICKS_DATA = {
         "ESPN BET": -105,
         "PointsBet": -115
       },
-      "pricesAt": "2026-12-05T21:47:41.255Z",
+      "pricesAt": "2026-12-05T22:14:19.915Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.588,
@@ -1155,7 +1156,7 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened +2939, now +100"
       },
       "sgo": {
-        "at": "2026-12-05T21:47:41.255Z",
+        "at": "2026-12-05T22:14:19.915Z",
         "n": 7,
         "best": {
           "book": "ESPN BET",
@@ -1223,15 +1224,15 @@ window.PICKS_DATA = {
       "odds": 205,
       "book": "Bovada",
       "prices": {
-        "DraftKings": 180,
+        "DraftKings": 170,
         "BetRivers": 188,
-        "FanDuel": 168,
-        "Bovada": 173,
-        "Caesars": 170,
+        "FanDuel": 158,
+        "Bovada": 165,
+        "Caesars": 160,
         "BetMGM": 165,
         "ESPN BET": 165
       },
-      "pricesAt": "2026-12-05T21:47:41.255Z",
+      "pricesAt": "2026-12-05T22:14:19.915Z",
       "books": 5,
       "anchor": "Pinnacle",
       "modelProb": 0.3942,
@@ -1303,7 +1304,7 @@ window.PICKS_DATA = {
           "Where the market sits: Pinnacle's de-vigged price makes this side 31.8% (-0.9 points against the best price). For reference only.",
           "Market: the sharp line has moved toward this side since it was logged (31.8% → 34.9%).",
           "Market: DraftKings opened -1.5 (+205), now -1.5 (+180), moving toward this side since the open.",
-          "Market: The market (6 books) opened 0 (-102), now 0 (-142), the consensus moving toward this side since the open.",
+          "Market: The market (6 books) opened 0 (-102), now -1 (+100), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Senators Linus Ullmark · Lightning Andrei Vasilevskiy.",
           "Records: Tampa Bay Lightning 17-8-2 · Ottawa Senators 18-9-3 · Canadian Tire Centre, Ottawa."
@@ -1556,28 +1557,28 @@ window.PICKS_DATA = {
           "odds": -102
         },
         "now": {
-          "line": 0,
-          "odds": -142
+          "line": -1,
+          "odds": 100
         },
         "moved": "toward",
-        "label": "The market (6 books) opened 0 (-102), now 0 (-142)"
+        "label": "The market (6 books) opened 0 (-102), now -1 (+100)"
       },
       "sgo": {
-        "at": "2026-12-05T21:47:41.255Z",
+        "at": "2026-12-05T22:14:19.915Z",
         "n": 6,
         "best": {
           "book": "DraftKings",
-          "odds": 180
+          "odds": 170
         },
-        "fair": 0.3545,
-        "vendorFair": 0.5868,
+        "fair": 0.3631,
+        "vendorFair": 0.5,
         "open": {
           "line": 0,
           "odds": -102
         },
         "now": {
-          "line": 0,
-          "odds": -142
+          "line": -1,
+          "odds": 100
         }
       },
       "sgoHistory": [
@@ -1597,6 +1598,15 @@ window.PICKS_DATA = {
           "line": 0,
           "odds": -142,
           "best": 180,
+          "n": 6
+        },
+        {
+          "at": "2026-12-05T22:14:19.915Z",
+          "fair": 0.3631,
+          "vendorFair": 0.5,
+          "line": -1,
+          "odds": 100,
+          "best": 170,
           "n": 6
         }
       ],
@@ -1658,7 +1668,7 @@ window.PICKS_DATA = {
         "PointsBet": -111,
         "ESPN BET": -110
       },
-      "pricesAt": "2026-12-05T21:47:41.255Z",
+      "pricesAt": "2026-12-05T22:14:19.915Z",
       "books": 6,
       "anchor": "Pinnacle",
       "modelProb": 0.5274,
@@ -2003,7 +2013,7 @@ window.PICKS_DATA = {
         "label": "The market (8 books) opened 7.5 (-102), now 6.5 (+100)"
       },
       "sgo": {
-        "at": "2026-12-05T21:47:41.255Z",
+        "at": "2026-12-05T22:14:19.915Z",
         "n": 8,
         "best": {
           "book": "Bovada",
@@ -3526,11 +3536,14 @@ window.PICKS_DATA = {
       "mkt": null,
       "sgo": null,
       "sgoHistory": [],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 1.02,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "loggedAt": "2026-12-04T20:35:46.089Z",
       "valueTo": -107,
       "bar": 0.0551,

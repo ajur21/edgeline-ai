@@ -2401,35 +2401,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0914c4bf6d-totals-Under@edgeline
-DTSTAMP:20261205T214741Z
+DTSTAMP:20261205T221419Z
 DTSTART:20261205T200000Z
 DTEND:20261205T230000Z
-SUMMARY:Under 3 goals +102 at Bovada · in play
+SUMMARY:Under 3 goals +102 at Bovada · Won +1.02u
 DESCRIPTION:Soccer · Brentford vs. Manchester City · Sat Dec 5\, 3:00 PM 
- ET\nTotal: Under 3 goals at +102 (Bovada). Our probability 57.4% from game
-  data\, the price implies 49.5%\, edge +7.9 pts\, EV +15.9% per unit. Conf
- idence: Medium.\nOur probability at 3 is 57.4%\, from the game data: this 
- season's results and margins\, recent form\, rest\, the injury report and 
- home edge (projected total 2.8). Bovada offers +102\, which implies only 4
- 9.5%. Its bar is 5.5 points: the model's own margin of error on this side\
- , with 13 games behind the thinner team (±0.17 goals on the total). It cl
- ears it by 2.4. Not graded against other books' prices\; for reference the
-  market makes it 47.8%.\nWhat supports it:\n- Combined scoring 2.8 a game 
- in Brentford's games\, 3.2 in Manchester City's (league average 2.8).\n- P
- rojected total 2.8 against 3.\nVerdict: The game data lines up behind this
-  side at this price.\nPrices: Bovada +102\, BetOnline.ag +100.\nFull break
- down: https://ajur21.github.io/edgeline-ai/picks.html#0914c4bf6d-totals-Un
- der
+ ET\nTotal: Under 3 goals at +102 (Bovada). Won +1.02u.\nFinal: 1-1\nThe li
+ ne moved away the lean before close.\nRecord and every graded lean: https:
+ //ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Gtech Community Stadium\, Brentford
-URL:https://ajur21.github.io/edgeline-ai/picks.html#0914c4bf6d-totals-Under
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261205T214741Z
+LAST-MODIFIED:20261205T221419Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b1ae067c63-spreads-Ottawa-Senators@edgeline
-DTSTAMP:20261205T214741Z
+DTSTAMP:20261205T221419Z
 DTSTART:20261206T000000Z
 DTEND:20261206T030000Z
 SUMMARY:Ottawa Senators -1.5 +205 at Bovada · Low
@@ -2453,14 +2442,14 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Ottawa Senators · Sat Dec 5\, 7:0
   +0.2 over 27 (17-10)\; last season +0.4 and +0.7 a game.\n- Ottawa Senato
  rs trending: last five -0.4 vs +0.3 on the season.\n- Tampa Bay Lightning 
  are rested (3 days).\nVerdict: The game data lines up behind this side at 
- this price.\nPrices: BetRivers +188\, DraftKings +180\, Bovada +173\, Caes
- ars +170\, FanDuel +168 and 2 more.\nFull breakdown: https://ajur21.github
+ this price.\nPrices: BetRivers +188\, DraftKings +170\, Bovada +165\, BetM
+ GM +165\, ESPN BET +165 and 2 more.\nFull breakdown: https://ajur21.github
  .io/edgeline-ai/picks.html#b1ae067c63-spreads-Ottawa-Senators
 LOCATION:Canadian Tire Centre\, Ottawa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#b1ae067c63-spreads-Otta
  wa-Senators
 CATEGORIES:NHL
-LAST-MODIFIED:20261205T214741Z
+LAST-MODIFIED:20261205T221419Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2471,7 +2460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:61e8f0aa57-totals-Under@edgeline
-DTSTAMP:20261205T214741Z
+DTSTAMP:20261205T221419Z
 DTSTART:20261206T001000Z
 DTEND:20261206T031000Z
 SUMMARY:Under 6.5 +102 at BetOnline.ag · Low
@@ -2498,7 +2487,7 @@ DESCRIPTION:NHL · Toronto Maple Leafs @ Carolina Hurricanes · Sat Dec 5\,
 LOCATION:Lenovo Center\, Raleigh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#61e8f0aa57-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261205T214741Z
+LAST-MODIFIED:20261205T221419Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2509,7 +2498,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1b08f39f06-spreads-Vancouver-Canucks@edgeline
-DTSTAMP:20261205T214741Z
+DTSTAMP:20261205T221419Z
 DTSTART:20261206T031000Z
 DTEND:20261206T061000Z
 SUMMARY:Vancouver Canucks +1.5 +112 at FanDuel · Low
@@ -2542,7 +2531,7 @@ LOCATION:Rogers Arena\, Vancouver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#1b08f39f06-spreads-Vanc
  ouver-Canucks
 CATEGORIES:NHL
-LAST-MODIFIED:20261205T214741Z
+LAST-MODIFIED:20261205T221419Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2553,7 +2542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4c584428a1-h2h-Los-Angeles-Kings@edgeline
-DTSTAMP:20261205T214741Z
+DTSTAMP:20261205T221419Z
 DTSTART:20261206T031000Z
 DTEND:20261206T061000Z
 SUMMARY:Los Angeles Kings ML -105 at theScore Bet · Low
@@ -2582,7 +2571,7 @@ LOCATION:crypto.com Arena\, Los Angeles
 URL:https://ajur21.github.io/edgeline-ai/picks.html#4c584428a1-h2h-Los-Ange
  les-Kings
 CATEGORIES:NHL
-LAST-MODIFIED:20261205T214741Z
+LAST-MODIFIED:20261205T221419Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

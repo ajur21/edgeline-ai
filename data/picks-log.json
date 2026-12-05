@@ -55794,8 +55794,8 @@
    "Edge 7.9 points over the price, 2.4 past its bar of 5.5",
    "Market reference 47.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.02,
   "loggedAt": "2026-12-04T20:35:46.089Z",
   "availability": null,
   "current": {
@@ -55936,7 +55936,30 @@
     "Records: Manchester City 8-2-3 · Brentford 5-6-2 · Gtech Community Stadium, Brentford."
    ],
    "verdict": "The game data lines up behind this side at this price."
-  }
+  },
+  "result": "Win",
+  "score": "1-1",
+  "finalScore": {
+   "home": 1,
+   "away": 1
+  },
+  "gradedAt": "2026-12-05T22:14:19.915Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401879214",
+   "line": 3.5,
+   "odds": -145,
+   "fair": null,
+   "moved": "away",
+   "open": {
+    "line": 3.5,
+    "odds": -170,
+    "fair": 0.5915
+   },
+   "samples": 1
+  },
+  "clv": null,
+  "lineMove": "away"
  },
  {
   "key": "1b08f39f06abe1bee984e48e7724214d|spreads|Vancouver Canucks|1.5",
@@ -56349,7 +56372,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "gZOWbI98V1txeqERcomX",
-   "at": "2026-12-05T21:47:41.255Z",
+   "at": "2026-12-05T22:14:19.915Z",
    "books": {
     "DraftKings": 114,
     "FanDuel": 114,
@@ -56380,7 +56403,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-05T21:47:41.255Z",
+  "pricesAt": "2026-12-05T22:14:19.915Z",
   "sgoHistory": [
    {
     "at": "2026-12-04T20:35:46.089Z",
@@ -57143,11 +57166,11 @@
   "odds": 205,
   "book": "Bovada",
   "prices": {
-   "DraftKings": 180,
+   "DraftKings": 170,
    "BetRivers": 188,
-   "FanDuel": 168,
-   "Bovada": 173,
-   "Caesars": 170,
+   "FanDuel": 158,
+   "Bovada": 165,
+   "Caesars": 160,
    "BetMGM": 165,
    "ESPN BET": 165
   },
@@ -57464,11 +57487,11 @@
     "odds": -102
    },
    "now": {
-    "line": 0,
-    "odds": -142
+    "line": -1,
+    "odds": 100
    },
    "moved": "toward",
-   "label": "The market (6 books) opened 0 (-102), now 0 (-142)"
+   "label": "The market (6 books) opened 0 (-102), now -1 (+100)"
   },
   "breakdown": {
    "tier": "Lean",
@@ -57490,7 +57513,7 @@
     "Where the market sits: Pinnacle's de-vigged price makes this side 31.8% (-0.9 points against the best price). For reference only.",
     "Market: the sharp line has moved toward this side since it was logged (31.8% → 34.9%).",
     "Market: DraftKings opened -1.5 (+205), now -1.5 (+180), moving toward this side since the open.",
-    "Market: The market (6 books) opened 0 (-102), now 0 (-142), the consensus moving toward this side since the open.",
+    "Market: The market (6 books) opened 0 (-102), now -1 (+100), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Senators Linus Ullmark · Lightning Andrei Vasilevskiy.",
     "Records: Tampa Bay Lightning 17-8-2 · Ottawa Senators 18-9-3 · Canadian Tire Centre, Ottawa."
@@ -57501,26 +57524,26 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "10uouW1BE0FGpNK4Fr1w",
-   "at": "2026-12-05T21:47:41.255Z",
+   "at": "2026-12-05T22:14:19.915Z",
    "books": {
-    "DraftKings": 180,
-    "FanDuel": 168,
-    "Caesars": 170,
-    "Bovada": 173,
+    "DraftKings": 170,
+    "FanDuel": 158,
+    "Caesars": 160,
+    "Bovada": 165,
     "BetMGM": 165,
     "ESPN BET": 165
    },
    "n": 6,
    "best": {
     "book": "DraftKings",
-    "odds": 180
+    "odds": 170
    },
-   "fair": 0.3545,
+   "fair": 0.3631,
    "fairBooks": 6,
    "vendor": {
-    "line": 0,
-    "odds": -142,
-    "fair": 0.5868,
+    "line": -1,
+    "odds": 100,
+    "fair": 0.5,
     "sameLine": false
    },
    "open": {
@@ -57528,13 +57551,13 @@
     "odds": -102
    },
    "now": {
-    "line": 0,
-    "odds": -142
+    "line": -1,
+    "odds": 100
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-05T21:47:41.255Z",
+  "pricesAt": "2026-12-05T22:14:19.915Z",
   "sgoHistory": [
    {
     "at": "2026-12-04T20:35:46.089Z",
@@ -57552,6 +57575,15 @@
     "line": 0,
     "odds": -142,
     "best": 180,
+    "n": 6
+   },
+   {
+    "at": "2026-12-05T22:14:19.915Z",
+    "fair": 0.3631,
+    "vendorFair": 0.5,
+    "line": -1,
+    "odds": 100,
+    "best": 170,
     "n": 6
    }
   ],
@@ -57974,7 +58006,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "6KtTb5E4UCljvbR3ei0G",
-   "at": "2026-12-05T21:47:41.255Z",
+   "at": "2026-12-05T22:14:19.915Z",
    "books": {
     "DraftKings": -110,
     "Caesars": -110,
@@ -58009,7 +58041,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-05T21:47:41.255Z",
+  "pricesAt": "2026-12-05T22:14:19.915Z",
   "sgoHistory": [
    {
     "at": "2026-12-04T20:35:46.089Z",
@@ -58938,7 +58970,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "yEmouWAwTTJOlNYprW2d",
-   "at": "2026-12-05T21:47:41.255Z",
+   "at": "2026-12-05T22:14:19.915Z",
    "books": {
     "DraftKings": -115,
     "Caesars": -110,
@@ -58972,7 +59004,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-05T21:47:41.255Z",
+  "pricesAt": "2026-12-05T22:14:19.915Z",
   "sgoHistory": [
    {
     "at": "2026-12-05T21:47:41.255Z",
