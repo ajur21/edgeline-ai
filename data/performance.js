@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-06",
   "windowDays": 30,
   "record": {
-    "wins": 66,
+    "wins": 67,
     "losses": 57,
     "pushes": 1
   },
-  "units": 31.28,
-  "roi": 25.2,
+  "units": 31.65,
+  "roi": 25.3,
   "avgEdge": 8.3,
-  "graded": 124,
+  "graded": 125,
   "daily": [
     {
       "date": "2026-11-06",
@@ -128,7 +128,7 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-06",
-      "units": 31.28
+      "units": 31.65
     }
   ],
   "bySport": [
@@ -149,11 +149,26 @@ window.PERF_DATA = {
     },
     {
       "sport": "NFL",
-      "units": -3.55,
-      "record": "2-8"
+      "units": -3.18,
+      "record": "3-8"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-06",
+      "sport": "NFL",
+      "event": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+      "pick": "Tampa Bay Buccaneers ML",
+      "odds": -270,
+      "result": "Win",
+      "units": 0.37,
+      "clv": -0.01,
+      "closeOdds": -298,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-06",
       "sport": "Soccer",
@@ -315,21 +330,6 @@ window.PERF_DATA = {
       "clv": 0.0022,
       "closeOdds": 102,
       "closeLine": 6.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-04",
-      "sport": "NHL",
-      "event": "Chicago Blackhawks @ St Louis Blues",
-      "pick": "Chicago Blackhawks +1.5",
-      "odds": -112,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0457,
-      "closeOdds": -102,
-      "closeLine": 1.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -541,20 +541,30 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-06",
-      "units": 1.36,
-      "wins": 1,
+      "units": 1.73,
+      "wins": 2,
       "losses": 0,
       "pushes": 0
     }
   ],
   "potd": {
-    "wins": 11,
+    "wins": 12,
     "losses": 15,
     "pushes": 0,
-    "units": -5.18,
-    "n": 26,
+    "units": -4.81,
+    "n": 27,
     "props": 9,
     "recent": [
+      {
+        "date": "2026-12-06",
+        "kind": "lean",
+        "sport": "NFL",
+        "event": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+        "pick": "Tampa Bay Buccaneers ML",
+        "odds": -270,
+        "result": "Win",
+        "units": 0.37
+      },
       {
         "date": "2026-12-04",
         "kind": "prop",
@@ -644,16 +654,6 @@ window.PERF_DATA = {
         "odds": -115,
         "result": "Win",
         "units": 0.87
-      },
-      {
-        "date": "2026-11-24",
-        "kind": "lean",
-        "sport": "NHL",
-        "event": "Vegas Golden Knights @ Edmonton Oilers",
-        "pick": "Edmonton Oilers ML",
-        "odds": 109,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
@@ -665,25 +665,25 @@ window.PERF_DATA = {
     "n": 27
   },
   "clv": {
-    "n": 108,
-    "avg": -0.82,
+    "n": 109,
+    "avg": -0.83,
     "beat": 40,
-    "beatPct": 37,
-    "graded": 124,
+    "beatPct": 36.7,
+    "graded": 125,
     "lineToward": 3,
     "lineAway": 13,
-    "espnCloses": 124,
+    "espnCloses": 125,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 66,
+      "wins": 67,
       "losses": 57,
       "pushes": 1,
-      "units": 31.28,
-      "n": 124,
-      "roi": 25.2,
-      "pending": 8,
+      "units": 31.65,
+      "n": 125,
+      "roi": 25.3,
+      "pending": 7,
       "since": "2026-11-05"
     },
     "price": {

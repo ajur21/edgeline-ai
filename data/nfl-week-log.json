@@ -1322,7 +1322,13 @@
     "marginSd": 3.9
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 23,
+    "away": 33,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-06T22:18:32.032Z"
+   },
    "lockedAt": "2026-12-06T18:00Z"
   },
   "401873096": {
@@ -1376,7 +1382,13 @@
     "marginSd": 3.88
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 27,
+    "away": 10,
+    "winner": "home",
+    "call": "Loss",
+    "gradedAt": "2026-12-06T22:18:32.032Z"
+   },
    "lockedAt": "2026-12-06T18:00Z"
   },
   "401873098": {
@@ -1400,7 +1412,13 @@
     "marginSd": 3.89
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 12,
+    "away": 20,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-06T22:18:32.032Z"
+   },
    "lockedAt": "2026-12-06T18:00Z"
   },
   "401873099": {
@@ -1424,7 +1442,13 @@
     "marginSd": 3.89
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 20,
+    "away": 33,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-06T22:18:32.032Z"
+   },
    "lockedAt": "2026-12-06T18:00Z"
   },
   "401873100": {
@@ -1448,7 +1472,13 @@
     "marginSd": 3.91
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 27,
+    "away": 9,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-06T22:18:32.032Z"
+   },
    "lockedAt": "2026-12-06T18:00Z"
   },
   "401873101": {
@@ -1472,7 +1502,13 @@
     "marginSd": 3.91
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 20,
+    "away": 12,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-06T22:18:32.032Z"
+   },
    "lockedAt": "2026-12-06T18:00Z"
   },
   "401873102": {
@@ -1496,7 +1532,13 @@
     "marginSd": 3.9
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 27,
+    "away": 20,
+    "winner": "home",
+    "call": "Loss",
+    "gradedAt": "2026-12-06T22:18:32.032Z"
+   },
    "lockedAt": "2026-12-06T18:00Z"
   },
   "401873103": {
@@ -1519,8 +1561,9 @@
     "model": "nflverse",
     "marginSd": 3.91
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-06T21:05Z"
   },
   "401873104": {
    "id": "401873104",
@@ -1542,8 +1585,9 @@
     "model": "nflverse",
     "marginSd": 3.86
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-06T21:05Z"
   },
   "401873105": {
    "id": "401873105",
@@ -1565,8 +1609,9 @@
     "model": "nflverse",
     "marginSd": 3.81
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-06T21:25Z"
   },
   "401873106": {
    "id": "401873106",
@@ -1588,8 +1633,9 @@
     "model": "nflverse",
     "marginSd": 3.89
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-06T21:25Z"
   },
   "401873107": {
    "id": "401873107",

@@ -2401,7 +2401,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-06@edgeline
-DTSTAMP:20261206T203546Z
+DTSTAMP:20261206T221815Z
 DTSTART:20261206T180000Z
 DTEND:20261206T234500Z
 SUMMARY:Parlay lean of the day: 2 legs +137 at BetMGM
@@ -2412,7 +2412,7 @@ DESCRIPTION:All legs priced at BetMGM. Fair 53.6%\, implied 42.2%\, EV +27.
  .html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261206T203546Z
+LAST-MODIFIED:20261206T221815Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2423,40 +2423,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f8a9236338-h2h-Tampa-Bay-Buccaneers@edgeline
-DTSTAMP:20261206T140638Z
+DTSTAMP:20261206T221815Z
 DTSTART:20261206T180000Z
 DTEND:20261206T210000Z
-SUMMARY:Tampa Bay Buccaneers ML -270 at theScore Bet · in play
+SUMMARY:Tampa Bay Buccaneers ML -270 at theScore Bet · Won +0.37u
 DESCRIPTION:NFL · Los Angeles Chargers @ Tampa Bay Buccaneers · Sun Dec 6
  \, 1:00 PM ET\nMoneyline: Tampa Bay Buccaneers ML at -270 (theScore Bet). 
- Our probability 81.5% from game data\, the price implies 73.0%\, edge +8.5
-  pts\, EV +11.7% per unit. Confidence: Lean.\nOur probability is 81.5%\, f
- rom the game data: this season's results and margins\, recent form\, rest\
- , the injury report and home edge (projected margin +12.9 for the home sid
- e). theScore Bet offers -270\, which implies only 73.0%. Its bar is 7.3 po
- ints: the model's own margin of error on this side\, with 11 games behind 
- the thinner team (±3.91 points on the margin). It clears it by 1.2. Not g
- raded against other books' prices\; for reference the market makes it 70.8
- %.\nWhat supports it:\n- Tampa Bay Buccaneers rate -0.1 and Los Angeles Ch
- argers -4.2 points a game against their schedules (this season's results\,
-  last season carried over)\; EPA a play -0.04 and -0.12 net of defence (nf
- lverse).\n- Baker Mayfield starts for Tampa Bay Buccaneers: +0.02 EPA a dr
- opback against 0 behind their numbers (+0.6 points).\n- DJ Uiagalelei star
- ts for Los Angeles Chargers: -0.12 EPA a dropback against 0 behind their n
- umbers (-3.4 points).\n- Home edge +2.1 for Tampa Bay Buccaneers.\n- Los A
- ngeles Chargers without Logan Taylor (G)\, Daiyan Henley (LB)\, Derius Dav
- is (WR) and 2 more (+3.1).\n- Projected margin +12.9 for Tampa Bay Buccane
- ers.\nWhat could go wrong:\n- Tampa Bay Buccaneers without Antoine Winfiel
- d Jr. (S)\, Kenny Gainwell (RB)\, Benjamin Morrison (CB) (-1.1).\nVerdict:
-  The game data lines up behind this side at this price.\nPrices: theScore 
- Bet -270\, ESPN BET -270\, BetMGM -275\, Bovada -275\, DraftKings -285 and
-  6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#
- f8a9236338-h2h-Tampa-Bay-Buccaneers
+ Won +0.37u.\nFinal: 12-20\nClosing line value: -1.0 pts (closed -298\, Dra
+ ftKings close (ESPN)).\nRecord and every graded lean: https://ajur21.githu
+ b.io/edgeline-ai/performance.html
 LOCATION:Raymond James Stadium\, Tampa
-URL:https://ajur21.github.io/edgeline-ai/picks.html#f8a9236338-h2h-Tampa-Ba
- y-Buccaneers
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL
-LAST-MODIFIED:20261206T140638Z
+LAST-MODIFIED:20261206T221815Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2494,10 +2473,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9562248494-totals-Over@edgeline
-DTSTAMP:20261206T140638Z
+DTSTAMP:20261206T221815Z
 DTSTART:20261206T204500Z
 DTEND:20261206T234500Z
-SUMMARY:Over 2.5 goals -133 at BetOnline.ag · High
+SUMMARY:Over 2.5 goals -133 at BetOnline.ag · in play
 DESCRIPTION:Soccer · FC Dallas vs. St. Louis City SC · Sun Dec 6\, 3:45 P
  M ET\nTotal: Over 2.5 goals at -133 (BetOnline.ag). Our probability 65.8% 
  from game data\, the price implies 57.1%\, edge +8.7 pts\, EV +15.3% per u
@@ -2516,21 +2495,16 @@ DESCRIPTION:Soccer · FC Dallas vs. St. Louis City SC · Sun Dec 6\, 3:45 P
 LOCATION:Toyota Stadium\, Toyota Stadium
 URL:https://ajur21.github.io/edgeline-ai/picks.html#9562248494-totals-Over
 CATEGORIES:Soccer
-LAST-MODIFIED:20261206T140638Z
+LAST-MODIFIED:20261206T221815Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 2.5 goals -133 at BetOnline.ag · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f4897f48a5-h2h-Arizona-Cardinals@edgeline
 DTSTAMP:20261206T203546Z
 DTSTART:20261206T210500Z
 DTEND:20261207T000500Z
-SUMMARY:Arizona Cardinals ML +180 at FanDuel · Medium
+SUMMARY:Arizona Cardinals ML +180 at FanDuel · in play
 DESCRIPTION:NFL · Philadelphia Eagles @ Arizona Cardinals · Sun Dec 6\, 4
  :05 PM ET\nMoneyline: Arizona Cardinals ML at +180 (FanDuel). Our probabil
  ity 50.3% from game data\, the price implies 35.7%\, edge +14.6 pts\, EV +
@@ -2563,18 +2537,13 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261206T203546Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Arizona Cardinals ML +180 at FanDuel · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9a55467e1c-h2h-Miami-Dolphins@edgeline
 DTSTAMP:20261206T203546Z
 DTSTART:20261206T210500Z
 DTEND:20261207T000500Z
-SUMMARY:Miami Dolphins ML +1200 at FanDuel · Low
+SUMMARY:Miami Dolphins ML +1200 at FanDuel · in play
 DESCRIPTION:NFL · Miami Dolphins @ Denver Broncos · Sun Dec 6\, 4:05 PM E
  T\nMoneyline: Miami Dolphins ML at +1200 (FanDuel). Our probability 14.4% 
  from game data\, the price implies 7.7%\, edge +6.7 pts\, EV +87.5% per un
@@ -2604,15 +2573,10 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261206T203546Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Miami Dolphins ML +1200 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e3fc566649-h2h-Ottawa-Senators@edgeline
-DTSTAMP:20261206T203546Z
+DTSTAMP:20261206T221815Z
 DTSTART:20261207T001000Z
 DTEND:20261207T031000Z
 SUMMARY:Ottawa Senators ML +102 at FanDuel · Medium
@@ -2645,7 +2609,7 @@ LOCATION:Bell Centre\, Montreal
 URL:https://ajur21.github.io/edgeline-ai/picks.html#e3fc566649-h2h-Ottawa-S
  enators
 CATEGORIES:NHL
-LAST-MODIFIED:20261206T203546Z
+LAST-MODIFIED:20261206T221815Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2656,7 +2620,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:58e8095f55-totals-Under@edgeline
-DTSTAMP:20261206T203546Z
+DTSTAMP:20261206T221815Z
 DTSTART:20261207T011000Z
 DTEND:20261207T041000Z
 SUMMARY:Under 6.5 +120 at BetOnline.ag · Low
@@ -2676,13 +2640,13 @@ DESCRIPTION:NHL · Winnipeg Jets @ Anaheim Ducks · Sun Dec 6\, 8:10 PM ET\
  leans under.\n- Winnipeg Jets on a back-to-back\; tired legs lean under.\n
  What could go wrong:\n- Projected total 6.52 against 6.5.\nVerdict: The ga
  me data lines up behind this side at this price.\nPrices: BetOnline.ag +12
- 0\, Bovada +115\, theScore Bet +115\, DraftKings +114\, FanDuel +112 and 6
-  more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#58
- e8095f55-totals-Under
+ 0\, theScore Bet +115\, ESPN BET +115\, DraftKings +114\, Bovada +112 and 
+ 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#5
+ 8e8095f55-totals-Under
 LOCATION:Honda Center\, Anaheim
 URL:https://ajur21.github.io/edgeline-ai/picks.html#58e8095f55-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261206T203546Z
+LAST-MODIFIED:20261206T221815Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
