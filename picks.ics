@@ -2347,75 +2347,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1b08f39f06-spreads-Vancouver-Canucks@edgeline
-DTSTAMP:20261205T221419Z
+DTSTAMP:20261206T064021Z
 DTSTART:20261206T031000Z
 DTEND:20261206T061000Z
-SUMMARY:Vancouver Canucks +1.5 +112 at FanDuel · in play
+SUMMARY:Vancouver Canucks +1.5 +112 at FanDuel · Lost -1.00u
 DESCRIPTION:NHL · Dallas Stars @ Vancouver Canucks · Sat Dec 5\, 10:10 PM
-  ET\nPuck line: Vancouver Canucks +1.5 at +112 (FanDuel). Our probability 
- 55.2% from game data\, the price implies 47.2%\, edge +8.0 pts\, EV +16.9%
-  per unit. Confidence: Lean.\nOur probability at +1.5 is 55.2%\, from the 
- game data: this season's results and margins\, recent form\, rest\, the in
- jury report and home edge (projected margin -1 for the home side). FanDuel
-  offers +112\, which implies only 47.2%. Its bar is 6.4 points: the model'
- s own margin of error on this side\, with 28 games behind the thinner team
-  (±0.41 goals on the margin). It clears it by 1.6. Not graded against oth
- er books' prices\; for reference the market makes it 45.9%.\nWhat supports
-  it:\n- Home edge +0.2 for Vancouver Canucks.\n- Vancouver Canucks are res
- ted (4 days).\n- Dallas Stars without Radek Faksa (C)\, Lian Bichsel (D) (
- +0.2).\n- A better price is available now: +121 at Caesars.\nWhat could go
-  wrong:\n- Vancouver Canucks rate -0.9 a game over 30 (6-24)\, Dallas Star
- s +0.2 over 28 (17-11)\; last season -1.2 and +0.6 a game.\n- Vancouver Ca
- nucks trending: last five -2.8 vs -1.7 on the season.\n- Vancouver Canucks
-  without Zeev Buium (D)\, Filip Chytil (C)\, Elias Pettersson (C) and 1 mo
- re (-0.4).\n- Vancouver Canucks have Elias N. Pettersson (D) listed day-to
- -day or questionable.\n- Projected margin -1 for Vancouver Canucks against
-  +1.5.\n- At current prices our edge is 4.6 points\, under its bar of 6.6 
- points\; the pick stays posted and is graded at the price it was posted at
- .\nVerdict: More working against this one than for it\; size down.\nPrices
- : Caesars +121\, Bovada +120\, DraftKings +114\, FanDuel +114\, BetRivers 
- +102.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#1b0
- 8f39f06-spreads-Vancouver-Canucks
+  ET\nPuck line: Vancouver Canucks +1.5 at +112 (FanDuel). Lost -1.00u.\nFi
+ nal: 5-2\nClosing line value: -4.4 pts (closed +124\, DraftKings close (ES
+ PN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/
+ performance.html
 LOCATION:Rogers Arena\, Vancouver
-URL:https://ajur21.github.io/edgeline-ai/picks.html#1b08f39f06-spreads-Vanc
- ouver-Canucks
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261205T221419Z
+LAST-MODIFIED:20261206T064021Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4c584428a1-h2h-Los-Angeles-Kings@edgeline
-DTSTAMP:20261205T221419Z
+DTSTAMP:20261206T064021Z
 DTSTART:20261206T031000Z
 DTEND:20261206T061000Z
-SUMMARY:Los Angeles Kings ML -105 at theScore Bet · in play
+SUMMARY:Los Angeles Kings ML -105 at theScore Bet · Won +0.95u
 DESCRIPTION:NHL · Utah Mammoth @ Los Angeles Kings · Sat Dec 5\, 10:10 PM
-  ET\nMoneyline: Los Angeles Kings ML at -105 (theScore Bet). Our probabili
- ty 58.8% from game data\, the price implies 51.2%\, edge +7.6 pts\, EV +14
- .8% per unit. Confidence: Lean.\nOur probability is 58.8%\, from the game 
- data: this season's results and margins\, recent form\, rest\, the injury 
- report and home edge (projected margin +0.5 for the home side). theScore B
- et offers -105\, which implies only 51.2%. Its bar is 6.7 points: the mode
- l's own margin of error on this side\, with 26 games behind the thinner te
- am (±0.41 goals on the margin). It clears it by 0.9. Not graded against o
- ther books' prices\; for reference the market makes it 50.0%.\nWhat suppor
- ts it:\n- Los Angeles Kings trending: last five +0.6 vs -0.3 on the season
- .\n- Utah Mammoth trending: last five -1 vs -0.2 on the season.\n- Home ed
- ge +0.2 for Los Angeles Kings.\n- Utah Mammoth without Kailer Yamamoto (RW
- )\, Nate Schmidt (D)\, Mikhail Sergachev (D) and 3 more (+0.4).\n- Project
- ed margin +0.5 for Los Angeles Kings.\nWhat could go wrong:\n- Los Angeles
-  Kings rate -0.1 a game over 26 (11-15)\, Utah Mammoth -0.1 over 31 (16-15
- )\; last season -0.3 and +0.3 a game.\n- Los Angeles Kings without Erik Gu
- stafsson (D) (-0.1).\nVerdict: The game data lines up behind this side at 
- this price.\nPrices: theScore Bet -105\, ESPN BET -105\, Bovada -108\, Bet
- Rivers -109\, FanDuel -110 and 5 more.\nFull breakdown: https://ajur21.git
- hub.io/edgeline-ai/picks.html#4c584428a1-h2h-Los-Angeles-Kings
+  ET\nMoneyline: Los Angeles Kings ML at -105 (theScore Bet). Won +0.95u.\n
+ Final: 1-4\nClosing line value: -2.3 pts (closed -105\, DraftKings close (
+ ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-a
+ i/performance.html
 LOCATION:crypto.com Arena\, Los Angeles
-URL:https://ajur21.github.io/edgeline-ai/picks.html#4c584428a1-h2h-Los-Ange
- les-Kings
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261205T221419Z
+LAST-MODIFIED:20261206T064021Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

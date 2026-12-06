@@ -3,16 +3,16 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-05T21:47:41.255Z",
-  "trackedAt": "2026-12-06T03:45:21.279Z",
+  "trackedAt": "2026-12-06T06:40:21.864Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-05",
-    "lockAt": "2026-12-05T20:30:00.000Z",
+    "date": "2026-12-06",
+    "lockAt": "2026-12-06T20:30:00.000Z",
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": "2026-12-05T21:49:45.244Z",
+    "checkedAt": null,
     "last": {
       "play": {
         "date": "2026-12-04",
@@ -50,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-07T00:10:00Z",
-      "start": "Tomorrow 7:10 PM ET",
+      "start": "Today 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Ottawa Senators ML",
       "odds": 102,
@@ -390,7 +390,7 @@ window.PICKS_DATA = {
         "point": 6.5
       },
       "commence": "2026-12-06T20:10:00Z",
-      "start": "Tomorrow 3:10 PM ET",
+      "start": "Today 3:10 PM ET",
       "market": "Total",
       "pick": "Under 6.5",
       "odds": 108,
@@ -730,222 +730,6 @@ window.PICKS_DATA = {
       "availability": null
     },
     {
-      "id": "04d179c8e3-totals-Under",
-      "sport": "Soccer",
-      "league": "Premier League",
-      "sportKey": "soccer_epl",
-      "event": "Chelsea vs. Liverpool",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Under",
-        "point": 3
-      },
-      "commence": "2026-12-05T12:30:00Z",
-      "start": "Today 7:30 AM ET",
-      "market": "Total",
-      "pick": "Under 3 goals",
-      "odds": 110,
-      "book": "Bovada",
-      "prices": {
-        "BetOnline.ag": 108,
-        "Bovada": 110
-      },
-      "pricesAt": "2026-12-04T20:35:46.089Z",
-      "books": 3,
-      "anchor": "Pinnacle",
-      "modelProb": 0.5664,
-      "ev": 0.1894,
-      "confidence": "Medium",
-      "basis": "game",
-      "model": {
-        "margin": -0.2,
-        "total": 2.9,
-        "sd": 1.7,
-        "sdTotal": 1.6,
-        "gp": 13,
-        "gpHome": 13,
-        "gpAway": 13,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0,
-          "ratingAway": 0.5,
-          "lastHome": 0.2,
-          "lastAway": 0.3,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0,
-          "scoringOut": 0,
-          "pace": 3.1
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 3.7 a game in Chelsea's games, 2.5 in Liverpool's (league average 2.8)",
-            "Projected total 2.9 against 3"
-          ],
-          "against": []
-        }
-      },
-      "marketFair": 0.4718,
-      "marketEdge": -0.0044,
-      "rationale": "Our probability at 3 is 56.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.9). Bovada offers +110, which implies only 47.6%. Its bar is 5.5 points: the model's own margin of error on this side, with 13 games behind the thinner team (±0.17 goals on the total). It clears it by 3.5. Not graded against other books' prices; for reference the market makes it 47.2%.",
-      "factors": [
-        "Best price +110 at Bovada",
-        "Probability 56.6% from game data, not other books",
-        "Edge 9.0 points over the price, 3.5 past its bar of 5.5",
-        "Market reference 47.2%"
-      ],
-      "breakdown": {
-        "tier": "Medium",
-        "tierWhy": "Our probability for this side is 56.6%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at Bovada implies 47.6%, so the edge is 9.0 points. Its bar is 5.5 points: the model's own margin of error on this side, with 13 games behind the thinner team (±0.17 goals on the total); it falls as the season fills in and never drops under 3.0 points. It clears it by 3.5 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 3 is 56.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.9). Bovada offers +110, which implies only 47.6%. Its bar is 5.5 points: the model's own margin of error on this side, with 13 games behind the thinner team (±0.17 goals on the total). It clears it by 3.5. Not graded against other books' prices; for reference the market makes it 47.2%.",
-        "support": [
-          "Combined scoring 3.7 a game in Chelsea's games, 2.5 in Liverpool's (league average 2.8).",
-          "Projected total 2.9 against 3."
-        ],
-        "risks": [],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 47.2% (-0.4 points against the best price). For reference only.",
-          "Weather at kickoff: Overcast, 50°F, wind 3 mph, 0% rain.",
-          "Records: Liverpool 7-4-2 · Chelsea 6-1-6 · Stamford Bridge, London."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401879213",
-        "venue": "Stamford Bridge, London",
-        "indoor": false,
-        "records": {
-          "Chelsea": {
-            "overall": "6-1-6",
-            "home": null,
-            "away": null
-          },
-          "Liverpool": {
-            "overall": "7-4-2",
-            "home": null,
-            "away": null
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Chelsea": [],
-          "Liverpool": []
-        },
-        "rest": {
-          "Chelsea": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-02",
-            "gamesLast7": 1
-          },
-          "Liverpool": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-02",
-            "gamesLast7": 2
-          }
-        },
-        "weather": {
-          "city": "London, England",
-          "tempF": 50,
-          "windMph": 3,
-          "precipPct": 0,
-          "summary": "Overcast",
-          "source": "Open-Meteo"
-        },
-        "broadcast": "Peacock",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": -130,
-              "away": -105
-            },
-            "total": 3.5,
-            "totalOdds": {
-              "over": 125,
-              "under": -155
-            },
-            "ml": {
-              "home": 235,
-              "away": 105
-            },
-            "draw": 285
-          },
-          "open": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": -150,
-              "away": 100
-            },
-            "total": 3.5,
-            "totalOdds": {
-              "over": 120,
-              "under": -155
-            },
-            "ml": {
-              "home": 205,
-              "away": 110
-            },
-            "draw": 285
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 3.5,
-          "odds": -155,
-          "fair": 0.5721476510067114
-        },
-        "now": {
-          "line": 3.5,
-          "odds": -155,
-          "fair": 0.5776397515527951
-        },
-        "moved": null,
-        "label": "DraftKings opened 3.5 (-155), now 3.5 (-155)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-04T20:35:46.089Z",
-          "line": 3.5,
-          "odds": -155,
-          "fair": 0.5776
-        }
-      ],
-      "mkt": null,
-      "sgo": null,
-      "sgoHistory": [],
-      "status": "graded",
-      "started": true,
-      "result": "Push",
-      "units": 0,
-      "score": {
-        "home": 3,
-        "away": 0
-      },
-      "loggedAt": "2026-12-04T20:35:46.089Z",
-      "valueTo": -104,
-      "bar": 0.0552,
-      "past": 0.035,
-      "barParts": {
-        "error": 0.0552,
-        "units": 0.17,
-        "unit": "goals",
-        "gp": 13,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
       "id": "88d3582162-h2h-Hull-City",
       "sport": "Soccer",
       "league": "Premier League",
@@ -959,7 +743,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-05T15:00:00Z",
-      "start": "Today 10:00 AM ET",
+      "start": "Yesterday 10:00 AM ET",
       "market": "Moneyline",
       "pick": "Hull City ML",
       "odds": 717,
@@ -1191,7 +975,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-05T15:00:00Z",
-      "start": "Today 10:00 AM ET",
+      "start": "Yesterday 10:00 AM ET",
       "market": "Moneyline",
       "pick": "Coventry City ML",
       "odds": 475,
@@ -1425,7 +1209,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-05T15:00:00Z",
-      "start": "Today 10:00 AM ET",
+      "start": "Yesterday 10:00 AM ET",
       "market": "Moneyline",
       "pick": "Ipswich Town ML",
       "odds": 630,
@@ -1661,7 +1445,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-12-05T20:00:00Z",
-      "start": "Today 3:00 PM ET",
+      "start": "Yesterday 3:00 PM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": 102,
@@ -1878,7 +1662,7 @@ window.PICKS_DATA = {
         "point": -1.5
       },
       "commence": "2026-12-06T00:00:00Z",
-      "start": "Today 7:00 PM ET",
+      "start": "Yesterday 7:00 PM ET",
       "market": "Puck line",
       "pick": "Ottawa Senators -1.5",
       "odds": 205,
@@ -2314,7 +2098,7 @@ window.PICKS_DATA = {
         "point": 6.5
       },
       "commence": "2026-12-06T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Total",
       "pick": "Under 6.5",
       "odds": 102,
@@ -2757,7 +2541,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-06T03:10:00Z",
-      "start": "Today 10:10 PM ET",
+      "start": "Yesterday 10:10 PM ET",
       "market": "Puck line",
       "pick": "Vancouver Canucks +1.5",
       "odds": 112,
@@ -3170,11 +2954,14 @@ window.PICKS_DATA = {
           "n": 4
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 2,
+        "away": 5
+      },
       "loggedAt": "2026-12-04T20:35:46.089Z",
       "valueTo": 106,
       "bar": 0.0642,
@@ -3211,7 +2998,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-06T03:10:00Z",
-      "start": "Today 10:10 PM ET",
+      "start": "Yesterday 10:10 PM ET",
       "market": "Moneyline",
       "pick": "Los Angeles Kings ML",
       "odds": -105,
@@ -3558,11 +3345,14 @@ window.PICKS_DATA = {
           "n": 7
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.95,
+      "score": {
+        "home": 4,
+        "away": 1
+      },
       "loggedAt": "2026-12-05T21:47:41.255Z",
       "valueTo": -108,
       "bar": 0.0669,
