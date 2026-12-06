@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-06",
   "windowDays": 30,
   "record": {
-    "wins": 65,
+    "wins": 66,
     "losses": 57,
     "pushes": 1
   },
-  "units": 29.92,
-  "roi": 24.3,
+  "units": 31.28,
+  "roi": 25.2,
   "avgEdge": 8.3,
-  "graded": 123,
+  "graded": 124,
   "daily": [
     {
       "date": "2026-11-06",
@@ -125,6 +125,10 @@ window.PERF_DATA = {
     {
       "date": "2026-12-05",
       "units": 29.92
+    },
+    {
+      "date": "2026-12-06",
+      "units": 31.28
     }
   ],
   "bySport": [
@@ -135,8 +139,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 22.19,
-      "record": "20-16"
+      "units": 23.55,
+      "record": "21-16"
     },
     {
       "sport": "NBA",
@@ -150,6 +154,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-06",
+      "sport": "Soccer",
+      "event": "Charlotte FC vs. FC Cincinnati",
+      "pick": "Charlotte FC ML",
+      "odds": 136,
+      "result": "Win",
+      "units": 1.36,
+      "clv": -0.0197,
+      "closeOdds": 130,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-05",
       "sport": "NHL",
@@ -311,21 +330,6 @@ window.PERF_DATA = {
       "clv": -0.0457,
       "closeOdds": -102,
       "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-04",
-      "sport": "NHL",
-      "event": "San Jose Sharks @ New York Islanders",
-      "pick": "Under 6.5",
-      "odds": 104,
-      "result": "Win",
-      "units": 1.04,
-      "clv": 0.0206,
-      "closeOdds": -115,
-      "closeLine": 6.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -534,6 +538,13 @@ window.PERF_DATA = {
       "wins": 4,
       "losses": 4,
       "pushes": 1
+    },
+    {
+      "date": "2026-12-06",
+      "units": 1.36,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0
     }
   ],
   "potd": {
@@ -654,24 +665,24 @@ window.PERF_DATA = {
     "n": 27
   },
   "clv": {
-    "n": 107,
-    "avg": -0.81,
+    "n": 108,
+    "avg": -0.82,
     "beat": 40,
-    "beatPct": 37.4,
-    "graded": 123,
+    "beatPct": 37,
+    "graded": 124,
     "lineToward": 3,
     "lineAway": 13,
-    "espnCloses": 123,
+    "espnCloses": 124,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 65,
+      "wins": 66,
       "losses": 57,
       "pushes": 1,
-      "units": 29.92,
-      "n": 123,
-      "roi": 24.3,
+      "units": 31.28,
+      "n": 124,
+      "roi": 25.2,
       "pending": 8,
       "since": "2026-11-05"
     },
