@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-05",
   "windowDays": 30,
   "record": {
-    "wins": 66,
-    "losses": 58,
+    "wins": 67,
+    "losses": 59,
     "pushes": 1
   },
-  "units": 27.91,
-  "roi": 22.3,
+  "units": 28.96,
+  "roi": 22.8,
   "avgEdge": 8.6,
-  "graded": 125,
+  "graded": 127,
   "daily": [
     {
       "date": "2026-11-05",
@@ -128,14 +128,14 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-05",
-      "units": 27.91
+      "units": 28.96
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 12.1,
-      "record": "41-30"
+      "units": 13.15,
+      "record": "42-31"
     },
     {
       "sport": "NBA",
@@ -154,6 +154,36 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-05",
+      "sport": "NHL",
+      "event": "Toronto Maple Leafs @ Carolina Hurricanes",
+      "pick": "Under 6.5",
+      "odds": 102,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.005,
+      "closeOdds": -110,
+      "closeLine": 6.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-05",
+      "sport": "NHL",
+      "event": "Tampa Bay Lightning @ Ottawa Senators",
+      "pick": "Ottawa Senators -1.5",
+      "odds": 205,
+      "result": "Win",
+      "units": 2.05,
+      "clv": 0.0412,
+      "closeOdds": 160,
+      "closeLine": -1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-05",
       "sport": "Soccer",
@@ -298,36 +328,6 @@ window.PERF_DATA = {
       "result": "Loss",
       "units": -1,
       "clv": -0.0178,
-      "closeOdds": 130,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-03",
-      "sport": "NHL",
-      "event": "New Jersey Devils @ Ottawa Senators",
-      "pick": "Over 5.5",
-      "odds": -114,
-      "result": "Win",
-      "units": 0.88,
-      "clv": -0.0219,
-      "closeOdds": -115,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-03",
-      "sport": "NHL",
-      "event": "Florida Panthers @ Toronto Maple Leafs",
-      "pick": "Toronto Maple Leafs ML",
-      "odds": 133,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0122,
       "closeOdds": 130,
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
@@ -534,9 +534,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-05",
-      "units": 6.19,
-      "wins": 2,
-      "losses": 2,
+      "units": 7.24,
+      "wins": 3,
+      "losses": 3,
       "pushes": 1
     }
   ],
@@ -658,25 +658,25 @@ window.PERF_DATA = {
     "n": 28
   },
   "clv": {
-    "n": 109,
-    "avg": -0.85,
-    "beat": 38,
-    "beatPct": 34.9,
-    "graded": 125,
+    "n": 111,
+    "avg": -0.8,
+    "beat": 40,
+    "beatPct": 36,
+    "graded": 127,
     "lineToward": 3,
     "lineAway": 13,
-    "espnCloses": 125,
+    "espnCloses": 127,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 66,
-      "losses": 58,
+      "wins": 67,
+      "losses": 59,
       "pushes": 1,
-      "units": 27.91,
-      "n": 125,
-      "roi": 22.3,
-      "pending": 6,
+      "units": 28.96,
+      "n": 127,
+      "roi": 22.8,
+      "pending": 4,
       "since": "2026-11-05"
     },
     "price": {

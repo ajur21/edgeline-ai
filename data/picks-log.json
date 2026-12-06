@@ -57237,8 +57237,8 @@
    "Edge 6.6 points over the price, 0.4 past its bar of 6.2",
    "Market reference 31.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 2.05,
   "loggedAt": "2026-12-04T20:35:46.089Z",
   "availability": null,
   "current": {
@@ -57607,7 +57607,30 @@
      "fair": 0.3486
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "0-4",
+  "finalScore": {
+   "home": 4,
+   "away": 0
+  },
+  "gradedAt": "2026-12-06T03:45:21.279Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892864",
+   "line": -1.5,
+   "odds": 160,
+   "fair": 0.3691,
+   "moved": null,
+   "open": {
+    "line": -1.5,
+    "odds": 205,
+    "fair": 0.3146
+   },
+   "samples": 2
+  },
+  "clv": 0.0412,
+  "lineMove": null
  },
  {
   "key": "61e8f0aa571c9388ce40cbe7af43b54b|totals|Under|6.5",
@@ -57699,8 +57722,8 @@
    "Edge 3.2 points over the price, 0.2 past its bar of 3.0",
    "Market reference 48.3%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-04T20:35:46.089Z",
   "availability": null,
   "current": {
@@ -58082,7 +58105,30 @@
      "fair": 0.4954
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "3-4",
+  "finalScore": {
+   "home": 4,
+   "away": 3
+  },
+  "gradedAt": "2026-12-06T03:45:21.279Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892866",
+   "line": 6.5,
+   "odds": -110,
+   "fair": 0.5,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": -108,
+    "fair": 0.4957
+   },
+   "samples": 2
+  },
+  "clv": 0.005,
+  "lineMove": null
  },
  {
   "type": "prop",
@@ -58465,8 +58511,8 @@
       "under": -130
      },
      "ml": {
-      "home": -120,
-      "away": 100
+      "home": -125,
+      "away": 105
      },
      "draw": null
     },
@@ -58495,6 +58541,12 @@
     "line": null,
     "odds": 100,
     "fair": 0.4783
+   },
+   {
+    "at": "2026-12-06T03:45:21.279Z",
+    "line": null,
+    "odds": 105,
+    "fair": 0.4675
    }
   ],
   "dk": {
@@ -58506,11 +58558,11 @@
    },
    "now": {
     "line": null,
-    "odds": 100,
-    "fair": 0.4782608695652174
+    "odds": 105,
+    "fair": 0.4675324675324675
    },
-   "moved": null,
-   "label": "DraftKings opened +100, now +100"
+   "moved": "away",
+   "label": "DraftKings opened +100, now +105"
   },
   "mkt": {
    "book": "Market consensus",
@@ -58544,6 +58596,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 47.7% (-1.8 points against the best price). For reference only.",
+    "Market: DraftKings opened +100, now +105, moving against this side since the open.",
     "Market: The market (6 books) opened -4454, now +109, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Canadiens Jakub Dobes · Senators Samuel Ersson.",
@@ -59263,8 +59316,8 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -118,
-      "under": -102
+      "over": -122,
+      "under": 102
      },
      "ml": {
       "home": -135,
@@ -59297,6 +59350,12 @@
     "line": 6.5,
     "odds": -102,
     "fair": 0.4826
+   },
+   {
+    "at": "2026-12-06T03:45:21.279Z",
+    "line": 6.5,
+    "odds": 102,
+    "fair": 0.4739
    }
   ],
   "dk": {
@@ -59308,11 +59367,11 @@
    },
    "now": {
     "line": 6.5,
-    "odds": -102,
-    "fair": 0.4826358742837298
+    "odds": 102,
+    "fair": 0.4739134147382802
    },
    "moved": "away",
-   "label": "DraftKings opened 6.5 (-105), now 6.5 (-102)"
+   "label": "DraftKings opened 6.5 (-105), now 6.5 (+102)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -59340,7 +59399,7 @@
    "risks": [],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 47.0% (-1.1 points against the best price). For reference only.",
-    "Market: DraftKings opened 6.5 (-105), now 6.5 (-102), moving against this side since the open.",
+    "Market: DraftKings opened 6.5 (-105), now 6.5 (+102), moving against this side since the open.",
     "Market: The market (8 books) opened 5.5 (+100), now 6.5 (+111), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Penguins Sergei Murashov · Sharks Yaroslav Askarov.",
