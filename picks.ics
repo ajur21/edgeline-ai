@@ -13,23 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:842fcc5b9f-totals-Under@edgeline
-DTSTAMP:20261107T183130Z
-DTSTART:20261107T150000Z
-DTEND:20261107T180000Z
-SUMMARY:Under 3 goals +102 at Bovada · Won +1.02u
-DESCRIPTION:Soccer · Arsenal vs. Hull City · Sat Nov 7\, 10:00 AM ET\nTot
- al: Under 3 goals at +102 (Bovada). Won +1.02u.\nFinal: 0-1\nThe line move
- d away the lean before close.\nRecord and every graded lean: https://ajur2
- 1.github.io/edgeline-ai/performance.html
-LOCATION:Emirates Stadium\, London
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261107T183130Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:4e4cd20d20-totals-Under@edgeline
 DTSTAMP:20261107T233248Z
 DTSTART:20261107T210000Z
@@ -2507,8 +2490,50 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:940d19d7ba-h2h-Miami-Heat@edgeline
+DTSTAMP:20261207T203603Z
+DTSTART:20261208T001000Z
+DTEND:20261208T031000Z
+SUMMARY:Miami Heat ML +114 at FanDuel · Low
+DESCRIPTION:NBA · Miami Heat @ Indiana Pacers · Mon Dec 7\, 7:10 PM ET\nM
+ oneyline: Miami Heat ML at +114 (FanDuel). Our probability 58.4% from game
+  data\, the price implies 46.7%\, edge +11.6 pts\, EV +24.9% per unit. Con
+ fidence: Lean.\nOur probability is 58.4%\, from the game data: this season
+ 's results and margins\, recent form\, rest\, the injury report and home e
+ dge (projected margin -2.4 for the home side). FanDuel offers +114\, which
+  implies only 46.7%. Its bar is 11.3 points: the model's own margin of err
+ or on this side\, with 21 games behind the thinner team (±3.6 points on t
+ he margin). It clears it by 0.3. Not graded against other books' prices\; 
+ for reference the market makes it 45.2%.\nWhat supports it:\n- Indiana Pac
+ ers rate -3.1 a game over 22 (8-14)\, Miami Heat +1.5 over 21 (14-7)\; las
+ t season -8 and +2.3 a game.\n- Miami Heat are rested (4 days).\n- Indiana
+  Pacers without Quenton Jackson (G) (-1.1)\, out per the 3:30 PM ET offici
+ al report.\n- Miami Heat have Pelle Larsson (G) probable per the 3:30 PM E
+ T official report (ESPN still lists him day-to-day).\n- Projected margin +
+ 2.4 for Miami Heat.\n- A better price is available now: +115 at PointsBet.
+ \nWhat could go wrong:\n- Indiana Pacers trending: last five +1 vs -2.7 on
+  the season.\n- Home edge +1.9 for Indiana Pacers.\n- Indiana Pacers are r
+ ested (5 days).\n- Miami Heat have Giannis Antetokounmpo (F) questionable 
+ per the 3:30 PM ET official report.\nVerdict: The game data lines up behin
+ d this side at this price.\nPrices: PointsBet +115\, Caesars +115\, FanDue
+ l +114\, BetRivers +112\, Unibet +112 and 6 more.\nFull breakdown: https:/
+ /ajur21.github.io/edgeline-ai/picks.html#940d19d7ba-h2h-Miami-Heat
+LOCATION:Gainbridge Fieldhouse\, Indianapolis
+URL:https://ajur21.github.io/edgeline-ai/picks.html#940d19d7ba-h2h-Miami-He
+ at
+CATEGORIES:NBA
+LAST-MODIFIED:20261207T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Miami Heat ML +114 at FanDuel · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ff0a8c2b49-h2h-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261207T140635Z
+DTSTAMP:20261207T203603Z
 DTSTART:20261208T001000Z
 DTEND:20261208T031000Z
 SUMMARY:Columbus Blue Jackets ML +136 at DraftKings · Medium
@@ -2530,21 +2555,107 @@ DESCRIPTION:NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7
   day-to-day or questionable.\n- Projected margin +0.1 for Columbus Blue Ja
  ckets.\nWhat could go wrong:\n- Tampa Bay Lightning rate +0.1 a game over 
  28 (17-11)\, Columbus Blue Jackets -0.2 over 27 (12-15)\; last season +0.7
-  and 0 a game.\n- Home edge +0.2 for Tampa Bay Lightning.\nVerdict: The ga
- me data lines up behind this side at this price.\nPrices: BetRivers +133\,
-  ESPN BET +130\, PointsBet +130\, BetOnline.ag +128\, FanDuel +126 and 4 m
- ore.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ff0a
- 8c2b49-h2h-Columbus-Blue-Jackets
+  and 0 a game.\n- Home edge +0.2 for Tampa Bay Lightning.\n- At current pr
+ ices our edge is 6.0 points\, under its bar of 6.8 points\; the pick stays
+  posted and is graded at the price it was posted at.\nVerdict: The game da
+ ta lines up behind this side at this price.\nPrices: BetRivers +133\, BetO
+ nline.ag +128\, FanDuel +116\, BetMGM +115\, Bovada +115 and 4 more.\nFull
+  breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ff0a8c2b49-h2h
+ -Columbus-Blue-Jackets
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ff0a8c2b49-h2h-Columbus
  -Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261207T140635Z
+LAST-MODIFIED:20261207T203603Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Columbus Blue Jackets ML +136 at DraftKings · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-07@edgeline
+DTSTAMP:20261207T203603Z
+DTSTART:20261208T001000Z
+DTEND:20261208T041500Z
+SUMMARY:Parlay lean of the day: 2 legs +281 at DraftKings
+DESCRIPTION:All legs priced at DraftKings. Fair 35.6%\, implied 26.2%\, EV 
+ +35.4% per unit.\n- NFL: Emanuel Wilson over 5.5 carries -123 · Dallas Co
+ wboys @ Seattle Seahawks\n- NBA: Miami Heat ML +110 · Miami Heat @ Indian
+ a Pacers\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#
+ parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261207T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +281 at DraftKings
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prop-NFL-401873108-4887558-car-over-5.5@edgeline
+DTSTAMP:20261207T203754Z
+DTSTART:20261208T011500Z
+DTEND:20261208T041500Z
+SUMMARY:Lean of the day: Emanuel Wilson over 5.5 carries -123 at DraftKings
+  · High
+DESCRIPTION:NFL · Dallas Cowboys @ Seattle Seahawks · Mon Dec 7\, 8:15 PM
+  ET\nPlayer prop: Emanuel Wilson over 5.5 carries at -123 (DraftKings). Ou
+ r chance 60.9% (the model's own 83.7%\, cut to the 32% of an edge that gra
+ ded props have borne out)\, the price implies 55.2%\, EV +10.5% per unit. 
+ Grade: High.\n- Cleared 5.5 in 6 of the last 7\n- Projects 21.6 (20.8 carr
+ ies a game\, +3% at home\; season 15.9)\n- Carries up 28%: Jadarian Price 
+ (out) took 32% of the carries\nEvery prop\, ranked: https://ajur21.github.
+ io/edgeline-ai/props.html
+URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+CATEGORIES:NFL,Prop
+LAST-MODIFIED:20261207T203754Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Emanuel Wilson over 5.5 carries -123 at DraftK
+ ings · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea5e5a06ea-totals-Over@edgeline
+DTSTAMP:20261207T203603Z
+DTSTART:20261209T000000Z
+DTEND:20261209T030000Z
+SUMMARY:Over 5.5 -120 at BetOnline.ag · Low
+DESCRIPTION:NHL · Boston Bruins @ Florida Panthers · Tue Dec 8\, 7:00 PM 
+ ET\nTotal: Over 5.5 at -120 (BetOnline.ag). Our probability 58.0% from gam
+ e data\, the price implies 54.5%\, edge +3.4 pts\, EV +6.2% per unit. Conf
+ idence: Lean.\nOur probability at 5.5 is 58.0%\, from the game data: this 
+ season's results and margins\, recent form\, rest\, the injury report and 
+ home edge (projected total 6.3). BetOnline.ag offers -120\, which implies 
+ only 54.5%. Its bar is 3.0 points (the floor: the model's own margin of er
+ ror here is smaller). It clears it by 0.4. Not graded against other books'
+  prices\; for reference the market makes it 52.9%.\nWhat supports it:\n- C
+ ombined scoring 6 a game in Florida Panthers's games\, 6.4 in Boston Bruin
+ s's (league average 6.3).\n- Projected total 6.3 against 5.5.\nWhat could 
+ go wrong:\n- Scorers out: Garnet Hathaway (RW)\, lower body\; Jonah Gadjov
+ ich (LW)\, neck\; Elias Lindholm (C)\, wrist. Fewer healthy scorers leans 
+ under.\nVerdict: The game data lines up behind this side at this price.\nP
+ rices: BetOnline.ag -120\, BetMGM -120\, DraftKings -122\, theScore Bet -1
+ 25\, Caesars -125 and 4 more.\nFull breakdown: https://ajur21.github.io/ed
+ geline-ai/picks.html#ea5e5a06ea-totals-Over
+LOCATION:Amerant Bank Arena\, Sunrise
+URL:https://ajur21.github.io/edgeline-ai/picks.html#ea5e5a06ea-totals-Over
+CATEGORIES:NHL
+LAST-MODIFIED:20261207T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 5.5 -120 at BetOnline.ag · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

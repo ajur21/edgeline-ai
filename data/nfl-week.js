@@ -3,7 +3,7 @@ window.NFL_WEEK_DATA = {
  "sample": false,
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
- "generatedAt": "2026-12-07T14:06:43.629Z",
+ "generatedAt": "2026-12-07T20:36:45.841Z",
  "checkedAt": null,
  "season": 2026,
  "week": {
@@ -2487,17 +2487,17 @@ window.NFL_WEEK_DATA = {
    "tv": "ESPN, ABC",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-07T14:06:43.629Z",
+    "at": "2026-12-07T20:36:45.841Z",
     "locked": false,
-    "margin": 6.04,
+    "margin": 5.88,
     "total": 47.8,
     "marginSd": 3.87,
-    "home": 26.9,
-    "away": 20.9,
+    "home": 26.8,
+    "away": 21,
     "winner": "home",
-    "prob": 0.6622,
-    "probHome": 0.6622,
-    "probAway": 0.3378,
+    "prob": 0.658,
+    "probHome": 0.658,
+    "probAway": 0.342,
     "games": {
      "home": 11,
      "away": 12
@@ -2509,7 +2509,7 @@ window.NFL_WEEK_DATA = {
      "epa": -0.84,
      "qb": 0.42,
      "rest": -0.46,
-     "injuries": 0.62
+     "injuries": 0.45
     },
     "ratings": {
      "home": 3.83,
@@ -2591,13 +2591,13 @@ window.NFL_WEEK_DATA = {
       {
        "name": "T.J. Bass",
        "pos": "G",
-       "status": "Out",
+       "status": "Injured Reserve",
        "played": 12
       },
       {
        "name": "LT Overton",
        "pos": "DT",
-       "status": "Out",
+       "status": "Injured Reserve",
        "played": 12
       },
       {
@@ -2614,40 +2614,40 @@ window.NFL_WEEK_DATA = {
       }
      ],
      "more": 3,
-     "points": 2.7
+     "points": 2.5
     }
    },
    "weather": {
-    "mph": 13,
+    "mph": 12,
     "dir": "S",
     "temp": 51,
     "unit": "F",
-    "precip": 21,
-    "text": "Slight Chance Light Rain",
+    "precip": 34,
+    "text": "Chance Light Rain",
     "at": "2026-12-07T17:00:00-08:00",
     "source": "National Weather Service"
    },
    "leanFrom": {
     "home": {
-     "prob": 0.6622,
-     "bar": 0.0967,
-     "price": -130
+     "prob": 0.658,
+     "bar": 0.0972,
+     "price": -127
     },
     "away": {
-     "prob": 0.3378,
-     "bar": 0.0968,
-     "price": 315
+     "prob": 0.342,
+     "bar": 0.0972,
+     "price": 309
     }
    },
    "board": {
     "eventId": "0db4646c964ecdff19957373fe707546",
-    "pricedAt": "2026-12-06T20:35:46.124Z",
+    "pricedAt": "2026-12-07T20:36:03.705Z",
     "home": {
-     "odds": -310,
-     "book": "Bovada"
+     "odds": -250,
+     "book": "theScore Bet"
     },
     "away": {
-     "odds": 265,
+     "odds": 232,
      "book": "DraftKings"
     }
    },
