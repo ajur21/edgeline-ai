@@ -1562,7 +1562,13 @@
     "marginSd": 3.91
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 41,
+    "away": 10,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-07T04:07:27.972Z"
+   },
    "lockedAt": "2026-12-06T21:05Z"
   },
   "401873104": {
@@ -1586,7 +1592,13 @@
     "marginSd": 3.86
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 39,
+    "away": 38,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-07T04:07:27.972Z"
+   },
    "lockedAt": "2026-12-06T21:05Z"
   },
   "401873105": {
@@ -1610,7 +1622,13 @@
     "marginSd": 3.81
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 26,
+    "away": 24,
+    "winner": "home",
+    "call": "Loss",
+    "gradedAt": "2026-12-07T04:07:27.972Z"
+   },
    "lockedAt": "2026-12-06T21:25Z"
   },
   "401873106": {
@@ -1634,7 +1652,13 @@
     "marginSd": 3.89
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 30,
+    "away": 17,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-07T04:07:27.972Z"
+   },
    "lockedAt": "2026-12-06T21:25Z"
   },
   "401873107": {
@@ -1657,8 +1681,9 @@
     "model": "nflverse",
     "marginSd": 3.9
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-07T01:20Z"
   },
   "401873108": {
    "id": "401873108",

@@ -58399,8 +58399,8 @@
    "Edge 10.3 points over the price, 3.7 past its bar of 6.6",
    "Market reference 47.7%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.02,
   "loggedAt": "2026-12-05T21:47:41.255Z",
   "availability": null,
   "current": {
@@ -58757,7 +58757,30 @@
      "fair": 0.4694
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-1",
+  "finalScore": {
+   "home": 1,
+   "away": 2
+  },
+  "gradedAt": "2026-12-07T04:07:22.109Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892873",
+   "line": null,
+   "odds": 102,
+   "fair": 0.4739,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 100,
+    "fair": 0.4783
+   },
+   "samples": 3
+  },
+  "clv": -0.0211,
+  "lineMove": null
  },
  {
   "key": "4c584428a1d2fa3d88888188f308bf85|h2h|Los Angeles Kings|null",
@@ -59288,8 +59311,8 @@
    "Edge 3.2 points over the price, 0.2 past its bar of 3.0",
    "Market reference 47.0%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.08,
   "loggedAt": "2026-12-05T21:47:41.255Z",
   "availability": null,
   "current": {
@@ -59623,7 +59646,30 @@
      "fair": 0.4612
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-3",
+  "finalScore": {
+   "home": 3,
+   "away": 2
+  },
+  "gradedAt": "2026-12-07T04:07:22.109Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892871",
+   "line": 6.5,
+   "odds": 120,
+   "fair": 0.4365,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": -105,
+    "fair": 0.4892
+   },
+   "samples": 2
+  },
+  "clv": -0.0443,
+  "lineMove": null
  },
  {
   "type": "day",
@@ -60046,8 +60092,8 @@
    "Edge 8.7 points over the price, 5.2 past its bar of 3.5",
    "Market reference 53.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-06T14:06:38.970Z",
   "availability": null,
   "current": {
@@ -60185,7 +60231,30 @@
     "Market: DraftKings opened 3.5 (+135), now 2.5, moving against this side since the open."
    ],
    "verdict": "The game data lines up behind this side at this price."
-  }
+  },
+  "result": "Loss",
+  "score": "2-0",
+  "finalScore": {
+   "home": 0,
+   "away": 2
+  },
+  "gradedAt": "2026-12-07T04:07:22.109Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401937600",
+   "line": 2.5,
+   "odds": -135,
+   "fair": 0.5408,
+   "moved": null,
+   "open": {
+    "line": 3.5,
+    "odds": 135,
+    "fair": 0.3983
+   },
+   "samples": 1
+  },
+  "clv": -0.03,
+  "lineMove": null
  },
  {
   "key": "f4897f48a5351881280f7598bd826408|h2h|Arizona Cardinals|null",
@@ -60292,8 +60361,8 @@
    "Edge 14.6 points over the price, 4.0 past its bar of 10.6",
    "Market reference 35.0%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.8,
   "loggedAt": "2026-12-06T14:06:38.970Z",
   "availability": null,
   "current": {
@@ -60733,7 +60802,30 @@
      "fair": 0.3442
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "38-39",
+  "finalScore": {
+   "home": 39,
+   "away": 38
+  },
+  "gradedAt": "2026-12-07T04:07:22.109Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401873104",
+   "line": null,
+   "odds": 171,
+   "fair": 0.3548,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 330,
+    "fair": 0.2232
+   },
+   "samples": 2
+  },
+  "clv": -0.0023,
+  "lineMove": null
  },
  {
   "key": "f8a92363386bd337975650879086cca6|h2h|Tampa Bay Buccaneers|null",
@@ -61390,8 +61482,8 @@
    "Edge 3.9 points over the price, 0.9 past its bar of 3.0",
    "Market reference 45.6%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-06T14:06:38.970Z",
   "availability": null,
   "current": {
@@ -61677,7 +61769,30 @@
      "fair": 0.4523
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "3-4",
+  "finalScore": {
+   "home": 4,
+   "away": 3
+  },
+  "gradedAt": "2026-12-07T04:07:22.109Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892875",
+   "line": 6.5,
+   "odds": 114,
+   "fair": 0.4486,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": 114,
+    "fair": 0.4486
+   },
+   "samples": 2
+  },
+  "clv": -0.0059,
+  "lineMove": null
  },
  {
   "key": "9a55467e1cd6310ae2af20d8154612e1|h2h|Miami Dolphins|null",
@@ -61784,8 +61899,8 @@
    "Edge 6.7 points over the price, 0.4 past its bar of 6.3",
    "Market reference 9.4%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-06T14:06:38.970Z",
   "availability": null,
   "current": {
@@ -62244,14 +62359,37 @@
      "fair": 0.0957
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "10-41",
+  "finalScore": {
+   "home": 41,
+   "away": 10
+  },
+  "gradedAt": "2026-12-07T04:07:22.109Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401873103",
+   "line": null,
+   "odds": 970,
+   "fair": 0.0898,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 380,
+    "fair": 0.2
+   },
+   "samples": 2
+  },
+  "clv": 0.0129,
+  "lineMove": null
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-06",
   "date": "2026-12-06",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-06T14:10:00.861Z",
   "book": "BetMGM",
   "legs": [
@@ -62265,7 +62403,9 @@
   "decimal": 2.3737,
   "odds": 137,
   "fairProb": 0.5365,
-  "ev": 0.2735
+  "ev": 0.2735,
+  "gradedAt": "2026-12-07T04:07:22.109Z",
+  "result": "Loss"
  },
  {
   "type": "day",

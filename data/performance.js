@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-06",
   "windowDays": 30,
   "record": {
-    "wins": 67,
-    "losses": 57,
+    "wins": 70,
+    "losses": 60,
     "pushes": 1
   },
-  "units": 31.65,
-  "roi": 25.3,
+  "units": 32.55,
+  "roi": 24.8,
   "avgEdge": 8.3,
-  "graded": 125,
+  "graded": 131,
   "daily": [
     {
       "date": "2026-11-06",
@@ -128,19 +128,19 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-06",
-      "units": 31.65
+      "units": 32.55
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 13.11,
-      "record": "40-30"
+      "units": 14.21,
+      "record": "42-31"
     },
     {
       "sport": "Soccer",
-      "units": 23.55,
-      "record": "21-16"
+      "units": 22.55,
+      "record": "21-17"
     },
     {
       "sport": "NBA",
@@ -149,11 +149,101 @@ window.PERF_DATA = {
     },
     {
       "sport": "NFL",
-      "units": -3.18,
-      "record": "3-8"
+      "units": -2.38,
+      "record": "4-9"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-06",
+      "sport": "NHL",
+      "event": "Winnipeg Jets @ Anaheim Ducks",
+      "pick": "Under 6.5",
+      "odds": 120,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0059,
+      "closeOdds": 114,
+      "closeLine": 6.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-06",
+      "sport": "NHL",
+      "event": "Ottawa Senators @ Montréal Canadiens",
+      "pick": "Ottawa Senators ML",
+      "odds": 102,
+      "result": "Win",
+      "units": 1.02,
+      "clv": -0.0211,
+      "closeOdds": 102,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-06",
+      "sport": "NFL",
+      "event": "Miami Dolphins @ Denver Broncos",
+      "pick": "Miami Dolphins ML",
+      "odds": 1200,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0129,
+      "closeOdds": 970,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-06",
+      "sport": "NFL",
+      "event": "Philadelphia Eagles @ Arizona Cardinals",
+      "pick": "Arizona Cardinals ML",
+      "odds": 180,
+      "result": "Win",
+      "units": 1.8,
+      "clv": -0.0023,
+      "closeOdds": 171,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-06",
+      "sport": "Soccer",
+      "event": "FC Dallas vs. St. Louis City SC",
+      "pick": "Over 2.5 goals",
+      "odds": -133,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.03,
+      "closeOdds": -135,
+      "closeLine": 2.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-06",
+      "sport": "NHL",
+      "event": "San Jose Sharks @ Pittsburgh Penguins",
+      "pick": "Under 6.5",
+      "odds": 108,
+      "result": "Win",
+      "units": 1.08,
+      "clv": -0.0443,
+      "closeOdds": 120,
+      "closeLine": 6.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-06",
       "sport": "NFL",
@@ -240,96 +330,6 @@ window.PERF_DATA = {
       "clv": 0.0412,
       "closeOdds": 160,
       "closeLine": -1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-05",
-      "sport": "Soccer",
-      "event": "Brentford vs. Manchester City",
-      "pick": "Under 3 goals",
-      "odds": 102,
-      "result": "Win",
-      "units": 1.02,
-      "clv": null,
-      "closeOdds": -145,
-      "closeLine": 3.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-05",
-      "sport": "Soccer",
-      "event": "Leeds United vs. Ipswich Town",
-      "pick": "Ipswich Town ML",
-      "odds": 630,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0097,
-      "closeOdds": 650,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-05",
-      "sport": "Soccer",
-      "event": "Manchester United vs. Coventry City",
-      "pick": "Coventry City ML",
-      "odds": 475,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0086,
-      "closeOdds": 425,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-05",
-      "sport": "Soccer",
-      "event": "Bournemouth vs. Hull City",
-      "pick": "Hull City ML",
-      "odds": 717,
-      "result": "Win",
-      "units": 7.17,
-      "clv": -0.022,
-      "closeOdds": 850,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-05",
-      "sport": "Soccer",
-      "event": "Chelsea vs. Liverpool",
-      "pick": "Under 3 goals",
-      "odds": 110,
-      "result": "Push",
-      "units": 0,
-      "clv": null,
-      "closeOdds": -155,
-      "closeLine": 3.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-04",
-      "sport": "NHL",
-      "event": "Buffalo Sabres @ Vancouver Canucks",
-      "pick": "Under 6.5",
-      "odds": 112,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0022,
-      "closeOdds": 102,
-      "closeLine": 6.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -541,9 +541,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-06",
-      "units": 1.73,
-      "wins": 2,
-      "losses": 0,
+      "units": 2.63,
+      "wins": 5,
+      "losses": 3,
       "pushes": 0
     }
   ],
@@ -659,31 +659,31 @@ window.PERF_DATA = {
   },
   "parlays": {
     "wins": 6,
-    "losses": 21,
+    "losses": 22,
     "pushes": 0,
-    "units": -5.78,
-    "n": 27
+    "units": -6.78,
+    "n": 28
   },
   "clv": {
-    "n": 109,
-    "avg": -0.83,
-    "beat": 40,
-    "beatPct": 36.7,
-    "graded": 125,
+    "n": 115,
+    "avg": -0.86,
+    "beat": 41,
+    "beatPct": 35.7,
+    "graded": 131,
     "lineToward": 3,
     "lineAway": 13,
-    "espnCloses": 125,
+    "espnCloses": 131,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 67,
-      "losses": 57,
+      "wins": 70,
+      "losses": 60,
       "pushes": 1,
-      "units": 31.65,
-      "n": 125,
-      "roi": 25.3,
-      "pending": 7,
+      "units": 32.55,
+      "n": 131,
+      "roi": 24.8,
+      "pending": 1,
       "since": "2026-11-05"
     },
     "price": {
