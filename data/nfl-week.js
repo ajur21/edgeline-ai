@@ -3,8 +3,8 @@ window.NFL_WEEK_DATA = {
  "sample": false,
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
- "generatedAt": "2026-12-06T20:36:50.374Z",
- "checkedAt": "2026-12-07T07:10:09.862Z",
+ "generatedAt": "2026-12-07T14:06:43.629Z",
+ "checkedAt": null,
  "season": 2026,
  "week": {
   "type": 2,
@@ -271,14 +271,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "NYG",
     "name": "New York Giants",
     "short": "Giants",
-    "record": "7-3-1"
+    "record": "7-4-1"
    },
    "away": {
     "id": "25",
     "abbr": "SF",
     "name": "San Francisco 49ers",
     "short": "49ers",
-    "record": "10-1"
+    "record": "11-1"
    },
    "venue": {
     "name": "MetLife Stadium",
@@ -459,14 +459,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "CLE",
     "name": "Cleveland Browns",
     "short": "Browns",
-    "record": "6-5"
+    "record": "7-5"
    },
    "away": {
     "id": "4",
     "abbr": "CIN",
     "name": "Cincinnati Bengals",
     "short": "Bengals",
-    "record": "8-3"
+    "record": "8-4"
    },
    "venue": {
     "name": "Huntington Bank Field",
@@ -629,14 +629,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "ATL",
     "name": "Atlanta Falcons",
     "short": "Falcons",
-    "record": "3-8"
+    "record": "3-9"
    },
    "away": {
     "id": "8",
     "abbr": "DET",
     "name": "Detroit Lions",
     "short": "Lions",
-    "record": "8-3"
+    "record": "9-3"
    },
    "venue": {
     "name": "Mercedes-Benz Stadium",
@@ -808,14 +808,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "NO",
     "name": "New Orleans Saints",
     "short": "Saints",
-    "record": "3-8"
+    "record": "3-9"
    },
    "away": {
     "id": "9",
     "abbr": "GB",
     "name": "Green Bay Packers",
     "short": "Packers",
-    "record": "6-5"
+    "record": "7-5"
    },
    "venue": {
     "name": "Caesars Superdome",
@@ -975,14 +975,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "CHI",
     "name": "Chicago Bears",
     "short": "Bears",
-    "record": "9-2"
+    "record": "10-2"
    },
    "away": {
     "id": "30",
     "abbr": "JAX",
     "name": "Jacksonville Jaguars",
     "short": "Jaguars",
-    "record": "8-3"
+    "record": "8-4"
    },
    "venue": {
     "name": "Soldier Field",
@@ -1157,14 +1157,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "TB",
     "name": "Tampa Bay Buccaneers",
     "short": "Buccaneers",
-    "record": "3-8"
+    "record": "4-8"
    },
    "away": {
     "id": "24",
     "abbr": "LAC",
     "name": "Los Angeles Chargers",
     "short": "Chargers",
-    "record": "1-10"
+    "record": "1-11"
    },
    "venue": {
     "name": "Raymond James Stadium",
@@ -1354,14 +1354,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "TEN",
     "name": "Tennessee Titans",
     "short": "Titans",
-    "record": "1-10"
+    "record": "2-10"
    },
    "away": {
     "id": "28",
     "abbr": "WSH",
     "name": "Washington Commanders",
     "short": "Commanders",
-    "record": "5-5-1"
+    "record": "5-6-1"
    },
    "venue": {
     "name": "Nissan Stadium",
@@ -1542,14 +1542,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "DEN",
     "name": "Denver Broncos",
     "short": "Broncos",
-    "record": "8-3"
+    "record": "9-3"
    },
    "away": {
     "id": "15",
     "abbr": "MIA",
     "name": "Miami Dolphins",
     "short": "Dolphins",
-    "record": "1-10"
+    "record": "1-11"
    },
    "venue": {
     "name": "Empower Field at Mile High",
@@ -1733,14 +1733,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "ARI",
     "name": "Arizona Cardinals",
     "short": "Cardinals",
-    "record": "3-9"
+    "record": "4-9"
    },
    "away": {
     "id": "21",
     "abbr": "PHI",
     "name": "Philadelphia Eagles",
     "short": "Eagles",
-    "record": "4-7"
+    "record": "4-8"
    },
    "venue": {
     "name": "State Farm Stadium",
@@ -1921,14 +1921,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "NE",
     "name": "New England Patriots",
     "short": "Patriots",
-    "record": "6-5"
+    "record": "7-5"
    },
    "away": {
     "id": "2",
     "abbr": "BUF",
     "name": "Buffalo Bills",
     "short": "Bills",
-    "record": "10-1"
+    "record": "10-2"
    },
    "venue": {
     "name": "Gillette Stadium",
@@ -2109,14 +2109,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "MIN",
     "name": "Minnesota Vikings",
     "short": "Vikings",
-    "record": "8-3"
+    "record": "9-3"
    },
    "away": {
     "id": "29",
     "abbr": "CAR",
     "name": "Carolina Panthers",
     "short": "Panthers",
-    "record": "6-5"
+    "record": "6-6"
    },
    "venue": {
     "name": "U.S. Bank Stadium",
@@ -2282,14 +2282,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "PIT",
     "name": "Pittsburgh Steelers",
     "short": "Steelers",
-    "record": "7-4"
+    "record": "8-4"
    },
    "away": {
     "id": "34",
     "abbr": "HOU",
     "name": "Houston Texans",
     "short": "Texans",
-    "record": "5-6"
+    "record": "5-7"
    },
    "venue": {
     "name": "Acrisure Stadium",
@@ -2487,7 +2487,7 @@ window.NFL_WEEK_DATA = {
    "tv": "ESPN, ABC",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-06T20:36:50.374Z",
+    "at": "2026-12-07T14:06:43.629Z",
     "locked": false,
     "margin": 6.04,
     "total": 47.8,
@@ -2622,8 +2622,8 @@ window.NFL_WEEK_DATA = {
     "dir": "S",
     "temp": 51,
     "unit": "F",
-    "precip": 26,
-    "text": "Chance Light Rain",
+    "precip": 21,
+    "text": "Slight Chance Light Rain",
     "at": "2026-12-07T17:00:00-08:00",
     "source": "National Weather Service"
    },

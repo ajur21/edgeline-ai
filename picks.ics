@@ -2508,7 +2508,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff0a8c2b49-h2h-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261206T203546Z
+DTSTAMP:20261207T140635Z
 DTSTART:20261208T001000Z
 DTEND:20261208T031000Z
 SUMMARY:Columbus Blue Jackets ML +136 at DraftKings · Medium
@@ -2531,15 +2531,15 @@ DESCRIPTION:NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7
  ckets.\nWhat could go wrong:\n- Tampa Bay Lightning rate +0.1 a game over 
  28 (17-11)\, Columbus Blue Jackets -0.2 over 27 (12-15)\; last season +0.7
   and 0 a game.\n- Home edge +0.2 for Tampa Bay Lightning.\nVerdict: The ga
- me data lines up behind this side at this price.\nPrices: DraftKings +136\
- , BetMGM +135\, FanDuel +134\, BetRivers +133\, Bovada +133 and 2 more.\nF
- ull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ff0a8c2b49-
- h2h-Columbus-Blue-Jackets
+ me data lines up behind this side at this price.\nPrices: BetRivers +133\,
+  ESPN BET +130\, PointsBet +130\, BetOnline.ag +128\, FanDuel +126 and 4 m
+ ore.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ff0a
+ 8c2b49-h2h-Columbus-Blue-Jackets
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ff0a8c2b49-h2h-Columbus
  -Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261206T203546Z
+LAST-MODIFIED:20261207T140635Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

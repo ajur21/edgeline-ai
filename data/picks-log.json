@@ -62440,13 +62440,15 @@
   "odds": 136,
   "book": "DraftKings",
   "prices": {
-   "DraftKings": 136,
+   "DraftKings": 124,
    "BetOnline.ag": 128,
    "BetRivers": 133,
-   "BetMGM": 135,
-   "FanDuel": 134,
-   "Bovada": 133,
-   "Caesars": 120
+   "BetMGM": 125,
+   "FanDuel": 126,
+   "Bovada": 125,
+   "Caesars": 120,
+   "ESPN BET": 130,
+   "PointsBet": 130
   },
   "books": 7,
   "anchor": "Pinnacle",
@@ -62515,11 +62517,11 @@
   "loggedAt": "2026-12-06T20:35:46.124Z",
   "availability": null,
   "current": {
-   "at": "2026-12-06T20:35:46.124Z",
-   "odds": 136,
-   "book": "DraftKings",
-   "fair": 0.4116,
-   "edge": 0.0905,
+   "at": "2026-12-07T14:06:35.076Z",
+   "odds": 132,
+   "book": "BetRivers",
+   "fair": 0.4277,
+   "edge": 0.0832,
    "modelProb": 0.5142,
    "bar": 0.0684
   },
@@ -62528,6 +62530,11 @@
     "at": "2026-12-06T20:35:46.124Z",
     "odds": 136,
     "fair": 0.4116
+   },
+   {
+    "at": "2026-12-07T14:06:35.076Z",
+    "odds": 132,
+    "fair": 0.4277
    }
   ],
   "context": {
@@ -62684,17 +62691,17 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 160,
-      "away": -192
+      "home": 170,
+      "away": -205
      },
      "total": 5.5,
      "totalOdds": {
-      "over": -135,
-      "under": 114
+      "over": -130,
+      "under": 110
      },
      "ml": {
-      "home": -155,
-      "away": 130
+      "home": -148,
+      "away": 124
      },
      "draw": null
     },
@@ -62729,6 +62736,12 @@
     "line": null,
     "odds": 130,
     "fair": 0.417
+   },
+   {
+    "at": "2026-12-07T14:06:35.076Z",
+    "line": null,
+    "odds": 124,
+    "fair": 0.4279
    }
   ],
   "dk": {
@@ -62740,25 +62753,25 @@
    },
    "now": {
     "line": null,
-    "odds": 130,
-    "fair": 0.4170073589533933
+    "odds": 124,
+    "fair": 0.42794036443953615
    },
    "moved": "toward",
-   "label": "DraftKings opened +136, now +130"
+   "label": "DraftKings opened +136, now +124"
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 5,
+   "n": 7,
    "open": {
     "line": null,
     "odds": -4454
    },
    "now": {
     "line": null,
-    "odds": 143
+    "odds": 135
    },
    "moved": "away",
-   "label": "The market (5 books) opened -4454, now +143"
+   "label": "The market (7 books) opened -4454, now +135"
   },
   "breakdown": {
    "tier": "Medium",
@@ -62777,8 +62790,9 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 41.2% (-1.2 points against the best price). For reference only.",
-    "Market: DraftKings opened +136, now +130, moving toward this side since the open.",
-    "Market: The market (5 books) opened -4454, now +143, the consensus moving against this side since the open.",
+    "Market: the sharp line has moved toward this side since it was logged (41.2% → 42.8%).",
+    "Market: DraftKings opened +136, now +124, moving toward this side since the open.",
+    "Market: The market (7 books) opened -4454, now +135, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Lightning Andrei Vasilevskiy · Jackets Cam Talbot.",
     "Records: Columbus Blue Jackets 12-14-1 · Tampa Bay Lightning 17-9-2 · Benchmark International Arena, Tampa."
@@ -62789,25 +62803,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "Q7lmD4j7XJVBMlP1Xfcj",
-   "at": "2026-12-06T20:35:46.124Z",
+   "at": "2026-12-07T14:06:35.076Z",
    "books": {
-    "DraftKings": 136,
+    "DraftKings": 124,
     "Caesars": 120,
-    "BetMGM": 135,
-    "FanDuel": 134,
-    "Bovada": 133
+    "BetMGM": 125,
+    "FanDuel": 126,
+    "Bovada": 125,
+    "ESPN BET": 130,
+    "PointsBet": 130
    },
-   "n": 5,
+   "n": 7,
    "best": {
-    "book": "DraftKings",
-    "odds": 136
+    "book": "ESPN BET",
+    "odds": 130
    },
-   "fair": 0.4138,
-   "fairBooks": 5,
+   "fair": 0.4255,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 143,
-    "fair": 0.4115,
+    "odds": 135,
+    "fair": 0.4255,
     "sameLine": true
    },
    "open": {
@@ -62816,12 +62832,12 @@
    },
    "now": {
     "line": null,
-    "odds": 143
+    "odds": 135
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-06T20:35:46.124Z",
+  "pricesAt": "2026-12-07T14:06:35.076Z",
   "sgoHistory": [
    {
     "at": "2026-12-06T20:35:46.124Z",
@@ -62831,7 +62847,47 @@
     "odds": 143,
     "best": 136,
     "n": 5
+   },
+   {
+    "at": "2026-12-07T14:06:35.076Z",
+    "fair": 0.4255,
+    "vendorFair": 0.4255,
+    "line": null,
+    "odds": 135,
+    "best": 130,
+    "n": 7
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": 136,
+   "loggedFair": 0.5142,
+   "currentOdds": 132,
+   "currentBook": "BetRivers",
+   "currentFair": 0.4277,
+   "currentEdge": 0.0832,
+   "checkedAt": "2026-12-07T14:06:35.076Z",
+   "history": [
+    {
+     "at": "2026-12-06T20:35:46.124Z",
+     "odds": 136,
+     "fair": 0.4116
+    },
+    {
+     "at": "2026-12-07T14:06:35.076Z",
+     "odds": 132,
+     "fair": 0.4277
+    }
+   ]
+  }
+ },
+ {
+  "type": "day",
+  "id": "day-2026-12-07",
+  "date": "2026-12-07",
+  "checkedAt": "2026-12-07T14:08:13.811Z",
+  "closedAt": null,
+  "candidates": 12,
+  "leans": 1,
+  "props": 11
  }
 ]

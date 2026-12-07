@@ -2,145 +2,141 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "windowDays": 30,
   "record": {
     "wins": 70,
-    "losses": 60,
+    "losses": 59,
     "pushes": 1
   },
-  "units": 32.55,
-  "roi": 24.8,
+  "units": 33.55,
+  "roi": 25.8,
   "avgEdge": 8.3,
-  "graded": 131,
+  "graded": 130,
   "daily": [
     {
-      "date": "2026-11-06",
-      "units": -1
-    },
-    {
       "date": "2026-11-07",
-      "units": 0.07
+      "units": 1.07
     },
     {
       "date": "2026-11-08",
-      "units": -1.24
+      "units": -0.24
     },
     {
       "date": "2026-11-10",
-      "units": -2.24
+      "units": -1.24
     },
     {
       "date": "2026-11-11",
-      "units": -0.85
+      "units": 0.15
     },
     {
       "date": "2026-11-12",
-      "units": -1
+      "units": 0
     },
     {
       "date": "2026-11-13",
-      "units": -3
+      "units": -2
     },
     {
       "date": "2026-11-14",
-      "units": -2.09
+      "units": -1.09
     },
     {
       "date": "2026-11-15",
-      "units": -1.74
+      "units": -0.74
     },
     {
       "date": "2026-11-16",
-      "units": -1.58
+      "units": -0.58
     },
     {
       "date": "2026-11-17",
-      "units": -0.31
+      "units": 0.69
     },
     {
       "date": "2026-11-18",
-      "units": 0.13
+      "units": 1.13
     },
     {
       "date": "2026-11-19",
-      "units": -0.96
+      "units": 0.04
     },
     {
       "date": "2026-11-21",
-      "units": 3.72
+      "units": 4.72
     },
     {
       "date": "2026-11-22",
-      "units": 14.74
+      "units": 15.74
     },
     {
       "date": "2026-11-23",
-      "units": 15.92
+      "units": 16.92
     },
     {
       "date": "2026-11-24",
-      "units": 14.92
+      "units": 15.92
     },
     {
       "date": "2026-11-25",
-      "units": 14.64
+      "units": 15.64
     },
     {
       "date": "2026-11-26",
-      "units": 13.64
+      "units": 14.64
     },
     {
       "date": "2026-11-27",
-      "units": 16.67
+      "units": 17.67
     },
     {
       "date": "2026-11-28",
-      "units": 21.73
-    },
-    {
-      "date": "2026-11-29",
-      "units": 22.99
-    },
-    {
-      "date": "2026-11-30",
-      "units": 25.49
-    },
-    {
-      "date": "2026-12-01",
-      "units": 26.21
-    },
-    {
-      "date": "2026-12-02",
-      "units": 23.9
-    },
-    {
-      "date": "2026-12-03",
-      "units": 23.69
-    },
-    {
-      "date": "2026-12-04",
       "units": 22.73
     },
     {
+      "date": "2026-11-29",
+      "units": 23.99
+    },
+    {
+      "date": "2026-11-30",
+      "units": 26.49
+    },
+    {
+      "date": "2026-12-01",
+      "units": 27.21
+    },
+    {
+      "date": "2026-12-02",
+      "units": 24.9
+    },
+    {
+      "date": "2026-12-03",
+      "units": 24.69
+    },
+    {
+      "date": "2026-12-04",
+      "units": 23.73
+    },
+    {
       "date": "2026-12-05",
-      "units": 29.92
+      "units": 30.92
     },
     {
       "date": "2026-12-06",
-      "units": 32.55
+      "units": 33.55
     }
   ],
   "bySport": [
     {
-      "sport": "NHL",
-      "units": 14.21,
-      "record": "42-31"
-    },
-    {
       "sport": "Soccer",
       "units": 22.55,
       "record": "21-17"
+    },
+    {
+      "sport": "NHL",
+      "units": 15.21,
+      "record": "42-30"
     },
     {
       "sport": "NBA",
@@ -549,10 +545,10 @@ window.PERF_DATA = {
   ],
   "potd": {
     "wins": 12,
-    "losses": 15,
+    "losses": 14,
     "pushes": 0,
-    "units": -4.81,
-    "n": 27,
+    "units": -3.81,
+    "n": 26,
     "props": 9,
     "recent": [
       {
@@ -659,30 +655,30 @@ window.PERF_DATA = {
   },
   "parlays": {
     "wins": 6,
-    "losses": 22,
+    "losses": 21,
     "pushes": 0,
-    "units": -6.78,
-    "n": 28
+    "units": -5.78,
+    "n": 27
   },
   "clv": {
-    "n": 115,
+    "n": 114,
     "avg": -0.86,
     "beat": 41,
-    "beatPct": 35.7,
-    "graded": 131,
+    "beatPct": 36,
+    "graded": 130,
     "lineToward": 3,
     "lineAway": 13,
-    "espnCloses": 131,
+    "espnCloses": 130,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 70,
-      "losses": 60,
+      "losses": 59,
       "pushes": 1,
-      "units": 32.55,
-      "n": 131,
-      "roi": 24.8,
+      "units": 33.55,
+      "n": 130,
+      "roi": 25.8,
       "pending": 1,
       "since": "2026-11-05"
     },
