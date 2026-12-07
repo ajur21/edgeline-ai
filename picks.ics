@@ -2382,28 +2382,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-12-06@edgeline
-DTSTAMP:20261207T040722Z
-DTSTART:20261206T180000Z
-DTEND:20261206T234500Z
-SUMMARY:Parlay lean of the day: 2 legs +137 at BetMGM · Lost -1.00u
-DESCRIPTION:All legs priced at BetMGM. Fair 53.6%\, implied 42.2%\, EV +27.
- 4% per unit.\n- NFL: Tampa Bay Buccaneers ML -275 · Los Angeles Chargers 
- @ Tampa Bay Buccaneers\n- Soccer: Over 2.5 goals -135 · FC Dallas vs. St.
-  Louis City SC\nResult: Lost -1.00u\nEvery parlay: https://ajur21.github.i
- o/edgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261207T040722Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +137 at BetMGM · Lost -1.00u
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:f8a9236338-h2h-Tampa-Bay-Buccaneers@edgeline
 DTSTAMP:20261206T221815Z
 DTSTART:20261206T180000Z

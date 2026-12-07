@@ -1682,7 +1682,13 @@
     "marginSd": 3.9
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 13,
+    "away": 10,
+    "winner": "home",
+    "call": "Loss",
+    "gradedAt": "2026-12-07T07:10:09.862Z"
+   },
    "lockedAt": "2026-12-07T01:20Z"
   },
   "401873108": {
