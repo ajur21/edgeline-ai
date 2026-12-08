@@ -2330,28 +2330,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-12-07@edgeline
-DTSTAMP:20261208T040917Z
-DTSTART:20261208T001000Z
-DTEND:20261208T041500Z
-SUMMARY:Parlay lean of the day: 2 legs +281 at DraftKings
-DESCRIPTION:All legs priced at DraftKings. Fair 35.6%\, implied 26.2%\, EV 
- +35.4% per unit.\n- NFL: Emanuel Wilson over 5.5 carries -123 · Dallas Co
- wboys @ Seattle Seahawks\n- NBA: Miami Heat ML +110 · Miami Heat @ Indian
- a Pacers\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#
- parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261208T040917Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +281 at DraftKings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:940d19d7ba-h2h-Miami-Heat@edgeline
 DTSTAMP:20261208T040917Z
 DTSTART:20261208T001000Z
@@ -2389,22 +2367,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prop-NFL-401873108-4887558-car-over-5.5@edgeline
-DTSTAMP:20261207T203754Z
+DTSTAMP:20261208T102442Z
 DTSTART:20261208T011500Z
 DTEND:20261208T041500Z
 SUMMARY:Lean of the day: Emanuel Wilson over 5.5 carries -123 at DraftKings
-  · in play
+  · Won +0.81u
 DESCRIPTION:NFL · Dallas Cowboys @ Seattle Seahawks · Mon Dec 7\, 8:15 PM
   ET\nPlayer prop: Emanuel Wilson over 5.5 carries at -123 (DraftKings). Ou
  r chance 60.9% (the model's own 83.7%\, cut to the 32% of an edge that gra
  ded props have borne out)\, the price implies 55.2%\, EV +10.5% per unit. 
- Grade: High.\n- Cleared 5.5 in 6 of the last 7\n- Projects 21.6 (20.8 carr
- ies a game\, +3% at home\; season 15.9)\n- Carries up 28%: Jadarian Price 
- (out) took 32% of the carries\nEvery prop\, ranked: https://ajur21.github.
- io/edgeline-ai/props.html
-URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+ Grade: High.\nWon +0.81u: finished on 14 carries\, graded on the box score
+ .\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/perf
+ ormance.html
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL,Prop
-LAST-MODIFIED:20261207T203754Z
+LAST-MODIFIED:20261208T102442Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

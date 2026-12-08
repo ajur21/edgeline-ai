@@ -63124,8 +63124,8 @@
      },
      "total": 5.5,
      "totalOdds": {
-      "over": -125,
-      "under": 105
+      "over": -135,
+      "under": 114
      },
      "ml": {
       "home": -155,
@@ -63164,6 +63164,12 @@
     "line": 5.5,
     "odds": -125,
     "fair": 0.5325
+   },
+   {
+    "at": "2026-12-08T10:24:42.623Z",
+    "line": 5.5,
+    "odds": -135,
+    "fair": 0.5514
    }
   ],
   "dk": {
@@ -63175,11 +63181,11 @@
    },
    "now": {
     "line": 5.5,
-    "odds": -125,
-    "fair": 0.5324675324675325
+    "odds": -135,
+    "fair": 0.551441114716549
    },
    "moved": "toward",
-   "label": "DraftKings opened 5.5 (-122), now 5.5 (-125)"
+   "label": "DraftKings opened 5.5 (-122), now 5.5 (-135)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -63208,7 +63214,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 52.9% (-1.7 points against the best price). For reference only.",
-    "Market: DraftKings opened 5.5 (-122), now 5.5 (-125), moving toward this side since the open.",
+    "Market: DraftKings opened 5.5 (-122), now 5.5 (-135), moving toward this side since the open.",
     "Market: The market (6 books) opened 5.5 (-114), now 6 (+110), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Panthers Jacob Markstrom · Bruins Jeremy Swayman.",
@@ -63834,20 +63840,21 @@
   ],
   "proj": 21.6,
   "linesAt": "2026-12-07T20:37:21.320Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
+  "status": "graded",
+  "actual": 14,
+  "result": "Win",
+  "units": 0.81,
   "lockedAt": "2026-12-07T20:37:54.318Z",
   "potd": "2026-12-07",
-  "potdAt": "2026-12-07T20:37:54.318Z"
+  "potdAt": "2026-12-07T20:37:54.318Z",
+  "gradedAt": "2026-12-08T10:24:42.623Z"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-07",
   "date": "2026-12-07",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-07T20:37:54.318Z",
   "book": "DraftKings",
   "legs": [
@@ -63861,6 +63868,8 @@
   "decimal": 3.8073,
   "odds": 281,
   "fairProb": 0.3556,
-  "ev": 0.3538
+  "ev": 0.3538,
+  "gradedAt": "2026-12-08T10:24:42.623Z",
+  "result": "Loss"
  }
 ]

@@ -5,9 +5,17 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 04:09:17 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 10:24:42 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Graded: Emanuel Wilson over 5.5 carries -123 · Won +0.81u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">prop-NFL-401873108-4887558-car-over-5.5#graded</guid>
+<pubDate>Tue, 08 Dec 2026 10:24:42 GMT</pubDate>
+<category>NFL</category>
+<description>&lt;p&gt;NFL · Dallas Cowboys @ Seattle Seahawks · Mon Dec 7, 8:15 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Emanuel Wilson over 5.5 carries at -123 (DraftKings). Our chance 60.9% (the model's own 83.7%, cut to the 32% of an edge that graded props have borne out), the price implies 55.2%, EV +10.5% per unit. Grade: High.&lt;/p&gt;&lt;p&gt;Won +0.81u: finished on 14 carries, graded on the box score.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Miami Heat ML +114 · Lost -1.00u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -23,22 +31,6 @@
 <pubDate>Tue, 08 Dec 2026 04:09:17 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +136 (DraftKings). Won +1.36u.&lt;/p&gt;&lt;p&gt;Final: 3-2&lt;/p&gt;&lt;p&gt;Closing line value: +2.5 pts (closed +114, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parlay lean of the day: 2 legs +281 at DraftKings</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
-<guid isPermaLink="false">parlay-2026-12-07</guid>
-<pubDate>Mon, 07 Dec 2026 20:37:54 GMT</pubDate>
-<category>Parlay</category>
-<description>&lt;p&gt;All legs priced at DraftKings. Fair 35.6%, implied 26.2%, EV +35.4% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NFL: Emanuel Wilson over 5.5 carries -123 · Dallas Cowboys @ Seattle Seahawks&lt;/li&gt;&lt;li&gt;NBA: Miami Heat ML +110 · Miami Heat @ Indiana Pacers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
-</item>
-<item>
-<title>Lean of the day: Emanuel Wilson over 5.5 carries -123 at DraftKings (High, 60.9% to hit) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/index.html#plays</link>
-<guid isPermaLink="false">prop-NFL-401873108-4887558-car-over-5.5</guid>
-<pubDate>Mon, 07 Dec 2026 20:37:54 GMT</pubDate>
-<category>NFL</category>
-<description>&lt;p&gt;NFL · Dallas Cowboys @ Seattle Seahawks · Mon Dec 7, 8:15 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Emanuel Wilson over 5.5 carries at -123 (DraftKings). Our chance 60.9% (the model's own 83.7%, cut to the 32% of an edge that graded props have borne out), the price implies 55.2%, EV +10.5% per unit. Grade: High.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Cleared 5.5 in 6 of the last 7&lt;/li&gt;&lt;li&gt;Projects 21.6 (20.8 carries a game, +3% at home; season 15.9)&lt;/li&gt;&lt;li&gt;Carries up 28%: Jadarian Price (out) took 32% of the carries&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every prop, ranked: https://ajur21.github.io/edgeline-ai/props.html&lt;/p&gt;</description>
 </item>
 <item>
 <title>Mon Dec 7 slate: 3 leans tonight from 120 priced sides</title>
@@ -647,6 +639,14 @@
 <pubDate>Mon, 23 Nov 2026 06:40:58 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Edmonton Oilers @ St Louis Blues · Sun Nov 22, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 6 at -110 (BetMGM). Won +0.91u.&lt;/p&gt;&lt;p&gt;Final: 4-5&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Mike Washington Jr. under 9.5 receiving yards -107 · Won +0.93u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">prop-NFL-401873075-4686658-recYds-under-9.5#graded</guid>
+<pubDate>Mon, 23 Nov 2026 01:33:36 GMT</pubDate>
+<category>NFL</category>
+<description>&lt;p&gt;NFL · Las Vegas Raiders @ Denver Broncos · Sun Nov 22, 4:25 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Mike Washington Jr. under 9.5 receiving yards at -107 (DraftKings). Our chance 62.5% (the model's own 85.8%, cut to the 35% of an edge that graded props have borne out), the price implies 51.7%, EV +20.9% per unit. Grade: High.&lt;/p&gt;&lt;p&gt;Won +0.93u: finished on 0 receiving yards, graded on the box score.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

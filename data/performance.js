@@ -2,145 +2,141 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "windowDays": 30,
   "record": {
-    "wins": 71,
-    "losses": 60,
+    "wins": 65,
+    "losses": 56,
     "pushes": 1
   },
-  "units": 33.91,
-  "roi": 25.7,
-  "avgEdge": 8.3,
-  "graded": 132,
+  "units": 32.84,
+  "roi": 26.9,
+  "avgEdge": 8.2,
+  "graded": 122,
   "daily": [
     {
-      "date": "2026-11-07",
-      "units": 1.07
-    },
-    {
       "date": "2026-11-08",
-      "units": -0.24
+      "units": -1.31
     },
     {
       "date": "2026-11-10",
-      "units": -1.24
+      "units": -2.31
     },
     {
       "date": "2026-11-11",
-      "units": 0.15
+      "units": -0.92
     },
     {
       "date": "2026-11-12",
-      "units": 0
+      "units": -1.07
     },
     {
       "date": "2026-11-13",
-      "units": -2
+      "units": -3.07
     },
     {
       "date": "2026-11-14",
-      "units": -1.09
+      "units": -2.16
     },
     {
       "date": "2026-11-15",
-      "units": -0.74
+      "units": -1.81
     },
     {
       "date": "2026-11-16",
-      "units": -0.58
+      "units": -1.65
     },
     {
       "date": "2026-11-17",
-      "units": 0.69
+      "units": -0.38
     },
     {
       "date": "2026-11-18",
-      "units": 1.13
+      "units": 0.06
     },
     {
       "date": "2026-11-19",
-      "units": 0.04
+      "units": -1.03
     },
     {
       "date": "2026-11-21",
-      "units": 4.72
+      "units": 3.65
     },
     {
       "date": "2026-11-22",
-      "units": 15.74
+      "units": 14.67
     },
     {
       "date": "2026-11-23",
-      "units": 16.92
+      "units": 15.85
     },
     {
       "date": "2026-11-24",
-      "units": 15.92
+      "units": 14.85
     },
     {
       "date": "2026-11-25",
-      "units": 15.64
+      "units": 14.57
     },
     {
       "date": "2026-11-26",
-      "units": 14.64
+      "units": 13.57
     },
     {
       "date": "2026-11-27",
-      "units": 17.67
+      "units": 16.6
     },
     {
       "date": "2026-11-28",
-      "units": 22.73
+      "units": 21.66
     },
     {
       "date": "2026-11-29",
-      "units": 23.99
+      "units": 22.92
     },
     {
       "date": "2026-11-30",
-      "units": 26.49
+      "units": 25.42
     },
     {
       "date": "2026-12-01",
-      "units": 27.21
+      "units": 26.14
     },
     {
       "date": "2026-12-02",
-      "units": 24.9
+      "units": 23.83
     },
     {
       "date": "2026-12-03",
-      "units": 24.69
+      "units": 23.62
     },
     {
       "date": "2026-12-04",
-      "units": 23.73
+      "units": 22.66
     },
     {
       "date": "2026-12-05",
-      "units": 30.92
+      "units": 29.85
     },
     {
       "date": "2026-12-06",
-      "units": 33.55
+      "units": 32.48
     },
     {
       "date": "2026-12-07",
-      "units": 33.91
+      "units": 32.84
     }
   ],
   "bySport": [
     {
       "sport": "Soccer",
-      "units": 22.55,
-      "record": "21-17"
+      "units": 21.77,
+      "record": "18-15"
     },
     {
       "sport": "NHL",
-      "units": 16.57,
-      "record": "43-30"
+      "units": 16.28,
+      "record": "40-28"
     },
     {
       "sport": "NBA",
@@ -555,13 +551,23 @@ window.PERF_DATA = {
     }
   ],
   "potd": {
-    "wins": 12,
-    "losses": 14,
+    "wins": 13,
+    "losses": 13,
     "pushes": 0,
-    "units": -3.81,
+    "units": -2,
     "n": 26,
-    "props": 9,
+    "props": 10,
     "recent": [
+      {
+        "date": "2026-12-07",
+        "kind": "prop",
+        "sport": "NFL",
+        "event": "Dallas Cowboys @ Seattle Seahawks",
+        "pick": "Emanuel Wilson over 5.5 carries",
+        "odds": -123,
+        "result": "Win",
+        "units": 0.81
+      },
       {
         "date": "2026-12-06",
         "kind": "lean",
@@ -651,16 +657,6 @@ window.PERF_DATA = {
         "odds": 105,
         "result": "Loss",
         "units": -1
-      },
-      {
-        "date": "2026-11-25",
-        "kind": "lean",
-        "sport": "NHL",
-        "event": "Montréal Canadiens @ Colorado Avalanche",
-        "pick": "Colorado Avalanche ML",
-        "odds": -115,
-        "result": "Win",
-        "units": 0.87
       }
     ]
   },
@@ -672,24 +668,24 @@ window.PERF_DATA = {
     "n": 27
   },
   "clv": {
-    "n": 116,
-    "avg": -0.87,
-    "beat": 42,
-    "beatPct": 36.2,
-    "graded": 132,
-    "lineToward": 3,
-    "lineAway": 13,
-    "espnCloses": 132,
+    "n": 109,
+    "avg": -0.76,
+    "beat": 41,
+    "beatPct": 37.6,
+    "graded": 122,
+    "lineToward": 2,
+    "lineAway": 11,
+    "espnCloses": 122,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 71,
-      "losses": 60,
+      "wins": 65,
+      "losses": 56,
       "pushes": 1,
-      "units": 33.91,
-      "n": 132,
-      "roi": 25.7,
+      "units": 32.84,
+      "n": 122,
+      "roi": 26.9,
       "pending": 1,
       "since": "2026-11-05"
     },

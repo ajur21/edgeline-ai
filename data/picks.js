@@ -3,153 +3,32 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-07T20:36:03.705Z",
-  "trackedAt": "2026-12-08T04:09:17.338Z",
-  "playOfDay": {
-    "kind": "prop",
-    "id": "prop-NFL-401873108-4887558-car-over-5.5",
-    "sport": "NFL",
-    "league": "NFL",
-    "sportKey": "americanfootball_nfl",
-    "event": "Dallas Cowboys @ Seattle Seahawks",
-    "home": "Seattle Seahawks",
-    "away": "Dallas Cowboys",
-    "gameId": "401873108",
-    "commence": "2026-12-08T01:15:00.000Z",
-    "start": "Today 8:15 PM ET",
-    "market": "Carries",
-    "pick": "Emanuel Wilson over 5.5 carries",
-    "odds": -123,
-    "book": "DraftKings",
-    "prices": {
-      "FanDuel": -130,
-      "DraftKings": -123
-    },
-    "pricesAt": "2026-12-07T20:37:21.320Z",
-    "modelProb": 0.6094,
-    "statedProb": 0.8368,
-    "keep": 0.3247,
-    "checkedOn": 877,
-    "ev": 0.1048,
-    "confidence": "High",
-    "basis": "game",
-    "player": {
-      "id": "4887558",
-      "name": "Emanuel Wilson",
-      "pos": "RB",
-      "teamId": "26",
-      "teamAbbr": "SEA",
-      "oppAbbr": "DAL",
-      "home": true,
-      "headshot": null
-    },
-    "stat": "car",
-    "statLabel": "Carries",
-    "statShort": "CAR",
-    "side": "over",
-    "line": 5.5,
-    "l10": [
-      6,
-      7
-    ],
-    "proj": 21.6,
-    "reasons": [
-      "Cleared 5.5 in 6 of the last 7",
-      "Projects 21.6 (20.8 carries a game, +3% at home; season 15.9)",
-      "Carries up 28%: Jadarian Price (out) took 32% of the carries"
-    ],
-    "status": "pending",
-    "started": true,
-    "result": null,
-    "units": null,
-    "actual": null,
-    "voidReason": null,
-    "score": null,
-    "loggedAt": "2026-12-07T20:37:54.318Z",
-    "lockedAt": "2026-12-07T20:37:54.318Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-07",
-    "date": "2026-12-07",
-    "book": "DraftKings",
-    "odds": 281,
-    "decimal": 3.8073,
-    "fairProb": 0.3556,
-    "ev": 0.3538,
-    "status": "pending",
-    "result": null,
-    "units": null,
-    "lockedAt": "2026-12-07T20:37:54.318Z",
-    "legs": [
-      {
-        "id": "prop-NFL-401873108-4887558-car-over-5.5",
-        "kind": "prop",
-        "pick": "Emanuel Wilson over 5.5 carries",
-        "event": "Dallas Cowboys @ Seattle Seahawks",
-        "sport": "NFL",
-        "price": -123,
-        "commence": "2026-12-08T01:15:00.000Z",
-        "started": true,
-        "result": null,
-        "void": false,
-        "league": "NFL",
-        "sportKey": "americanfootball_nfl",
-        "home": "Seattle Seahawks",
-        "away": "Dallas Cowboys",
-        "gameId": "401873108",
-        "player": {
-          "id": "4887558",
-          "name": "Emanuel Wilson",
-          "pos": "RB",
-          "teamId": "26",
-          "teamAbbr": "SEA",
-          "oppAbbr": "DAL",
-          "home": true,
-          "headshot": null
-        },
-        "stat": "car",
-        "statShort": "CAR",
-        "side": "over",
-        "line": 5.5,
-        "modelProb": 0.6094,
-        "actual": null
-      },
-      {
-        "id": "940d19d7ba-h2h-Miami-Heat",
-        "kind": "lean",
-        "pick": "Miami Heat ML",
-        "event": "Miami Heat @ Indiana Pacers",
-        "sport": "NBA",
-        "price": 110,
-        "commence": "2026-12-08T00:10:00Z",
-        "started": true,
-        "result": "Loss",
-        "void": false
-      }
-    ]
-  },
+  "trackedAt": "2026-12-08T10:24:42.623Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-07",
-    "lockAt": "2026-12-07T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-07T20:37:54.318Z",
+    "date": "2026-12-08",
+    "lockAt": "2026-12-08T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-06",
-        "kind": "lean",
+        "date": "2026-12-07",
+        "kind": "prop",
         "sport": "NFL",
-        "event": "Los Angeles Chargers @ Tampa Bay Buccaneers",
-        "pick": "Tampa Bay Buccaneers ML",
-        "odds": -270,
+        "event": "Dallas Cowboys @ Seattle Seahawks",
+        "pick": "Emanuel Wilson over 5.5 carries",
+        "odds": -123,
         "status": "graded",
         "result": "Win",
-        "units": 0.37
+        "units": 0.81
       },
       "parlay": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "legs": 2,
-        "odds": 137,
+        "odds": 281,
         "status": "graded",
         "result": "Loss",
         "units": -1
@@ -171,7 +50,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2026-12-09T00:00:00Z",
-      "start": "Tomorrow 7:00 PM ET",
+      "start": "Today 7:00 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -120,
@@ -245,7 +124,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 52.9% (-1.7 points against the best price). For reference only.",
-          "Market: DraftKings opened 5.5 (-122), now 5.5 (-125), moving toward this side since the open.",
+          "Market: DraftKings opened 5.5 (-122), now 5.5 (-135), moving toward this side since the open.",
           "Market: The market (6 books) opened 5.5 (-114), now 6 (+110), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Panthers Jacob Markstrom · Bruins Jeremy Swayman.",
@@ -341,8 +220,8 @@ window.PICKS_DATA = {
             },
             "total": 5.5,
             "totalOdds": {
-              "over": -125,
-              "under": 105
+              "over": -135,
+              "under": 114
             },
             "ml": {
               "home": -155,
@@ -379,11 +258,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 5.5,
-          "odds": -125,
-          "fair": 0.5324675324675325
+          "odds": -135,
+          "fair": 0.551441114716549
         },
         "moved": "toward",
-        "label": "DraftKings opened 5.5 (-122), now 5.5 (-125)"
+        "label": "DraftKings opened 5.5 (-122), now 5.5 (-135)"
       },
       "dkHistory": [
         {
@@ -397,6 +276,12 @@ window.PICKS_DATA = {
           "line": 5.5,
           "odds": -125,
           "fair": 0.5325
+        },
+        {
+          "at": "2026-12-08T10:24:42.623Z",
+          "line": 5.5,
+          "odds": -135,
+          "fair": 0.5514
         }
       ],
       "mkt": {
@@ -476,7 +361,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-08T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Miami Heat ML",
       "odds": 114,
@@ -874,7 +759,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-08T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Columbus Blue Jackets ML",
       "odds": 136,
