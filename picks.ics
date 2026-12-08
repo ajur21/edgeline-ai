@@ -13,58 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:0cfbab01e1-totals-Under@edgeline
-DTSTAMP:20261108T164338Z
-DTSTART:20261108T140000Z
-DTEND:20261108T170000Z
-SUMMARY:Under 3 goals -105 at Bovada · Lost -1.00u
-DESCRIPTION:Soccer · Crystal Palace vs. Liverpool · Sun Nov 8\, 9:00 AM E
- T\nTotal: Under 3 goals at -105 (Bovada). Lost -1.00u.\nFinal: 3-1\nThe li
- ne moved away the lean before close.\nRecord and every graded lean: https:
- //ajur21.github.io/edgeline-ai/performance.html
-LOCATION:Selhurst Park\, London
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261108T164338Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:79ed3df594-h2h-Ipswich-Town@edgeline
-DTSTAMP:20261108T164338Z
-DTSTART:20261108T140000Z
-DTEND:20261108T170000Z
-SUMMARY:Ipswich Town ML +308 at BetOnline.ag · Lost -1.00u
-DESCRIPTION:Soccer · Ipswich Town vs. Bournemouth · Sun Nov 8\, 9:00 AM E
- T\nMoneyline: Ipswich Town ML at +308 (BetOnline.ag). Lost -1.00u.\nFinal:
-  2-1\nClosing line value: +2.1 pts (closed +260\, DraftKings close (ESPN))
- .\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/perf
- ormance.html
-LOCATION:Portman Road\, Ipswich
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261108T164338Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:8e3ca98e29-totals-Under@edgeline
-DTSTAMP:20261108T164338Z
-DTSTART:20261108T140000Z
-DTEND:20261108T170000Z
-SUMMARY:Under 3 goals -112 at Bovada · Won +0.89u
-DESCRIPTION:Soccer · Brighton and Hove Albion vs. Brentford · Sun Nov 8\,
-  9:00 AM ET\nTotal: Under 3 goals at -112 (Bovada). Won +0.89u.\nFinal: 0-
- 2\nThe line moved toward the lean before close.\nRecord and every graded l
- ean: https://ajur21.github.io/edgeline-ai/performance.html
-LOCATION:American Express Stadium\, Falmer
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261108T164338Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b0a4b5448a-totals-Under@edgeline
 DTSTAMP:20261108T192648Z
 DTSTART:20261108T163000Z
@@ -2387,7 +2335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea5e5a06ea-totals-Over@edgeline
-DTSTAMP:20261207T203603Z
+DTSTAMP:20261208T140640Z
 DTSTART:20261209T000000Z
 DTEND:20261209T030000Z
 SUMMARY:Over 5.5 -120 at BetOnline.ag · Low
@@ -2402,16 +2350,18 @@ DESCRIPTION:NHL · Boston Bruins @ Florida Panthers · Tue Dec 8\, 7:00 PM
   prices\; for reference the market makes it 52.9%.\nWhat supports it:\n- C
  ombined scoring 6 a game in Florida Panthers's games\, 6.4 in Boston Bruin
  s's (league average 6.3).\n- Projected total 6.3 against 5.5.\nWhat could 
- go wrong:\n- Scorers out: Garnet Hathaway (RW)\, lower body\; Jonah Gadjov
- ich (LW)\, neck\; Elias Lindholm (C)\, wrist. Fewer healthy scorers leans 
- under.\nVerdict: The game data lines up behind this side at this price.\nP
- rices: BetOnline.ag -120\, BetMGM -120\, DraftKings -122\, theScore Bet -1
- 25\, Caesars -125 and 4 more.\nFull breakdown: https://ajur21.github.io/ed
- geline-ai/picks.html#ea5e5a06ea-totals-Over
+ go wrong:\n- At current prices our edge is 2.4 points\, under its bar of 3
+ .0 points\; the pick stays posted and is graded at the price it was posted
+  at.\n- Scorers out: Garnet Hathaway (RW)\, lower body\; Jonah Gadjovich (
+ LW)\, neck\; Elias Lindholm (C)\, wrist. Fewer healthy scorers leans under
+ .\nVerdict: The game data lines up behind this side at this price.\nPrices
+ : BetOnline.ag -120\, BetMGM -120\, theScore Bet -125\, Caesars -125\, Uni
+ bet -125 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai
+ /picks.html#ea5e5a06ea-totals-Over
 LOCATION:Amerant Bank Arena\, Sunrise
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ea5e5a06ea-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261207T203603Z
+LAST-MODIFIED:20261208T140640Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

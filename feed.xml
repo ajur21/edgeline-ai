@@ -5,9 +5,17 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 10:24:42 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 14:06:40 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tue Dec 8 slate: 1 lean tonight from 72 priced sides</title>
+<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
+<guid isPermaLink="false">slate-2026-12-08T14:06:40.395Z</guid>
+<pubDate>Tue, 08 Dec 2026 14:06:40 GMT</pubDate>
+<category>Slate</category>
+<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Over 6 -106 at BetOnline.ag (+2.0 pts against a bar of +3.0 pts) · Edmonton Oilers @ Minnesota Wild&lt;/li&gt;&lt;li&gt;NHL: Carolina Hurricanes ML -320 at theScore Bet (+4.1 pts against a bar of +5.2 pts) · New York Rangers @ Carolina Hurricanes&lt;/li&gt;&lt;li&gt;NHL: Boston Bruins +1.5 -185 at BetMGM (+4.5 pts against a bar of +5.6 pts) · Boston Bruins @ Florida Panthers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Emanuel Wilson over 5.5 carries -123 · Won +0.81u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -33,20 +41,12 @@
 <description>&lt;p&gt;NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +136 (DraftKings). Won +1.36u.&lt;/p&gt;&lt;p&gt;Final: 3-2&lt;/p&gt;&lt;p&gt;Closing line value: +2.5 pts (closed +114, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
-<title>Mon Dec 7 slate: 3 leans tonight from 120 priced sides</title>
-<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
-<guid isPermaLink="false">slate-2026-12-07T20:36:03.705Z</guid>
-<pubDate>Mon, 07 Dec 2026 20:36:03 GMT</pubDate>
-<category>Slate</category>
-<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Over 5.5 -103 at BetOnline.ag (+5.9 pts against a bar of +3.0 pts) · Columbus Blue Jackets @ Tampa Bay Lightning&lt;/li&gt;&lt;li&gt;NHL: Over 6.5 +120 at DraftKings (+2.3 pts against a bar of +3.0 pts) · Edmonton Oilers @ Minnesota Wild&lt;/li&gt;&lt;li&gt;NHL: Over 5.5 -122 at DraftKings (+2.2 pts against a bar of +3.0 pts) · Nashville Predators @ Calgary Flames&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
-</item>
-<item>
 <title>NHL: Over 5.5 -120 at BetOnline.ag (Low, +3.4 pts)</title>
 <link>https://ajur21.github.io/edgeline-ai/picks.html#ea5e5a06ea-totals-Over</link>
 <guid isPermaLink="false">ea5e5a06ea-totals-Over</guid>
 <pubDate>Mon, 07 Dec 2026 20:36:03 GMT</pubDate>
 <category>NHL</category>
-<description>&lt;p&gt;NHL · Boston Bruins @ Florida Panthers · Tue Dec 8, 7:00 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -120 (BetOnline.ag). Our probability 58.0% from game data, the price implies 54.5%, edge +3.4 pts, EV +6.2% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 58.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). BetOnline.ag offers -120, which implies only 54.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 52.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 6 a game in Florida Panthers's games, 6.4 in Boston Bruins's (league average 6.3).&lt;/li&gt;&lt;li&gt;Projected total 6.3 against 5.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Scorers out: Garnet Hathaway (RW), lower body; Jonah Gadjovich (LW), neck; Elias Lindholm (C), wrist. Fewer healthy scorers leans under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag -120, BetMGM -120, DraftKings -122, theScore Bet -125, Caesars -125 and 4 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ea5e5a06ea-totals-Over&lt;/p&gt;</description>
+<description>&lt;p&gt;NHL · Boston Bruins @ Florida Panthers · Tue Dec 8, 7:00 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -120 (BetOnline.ag). Our probability 58.0% from game data, the price implies 54.5%, edge +3.4 pts, EV +6.2% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 58.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). BetOnline.ag offers -120, which implies only 54.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 52.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 6 a game in Florida Panthers's games, 6.4 in Boston Bruins's (league average 6.3).&lt;/li&gt;&lt;li&gt;Projected total 6.3 against 5.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;At current prices our edge is 2.4 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.&lt;/li&gt;&lt;li&gt;Scorers out: Garnet Hathaway (RW), lower body; Jonah Gadjovich (LW), neck; Elias Lindholm (C), wrist. Fewer healthy scorers leans under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag -120, BetMGM -120, theScore Bet -125, Caesars -125, Unibet -125 and 5 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ea5e5a06ea-totals-Over&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Ottawa Senators ML +102 · Won +1.02u</title>

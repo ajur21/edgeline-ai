@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-07T20:36:03.705Z",
-  "trackedAt": "2026-12-08T10:24:42.623Z",
+  "generatedAt": "2026-12-08T14:06:40.395Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-08T14:08:15.519Z",
     "last": {
       "play": {
         "date": "2026-12-07",
@@ -56,17 +55,18 @@ window.PICKS_DATA = {
       "odds": -120,
       "book": "BetOnline.ag",
       "prices": {
-        "FanDuel": -128,
+        "FanDuel": -140,
         "BetOnline.ag": -120,
-        "DraftKings": -122,
+        "DraftKings": -135,
         "BetMGM": -120,
         "BetRivers": -127,
         "theScore Bet": -125,
         "Caesars": -125,
-        "Unibet": -127,
-        "ESPN BET": -125
+        "Unibet": -125,
+        "ESPN BET": -145,
+        "PointsBet": -135
       },
-      "pricesAt": "2026-12-07T20:36:03.705Z",
+      "pricesAt": "2026-12-08T14:06:40.395Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5795,
@@ -120,12 +120,14 @@ window.PICKS_DATA = {
           "Projected total 6.3 against 5.5."
         ],
         "risks": [
+          "At current prices our edge is 2.4 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.",
           "Scorers out: Garnet Hathaway (RW), lower body; Jonah Gadjovich (LW), neck; Elias Lindholm (C), wrist. Fewer healthy scorers leans under."
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 52.9% (-1.7 points against the best price). For reference only.",
+          "Market: the sharp line has moved toward this side since it was logged (52.9% → 55.0%).",
           "Market: DraftKings opened 5.5 (-122), now 5.5 (-135), moving toward this side since the open.",
-          "Market: The market (6 books) opened 5.5 (-114), now 6 (+110), the consensus moving toward this side since the open.",
+          "Market: The market (5 books) opened 5.5 (-114), now 6 (+100), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Panthers Jacob Markstrom · Bruins Jeremy Swayman.",
           "Records: Boston Bruins 17-10-1 · Florida Panthers 17-10-3 · Amerant Bank Arena, Sunrise."
@@ -248,7 +250,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": -120,
+        "loggedFair": 0.5795,
+        "currentOdds": -125,
+        "currentBook": "BetRivers",
+        "currentFair": 0.5503,
+        "currentEdge": 0.0238,
+        "checkedAt": "2026-12-08T14:06:40.395Z",
+        "history": [
+          {
+            "at": "2026-12-07T20:36:03.705Z",
+            "odds": -120,
+            "fair": 0.5286
+          },
+          {
+            "at": "2026-12-08T14:06:40.395Z",
+            "odds": -125,
+            "fair": 0.5503
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -286,34 +308,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 6,
+        "n": 5,
         "open": {
           "line": 5.5,
           "odds": -114
         },
         "now": {
           "line": 6,
-          "odds": 110
+          "odds": 100
         },
         "moved": "toward",
-        "label": "The market (6 books) opened 5.5 (-114), now 6 (+110)"
+        "label": "The market (5 books) opened 5.5 (-114), now 6 (+100)"
       },
       "sgo": {
-        "at": "2026-12-07T20:36:03.705Z",
-        "n": 6,
+        "at": "2026-12-08T14:06:40.395Z",
+        "n": 5,
         "best": {
-          "book": "BetMGM",
-          "odds": -120
+          "book": "Unibet",
+          "odds": -125
         },
-        "fair": 0.5291,
-        "vendorFair": 0.4762,
+        "fair": 0.5507,
+        "vendorFair": 0.5,
         "open": {
           "line": 5.5,
           "odds": -114
         },
         "now": {
           "line": 6,
-          "odds": 110
+          "odds": 100
         }
       },
       "sgoHistory": [
@@ -325,6 +347,15 @@ window.PICKS_DATA = {
           "odds": 110,
           "best": -120,
           "n": 6
+        },
+        {
+          "at": "2026-12-08T14:06:40.395Z",
+          "fair": 0.5507,
+          "vendorFair": 0.5,
+          "line": 6,
+          "odds": 100,
+          "best": -125,
+          "n": 5
         }
       ],
       "status": "pending",
@@ -343,8 +374,15 @@ window.PICKS_DATA = {
         "gp": 28,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-08T14:06:40.395Z",
+        "odds": -125,
+        "book": "BetRivers",
+        "modelProb": 0.5794,
+        "edge": 0.0238,
+        "bar": 0.03
+      },
+      "standing": "below",
       "availability": null
     },
     {
