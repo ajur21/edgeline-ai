@@ -13,41 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:b0a4b5448a-totals-Under@edgeline
-DTSTAMP:20261108T192648Z
-DTSTART:20261108T163000Z
-DTEND:20261108T193000Z
-SUMMARY:Under 3 goals -115 at Bovada · Lost -1.00u
-DESCRIPTION:Soccer · Manchester United vs. Aston Villa · Sun Nov 8\, 11:3
- 0 AM ET\nTotal: Under 3 goals at -115 (Bovada). Lost -1.00u.\nFinal: 4-4\n
- The line moved away the lean before close.\nRecord and every graded lean: 
- https://ajur21.github.io/edgeline-ai/performance.html
-LOCATION:Old Trafford\, Manchester
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261108T192648Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7fda7dbcff-h2h-Boston-Bruins@edgeline
-DTSTAMP:20261108T233141Z
-DTSTART:20261108T181000Z
-DTEND:20261108T211000Z
-SUMMARY:Boston Bruins ML -130 at BetOnline.ag · Won +0.77u
-DESCRIPTION:NHL · Florida Panthers @ Boston Bruins · Sun Nov 8\, 1:10 PM 
- ET\nMoneyline: Boston Bruins ML at -130 (BetOnline.ag). Won +0.77u.\nFinal
- : 1-4\nClosing line value: +1.8 pts (closed -155\, DraftKings close (ESPN)
- ).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/per
- formance.html
-LOCATION:TD Garden\, Boston
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261108T233141Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:758ca94b2a-h2h-Minnesota-Timberwolves@edgeline
 DTSTAMP:20261109T052925Z
 DTSTART:20261109T001000Z
@@ -2278,24 +2243,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:940d19d7ba-h2h-Miami-Heat@edgeline
-DTSTAMP:20261208T040917Z
-DTSTART:20261208T001000Z
-DTEND:20261208T031000Z
-SUMMARY:Miami Heat ML +114 at FanDuel · Lost -1.00u
-DESCRIPTION:NBA · Miami Heat @ Indiana Pacers · Mon Dec 7\, 7:10 PM ET\nM
- oneyline: Miami Heat ML at +114 (FanDuel). Lost -1.00u.\nFinal: 110-138\nC
- losing line value: -6.0 pts (closed +136\, DraftKings close (ESPN)).\nReco
- rd and every graded lean: https://ajur21.github.io/edgeline-ai/performance
- .html
-LOCATION:Gainbridge Fieldhouse\, Indianapolis
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NBA
-LAST-MODIFIED:20261208T040917Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ff0a8c2b49-h2h-Columbus-Blue-Jackets@edgeline
 DTSTAMP:20261208T040917Z
 DTSTART:20261208T001000Z
@@ -2309,6 +2256,24 @@ DESCRIPTION:NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
+LAST-MODIFIED:20261208T040917Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:940d19d7ba-h2h-Miami-Heat@edgeline
+DTSTAMP:20261208T040917Z
+DTSTART:20261208T001000Z
+DTEND:20261208T031000Z
+SUMMARY:Miami Heat ML +114 at FanDuel · Lost -1.00u
+DESCRIPTION:NBA · Miami Heat @ Indiana Pacers · Mon Dec 7\, 7:10 PM ET\nM
+ oneyline: Miami Heat ML at +114 (FanDuel). Lost -1.00u.\nFinal: 110-138\nC
+ losing line value: -6.0 pts (closed +136\, DraftKings close (ESPN)).\nReco
+ rd and every graded lean: https://ajur21.github.io/edgeline-ai/performance
+ .html
+LOCATION:Gainbridge Fieldhouse\, Indianapolis
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:NBA
 LAST-MODIFIED:20261208T040917Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2335,7 +2300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea5e5a06ea-totals-Over@edgeline
-DTSTAMP:20261208T140640Z
+DTSTAMP:20261208T203603Z
 DTSTART:20261209T000000Z
 DTEND:20261209T030000Z
 SUMMARY:Over 5.5 -120 at BetOnline.ag · Low
@@ -2350,23 +2315,72 @@ DESCRIPTION:NHL · Boston Bruins @ Florida Panthers · Tue Dec 8\, 7:00 PM
   prices\; for reference the market makes it 52.9%.\nWhat supports it:\n- C
  ombined scoring 6 a game in Florida Panthers's games\, 6.4 in Boston Bruin
  s's (league average 6.3).\n- Projected total 6.3 against 5.5.\nWhat could 
- go wrong:\n- At current prices our edge is 2.4 points\, under its bar of 3
+ go wrong:\n- At current prices our edge is 0.3 points\, under its bar of 3
  .0 points\; the pick stays posted and is graded at the price it was posted
   at.\n- Scorers out: Garnet Hathaway (RW)\, lower body\; Jonah Gadjovich (
  LW)\, neck\; Elias Lindholm (C)\, wrist. Fewer healthy scorers leans under
  .\nVerdict: The game data lines up behind this side at this price.\nPrices
- : BetOnline.ag -120\, BetMGM -120\, theScore Bet -125\, Caesars -125\, Uni
- bet -125 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai
- /picks.html#ea5e5a06ea-totals-Over
+ : BetOnline.ag -120\, BetMGM -120\, theScore Bet -125\, Caesars -125\, Bet
+ Rivers -127 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeline
+ -ai/picks.html#ea5e5a06ea-totals-Over
 LOCATION:Amerant Bank Arena\, Sunrise
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ea5e5a06ea-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261208T140640Z
+LAST-MODIFIED:20261208T203603Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Over 5.5 -120 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-08@edgeline
+DTSTAMP:20261208T203603Z
+DTSTART:20261209T000000Z
+DTEND:20261209T053000Z
+SUMMARY:Parlay lean of the day: 2 legs +304 at FanDuel
+DESCRIPTION:All legs priced at FanDuel. Fair 28.7%\, implied 24.8%\, EV +16
+ .0% per unit.\n- NBA: Stephon Castle over 16.5 points +104 · San Antonio 
+ Spurs @ Memphis Grizzlies\n- NBA: Sam Hauser over 1.5 threes -102 · Bosto
+ n Celtics @ Atlanta Hawks\n\nEvery parlay: https://ajur21.github.io/edgeli
+ ne-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261208T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +304 at FanDuel
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prop-NBA-401937080-4845367-pts-over-16.5@edgeline
+DTSTAMP:20261208T203807Z
+DTSTART:20261209T023000Z
+DTEND:20261209T053000Z
+SUMMARY:Lean of the day: Stephon Castle over 16.5 points +104 at FanDuel ·
+  High
+DESCRIPTION:NBA · San Antonio Spurs @ Memphis Grizzlies · Tue Dec 8\, 9:3
+ 0 PM ET\nPlayer prop: Stephon Castle over 16.5 points at +104 (FanDuel). O
+ ur chance 54.4% (the model's own 70.7%\, cut to the 21% of an edge that gr
+ aded props have borne out)\, the price implies 49.0%\, EV +11.0% per unit.
+  Grade: High.\n- Cleared 16.5 in 8 of the last 10\n- Projects 20.9 (last 5
+ : 20.8\, last 10: 20.2\, season: 17.5)\n- Minutes up: 34.2 last 5 vs 30.8 
+ season\nEvery prop\, ranked: https://ajur21.github.io/edgeline-ai/props.ht
+ ml
+URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+CATEGORIES:NBA,Prop
+LAST-MODIFIED:20261208T203807Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Stephon Castle over 16.5 points +104 at FanDue
+ l · High
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
