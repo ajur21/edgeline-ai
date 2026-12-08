@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-07",
   "windowDays": 30,
   "record": {
-    "wins": 70,
-    "losses": 59,
+    "wins": 71,
+    "losses": 60,
     "pushes": 1
   },
-  "units": 33.55,
-  "roi": 25.8,
+  "units": 33.91,
+  "roi": 25.7,
   "avgEdge": 8.3,
-  "graded": 130,
+  "graded": 132,
   "daily": [
     {
       "date": "2026-11-07",
@@ -125,6 +125,10 @@ window.PERF_DATA = {
     {
       "date": "2026-12-06",
       "units": 33.55
+    },
+    {
+      "date": "2026-12-07",
+      "units": 33.91
     }
   ],
   "bySport": [
@@ -135,13 +139,13 @@ window.PERF_DATA = {
     },
     {
       "sport": "NHL",
-      "units": 15.21,
-      "record": "42-30"
+      "units": 16.57,
+      "record": "43-30"
     },
     {
       "sport": "NBA",
-      "units": -1.83,
-      "record": "3-3"
+      "units": -2.83,
+      "record": "3-4"
     },
     {
       "sport": "NFL",
@@ -150,6 +154,36 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-07",
+      "sport": "NBA",
+      "event": "Miami Heat @ Indiana Pacers",
+      "pick": "Miami Heat ML",
+      "odds": 114,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0601,
+      "closeOdds": 136,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-07",
+      "sport": "NHL",
+      "event": "Columbus Blue Jackets @ Tampa Bay Lightning",
+      "pick": "Columbus Blue Jackets ML",
+      "odds": 136,
+      "result": "Win",
+      "units": 1.36,
+      "clv": 0.0249,
+      "closeOdds": 114,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-06",
       "sport": "NHL",
@@ -296,36 +330,6 @@ window.PERF_DATA = {
       "clv": -0.0438,
       "closeOdds": 124,
       "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-05",
-      "sport": "NHL",
-      "event": "Toronto Maple Leafs @ Carolina Hurricanes",
-      "pick": "Under 6.5",
-      "odds": 102,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.005,
-      "closeOdds": -110,
-      "closeLine": 6.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-05",
-      "sport": "NHL",
-      "event": "Tampa Bay Lightning @ Ottawa Senators",
-      "pick": "Ottawa Senators -1.5",
-      "odds": 205,
-      "result": "Win",
-      "units": 2.05,
-      "clv": 0.0412,
-      "closeOdds": 160,
-      "closeLine": -1.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -541,6 +545,13 @@ window.PERF_DATA = {
       "wins": 5,
       "losses": 3,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-07",
+      "units": 0.36,
+      "wins": 1,
+      "losses": 1,
+      "pushes": 0
     }
   ],
   "potd": {
@@ -661,25 +672,25 @@ window.PERF_DATA = {
     "n": 27
   },
   "clv": {
-    "n": 114,
-    "avg": -0.86,
-    "beat": 41,
-    "beatPct": 36,
-    "graded": 130,
+    "n": 116,
+    "avg": -0.87,
+    "beat": 42,
+    "beatPct": 36.2,
+    "graded": 132,
     "lineToward": 3,
     "lineAway": 13,
-    "espnCloses": 130,
+    "espnCloses": 132,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 70,
-      "losses": 59,
+      "wins": 71,
+      "losses": 60,
       "pushes": 1,
-      "units": 33.55,
-      "n": 130,
-      "roi": 25.8,
-      "pending": 3,
+      "units": 33.91,
+      "n": 132,
+      "roi": 25.7,
+      "pending": 1,
       "since": "2026-11-05"
     },
     "price": {

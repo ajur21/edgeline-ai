@@ -5,9 +5,25 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 20:36:03 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:09:17 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Graded: Miami Heat ML +114 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">940d19d7ba-h2h-Miami-Heat#graded</guid>
+<pubDate>Tue, 08 Dec 2026 04:09:17 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Miami Heat @ Indiana Pacers · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Miami Heat ML at +114 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 110-138&lt;/p&gt;&lt;p&gt;Closing line value: -6.0 pts (closed +136, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Columbus Blue Jackets ML +136 · Won +1.36u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">ff0a8c2b49-h2h-Columbus-Blue-Jackets#graded</guid>
+<pubDate>Tue, 08 Dec 2026 04:09:17 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +136 (DraftKings). Won +1.36u.&lt;/p&gt;&lt;p&gt;Final: 3-2&lt;/p&gt;&lt;p&gt;Closing line value: +2.5 pts (closed +114, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
 <item>
 <title>Parlay lean of the day: 2 legs +281 at DraftKings</title>
 <link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
@@ -17,7 +33,7 @@
 <description>&lt;p&gt;All legs priced at DraftKings. Fair 35.6%, implied 26.2%, EV +35.4% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NFL: Emanuel Wilson over 5.5 carries -123 · Dallas Cowboys @ Seattle Seahawks&lt;/li&gt;&lt;li&gt;NBA: Miami Heat ML +110 · Miami Heat @ Indiana Pacers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
 </item>
 <item>
-<title>Lean of the day: Emanuel Wilson over 5.5 carries -123 at DraftKings (High, 60.9% to hit)</title>
+<title>Lean of the day: Emanuel Wilson over 5.5 carries -123 at DraftKings (High, 60.9% to hit) · in play</title>
 <link>https://ajur21.github.io/edgeline-ai/index.html#plays</link>
 <guid isPermaLink="false">prop-NFL-401873108-4887558-car-over-5.5</guid>
 <pubDate>Mon, 07 Dec 2026 20:37:54 GMT</pubDate>
@@ -31,14 +47,6 @@
 <pubDate>Mon, 07 Dec 2026 20:36:03 GMT</pubDate>
 <category>Slate</category>
 <description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Over 5.5 -103 at BetOnline.ag (+5.9 pts against a bar of +3.0 pts) · Columbus Blue Jackets @ Tampa Bay Lightning&lt;/li&gt;&lt;li&gt;NHL: Over 6.5 +120 at DraftKings (+2.3 pts against a bar of +3.0 pts) · Edmonton Oilers @ Minnesota Wild&lt;/li&gt;&lt;li&gt;NHL: Over 5.5 -122 at DraftKings (+2.2 pts against a bar of +3.0 pts) · Nashville Predators @ Calgary Flames&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
-</item>
-<item>
-<title>NBA: Miami Heat ML +114 at FanDuel (Low, +11.6 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#940d19d7ba-h2h-Miami-Heat</link>
-<guid isPermaLink="false">940d19d7ba-h2h-Miami-Heat</guid>
-<pubDate>Mon, 07 Dec 2026 20:36:03 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · Miami Heat @ Indiana Pacers · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Miami Heat ML at +114 (FanDuel). Our probability 58.4% from game data, the price implies 46.7%, edge +11.6 pts, EV +24.9% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability is 58.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -2.4 for the home side). FanDuel offers +114, which implies only 46.7%. Its bar is 11.3 points: the model's own margin of error on this side, with 21 games behind the thinner team (±3.6 points on the margin). It clears it by 0.3. Not graded against other books' prices; for reference the market makes it 45.2%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Indiana Pacers rate -3.1 a game over 22 (8-14), Miami Heat +1.5 over 21 (14-7); last season -8 and +2.3 a game.&lt;/li&gt;&lt;li&gt;Miami Heat are rested (4 days).&lt;/li&gt;&lt;li&gt;Indiana Pacers without Quenton Jackson (G) (-1.1), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Miami Heat have Pelle Larsson (G) probable per the 3:30 PM ET official report (ESPN still lists him day-to-day).&lt;/li&gt;&lt;li&gt;Projected margin +2.4 for Miami Heat.&lt;/li&gt;&lt;li&gt;A better price is available now: +115 at PointsBet.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Indiana Pacers trending: last five +1 vs -2.7 on the season.&lt;/li&gt;&lt;li&gt;Home edge +1.9 for Indiana Pacers.&lt;/li&gt;&lt;li&gt;Indiana Pacers are rested (5 days).&lt;/li&gt;&lt;li&gt;Miami Heat have Giannis Antetokounmpo (F) questionable per the 3:30 PM ET official report.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: PointsBet +115, Caesars +115, FanDuel +114, BetRivers +112, Unibet +112 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#940d19d7ba-h2h-Miami-Heat&lt;/p&gt;</description>
 </item>
 <item>
 <title>NHL: Over 5.5 -120 at BetOnline.ag (Low, +3.4 pts)</title>
@@ -103,14 +111,6 @@
 <pubDate>Sun, 06 Dec 2026 22:18:15 GMT</pubDate>
 <category>NFL</category>
 <description>&lt;p&gt;NFL · Los Angeles Chargers @ Tampa Bay Buccaneers · Sun Dec 6, 1:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Tampa Bay Buccaneers ML at -270 (theScore Bet). Won +0.37u.&lt;/p&gt;&lt;p&gt;Final: 12-20&lt;/p&gt;&lt;p&gt;Closing line value: -1.0 pts (closed -298, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>NHL: Columbus Blue Jackets ML +136 at DraftKings (Medium, +9.0 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#ff0a8c2b49-h2h-Columbus-Blue-Jackets</link>
-<guid isPermaLink="false">ff0a8c2b49-h2h-Columbus-Blue-Jackets</guid>
-<pubDate>Sun, 06 Dec 2026 20:35:46 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +136 (DraftKings). Our probability 51.4% from game data, the price implies 42.4%, edge +9.0 pts, EV +21.3% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 51.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.1 for the home side). DraftKings offers +136, which implies only 42.4%. Its bar is 6.8 points: the model's own margin of error on this side, with 27 games behind the thinner team (±0.41 goals on the margin). It clears it by 2.2. Not graded against other books' prices; for reference the market makes it 41.2%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Tampa Bay Lightning trending: last five -1.6 vs +0.3 on the season.&lt;/li&gt;&lt;li&gt;Columbus Blue Jackets trending: last five +0.2 vs -0.5 on the season.&lt;/li&gt;&lt;li&gt;Tampa Bay Lightning without Emil Lilleberg (D), Victor Hedman (D), Brandon Hagel (LW) and 3 more (-0.7).&lt;/li&gt;&lt;li&gt;Tampa Bay Lightning have Nikita Kucherov (RW), Anthony Cirelli (C), Sam O'Reilly (RW) listed day-to-day or questionable.&lt;/li&gt;&lt;li&gt;Projected margin +0.1 for Columbus Blue Jackets.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Tampa Bay Lightning rate +0.1 a game over 28 (17-11), Columbus Blue Jackets -0.2 over 27 (12-15); last season +0.7 and 0 a game.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Tampa Bay Lightning.&lt;/li&gt;&lt;li&gt;At current prices our edge is 6.0 points, under its bar of 6.8 points; the pick stays posted and is graded at the price it was posted at.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetRivers +133, BetOnline.ag +128, FanDuel +116, BetMGM +115, Bovada +115 and 4 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ff0a8c2b49-h2h-Columbus-Blue-Jackets&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Charlotte FC ML +136 · Won +1.36u</title>

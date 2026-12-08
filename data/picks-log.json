@@ -62512,8 +62512,8 @@
    "Edge 9.0 points over the price, 2.2 past its bar of 6.8",
    "Market reference 41.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.36,
   "loggedAt": "2026-12-06T20:35:46.124Z",
   "availability": null,
   "current": {
@@ -62892,7 +62892,30 @@
      "fair": 0.4531
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "3-2",
+  "finalScore": {
+   "home": 2,
+   "away": 3
+  },
+  "gradedAt": "2026-12-08T04:09:17.338Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892878",
+   "line": null,
+   "odds": 114,
+   "fair": 0.4486,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 136,
+    "fair": 0.4066
+   },
+   "samples": 3
+  },
+  "clv": 0.0249,
+  "lineMove": null
  },
  {
   "type": "day",
@@ -63096,13 +63119,13 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 160,
-      "away": -192
+      "home": 170,
+      "away": -205
      },
      "total": 5.5,
      "totalOdds": {
-      "over": -122,
-      "under": 102
+      "over": -125,
+      "under": 105
      },
      "ml": {
       "home": -155,
@@ -63135,6 +63158,12 @@
     "line": 5.5,
     "odds": -122,
     "fair": 0.5261
+   },
+   {
+    "at": "2026-12-08T04:09:17.338Z",
+    "line": 5.5,
+    "odds": -125,
+    "fair": 0.5325
    }
   ],
   "dk": {
@@ -63146,11 +63175,11 @@
    },
    "now": {
     "line": 5.5,
-    "odds": -122,
-    "fair": 0.5260865852617197
+    "odds": -125,
+    "fair": 0.5324675324675325
    },
-   "moved": null,
-   "label": "DraftKings opened 5.5 (-122), now 5.5 (-122)"
+   "moved": "toward",
+   "label": "DraftKings opened 5.5 (-122), now 5.5 (-125)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -63179,6 +63208,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 52.9% (-1.7 points against the best price). For reference only.",
+    "Market: DraftKings opened 5.5 (-122), now 5.5 (-125), moving toward this side since the open.",
     "Market: The market (6 books) opened 5.5 (-114), now 6 (+110), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Panthers Jacob Markstrom · Bruins Jeremy Swayman.",
@@ -63335,8 +63365,8 @@
    "Edge 11.6 points over the price, 0.3 past its bar of 11.3",
    "Market reference 45.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-07T20:36:03.705Z",
   "availability": {
    "posted": {
@@ -63727,7 +63757,30 @@
     "best": 115,
     "n": 8
    }
-  ]
+  ],
+  "result": "Loss",
+  "score": "110-138",
+  "finalScore": {
+   "home": 138,
+   "away": 110
+  },
+  "gradedAt": "2026-12-08T04:09:17.338Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401937103",
+   "line": null,
+   "odds": 136,
+   "fair": 0.4072,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -104,
+    "fair": 0.489
+   },
+   "samples": 1
+  },
+  "clv": -0.0601,
+  "lineMove": null
  },
  {
   "type": "prop",

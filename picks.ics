@@ -13,166 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:4e4cd20d20-totals-Under@edgeline
-DTSTAMP:20261107T233248Z
-DTSTART:20261107T210000Z
-DTEND:20261108T000000Z
-SUMMARY:Under 4 goals -112 at Bovada · Lost -1.00u
-DESCRIPTION:Soccer · Inter Miami CF vs. Charlotte FC · Sat Nov 7\, 4:00 P
- M ET\nTotal: Under 4 goals at -112 (Bovada). Lost -1.00u.\nFinal: 3-3\nThe
-  line moved away the lean before close.\nRecord and every graded lean: htt
- ps://ajur21.github.io/edgeline-ai/performance.html
-LOCATION:Nu Stadium\, Miami\, Florida
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261107T233248Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f5ca1b83c8-totals-Under@edgeline
-DTSTAMP:20261107T233248Z
-DTSTART:20261107T210000Z
-DTEND:20261108T000000Z
-SUMMARY:Under 3.5 goals -110 at BetRivers · Won +0.91u
-DESCRIPTION:Soccer · New York Red Bulls vs. Atlanta United FC · Sat Nov 7
- \, 4:00 PM ET\nTotal: Under 3.5 goals at -110 (BetRivers). Won +0.91u.\nFi
- nal: 0-3\nClosing line value: -7.4 pts (closed +110\, DraftKings close (ES
- PN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/
- performance.html
-LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261107T233248Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:79334eedea-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261108T051801Z
-DTSTART:20261107T221000Z
-DTEND:20261108T011000Z
-SUMMARY:Seattle Kraken ML +110 at Bovada · Lost -1.00u
-DESCRIPTION:NHL · New York Rangers @ Seattle Kraken · Sat Nov 7\, 5:10 PM
-  ET\nMoneyline: Seattle Kraken ML at +110 (Bovada). Lost -1.00u.\nFinal: 4
- -3\nClosing line value: -2.8 pts (closed +114\, DraftKings close (ESPN)).\
- nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/perfor
- mance.html
-LOCATION:Climate Pledge Arena\, Seattle
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261108T051801Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:21a304be61-h2h-Austin-FC@edgeline
-DTSTAMP:20261108T051801Z
-DTSTART:20261108T000000Z
-DTEND:20261108T030000Z
-SUMMARY:Austin FC ML +350 at BetRivers · Lost -1.00u
-DESCRIPTION:Soccer · Austin FC vs. Portland Timbers · Sat Nov 7\, 7:00 PM
-  ET\nMoneyline: Austin FC ML at +350 (BetRivers). Lost -1.00u.\nFinal: 2-0
- \nClosing line value: +1.1 pts (closed +300\, DraftKings close (ESPN)).\nR
- ecord and every graded lean: https://ajur21.github.io/edgeline-ai/performa
- nce.html
-LOCATION:Q2 Stadium\, Austin\, Texas
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261108T051801Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0db0938ab6-totals-Under@edgeline
-DTSTAMP:20261108T051801Z
-DTSTART:20261108T000000Z
-DTEND:20261108T030000Z
-SUMMARY:Under 4 goals -118 at Bovada · Won +0.85u
-DESCRIPTION:Soccer · San Diego FC vs. Sporting Kansas City · Sat Nov 7\, 
- 7:00 PM ET\nTotal: Under 4 goals at -118 (Bovada). Won +0.85u.\nFinal: 1-0
- \nThe line moved toward the lean before close.\nRecord and every graded le
- an: https://ajur21.github.io/edgeline-ai/performance.html
-LOCATION:Snapdragon Stadium\, San Diego\, California
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261108T051801Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6f96012d11-totals-Over@edgeline
-DTSTAMP:20261108T051801Z
-DTSTART:20261108T001000Z
-DTEND:20261108T031000Z
-SUMMARY:Over 5.5 -124 at FanDuel · Won +0.81u
-DESCRIPTION:NHL · New Jersey Devils @ New York Islanders · Sat Nov 7\, 7:
- 10 PM ET\nTotal: Over 5.5 at -124 (FanDuel). Won +0.81u.\nFinal: 5-4\nClos
- ing line value: -0.2 pts (closed -135\, DraftKings close (ESPN)).\nRecord 
- and every graded lean: https://ajur21.github.io/edgeline-ai/performance.ht
- ml
-LOCATION:UBS Arena\, Elmont
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261108T051801Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1f21bf798a-spreads-San-Jose-Sharks@edgeline
-DTSTAMP:20261108T051801Z
-DTSTART:20261108T011000Z
-DTEND:20261108T041000Z
-SUMMARY:San Jose Sharks +1.5 +100 at BetMGM · Won +1.00u
-DESCRIPTION:NHL · San Jose Sharks @ Dallas Stars · Sat Nov 7\, 8:10 PM ET
- \nPuck line: San Jose Sharks +1.5 at +100 (BetMGM). Won +1.00u.\nFinal: 3-
- 4\nClosing line value: -1.7 pts (closed -102\, DraftKings close (ESPN)).\n
- Record and every graded lean: https://ajur21.github.io/edgeline-ai/perform
- ance.html
-LOCATION:American Airlines Center\, Dallas
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261108T051801Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b5934d2ce0-spreads-Minnesota-Wild@edgeline
-DTSTAMP:20261108T051801Z
-DTSTART:20261108T011000Z
-DTEND:20261108T041000Z
-SUMMARY:Minnesota Wild +1.5 -210 at BetMGM · Won +0.48u
-DESCRIPTION:NHL · Tampa Bay Lightning @ Minnesota Wild · Sat Nov 7\, 8:10
-  PM ET\nPuck line: Minnesota Wild +1.5 at -210 (BetMGM). Won +0.48u.\nFina
- l: 4-3\nClosing line value: -3.3 pts (closed -205\, DraftKings close (ESPN
- )).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/pe
- rformance.html
-LOCATION:Grand Casino Arena\, Saint Paul
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261108T051801Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:8fe46a5692-spreads-Vancouver-Canucks@edgeline
-DTSTAMP:20261108T125925Z
-DTSTART:20261108T031000Z
-DTEND:20261108T061000Z
-SUMMARY:Vancouver Canucks +1.5 +117 at Bovada · Lost -1.00u
-DESCRIPTION:NHL · Vancouver Canucks @ Edmonton Oilers · Sat Nov 7\, 10:10
-  PM ET\nPuck line: Vancouver Canucks +1.5 at +117 (Bovada). Lost -1.00u.\n
- Final: 2-4\nClosing line value: -4.4 pts (closed +130\, DraftKings close (
- ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-a
- i/performance.html
-LOCATION:Rogers Place\, Edmonton
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261108T125925Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:0cfbab01e1-totals-Under@edgeline
 DTSTAMP:20261108T164338Z
 DTSTART:20261108T140000Z
@@ -2490,94 +2330,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:940d19d7ba-h2h-Miami-Heat@edgeline
-DTSTAMP:20261207T203603Z
-DTSTART:20261208T001000Z
-DTEND:20261208T031000Z
-SUMMARY:Miami Heat ML +114 at FanDuel · Low
-DESCRIPTION:NBA · Miami Heat @ Indiana Pacers · Mon Dec 7\, 7:10 PM ET\nM
- oneyline: Miami Heat ML at +114 (FanDuel). Our probability 58.4% from game
-  data\, the price implies 46.7%\, edge +11.6 pts\, EV +24.9% per unit. Con
- fidence: Lean.\nOur probability is 58.4%\, from the game data: this season
- 's results and margins\, recent form\, rest\, the injury report and home e
- dge (projected margin -2.4 for the home side). FanDuel offers +114\, which
-  implies only 46.7%. Its bar is 11.3 points: the model's own margin of err
- or on this side\, with 21 games behind the thinner team (±3.6 points on t
- he margin). It clears it by 0.3. Not graded against other books' prices\; 
- for reference the market makes it 45.2%.\nWhat supports it:\n- Indiana Pac
- ers rate -3.1 a game over 22 (8-14)\, Miami Heat +1.5 over 21 (14-7)\; las
- t season -8 and +2.3 a game.\n- Miami Heat are rested (4 days).\n- Indiana
-  Pacers without Quenton Jackson (G) (-1.1)\, out per the 3:30 PM ET offici
- al report.\n- Miami Heat have Pelle Larsson (G) probable per the 3:30 PM E
- T official report (ESPN still lists him day-to-day).\n- Projected margin +
- 2.4 for Miami Heat.\n- A better price is available now: +115 at PointsBet.
- \nWhat could go wrong:\n- Indiana Pacers trending: last five +1 vs -2.7 on
-  the season.\n- Home edge +1.9 for Indiana Pacers.\n- Indiana Pacers are r
- ested (5 days).\n- Miami Heat have Giannis Antetokounmpo (F) questionable 
- per the 3:30 PM ET official report.\nVerdict: The game data lines up behin
- d this side at this price.\nPrices: PointsBet +115\, Caesars +115\, FanDue
- l +114\, BetRivers +112\, Unibet +112 and 6 more.\nFull breakdown: https:/
- /ajur21.github.io/edgeline-ai/picks.html#940d19d7ba-h2h-Miami-Heat
-LOCATION:Gainbridge Fieldhouse\, Indianapolis
-URL:https://ajur21.github.io/edgeline-ai/picks.html#940d19d7ba-h2h-Miami-He
- at
-CATEGORIES:NBA
-LAST-MODIFIED:20261207T203603Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Miami Heat ML +114 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ff0a8c2b49-h2h-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261207T203603Z
-DTSTART:20261208T001000Z
-DTEND:20261208T031000Z
-SUMMARY:Columbus Blue Jackets ML +136 at DraftKings · Medium
-DESCRIPTION:NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7
- \, 7:10 PM ET\nMoneyline: Columbus Blue Jackets ML at +136 (DraftKings). O
- ur probability 51.4% from game data\, the price implies 42.4%\, edge +9.0 
- pts\, EV +21.3% per unit. Confidence: Medium.\nOur probability is 51.4%\, 
- from the game data: this season's results and margins\, recent form\, rest
- \, the injury report and home edge (projected margin -0.1 for the home sid
- e). DraftKings offers +136\, which implies only 42.4%. Its bar is 6.8 poin
- ts: the model's own margin of error on this side\, with 27 games behind th
- e thinner team (±0.41 goals on the margin). It clears it by 2.2. Not grad
- ed against other books' prices\; for reference the market makes it 41.2%.\
- nWhat supports it:\n- Tampa Bay Lightning trending: last five -1.6 vs +0.3
-  on the season.\n- Columbus Blue Jackets trending: last five +0.2 vs -0.5 
- on the season.\n- Tampa Bay Lightning without Emil Lilleberg (D)\, Victor 
- Hedman (D)\, Brandon Hagel (LW) and 3 more (-0.7).\n- Tampa Bay Lightning 
- have Nikita Kucherov (RW)\, Anthony Cirelli (C)\, Sam O'Reilly (RW) listed
-  day-to-day or questionable.\n- Projected margin +0.1 for Columbus Blue Ja
- ckets.\nWhat could go wrong:\n- Tampa Bay Lightning rate +0.1 a game over 
- 28 (17-11)\, Columbus Blue Jackets -0.2 over 27 (12-15)\; last season +0.7
-  and 0 a game.\n- Home edge +0.2 for Tampa Bay Lightning.\n- At current pr
- ices our edge is 6.0 points\, under its bar of 6.8 points\; the pick stays
-  posted and is graded at the price it was posted at.\nVerdict: The game da
- ta lines up behind this side at this price.\nPrices: BetRivers +133\, BetO
- nline.ag +128\, FanDuel +116\, BetMGM +115\, Bovada +115 and 4 more.\nFull
-  breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ff0a8c2b49-h2h
- -Columbus-Blue-Jackets
-LOCATION:Benchmark International Arena\, Tampa
-URL:https://ajur21.github.io/edgeline-ai/picks.html#ff0a8c2b49-h2h-Columbus
- -Blue-Jackets
-CATEGORIES:NHL
-LAST-MODIFIED:20261207T203603Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Columbus Blue Jackets ML +136 at DraftKings · Medium
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:parlay-2026-12-07@edgeline
-DTSTAMP:20261207T203603Z
+DTSTAMP:20261208T040917Z
 DTSTART:20261208T001000Z
 DTEND:20261208T041500Z
 SUMMARY:Parlay lean of the day: 2 legs +281 at DraftKings
@@ -2588,7 +2342,7 @@ DESCRIPTION:All legs priced at DraftKings. Fair 35.6%\, implied 26.2%\, EV
  parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261207T203603Z
+LAST-MODIFIED:20261208T040917Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2598,12 +2352,48 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:940d19d7ba-h2h-Miami-Heat@edgeline
+DTSTAMP:20261208T040917Z
+DTSTART:20261208T001000Z
+DTEND:20261208T031000Z
+SUMMARY:Miami Heat ML +114 at FanDuel · Lost -1.00u
+DESCRIPTION:NBA · Miami Heat @ Indiana Pacers · Mon Dec 7\, 7:10 PM ET\nM
+ oneyline: Miami Heat ML at +114 (FanDuel). Lost -1.00u.\nFinal: 110-138\nC
+ losing line value: -6.0 pts (closed +136\, DraftKings close (ESPN)).\nReco
+ rd and every graded lean: https://ajur21.github.io/edgeline-ai/performance
+ .html
+LOCATION:Gainbridge Fieldhouse\, Indianapolis
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:NBA
+LAST-MODIFIED:20261208T040917Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff0a8c2b49-h2h-Columbus-Blue-Jackets@edgeline
+DTSTAMP:20261208T040917Z
+DTSTART:20261208T001000Z
+DTEND:20261208T031000Z
+SUMMARY:Columbus Blue Jackets ML +136 at DraftKings · Won +1.36u
+DESCRIPTION:NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7
+ \, 7:10 PM ET\nMoneyline: Columbus Blue Jackets ML at +136 (DraftKings). W
+ on +1.36u.\nFinal: 3-2\nClosing line value: +2.5 pts (closed +114\, DraftK
+ ings close (ESPN)).\nRecord and every graded lean: https://ajur21.github.i
+ o/edgeline-ai/performance.html
+LOCATION:Benchmark International Arena\, Tampa
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:NHL
+LAST-MODIFIED:20261208T040917Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:prop-NFL-401873108-4887558-car-over-5.5@edgeline
 DTSTAMP:20261207T203754Z
 DTSTART:20261208T011500Z
 DTEND:20261208T041500Z
 SUMMARY:Lean of the day: Emanuel Wilson over 5.5 carries -123 at DraftKings
-  · High
+  · in play
 DESCRIPTION:NFL · Dallas Cowboys @ Seattle Seahawks · Mon Dec 7\, 8:15 PM
   ET\nPlayer prop: Emanuel Wilson over 5.5 carries at -123 (DraftKings). Ou
  r chance 60.9% (the model's own 83.7%\, cut to the 32% of an edge that gra
@@ -2617,12 +2407,6 @@ CATEGORIES:NFL,Prop
 LAST-MODIFIED:20261207T203754Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Emanuel Wilson over 5.5 carries -123 at DraftK
- ings · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea5e5a06ea-totals-Over@edgeline

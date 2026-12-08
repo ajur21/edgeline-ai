@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-07T20:36:03.705Z",
+  "trackedAt": "2026-12-08T04:09:17.338Z",
   "playOfDay": {
     "kind": "prop",
     "id": "prop-NFL-401873108-4887558-car-over-5.5",
@@ -57,7 +58,7 @@ window.PICKS_DATA = {
       "Carries up 28%: Jadarian Price (out) took 32% of the carries"
     ],
     "status": "pending",
-    "started": false,
+    "started": true,
     "result": null,
     "units": null,
     "actual": null,
@@ -87,7 +88,7 @@ window.PICKS_DATA = {
         "sport": "NFL",
         "price": -123,
         "commence": "2026-12-08T01:15:00.000Z",
-        "started": false,
+        "started": true,
         "result": null,
         "void": false,
         "league": "NFL",
@@ -120,8 +121,8 @@ window.PICKS_DATA = {
         "sport": "NBA",
         "price": 110,
         "commence": "2026-12-08T00:10:00Z",
-        "started": false,
-        "result": null,
+        "started": true,
+        "result": "Loss",
         "void": false
       }
     ]
@@ -156,6 +157,311 @@ window.PICKS_DATA = {
     }
   },
   "picks": [
+    {
+      "id": "ea5e5a06ea-totals-Over",
+      "sport": "NHL",
+      "league": "NHL",
+      "sportKey": "icehockey_nhl",
+      "event": "Boston Bruins @ Florida Panthers",
+      "home": "Florida Panthers",
+      "away": "Boston Bruins",
+      "marketKey": "totals",
+      "outcome": {
+        "name": "Over",
+        "point": 5.5
+      },
+      "commence": "2026-12-09T00:00:00Z",
+      "start": "Tomorrow 7:00 PM ET",
+      "market": "Total",
+      "pick": "Over 5.5",
+      "odds": -120,
+      "book": "BetOnline.ag",
+      "prices": {
+        "FanDuel": -128,
+        "BetOnline.ag": -120,
+        "DraftKings": -122,
+        "BetMGM": -120,
+        "BetRivers": -127,
+        "theScore Bet": -125,
+        "Caesars": -125,
+        "Unibet": -127,
+        "ESPN BET": -125
+      },
+      "pricesAt": "2026-12-07T20:36:03.705Z",
+      "books": 6,
+      "anchor": null,
+      "modelProb": 0.5795,
+      "ev": 0.0624,
+      "confidence": "Lean",
+      "basis": "game",
+      "model": {
+        "margin": 0.1,
+        "total": 6.3,
+        "sd": 2.4,
+        "sdTotal": 2.3,
+        "gp": 28,
+        "gpHome": 30,
+        "gpAway": 28,
+        "thin": false,
+        "parts": {
+          "ratingHome": 0.1,
+          "ratingAway": 0.3,
+          "lastHome": -0.3,
+          "lastAway": 0.3,
+          "homeEdge": 0.24,
+          "rest": 0,
+          "injuriesHome": -0.1,
+          "injuriesAway": 0.1,
+          "scoringOut": 0,
+          "pace": 6.2
+        },
+        "reasons": {
+          "for": [
+            "Combined scoring 6 a game in Florida Panthers's games, 6.4 in Boston Bruins's (league average 6.3)",
+            "Projected total 6.3 against 5.5"
+          ],
+          "against": []
+        }
+      },
+      "marketFair": 0.5286,
+      "marketEdge": -0.0169,
+      "rationale": "Our probability at 5.5 is 58.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). BetOnline.ag offers -120, which implies only 54.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 52.9%.",
+      "factors": [
+        "Best price -120 at BetOnline.ag",
+        "Probability 58.0% from game data, not other books",
+        "Edge 3.4 points over the price, 0.4 past its bar of 3.0",
+        "Market reference 52.9%"
+      ],
+      "breakdown": {
+        "tier": "Lean",
+        "tierWhy": "Our probability for this side is 58.0%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 54.5%, so the edge is 3.4 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 0.4 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability at 5.5 is 58.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). BetOnline.ag offers -120, which implies only 54.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 52.9%.",
+        "support": [
+          "Combined scoring 6 a game in Florida Panthers's games, 6.4 in Boston Bruins's (league average 6.3).",
+          "Projected total 6.3 against 5.5."
+        ],
+        "risks": [
+          "Scorers out: Garnet Hathaway (RW), lower body; Jonah Gadjovich (LW), neck; Elias Lindholm (C), wrist. Fewer healthy scorers leans under."
+        ],
+        "notes": [
+          "Where the market sits: the de-vigged consensus of 6 books makes this side 52.9% (-1.7 points against the best price). For reference only.",
+          "Market: DraftKings opened 5.5 (-122), now 5.5 (-125), moving toward this side since the open.",
+          "Market: The market (6 books) opened 5.5 (-114), now 6 (+110), the consensus moving toward this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Probable pitchers: Panthers Jacob Markstrom · Bruins Jeremy Swayman.",
+          "Records: Boston Bruins 17-10-1 · Florida Panthers 17-10-3 · Amerant Bank Arena, Sunrise."
+        ],
+        "verdict": "The game data lines up behind this side at this price."
+      },
+      "context": {
+        "espnEventId": "401892883",
+        "venue": "Amerant Bank Arena, Sunrise",
+        "indoor": true,
+        "records": {
+          "Florida Panthers": {
+            "overall": "17-10-3",
+            "home": "7-4-0",
+            "away": "10-6-3"
+          },
+          "Boston Bruins": {
+            "overall": "17-10-1",
+            "home": "11-7-0",
+            "away": "6-3-1"
+          }
+        },
+        "probables": {
+          "Florida Panthers": "Jacob Markstrom",
+          "Boston Bruins": "Jeremy Swayman"
+        },
+        "injuries": {
+          "Florida Panthers": [
+            {
+              "name": "Garnet Hathaway",
+              "pos": "RW",
+              "athleteId": "3149633",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3149633.png",
+              "status": "Out",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2026-12-15",
+              "date": "2026-12-07T17:30Z",
+              "note": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports."
+            },
+            {
+              "name": "Jonah Gadjovich",
+              "pos": "LW",
+              "athleteId": "4233890",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233890.png",
+              "status": "Injured Reserve",
+              "type": "Neck",
+              "detail": "Surgery",
+              "returnDate": "2026-12-12",
+              "date": "2026-11-19T16:20Z",
+              "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+            }
+          ],
+          "Boston Bruins": [
+            {
+              "name": "Elias Lindholm",
+              "pos": "C",
+              "athleteId": "3041994",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3041994.png",
+              "status": "Injured Reserve",
+              "type": "Wrist",
+              "detail": "Surgery",
+              "returnDate": "2027-04-01",
+              "date": "2026-12-01T19:48Z",
+              "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal."
+            }
+          ]
+        },
+        "rest": {
+          "Florida Panthers": {
+            "restDays": 3,
+            "b2b": false,
+            "lastGame": "2026-12-05",
+            "gamesLast7": 3
+          },
+          "Boston Bruins": {
+            "restDays": 3,
+            "b2b": false,
+            "lastGame": "2026-12-05",
+            "gamesLast7": 2
+          }
+        },
+        "weather": null,
+        "broadcast": "ESPN+",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 170,
+              "away": -205
+            },
+            "total": 5.5,
+            "totalOdds": {
+              "over": -125,
+              "under": 105
+            },
+            "ml": {
+              "home": -155,
+              "away": 130
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 160,
+              "away": -192
+            },
+            "total": 5.5,
+            "totalOdds": {
+              "over": -122,
+              "under": 102
+            },
+            "ml": {
+              "home": -155,
+              "away": 130
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": null,
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": 5.5,
+          "odds": -122,
+          "fair": 0.5260865852617197
+        },
+        "now": {
+          "line": 5.5,
+          "odds": -125,
+          "fair": 0.5324675324675325
+        },
+        "moved": "toward",
+        "label": "DraftKings opened 5.5 (-122), now 5.5 (-125)"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-12-07T20:36:03.705Z",
+          "line": 5.5,
+          "odds": -122,
+          "fair": 0.5261
+        },
+        {
+          "at": "2026-12-08T04:09:17.338Z",
+          "line": 5.5,
+          "odds": -125,
+          "fair": 0.5325
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 6,
+        "open": {
+          "line": 5.5,
+          "odds": -114
+        },
+        "now": {
+          "line": 6,
+          "odds": 110
+        },
+        "moved": "toward",
+        "label": "The market (6 books) opened 5.5 (-114), now 6 (+110)"
+      },
+      "sgo": {
+        "at": "2026-12-07T20:36:03.705Z",
+        "n": 6,
+        "best": {
+          "book": "BetMGM",
+          "odds": -120
+        },
+        "fair": 0.5291,
+        "vendorFair": 0.4762,
+        "open": {
+          "line": 5.5,
+          "odds": -114
+        },
+        "now": {
+          "line": 6,
+          "odds": 110
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-12-07T20:36:03.705Z",
+          "fair": 0.5291,
+          "vendorFair": 0.4762,
+          "line": 6,
+          "odds": 110,
+          "best": -120,
+          "n": 6
+        }
+      ],
+      "status": "pending",
+      "started": false,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-12-07T20:36:03.705Z",
+      "valueTo": -121,
+      "bar": 0.03,
+      "past": 0.004,
+      "barParts": {
+        "error": 0.026,
+        "units": 0.16,
+        "unit": "goals",
+        "gp": 28,
+        "floor": 0.03
+      },
+      "now": null,
+      "standing": null,
+      "availability": null
+    },
     {
       "id": "940d19d7ba-h2h-Miami-Heat",
       "sport": "NBA",
@@ -472,11 +778,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
+      "status": "graded",
+      "started": true,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 138,
+        "away": 110
+      },
       "loggedAt": "2026-12-07T20:36:03.705Z",
       "valueTo": 113,
       "bar": 0.1131,
@@ -962,11 +1271,14 @@ window.PICKS_DATA = {
           "n": 7
         }
       ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
+      "status": "graded",
+      "started": true,
+      "result": "Win",
+      "units": 1.36,
+      "score": {
+        "home": 2,
+        "away": 3
+      },
       "loggedAt": "2026-12-06T20:35:46.124Z",
       "valueTo": 125,
       "bar": 0.0684,
@@ -987,304 +1299,6 @@ window.PICKS_DATA = {
         "bar": 0.0684
       },
       "standing": "below",
-      "availability": null
-    },
-    {
-      "id": "ea5e5a06ea-totals-Over",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "Boston Bruins @ Florida Panthers",
-      "home": "Florida Panthers",
-      "away": "Boston Bruins",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Over",
-        "point": 5.5
-      },
-      "commence": "2026-12-09T00:00:00Z",
-      "start": "Tomorrow 7:00 PM ET",
-      "market": "Total",
-      "pick": "Over 5.5",
-      "odds": -120,
-      "book": "BetOnline.ag",
-      "prices": {
-        "FanDuel": -128,
-        "BetOnline.ag": -120,
-        "DraftKings": -122,
-        "BetMGM": -120,
-        "BetRivers": -127,
-        "theScore Bet": -125,
-        "Caesars": -125,
-        "Unibet": -127,
-        "ESPN BET": -125
-      },
-      "pricesAt": "2026-12-07T20:36:03.705Z",
-      "books": 6,
-      "anchor": null,
-      "modelProb": 0.5795,
-      "ev": 0.0624,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 0.1,
-        "total": 6.3,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 28,
-        "gpHome": 30,
-        "gpAway": 28,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0.1,
-          "ratingAway": 0.3,
-          "lastHome": -0.3,
-          "lastAway": 0.3,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": -0.1,
-          "injuriesAway": 0.1,
-          "scoringOut": 0,
-          "pace": 6.2
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 6 a game in Florida Panthers's games, 6.4 in Boston Bruins's (league average 6.3)",
-            "Projected total 6.3 against 5.5"
-          ],
-          "against": []
-        }
-      },
-      "marketFair": 0.5286,
-      "marketEdge": -0.0169,
-      "rationale": "Our probability at 5.5 is 58.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). BetOnline.ag offers -120, which implies only 54.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 52.9%.",
-      "factors": [
-        "Best price -120 at BetOnline.ag",
-        "Probability 58.0% from game data, not other books",
-        "Edge 3.4 points over the price, 0.4 past its bar of 3.0",
-        "Market reference 52.9%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 58.0%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 54.5%, so the edge is 3.4 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 0.4 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 5.5 is 58.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). BetOnline.ag offers -120, which implies only 54.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 52.9%.",
-        "support": [
-          "Combined scoring 6 a game in Florida Panthers's games, 6.4 in Boston Bruins's (league average 6.3).",
-          "Projected total 6.3 against 5.5."
-        ],
-        "risks": [
-          "Scorers out: Garnet Hathaway (RW), lower body; Jonah Gadjovich (LW), neck; Elias Lindholm (C), wrist. Fewer healthy scorers leans under."
-        ],
-        "notes": [
-          "Where the market sits: the de-vigged consensus of 6 books makes this side 52.9% (-1.7 points against the best price). For reference only.",
-          "Market: The market (6 books) opened 5.5 (-114), now 6 (+110), the consensus moving toward this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Panthers Jacob Markstrom · Bruins Jeremy Swayman.",
-          "Records: Boston Bruins 17-10-1 · Florida Panthers 17-10-3 · Amerant Bank Arena, Sunrise."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892883",
-        "venue": "Amerant Bank Arena, Sunrise",
-        "indoor": true,
-        "records": {
-          "Florida Panthers": {
-            "overall": "17-10-3",
-            "home": "7-4-0",
-            "away": "10-6-3"
-          },
-          "Boston Bruins": {
-            "overall": "17-10-1",
-            "home": "11-7-0",
-            "away": "6-3-1"
-          }
-        },
-        "probables": {
-          "Florida Panthers": "Jacob Markstrom",
-          "Boston Bruins": "Jeremy Swayman"
-        },
-        "injuries": {
-          "Florida Panthers": [
-            {
-              "name": "Garnet Hathaway",
-              "pos": "RW",
-              "athleteId": "3149633",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3149633.png",
-              "status": "Out",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-15",
-              "date": "2026-12-07T17:30Z",
-              "note": "Head coach Paul Maurice said Monday that Hathaway (lower body) is closing in on a return, Jameson Olive of the Panthers' official site reports."
-            },
-            {
-              "name": "Jonah Gadjovich",
-              "pos": "LW",
-              "athleteId": "4233890",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233890.png",
-              "status": "Injured Reserve",
-              "type": "Neck",
-              "detail": "Surgery",
-              "returnDate": "2026-12-12",
-              "date": "2026-11-19T16:20Z",
-              "note": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
-            }
-          ],
-          "Boston Bruins": [
-            {
-              "name": "Elias Lindholm",
-              "pos": "C",
-              "athleteId": "3041994",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3041994.png",
-              "status": "Injured Reserve",
-              "type": "Wrist",
-              "detail": "Surgery",
-              "returnDate": "2027-04-01",
-              "date": "2026-12-01T19:48Z",
-              "note": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal."
-            }
-          ]
-        },
-        "rest": {
-          "Florida Panthers": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-05",
-            "gamesLast7": 3
-          },
-          "Boston Bruins": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-05",
-            "gamesLast7": 2
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 160,
-              "away": -192
-            },
-            "total": 5.5,
-            "totalOdds": {
-              "over": -122,
-              "under": 102
-            },
-            "ml": {
-              "home": -155,
-              "away": 130
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 160,
-              "away": -192
-            },
-            "total": 5.5,
-            "totalOdds": {
-              "over": -122,
-              "under": 102
-            },
-            "ml": {
-              "home": -155,
-              "away": 130
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 5.5,
-          "odds": -122,
-          "fair": 0.5260865852617197
-        },
-        "now": {
-          "line": 5.5,
-          "odds": -122,
-          "fair": 0.5260865852617197
-        },
-        "moved": null,
-        "label": "DraftKings opened 5.5 (-122), now 5.5 (-122)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-07T20:36:03.705Z",
-          "line": 5.5,
-          "odds": -122,
-          "fair": 0.5261
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 6,
-        "open": {
-          "line": 5.5,
-          "odds": -114
-        },
-        "now": {
-          "line": 6,
-          "odds": 110
-        },
-        "moved": "toward",
-        "label": "The market (6 books) opened 5.5 (-114), now 6 (+110)"
-      },
-      "sgo": {
-        "at": "2026-12-07T20:36:03.705Z",
-        "n": 6,
-        "best": {
-          "book": "BetMGM",
-          "odds": -120
-        },
-        "fair": 0.5291,
-        "vendorFair": 0.4762,
-        "open": {
-          "line": 5.5,
-          "odds": -114
-        },
-        "now": {
-          "line": 6,
-          "odds": 110
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-07T20:36:03.705Z",
-          "fair": 0.5291,
-          "vendorFair": 0.4762,
-          "line": 6,
-          "odds": 110,
-          "best": -120,
-          "n": 6
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-12-07T20:36:03.705Z",
-      "valueTo": -121,
-      "bar": 0.03,
-      "past": 0.004,
-      "barParts": {
-        "error": 0.026,
-        "units": 0.16,
-        "unit": "goals",
-        "gp": 28,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
       "availability": null
     }
   ]
