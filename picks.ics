@@ -13,60 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:758ca94b2a-h2h-Minnesota-Timberwolves@edgeline
-DTSTAMP:20261109T052925Z
-DTSTART:20261109T001000Z
-DTEND:20261109T031000Z
-SUMMARY:Minnesota Timberwolves ML -500 at BetRivers · Won +0.20u
-DESCRIPTION:NBA · Utah Jazz @ Minnesota Timberwolves · Sun Nov 8\, 7:10 P
- M ET\nMoneyline: Minnesota Timberwolves ML at -500 (BetRivers). Won +0.20u
- .\nFinal: 100-115\nClosing line value: +0.8 pts (closed -700\, DraftKings 
- close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edg
- eline-ai/performance.html
-LOCATION:Target Center\, Minneapolis
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NBA
-LAST-MODIFIED:20261109T052925Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:26c46faca6-totals-Over@edgeline
-DTSTAMP:20261109T052925Z
-DTSTART:20261109T001000Z
-DTEND:20261109T031000Z
-SUMMARY:Over 5.5 -120 at BetOnline.ag · Won +0.83u
-DESCRIPTION:NHL · Philadelphia Flyers @ Calgary Flames · Sun Nov 8\, 7:10
-  PM ET\nTotal: Over 5.5 at -120 (BetOnline.ag). Won +0.83u.\nFinal: 3-4\nC
- losing line value: -2.8 pts (closed -118\, DraftKings close (ESPN)).\nReco
- rd and every graded lean: https://ajur21.github.io/edgeline-ai/performance
- .html
-LOCATION:Scotiabank Saddledome\, Calgary
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261109T052925Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:41a3f4e922-totals-Under@edgeline
-DTSTAMP:20261109T052925Z
-DTSTART:20261109T011000Z
-DTEND:20261109T041000Z
-SUMMARY:Under 6.5 +122 at FanDuel · Lost -1.00u
-DESCRIPTION:NHL · Pittsburgh Penguins @ Anaheim Ducks · Sun Nov 8\, 8:10 
- PM ET\nTotal: Under 6.5 at +122 (FanDuel). Lost -1.00u.\nFinal: 2-5\nClosi
- ng line value: -4.4 pts (closed +136\, DraftKings close (ESPN)).\nRecord a
- nd every graded lean: https://ajur21.github.io/edgeline-ai/performance.htm
- l
-LOCATION:Honda Center\, Anaheim
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261109T052925Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:d85899eb0d-h2h-Columbus-Blue-Jackets@edgeline
 DTSTAMP:20261111T040436Z
 DTSTART:20261111T004000Z
@@ -2299,11 +2245,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:parlay-2026-12-08@edgeline
+DTSTAMP:20261209T011335Z
+DTSTART:20261209T000000Z
+DTEND:20261209T053000Z
+SUMMARY:Parlay lean of the day: 2 legs +304 at FanDuel
+DESCRIPTION:All legs priced at FanDuel. Fair 28.7%\, implied 24.8%\, EV +16
+ .0% per unit.\n- NBA: Stephon Castle over 16.5 points +104 · San Antonio 
+ Spurs @ Memphis Grizzlies\n- NBA: Sam Hauser over 1.5 threes -102 · Bosto
+ n Celtics @ Atlanta Hawks\n\nEvery parlay: https://ajur21.github.io/edgeli
+ ne-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261209T011335Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +304 at FanDuel
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ea5e5a06ea-totals-Over@edgeline
 DTSTAMP:20261208T203603Z
 DTSTART:20261209T000000Z
 DTEND:20261209T030000Z
-SUMMARY:Over 5.5 -120 at BetOnline.ag · Low
+SUMMARY:Over 5.5 -120 at BetOnline.ag · in play
 DESCRIPTION:NHL · Boston Bruins @ Florida Panthers · Tue Dec 8\, 7:00 PM 
  ET\nTotal: Over 5.5 at -120 (BetOnline.ag). Our probability 58.0% from gam
  e data\, the price implies 54.5%\, edge +3.4 pts\, EV +6.2% per unit. Conf
@@ -2329,33 +2297,6 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261208T203603Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 5.5 -120 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-12-08@edgeline
-DTSTAMP:20261208T203603Z
-DTSTART:20261209T000000Z
-DTEND:20261209T053000Z
-SUMMARY:Parlay lean of the day: 2 legs +304 at FanDuel
-DESCRIPTION:All legs priced at FanDuel. Fair 28.7%\, implied 24.8%\, EV +16
- .0% per unit.\n- NBA: Stephon Castle over 16.5 points +104 · San Antonio 
- Spurs @ Memphis Grizzlies\n- NBA: Sam Hauser over 1.5 threes -102 · Bosto
- n Celtics @ Atlanta Hawks\n\nEvery parlay: https://ajur21.github.io/edgeli
- ne-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261208T203603Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +304 at FanDuel
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prop-NBA-401937080-4845367-pts-over-16.5@edgeline

@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-08T20:36:03.029Z",
+  "trackedAt": "2026-12-09T01:13:35.452Z",
   "playOfDay": {
     "kind": "prop",
     "id": "prop-NBA-401937080-4845367-pts-over-16.5",
@@ -122,7 +123,7 @@ window.PICKS_DATA = {
         "sport": "NBA",
         "price": -102,
         "commence": "2026-12-09T00:00:00.000Z",
-        "started": false,
+        "started": true,
         "result": null,
         "void": false,
         "league": "NBA",
@@ -523,7 +524,7 @@ window.PICKS_DATA = {
         }
       ],
       "status": "pending",
-      "started": false,
+      "started": true,
       "result": null,
       "units": null,
       "score": null,
