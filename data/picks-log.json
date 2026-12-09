@@ -63017,8 +63017,8 @@
    "Edge 3.4 points over the price, 0.4 past its bar of 3.0",
    "Market reference 52.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.83,
   "loggedAt": "2026-12-07T20:36:03.705Z",
   "availability": null,
   "current": {
@@ -63330,7 +63330,30 @@
      "fair": 0.5566
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "3-7",
+  "finalScore": {
+   "home": 7,
+   "away": 3
+  },
+  "gradedAt": "2026-12-09T10:30:19.756Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892883",
+   "line": 6.5,
+   "odds": 114,
+   "fair": null,
+   "moved": "toward",
+   "open": {
+    "line": 5.5,
+    "odds": -122,
+    "fair": 0.5261
+   },
+   "samples": 3
+  },
+  "clv": null,
+  "lineMove": "toward"
  },
  {
   "key": "940d19d7badf9ce2d7ed05d9a8554024|h2h|Miami Heat|null",
@@ -63996,13 +64019,14 @@
   ],
   "proj": 20.9,
   "linesAt": "2026-12-08T20:37:38.137Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
+  "status": "graded",
+  "actual": 20,
+  "result": "Win",
+  "units": 1.04,
   "lockedAt": "2026-12-08T20:38:07.419Z",
   "potd": "2026-12-08",
-  "potdAt": "2026-12-08T20:38:07.419Z"
+  "potdAt": "2026-12-08T20:38:07.419Z",
+  "gradedAt": "2026-12-09T10:30:19.756Z"
  },
  {
   "type": "prop",
@@ -64060,18 +64084,19 @@
   ],
   "proj": 2,
   "linesAt": "2026-12-08T20:37:38.137Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-12-08T20:38:07.419Z"
+  "status": "graded",
+  "actual": 1,
+  "result": "Loss",
+  "units": -1,
+  "lockedAt": "2026-12-08T20:38:07.419Z",
+  "gradedAt": "2026-12-09T10:30:19.756Z"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-08",
   "date": "2026-12-08",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-08T20:38:07.419Z",
   "book": "FanDuel",
   "legs": [
@@ -64085,6 +64110,8 @@
   "decimal": 4.04,
   "odds": 304,
   "fairProb": 0.2871,
-  "ev": 0.1598
+  "ev": 0.1598,
+  "gradedAt": "2026-12-09T10:30:19.756Z",
+  "result": "Loss"
  }
 ]

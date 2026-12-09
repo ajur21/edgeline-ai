@@ -5,24 +5,24 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 01:13:35 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 10:30:19 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Parlay lean of the day: 2 legs +304 at FanDuel</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
-<guid isPermaLink="false">parlay-2026-12-08</guid>
-<pubDate>Tue, 08 Dec 2026 20:38:07 GMT</pubDate>
-<category>Parlay</category>
-<description>&lt;p&gt;All legs priced at FanDuel. Fair 28.7%, implied 24.8%, EV +16.0% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NBA: Stephon Castle over 16.5 points +104 · San Antonio Spurs @ Memphis Grizzlies&lt;/li&gt;&lt;li&gt;NBA: Sam Hauser over 1.5 threes -102 · Boston Celtics @ Atlanta Hawks&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
+<title>Graded: Stephon Castle over 16.5 points +104 · Won +1.04u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">prop-NBA-401937080-4845367-pts-over-16.5#graded</guid>
+<pubDate>Wed, 09 Dec 2026 10:30:19 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · San Antonio Spurs @ Memphis Grizzlies · Tue Dec 8, 9:30 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Stephon Castle over 16.5 points at +104 (FanDuel). Our chance 54.4% (the model's own 70.7%, cut to the 21% of an edge that graded props have borne out), the price implies 49.0%, EV +11.0% per unit. Grade: High.&lt;/p&gt;&lt;p&gt;Won +1.04u: finished on 20 points, graded on the box score.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
-<title>Lean of the day: Stephon Castle over 16.5 points +104 at FanDuel (High, 54.4% to hit)</title>
-<link>https://ajur21.github.io/edgeline-ai/index.html#plays</link>
-<guid isPermaLink="false">prop-NBA-401937080-4845367-pts-over-16.5</guid>
-<pubDate>Tue, 08 Dec 2026 20:38:07 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · San Antonio Spurs @ Memphis Grizzlies · Tue Dec 8, 9:30 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Stephon Castle over 16.5 points at +104 (FanDuel). Our chance 54.4% (the model's own 70.7%, cut to the 21% of an edge that graded props have borne out), the price implies 49.0%, EV +11.0% per unit. Grade: High.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Cleared 16.5 in 8 of the last 10&lt;/li&gt;&lt;li&gt;Projects 20.9 (last 5: 20.8, last 10: 20.2, season: 17.5)&lt;/li&gt;&lt;li&gt;Minutes up: 34.2 last 5 vs 30.8 season&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every prop, ranked: https://ajur21.github.io/edgeline-ai/props.html&lt;/p&gt;</description>
+<title>Graded: Over 5.5 -120 · Won +0.83u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">ea5e5a06ea-totals-Over#graded</guid>
+<pubDate>Wed, 09 Dec 2026 10:30:19 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Boston Bruins @ Florida Panthers · Tue Dec 8, 7:00 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -120 (BetOnline.ag). Won +0.83u.&lt;/p&gt;&lt;p&gt;Final: 3-7&lt;/p&gt;&lt;p&gt;The line moved toward the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
 <title>Tue Dec 8 slate: 1 lean tonight from 88 priced sides</title>
@@ -55,14 +55,6 @@
 <pubDate>Tue, 08 Dec 2026 04:09:17 GMT</pubDate>
 <category>NBA</category>
 <description>&lt;p&gt;NBA · Miami Heat @ Indiana Pacers · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Miami Heat ML at +114 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 110-138&lt;/p&gt;&lt;p&gt;Closing line value: -6.0 pts (closed +136, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>NHL: Over 5.5 -120 at BetOnline.ag (Low, +3.4 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#ea5e5a06ea-totals-Over</link>
-<guid isPermaLink="false">ea5e5a06ea-totals-Over</guid>
-<pubDate>Mon, 07 Dec 2026 20:36:03 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Boston Bruins @ Florida Panthers · Tue Dec 8, 7:00 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -120 (BetOnline.ag). Our probability 58.0% from game data, the price implies 54.5%, edge +3.4 pts, EV +6.2% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 58.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). BetOnline.ag offers -120, which implies only 54.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 52.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 6 a game in Florida Panthers's games, 6.4 in Boston Bruins's (league average 6.3).&lt;/li&gt;&lt;li&gt;Projected total 6.3 against 5.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;At current prices our edge is 0.3 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.&lt;/li&gt;&lt;li&gt;Scorers out: Garnet Hathaway (RW), lower body; Jonah Gadjovich (LW), neck; Elias Lindholm (C), wrist. Fewer healthy scorers leans under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag -120, BetMGM -120, theScore Bet -125, Caesars -125, BetRivers -127 and 5 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ea5e5a06ea-totals-Over&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Ottawa Senators ML +102 · Won +1.02u</title>
@@ -647,6 +639,14 @@
 <pubDate>Mon, 23 Nov 2026 06:40:58 GMT</pubDate>
 <category>Soccer</category>
 <description>&lt;p&gt;Soccer · Vancouver Whitecaps FC vs. Real Salt Lake · Sun Nov 22, 8:30 PM ET&lt;/p&gt;&lt;p&gt;Total: Under 3.5 goals at -128 (BetOnline.ag). Won +0.78u.&lt;/p&gt;&lt;p&gt;Final: 0-2&lt;/p&gt;&lt;p&gt;Closing line value: -3.5 pts (closed -125, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Over 6 -110 · Won +0.91u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">7472170e7d-totals-Over#graded</guid>
+<pubDate>Mon, 23 Nov 2026 06:40:58 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Edmonton Oilers @ St Louis Blues · Sun Nov 22, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 6 at -110 (BetMGM). Won +0.91u.&lt;/p&gt;&lt;p&gt;Final: 4-5&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
