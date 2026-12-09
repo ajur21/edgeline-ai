@@ -2262,30 +2262,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:slate-2026-12-09@edgeline
-DTSTAMP:20261209T140641Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:No lean tonight: 18 sides priced in 3 games\, none clears its bar
-DESCRIPTION:Every main-line side was given our probability from the game da
- ta. None sits above what its best price implies by its own bar (3 points o
- r more: the model's margin of error on that side)\, so there is no bet.\nI
- n a replay of past seasons these leans did not beat the closing price (NHL
-  −4.8%\, NBA −7.9%\, NFL −9.5% ROI at the close). They become picks 
- when the live record beats the close.\nClosest to the bar:\n- NHL: Detroit
-  Red Wings +1.5 -130 at theScore Bet (+5.2 pts against a bar of +6.1 pts) 
- · Detroit Red Wings @ New Jersey Devils\n- NHL: Detroit Red Wings ML +190
-  at BetOnline.ag (+5.5 pts against a bar of +6.6 pts) · Detroit Red Wings
-  @ New Jersey Devils\n- NHL: Over 5.5 -125 at DraftKings (+1.9 pts against
-  a bar of +3.0 pts) · Toronto Maple Leafs @ Dallas Stars\nThe market boar
- d: https://ajur21.github.io/edgeline-ai/picks.html#market
-URL:https://ajur21.github.io/edgeline-ai/picks.html#market
-CATEGORIES:Slate
-LAST-MODIFIED:20261209T140641Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:prop-NBA-401937080-4845367-pts-over-16.5@edgeline
 DTSTAMP:20261209T103019Z
 DTSTART:20261209T023000Z
@@ -2304,5 +2280,233 @@ CATEGORIES:NBA,Prop
 LAST-MODIFIED:20261209T103019Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d1338a5a4-totals-Over@edgeline
+DTSTAMP:20261209T203603Z
+DTSTART:20261210T001000Z
+DTEND:20261210T031000Z
+SUMMARY:Lean of the day: Over 6 +107 at BetOnline.ag · Medium
+DESCRIPTION:NHL · Detroit Red Wings @ New Jersey Devils · Wed Dec 9\, 7:1
+ 0 PM ET\nTotal: Over 6 at +107 (BetOnline.ag). Our probability 53.7% from 
+ game data\, the price implies 48.3%\, edge +5.4 pts\, EV +11.1% per unit. 
+ Confidence: Medium.\nOur probability at 6 is 53.7%\, from the game data: t
+ his season's results and margins\, recent form\, rest\, the injury report 
+ and home edge (projected total 6.4). BetOnline.ag offers +107\, which impl
+ ies only 48.3%. Its bar is 3.0 points (the floor: the model's own margin o
+ f error here is smaller). It clears it by 2.4. Not graded against other bo
+ oks' prices\; for reference the market makes it 47.8%.\nWhat supports it:\
+ n- Combined scoring 7 a game in New Jersey Devils's games\, 5.6 in Detroit
+  Red Wings's (league average 6.4).\n- Projected total 6.4 against 6.\nWhat
+  could go wrong:\n- Scorers out: Evan Rodrigues (C)\, illness\; Cody Glass
+  (C)\, lower body\; Brett Pesce (D)\, neck and 7 more. Fewer healthy score
+ rs leans under.\nVerdict: The game data lines up behind this side at this 
+ price.\nPrices: BetOnline.ag +107\, Bovada +102\, BetMGM -105\, Caesars -1
+ 05.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#1d133
+ 8a5a4-totals-Over
+LOCATION:Prudential Center\, Newark
+URL:https://ajur21.github.io/edgeline-ai/picks.html#1d1338a5a4-totals-Over
+CATEGORIES:NHL
+LAST-MODIFIED:20261209T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Over 6 +107 at BetOnline.ag · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ef46f626f7-h2h-Boston-Bruins@edgeline
+DTSTAMP:20261209T203603Z
+DTSTART:20261211T001000Z
+DTEND:20261211T031000Z
+SUMMARY:Boston Bruins ML +128 at BetRivers · Medium
+DESCRIPTION:NHL · Boston Bruins @ Tampa Bay Lightning · Thu Dec 10\, 7:10
+  PM ET\nMoneyline: Boston Bruins ML at +128 (BetRivers). Our probability 5
+ 3.5% from game data\, the price implies 43.9%\, edge +9.7 pts\, EV +22.1% 
+ per unit. Confidence: Medium.\nOur probability is 53.5%\, from the game da
+ ta: this season's results and margins\, recent form\, rest\, the injury re
+ port and home edge (projected margin -0.2 for the home side). BetRivers of
+ fers +128\, which implies only 43.9%. Its bar is 6.8 points: the model's o
+ wn margin of error on this side\, with 29 games behind the thinner team (
+ ±0.41 goals on the margin). It clears it by 2.9. Not graded against other
+  books' prices\; for reference the market makes it 44.2%.\nWhat supports i
+ t:\n- Tampa Bay Lightning rate +0.1 a game over 29 (17-12)\, Boston Bruins
+  +0.2 over 29 (17-12)\; last season +0.7 and +0.3 a game.\n- Tampa Bay Lig
+ htning trending: last five -1.4 vs +0.2 on the season.\n- Tampa Bay Lightn
+ ing without Nikita Kucherov (RW)\, Anthony Cirelli (C)\, Emil Lilleberg (D
+ ) and 3 more (-0.6).\n- Tampa Bay Lightning have Sam O'Reilly (RW) listed 
+ day-to-day or questionable.\n- Projected margin +0.2 for Boston Bruins.\nW
+ hat could go wrong:\n- Boston Bruins trending: last five -1 vs +0.5 on the
+  season.\n- Home edge +0.2 for Tampa Bay Lightning.\n- Tampa Bay Lightning
+  are rested (3 days).\n- Boston Bruins without Elias Lindholm (C) (+0.1).\
+ nVerdict: The game data lines up behind this side at this price.\nPrices: 
+ BetRivers +128\, theScore Bet +120\, Caesars +120\, ESPN BET +120\, BetOnl
+ ine.ag +116 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline
+ -ai/picks.html#ef46f626f7-h2h-Boston-Bruins
+LOCATION:Benchmark International Arena\, Tampa
+URL:https://ajur21.github.io/edgeline-ai/picks.html#ef46f626f7-h2h-Boston-B
+ ruins
+CATEGORIES:NHL
+LAST-MODIFIED:20261209T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Boston Bruins ML +128 at BetRivers · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1b64dc41da-spreads-Columbus-Blue-Jackets@edgeline
+DTSTAMP:20261209T203603Z
+DTSTART:20261211T001000Z
+DTEND:20261211T031000Z
+SUMMARY:Columbus Blue Jackets +1.5 -175 at DraftKings · Low
+DESCRIPTION:NHL · Minnesota Wild @ Columbus Blue Jackets · Thu Dec 10\, 7
+ :10 PM ET\nPuck line: Columbus Blue Jackets +1.5 at -175 (DraftKings). Our
+  probability 69.8% from game data\, the price implies 63.6%\, edge +6.1 pt
+ s\, EV +9.6% per unit. Confidence: Lean.\nOur probability at +1.5 is 69.8%
+ \, from the game data: this season's results and margins\, recent form\, r
+ est\, the injury report and home edge (projected margin 0 for the home sid
+ e). DraftKings offers -175\, which implies only 63.6%. Its bar is 5.5 poin
+ ts: the model's own margin of error on this side\, with 28 games behind th
+ e thinner team (±0.4 goals on the margin). It clears it by 0.6. Not grade
+ d against other books' prices\; for reference the market makes it 62.5%.\n
+ What supports it:\n- Columbus Blue Jackets trending: last five +0.6 vs -0.
+ 5 on the season.\n- Minnesota Wild trending: last five -0.2 vs +1 on the s
+ eason.\n- Home edge +0.2 for Columbus Blue Jackets.\n- Columbus Blue Jacke
+ ts are rested (3 days).\n- Minnesota Wild without Yakov Trenin (C)\, Danil
+ a Yurov (RW)\, Olli Maatta (D) (+0.3).\nWhat could go wrong:\n- Columbus B
+ lue Jackets rate -0.1 a game over 28 (13-15)\, Minnesota Wild +0.5 over 33
+  (21-12)\; last season 0 and +0.4 a game.\n- Projected margin -0.04 for Co
+ lumbus Blue Jackets against +1.5.\nVerdict: The game data lines up behind 
+ this side at this price.\nPrices: DraftKings -175\, BetMGM -175\, Caesars 
+ -182\, theScore Bet -190\, ESPN BET -190 and 2 more.\nFull breakdown: http
+ s://ajur21.github.io/edgeline-ai/picks.html#1b64dc41da-spreads-Columbus-Bl
+ ue-Jackets
+LOCATION:Nationwide Arena\, Columbus
+URL:https://ajur21.github.io/edgeline-ai/picks.html#1b64dc41da-spreads-Colu
+ mbus-Blue-Jackets
+CATEGORIES:NHL
+LAST-MODIFIED:20261209T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Columbus Blue Jackets +1.5 -175 at DraftKings · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdc77c491b-totals-Under@edgeline
+DTSTAMP:20261209T203603Z
+DTSTART:20261211T001000Z
+DTEND:20261211T031000Z
+SUMMARY:Under 6.5 +117 at BetOnline.ag · Low
+DESCRIPTION:NHL · Anaheim Ducks @ Montréal Canadiens · Thu Dec 10\, 7:10
+  PM ET\nTotal: Under 6.5 at +117 (BetOnline.ag). Our probability 50.2% fro
+ m game data\, the price implies 46.1%\, edge +4.1 pts\, EV +9.0% per unit.
+  Confidence: Lean.\nOur probability at 6.5 is 50.2%\, from the game data: 
+ this season's results and margins\, recent form\, rest\, the injury report
+  and home edge (projected total 6.5). BetOnline.ag offers +117\, which imp
+ lies only 46.1%. Its bar is 3.0 points (the floor: the model's own margin 
+ of error here is smaller). It clears it by 1.1. Not graded against other b
+ ooks' prices\; for reference the market makes it 45.6%.\nWhat supports it:
+ \n- Combined scoring 5.8 a game in Montréal Canadiens's games\, 7.6 in An
+ aheim Ducks's (league average 6.4).\n- Projected total 6.47 against 6.5.\n
+ - Scorers out: Zack Bolduc (RW)\, undisclosed\; Mike Matheson (D)\, lower 
+ body\; Chris Kreider (LW)\, lower body and 1 more. Fewer healthy scorers l
+ eans under.\nVerdict: The game data lines up behind this side at this pric
+ e.\nPrices: BetOnline.ag +117\, theScore Bet +115\, ESPN BET +115\, DraftK
+ ings +114\, BetMGM +110 and 4 more.\nFull breakdown: https://ajur21.github
+ .io/edgeline-ai/picks.html#fdc77c491b-totals-Under
+LOCATION:Bell Centre\, Montreal
+URL:https://ajur21.github.io/edgeline-ai/picks.html#fdc77c491b-totals-Under
+CATEGORIES:NHL
+LAST-MODIFIED:20261209T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 6.5 +117 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75b087a69c-totals-Over@edgeline
+DTSTAMP:20261209T203603Z
+DTSTART:20261211T001000Z
+DTEND:20261211T031000Z
+SUMMARY:Over 5.5 -122 at DraftKings · Low
+DESCRIPTION:NHL · Vegas Golden Knights @ Ottawa Senators · Thu Dec 10\, 7
+ :10 PM ET\nTotal: Over 5.5 at -122 (DraftKings). Our probability 58.5% fro
+ m game data\, the price implies 55.0%\, edge +3.5 pts\, EV +6.4% per unit.
+  Confidence: Lean.\nOur probability at 5.5 is 58.5%\, from the game data: 
+ this season's results and margins\, recent form\, rest\, the injury report
+  and home edge (projected total 6.3). DraftKings offers -122\, which impli
+ es only 55.0%. Its bar is 3.0 points (the floor: the model's own margin of
+  error here is smaller). It clears it by 0.5. Not graded against other boo
+ ks' prices\; for reference the market makes it 53.1%.\nWhat supports it:\n
+ - Combined scoring 6 a game in Ottawa Senators's games\, 6.5 in Vegas Gold
+ en Knights's (league average 6.4).\n- Projected total 6.3 against 5.5.\nWh
+ at could go wrong:\n- Scorers out: Warren Foegele (LW)\, jaw\; William Ekl
+ und (LW)\, ankle. Fewer healthy scorers leans under.\nVerdict: The game da
+ ta lines up behind this side at this price.\nPrices: DraftKings -122\, Bet
+ Rivers -125\, theScore Bet -125\, Unibet -125\, Caesars -125 and 2 more.\n
+ Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#75b087a69c
+ -totals-Over
+LOCATION:Canadian Tire Centre\, Ottawa
+URL:https://ajur21.github.io/edgeline-ai/picks.html#75b087a69c-totals-Over
+CATEGORIES:NHL
+LAST-MODIFIED:20261209T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 5.5 -122 at DraftKings · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2710c71fe1-spreads-St-Louis-Blues@edgeline
+DTSTAMP:20261209T203603Z
+DTSTART:20261211T021000Z
+DTEND:20261211T051000Z
+SUMMARY:St Louis Blues +1.5 -200 at BetMGM · Medium
+DESCRIPTION:NHL · St Louis Blues @ Utah Mammoth · Thu Dec 10\, 9:10 PM ET
+ \nPuck line: St Louis Blues +1.5 at -200 (BetMGM). Our probability 74.6% f
+ rom game data\, the price implies 66.7%\, edge +7.9 pts\, EV +11.8% per un
+ it. Confidence: Medium.\nOur probability at +1.5 is 74.6%\, from the game 
+ data: this season's results and margins\, recent form\, rest\, the injury 
+ report and home edge (projected margin -0.3 for the home side). BetMGM off
+ ers -200\, which implies only 66.7%. Its bar is 5.1 points: the model's ow
+ n margin of error on this side\, with 31 games behind the thinner team (±
+ 0.4 goals on the margin). It clears it by 2.8. Not graded against other bo
+ oks' prices\; for reference the market makes it 65.2%.\nWhat supports it:\
+ n- Utah Mammoth rate -0.2 a game over 32 (16-16)\, St Louis Blues +0.1 ove
+ r 31 (17-14)\; last season +0.3 and -0.3 a game.\n- Utah Mammoth trending:
+  last five -1.8 vs -0.3 on the season.\n- Utah Mammoth without Nate Schmid
+ t (D)\, Nick Schmaltz (C)\, John Marino (D) and 2 more (-0.4).\n- Utah Mam
+ moth have Kailer Yamamoto (RW) listed day-to-day or questionable.\n- Proje
+ cted margin +0.3 for St Louis Blues against +1.5.\nWhat could go wrong:\n-
+  Home edge +0.2 for Utah Mammoth.\n- Utah Mammoth are rested (5 days).\nVe
+ rdict: The game data lines up behind this side at this price.\nPrices: Bet
+ MGM -200\, Caesars -200\, DraftKings -205\, theScore Bet -215\, ESPN BET -
+ 215 and 2 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pick
+ s.html#2710c71fe1-spreads-St-Louis-Blues
+LOCATION:Delta Center\, Salt Lake City
+URL:https://ajur21.github.io/edgeline-ai/picks.html#2710c71fe1-spreads-St-L
+ ouis-Blues
+CATEGORIES:NHL
+LAST-MODIFIED:20261209T203603Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:St Louis Blues +1.5 -200 at BetMGM · Medium
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
