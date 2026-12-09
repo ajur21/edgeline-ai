@@ -5,9 +5,17 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 10:30:19 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 14:06:41 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Wed Dec 9 slate: No lean tonight: 18 sides priced in 3 games, none clears its bar</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#market</link>
+<guid isPermaLink="false">slate-2026-12-09T14:06:41.661Z</guid>
+<pubDate>Wed, 09 Dec 2026 14:06:41 GMT</pubDate>
+<category>Slate</category>
+<description>&lt;p&gt;Every main-line side was given our probability from the game data. None sits above what its best price implies by its own bar (3 points or more: the model's margin of error on that side), so there is no bet.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Detroit Red Wings +1.5 -130 at theScore Bet (+5.2 pts against a bar of +6.1 pts) · Detroit Red Wings @ New Jersey Devils&lt;/li&gt;&lt;li&gt;NHL: Detroit Red Wings ML +190 at BetOnline.ag (+5.5 pts against a bar of +6.6 pts) · Detroit Red Wings @ New Jersey Devils&lt;/li&gt;&lt;li&gt;NHL: Over 5.5 -125 at DraftKings (+1.9 pts against a bar of +3.0 pts) · Toronto Maple Leafs @ Dallas Stars&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Stephon Castle over 16.5 points +104 · Won +1.04u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -23,14 +31,6 @@
 <pubDate>Wed, 09 Dec 2026 10:30:19 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Boston Bruins @ Florida Panthers · Tue Dec 8, 7:00 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -120 (BetOnline.ag). Won +0.83u.&lt;/p&gt;&lt;p&gt;Final: 3-7&lt;/p&gt;&lt;p&gt;The line moved toward the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Tue Dec 8 slate: 1 lean tonight from 88 priced sides</title>
-<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
-<guid isPermaLink="false">slate-2026-12-08T20:36:03.029Z</guid>
-<pubDate>Tue, 08 Dec 2026 20:36:03 GMT</pubDate>
-<category>Slate</category>
-<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Vegas Golden Knights -1.5 +230 at BetOnline.ag (+5.7 pts against a bar of +5.9 pts) · Vegas Golden Knights @ Montréal Canadiens&lt;/li&gt;&lt;li&gt;NHL: Vegas Golden Knights ML -105 at BetOnline.ag (+6.2 pts against a bar of +6.6 pts) · Vegas Golden Knights @ Montréal Canadiens&lt;/li&gt;&lt;li&gt;NHL: Anaheim Ducks ML +165 at BetOnline.ag (+6.1 pts against a bar of +6.6 pts) · Anaheim Ducks @ Ottawa Senators&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Emanuel Wilson over 5.5 carries -123 · Won +0.81u</title>

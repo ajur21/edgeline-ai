@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-08T20:36:03.029Z",
-  "trackedAt": "2026-12-09T10:30:19.756Z",
+  "generatedAt": "2026-12-09T14:06:41.661Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-09T14:08:43.211Z",
     "last": {
       "play": {
         "date": "2026-12-08",

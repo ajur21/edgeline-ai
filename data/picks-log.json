@@ -64113,5 +64113,15 @@
   "ev": 0.1598,
   "gradedAt": "2026-12-09T10:30:19.756Z",
   "result": "Loss"
+ },
+ {
+  "type": "day",
+  "id": "day-2026-12-09",
+  "date": "2026-12-09",
+  "checkedAt": "2026-12-09T14:08:43.211Z",
+  "closedAt": null,
+  "candidates": 0,
+  "leans": 0,
+  "props": 0
  }
 ]
