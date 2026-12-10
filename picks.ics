@@ -2300,7 +2300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef46f626f7-h2h-Boston-Bruins@edgeline
-DTSTAMP:20261209T203603Z
+DTSTAMP:20261210T134841Z
 DTSTART:20261211T001000Z
 DTEND:20261211T031000Z
 SUMMARY:Boston Bruins ML +128 at BetRivers · Medium
@@ -2319,19 +2319,20 @@ DESCRIPTION:NHL · Boston Bruins @ Tampa Bay Lightning · Thu Dec 10\, 7:10
  htning trending: last five -1.4 vs +0.2 on the season.\n- Tampa Bay Lightn
  ing without Nikita Kucherov (RW)\, Anthony Cirelli (C)\, Emil Lilleberg (D
  ) and 3 more (-0.6).\n- Tampa Bay Lightning have Sam O'Reilly (RW) listed 
- day-to-day or questionable.\n- Projected margin +0.2 for Boston Bruins.\nW
- hat could go wrong:\n- Boston Bruins trending: last five -1 vs +0.5 on the
-  season.\n- Home edge +0.2 for Tampa Bay Lightning.\n- Tampa Bay Lightning
-  are rested (3 days).\n- Boston Bruins without Elias Lindholm (C) (+0.1).\
- nVerdict: The game data lines up behind this side at this price.\nPrices: 
- BetRivers +128\, theScore Bet +120\, Caesars +120\, ESPN BET +120\, BetOnl
- ine.ag +116 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline
- -ai/picks.html#ef46f626f7-h2h-Boston-Bruins
+ day-to-day or questionable.\n- Projected margin +0.2 for Boston Bruins.\n-
+  A better price is available now: +133 at Bovada.\nWhat could go wrong:\n-
+  Boston Bruins trending: last five -1 vs +0.5 on the season.\n- Home edge 
+ +0.2 for Tampa Bay Lightning.\n- Tampa Bay Lightning are rested (3 days).\
+ n- Boston Bruins without Elias Lindholm (C) (+0.1).\nVerdict: The game dat
+ a lines up behind this side at this price.\nPrices: Bovada +133\, DraftKin
+ gs +130\, PointsBet +130\, BetRivers +128\, FanDuel +126 and 5 more.\nFull
+  breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ef46f626f7-h2h
+ -Boston-Bruins
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ef46f626f7-h2h-Boston-B
  ruins
 CATEGORIES:NHL
-LAST-MODIFIED:20261209T203603Z
+LAST-MODIFIED:20261210T134841Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2342,7 +2343,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1b64dc41da-spreads-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261209T203603Z
+DTSTAMP:20261210T134841Z
 DTSTART:20261211T001000Z
 DTEND:20261211T031000Z
 SUMMARY:Columbus Blue Jackets +1.5 -175 at DraftKings · Low
@@ -2364,15 +2365,15 @@ DESCRIPTION:NHL · Minnesota Wild @ Columbus Blue Jackets · Thu Dec 10\, 7
  lue Jackets rate -0.1 a game over 28 (13-15)\, Minnesota Wild +0.5 over 33
   (21-12)\; last season 0 and +0.4 a game.\n- Projected margin -0.04 for Co
  lumbus Blue Jackets against +1.5.\nVerdict: The game data lines up behind 
- this side at this price.\nPrices: DraftKings -175\, BetMGM -175\, Caesars 
- -182\, theScore Bet -190\, ESPN BET -190 and 2 more.\nFull breakdown: http
- s://ajur21.github.io/edgeline-ai/picks.html#1b64dc41da-spreads-Columbus-Bl
- ue-Jackets
+ this side at this price.\nPrices: BetMGM -185\, theScore Bet -190\, ESPN B
+ ET -190\, Caesars -197\, Bovada -200 and 3 more.\nFull breakdown: https://
+ ajur21.github.io/edgeline-ai/picks.html#1b64dc41da-spreads-Columbus-Blue-J
+ ackets
 LOCATION:Nationwide Arena\, Columbus
 URL:https://ajur21.github.io/edgeline-ai/picks.html#1b64dc41da-spreads-Colu
  mbus-Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261209T203603Z
+LAST-MODIFIED:20261210T134841Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2383,7 +2384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdc77c491b-totals-Under@edgeline
-DTSTAMP:20261209T203603Z
+DTSTAMP:20261210T134841Z
 DTSTART:20261211T001000Z
 DTEND:20261211T031000Z
 SUMMARY:Under 6.5 +117 at BetOnline.ag · Low
@@ -2401,13 +2402,13 @@ DESCRIPTION:NHL · Anaheim Ducks @ Montréal Canadiens · Thu Dec 10\, 7:10
  - Scorers out: Zack Bolduc (RW)\, undisclosed\; Mike Matheson (D)\, lower 
  body\; Chris Kreider (LW)\, lower body and 1 more. Fewer healthy scorers l
  eans under.\nVerdict: The game data lines up behind this side at this pric
- e.\nPrices: BetOnline.ag +117\, theScore Bet +115\, ESPN BET +115\, DraftK
- ings +114\, BetMGM +110 and 4 more.\nFull breakdown: https://ajur21.github
- .io/edgeline-ai/picks.html#fdc77c491b-totals-Under
+ e.\nPrices: BetOnline.ag +117\, Bovada +117\, theScore Bet +115\, ESPN BET
+  +115\, PointsBet +115 and 6 more.\nFull breakdown: https://ajur21.github.
+ io/edgeline-ai/picks.html#fdc77c491b-totals-Under
 LOCATION:Bell Centre\, Montreal
 URL:https://ajur21.github.io/edgeline-ai/picks.html#fdc77c491b-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261209T203603Z
+LAST-MODIFIED:20261210T134841Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2418,7 +2419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:75b087a69c-totals-Over@edgeline
-DTSTAMP:20261209T203603Z
+DTSTAMP:20261210T134841Z
 DTSTART:20261211T001000Z
 DTEND:20261211T031000Z
 SUMMARY:Over 5.5 -122 at DraftKings · Low
@@ -2432,17 +2433,17 @@ DESCRIPTION:NHL · Vegas Golden Knights @ Ottawa Senators · Thu Dec 10\, 7
   error here is smaller). It clears it by 0.5. Not graded against other boo
  ks' prices\; for reference the market makes it 53.1%.\nWhat supports it:\n
  - Combined scoring 6 a game in Ottawa Senators's games\, 6.5 in Vegas Gold
- en Knights's (league average 6.4).\n- Projected total 6.3 against 5.5.\nWh
- at could go wrong:\n- Scorers out: Warren Foegele (LW)\, jaw\; William Ekl
- und (LW)\, ankle. Fewer healthy scorers leans under.\nVerdict: The game da
- ta lines up behind this side at this price.\nPrices: DraftKings -122\, Bet
- Rivers -125\, theScore Bet -125\, Unibet -125\, Caesars -125 and 2 more.\n
- Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#75b087a69c
- -totals-Over
+ en Knights's (league average 6.4).\n- Projected total 6.3 against 5.5.\n- 
+ A better price is available now: -119 at Unibet.\nWhat could go wrong:\n- 
+ Scorers out: Warren Foegele (LW)\, jaw\; William Eklund (LW)\, ankle. Fewe
+ r healthy scorers leans under.\nVerdict: The game data lines up behind thi
+ s side at this price.\nPrices: Unibet -119\, PointsBet -120\, FanDuel -122
+ \, DraftKings -125\, BetRivers -125 and 3 more.\nFull breakdown: https://a
+ jur21.github.io/edgeline-ai/picks.html#75b087a69c-totals-Over
 LOCATION:Canadian Tire Centre\, Ottawa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#75b087a69c-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261209T203603Z
+LAST-MODIFIED:20261210T134841Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

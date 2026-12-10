@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-09T20:36:03.890Z",
-  "trackedAt": "2026-12-10T05:35:40.873Z",
+  "trackedAt": "2026-12-10T13:48:41.480Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -56,16 +56,18 @@ window.PICKS_DATA = {
       "odds": 128,
       "book": "BetRivers",
       "prices": {
-        "DraftKings": 114,
+        "DraftKings": 130,
         "BetOnline.ag": 116,
-        "BetMGM": 115,
+        "BetMGM": 125,
         "BetRivers": 128,
-        "FanDuel": 112,
+        "FanDuel": 126,
         "theScore Bet": 120,
         "Caesars": 120,
-        "ESPN BET": 120
+        "ESPN BET": 125,
+        "PointsBet": 130,
+        "Bovada": 133
       },
-      "pricesAt": "2026-12-09T20:36:03.890Z",
+      "pricesAt": "2026-12-10T13:48:41.480Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5353,
@@ -127,7 +129,8 @@ window.PICKS_DATA = {
           "Tampa Bay Lightning trending: last five -1.4 vs +0.2 on the season.",
           "Tampa Bay Lightning without Nikita Kucherov (RW), Anthony Cirelli (C), Emil Lilleberg (D) and 3 more (-0.6).",
           "Tampa Bay Lightning have Sam O'Reilly (RW) listed day-to-day or questionable.",
-          "Projected margin +0.2 for Boston Bruins."
+          "Projected margin +0.2 for Boston Bruins.",
+          "A better price is available now: +133 at Bovada."
         ],
         "risks": [
           "Boston Bruins trending: last five -1 vs +0.5 on the season.",
@@ -138,7 +141,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 44.2% (+0.3 points against the best price). For reference only.",
           "Market: DraftKings opened +140, now +130, moving toward this side since the open.",
-          "Market: The market (5 books) opened +140, now +125, the consensus moving toward this side since the open.",
+          "Market: The market (7 books) opened +140, now +138, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Lightning Andrei Vasilevskiy · Bruins Jeremy Swayman.",
           "Records: Boston Bruins 17-11-1 · Tampa Bay Lightning 17-9-3 · Benchmark International Arena, Tampa."
@@ -353,34 +356,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 5,
+        "n": 7,
         "open": {
           "line": null,
           "odds": 140
         },
         "now": {
           "line": null,
-          "odds": 125
+          "odds": 138
         },
         "moved": "toward",
-        "label": "The market (5 books) opened +140, now +125"
+        "label": "The market (7 books) opened +140, now +138"
       },
       "sgo": {
-        "at": "2026-12-09T20:36:03.890Z",
-        "n": 5,
+        "at": "2026-12-10T13:48:41.480Z",
+        "n": 7,
         "best": {
-          "book": "Caesars",
-          "odds": 120
+          "book": "Bovada",
+          "odds": 133
         },
-        "fair": 0.4426,
-        "vendorFair": 0.4444,
+        "fair": 0.4229,
+        "vendorFair": 0.4202,
         "open": {
           "line": null,
           "odds": 140
         },
         "now": {
           "line": null,
-          "odds": 125
+          "odds": 138
         }
       },
       "sgoHistory": [
@@ -392,6 +395,15 @@ window.PICKS_DATA = {
           "odds": 125,
           "best": 120,
           "n": 5
+        },
+        {
+          "at": "2026-12-10T13:48:41.480Z",
+          "fair": 0.4229,
+          "vendorFair": 0.4202,
+          "line": null,
+          "odds": 138,
+          "best": 133,
+          "n": 7
         }
       ],
       "status": "pending",
@@ -510,7 +522,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 65.2% (-1.5 points against the best price). For reference only.",
-          "Market: DraftKings opened +1.5 (-198), now +1.5 (-230), moving toward this side since the open.",
+          "Market: DraftKings opened +1.5 (-198), now +1.5 (-225), moving toward this side since the open.",
           "Market: The market (5 books) opened 0 (+132), now 0 (+120), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Mammoth Karel Vejmelka · Blues Joel Hofer.",
@@ -685,8 +697,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 190,
-              "away": -230
+              "home": 185,
+              "away": -225
             },
             "total": 6.5,
             "totalOdds": {
@@ -694,8 +706,8 @@ window.PICKS_DATA = {
               "under": -118
             },
             "ml": {
-              "home": -130,
-              "away": 110
+              "home": -135,
+              "away": 114
             },
             "draw": null
           },
@@ -728,11 +740,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -230,
-          "fair": 0.6690070210631895
+          "odds": -225,
+          "fair": 0.6636481241914618
         },
         "moved": "toward",
-        "label": "DraftKings opened +1.5 (-198), now +1.5 (-230)"
+        "label": "DraftKings opened +1.5 (-198), now +1.5 (-225)"
       },
       "dkHistory": [
         {
@@ -746,6 +758,12 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": -230,
           "fair": 0.669
+        },
+        {
+          "at": "2026-12-10T13:48:41.480Z",
+          "line": 1.5,
+          "odds": -225,
+          "fair": 0.6636
         }
       ],
       "mkt": {
@@ -831,15 +849,16 @@ window.PICKS_DATA = {
       "odds": -175,
       "book": "DraftKings",
       "prices": {
-        "DraftKings": -175,
-        "BetMGM": -175,
+        "DraftKings": -205,
+        "BetMGM": -185,
         "BetRivers": -210,
         "FanDuel": -205,
         "theScore Bet": -190,
-        "Caesars": -182,
-        "ESPN BET": -190
+        "Caesars": -197,
+        "ESPN BET": -190,
+        "Bovada": -200
       },
-      "pricesAt": "2026-12-09T20:36:03.890Z",
+      "pricesAt": "2026-12-10T13:48:41.480Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.6976,
@@ -908,7 +927,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 62.5% (-1.1 points against the best price). For reference only.",
           "Market: DraftKings opened +1.5 (-198), now +1.5 (-205), moving toward this side since the open.",
-          "Market: The market (5 books) opened 0 (+142), now +1 (+100), the consensus moving against this side since the open.",
+          "Market: The market (6 books) opened 0 (+142), now 0 (+138), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Jackets Cam Talbot · Wild Jesper Wallstedt.",
           "Records: Minnesota Wild 21-6-6 · Columbus Blue Jackets 13-14-1 · Nationwide Arena, Columbus."
@@ -1006,8 +1025,8 @@ window.PICKS_DATA = {
               "under": 105
             },
             "ml": {
-              "home": 136,
-              "away": -162
+              "home": 124,
+              "away": -148
             },
             "draw": null
           },
@@ -1062,34 +1081,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 5,
+        "n": 6,
         "open": {
           "line": 0,
           "odds": 142
         },
         "now": {
-          "line": 1,
-          "odds": 100
+          "line": 0,
+          "odds": 138
         },
-        "moved": "away",
-        "label": "The market (5 books) opened 0 (+142), now +1 (+100)"
+        "moved": "toward",
+        "label": "The market (6 books) opened 0 (+142), now 0 (+138)"
       },
       "sgo": {
-        "at": "2026-12-09T20:36:03.890Z",
-        "n": 5,
+        "at": "2026-12-10T13:48:41.480Z",
+        "n": 6,
         "best": {
-          "book": "DraftKings",
-          "odds": -175
+          "book": "BetMGM",
+          "odds": -185
         },
-        "fair": 0.6208,
-        "vendorFair": 0.5,
+        "fair": 0.6356,
+        "vendorFair": 0.4202,
         "open": {
           "line": 0,
           "odds": 142
         },
         "now": {
-          "line": 1,
-          "odds": 100
+          "line": 0,
+          "odds": 138
         }
       },
       "sgoHistory": [
@@ -1101,6 +1120,15 @@ window.PICKS_DATA = {
           "odds": 100,
           "best": -175,
           "n": 5
+        },
+        {
+          "at": "2026-12-10T13:48:41.480Z",
+          "fair": 0.6356,
+          "vendorFair": 0.4202,
+          "line": 0,
+          "odds": 138,
+          "best": -185,
+          "n": 6
         }
       ],
       "status": "pending",
@@ -1147,13 +1175,15 @@ window.PICKS_DATA = {
         "BetOnline.ag": 117,
         "BetMGM": 110,
         "BetRivers": 102,
-        "FanDuel": 102,
+        "FanDuel": 110,
         "theScore Bet": 115,
         "Caesars": 110,
-        "Unibet": -130,
-        "ESPN BET": 115
+        "Unibet": -120,
+        "ESPN BET": 115,
+        "Bovada": 117,
+        "PointsBet": 115
       },
-      "pricesAt": "2026-12-09T20:36:03.890Z",
+      "pricesAt": "2026-12-10T13:48:41.480Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5023,
@@ -1211,7 +1241,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 45.6% (-0.4 points against the best price). For reference only.",
           "Market: DraftKings opened 6.5 (+100), now 6.5 (+114), moving against this side since the open.",
-          "Market: The market (6 books) opened 6.5 (-106), now 6.5 (+115), the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened 6.5 (-106), now 7 (-132), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Canadiens Jacob Fowler · Ducks Lukas Dostal.",
           "Records: Anaheim Ducks 14-16-2 · Montréal Canadiens 15-12-5 · Bell Centre, Montreal."
@@ -1325,8 +1355,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 142,
-              "away": -170
+              "home": 150,
+              "away": -180
             },
             "total": 6.5,
             "totalOdds": {
@@ -1384,34 +1414,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 6,
+        "n": 7,
         "open": {
           "line": 6.5,
           "odds": -106
         },
         "now": {
-          "line": 6.5,
-          "odds": 115
+          "line": 7,
+          "odds": -132
         },
         "moved": "away",
-        "label": "The market (6 books) opened 6.5 (-106), now 6.5 (+115)"
+        "label": "The market (7 books) opened 6.5 (-106), now 7 (-132)"
       },
       "sgo": {
-        "at": "2026-12-09T20:36:03.890Z",
-        "n": 6,
+        "at": "2026-12-10T13:48:41.480Z",
+        "n": 7,
         "best": {
-          "book": "ESPN BET",
-          "odds": 115
+          "book": "Bovada",
+          "odds": 117
         },
-        "fair": 0.4687,
-        "vendorFair": 0.4651,
+        "fair": 0.459,
+        "vendorFair": 0.569,
         "open": {
           "line": 6.5,
           "odds": -106
         },
         "now": {
-          "line": 6.5,
-          "odds": 115
+          "line": 7,
+          "odds": -132
         }
       },
       "sgoHistory": [
@@ -1423,6 +1453,15 @@ window.PICKS_DATA = {
           "odds": 115,
           "best": 115,
           "n": 6
+        },
+        {
+          "at": "2026-12-10T13:48:41.480Z",
+          "fair": 0.459,
+          "vendorFair": 0.569,
+          "line": 7,
+          "odds": -132,
+          "best": 117,
+          "n": 7
         }
       ],
       "status": "pending",
@@ -1465,15 +1504,16 @@ window.PICKS_DATA = {
       "odds": -122,
       "book": "DraftKings",
       "prices": {
-        "DraftKings": -122,
+        "DraftKings": -125,
         "BetRivers": -125,
-        "FanDuel": -130,
+        "FanDuel": -122,
         "theScore Bet": -125,
-        "Unibet": -125,
+        "Unibet": -119,
         "Caesars": -125,
-        "ESPN BET": -125
+        "ESPN BET": -125,
+        "PointsBet": -120
       },
-      "pricesAt": "2026-12-09T20:36:03.890Z",
+      "pricesAt": "2026-12-10T13:48:41.480Z",
       "books": 4,
       "anchor": null,
       "modelProb": 0.5845,
@@ -1524,7 +1564,8 @@ window.PICKS_DATA = {
         "price": "Our probability at 5.5 is 58.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). DraftKings offers -122, which implies only 55.0%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.5. Not graded against other books' prices; for reference the market makes it 53.1%.",
         "support": [
           "Combined scoring 6 a game in Ottawa Senators's games, 6.5 in Vegas Golden Knights's (league average 6.4).",
-          "Projected total 6.3 against 5.5."
+          "Projected total 6.3 against 5.5.",
+          "A better price is available now: -119 at Unibet."
         ],
         "risks": [
           "Scorers out: Warren Foegele (LW), jaw; William Eklund (LW), ankle. Fewer healthy scorers leans under."
@@ -1532,7 +1573,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 53.1% (-1.9 points against the best price). For reference only.",
           "Market: DraftKings opened 5.5 (-130), now 5.5 (-125), moving against this side since the open.",
-          "Market: The market (5 books) opened 5.5 (-116), now 6 (+109), the consensus moving toward this side since the open.",
+          "Market: The market (5 books) opened 5.5 (-116), now 6 (+110), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Senators Linus Ullmark · Knights Carter Hart.",
           "Records: Vegas Golden Knights 19-7-6 · Ottawa Senators 21-9-3 · Canadian Tire Centre, Ottawa."
@@ -1693,27 +1734,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 6,
-          "odds": 109
+          "odds": 110
         },
         "moved": "toward",
-        "label": "The market (5 books) opened 5.5 (-116), now 6 (+109)"
+        "label": "The market (5 books) opened 5.5 (-116), now 6 (+110)"
       },
       "sgo": {
-        "at": "2026-12-09T20:36:03.890Z",
+        "at": "2026-12-10T13:48:41.480Z",
         "n": 5,
         "best": {
-          "book": "DraftKings",
-          "odds": -122
+          "book": "Unibet",
+          "odds": -119
         },
-        "fair": 0.5303,
-        "vendorFair": 0.4785,
+        "fair": 0.5252,
+        "vendorFair": 0.4762,
         "open": {
           "line": 5.5,
           "odds": -116
         },
         "now": {
           "line": 6,
-          "odds": 109
+          "odds": 110
         }
       },
       "sgoHistory": [
@@ -1724,6 +1765,15 @@ window.PICKS_DATA = {
           "line": 6,
           "odds": 109,
           "best": -122,
+          "n": 5
+        },
+        {
+          "at": "2026-12-10T13:48:41.480Z",
+          "fair": 0.5252,
+          "vendorFair": 0.4762,
+          "line": 6,
+          "odds": 110,
+          "best": -119,
           "n": 5
         }
       ],
