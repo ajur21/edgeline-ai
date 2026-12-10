@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-09T20:36:03.890Z",
-  "trackedAt": "2026-12-10T13:48:41.480Z",
+  "generatedAt": "2026-12-10T14:06:27.170Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-10T14:09:34.832Z",
     "last": {
       "play": {
         "date": "2026-12-09",
@@ -67,7 +66,7 @@ window.PICKS_DATA = {
         "PointsBet": 130,
         "Bovada": 133
       },
-      "pricesAt": "2026-12-10T13:48:41.480Z",
+      "pricesAt": "2026-12-10T14:06:27.170Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5353,
@@ -130,6 +129,7 @@ window.PICKS_DATA = {
           "Tampa Bay Lightning without Nikita Kucherov (RW), Anthony Cirelli (C), Emil Lilleberg (D) and 3 more (-0.6).",
           "Tampa Bay Lightning have Sam O'Reilly (RW) listed day-to-day or questionable.",
           "Projected margin +0.2 for Boston Bruins.",
+          "A better price is now available: +133 at Bovada.",
           "A better price is available now: +133 at Bovada."
         ],
         "risks": [
@@ -140,6 +140,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 44.2% (+0.3 points against the best price). For reference only.",
+          "Market: the sharp line has moved away since it was logged (44.2% → 41.7%).",
           "Market: DraftKings opened +140, now +130, moving toward this side since the open.",
           "Market: The market (7 books) opened +140, now +138, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
@@ -257,6 +258,18 @@ window.PICKS_DATA = {
           ],
           "Boston Bruins": [
             {
+              "name": "David Pastrnak",
+              "pos": "RW",
+              "athleteId": "3114778",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3114778.png",
+              "status": "Injured Reserve",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2026-12-17",
+              "date": "2026-12-09T21:36Z",
+              "note": "ir"
+            },
+            {
               "name": "Elias Lindholm",
               "pos": "C",
               "athleteId": "3041994",
@@ -324,7 +337,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 128,
+        "loggedFair": 0.5353,
+        "currentOdds": 133,
+        "currentBook": "Bovada",
+        "currentFair": 0.4166,
+        "currentEdge": 0.0876,
+        "checkedAt": "2026-12-10T14:06:27.170Z",
+        "history": [
+          {
+            "at": "2026-12-09T20:36:03.890Z",
+            "odds": 128,
+            "fair": 0.4416
+          },
+          {
+            "at": "2026-12-10T14:06:27.170Z",
+            "odds": 133,
+            "fair": 0.4166
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -369,7 +402,7 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened +140, now +138"
       },
       "sgo": {
-        "at": "2026-12-10T13:48:41.480Z",
+        "at": "2026-12-10T14:06:27.170Z",
         "n": 7,
         "best": {
           "book": "Bovada",
@@ -422,8 +455,15 @@ window.PICKS_DATA = {
         "gp": 29,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-10T14:06:27.170Z",
+        "odds": 133,
+        "book": "Bovada",
+        "modelProb": 0.5168,
+        "edge": 0.0876,
+        "bar": 0.0676
+      },
+      "standing": "clears",
       "availability": null
     },
     {
@@ -446,15 +486,16 @@ window.PICKS_DATA = {
       "odds": -200,
       "book": "BetMGM",
       "prices": {
-        "DraftKings": -205,
+        "DraftKings": -225,
         "BetMGM": -200,
         "BetRivers": -240,
-        "FanDuel": -225,
+        "FanDuel": -220,
         "theScore Bet": -215,
-        "Caesars": -200,
-        "ESPN BET": -215
+        "Caesars": -225,
+        "ESPN BET": -215,
+        "Bovada": -225
       },
-      "pricesAt": "2026-12-09T20:36:03.890Z",
+      "pricesAt": "2026-12-10T14:06:27.170Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.7457,
@@ -522,8 +563,9 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 65.2% (-1.5 points against the best price). For reference only.",
+          "Market: the sharp line has moved toward this side since it was logged (65.2% → 66.2%).",
           "Market: DraftKings opened +1.5 (-198), now +1.5 (-225), moving toward this side since the open.",
-          "Market: The market (5 books) opened 0 (+132), now 0 (+120), the consensus moving toward this side since the open.",
+          "Market: The market (6 books) opened 0 (+132), now 0 (+124), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Mammoth Karel Vejmelka · Blues Joel Hofer.",
           "Records: St Louis Blues 17-11-3 · Utah Mammoth 16-13-3 · Delta Center, Salt Lake City."
@@ -552,18 +594,6 @@ window.PICKS_DATA = {
         },
         "injuries": {
           "Utah Mammoth": [
-            {
-              "name": "Nate Schmidt",
-              "pos": "D",
-              "athleteId": "3024798",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3024798.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-10",
-              "date": "2026-12-08T20:26Z",
-              "note": "Schmidt (upper body) is considered day-to-day ahead of Thursday's contest against the Blues, per Brogan Houston of the Deseret News."
-            },
             {
               "name": "Nick Schmaltz",
               "pos": "C",
@@ -661,18 +691,6 @@ window.PICKS_DATA = {
               "returnDate": "2027-01-02",
               "date": "2026-12-07T18:05Z",
               "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
-            },
-            {
-              "name": "Torey Krug",
-              "pos": "D",
-              "athleteId": "2952729",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2952729.png",
-              "status": "Injured Reserve",
-              "type": "Ankle",
-              "detail": "",
-              "returnDate": "2027-07-01",
-              "date": "2026-10-13T01:42Z",
-              "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
             }
           ]
         },
@@ -730,7 +748,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": -200,
+        "loggedFair": 0.7457,
+        "currentOdds": -200,
+        "currentBook": "BetMGM",
+        "currentFair": 0.6624,
+        "currentEdge": 0.0708,
+        "checkedAt": "2026-12-10T14:06:27.170Z",
+        "history": [
+          {
+            "at": "2026-12-09T20:36:03.890Z",
+            "odds": -200,
+            "fair": 0.6518
+          },
+          {
+            "at": "2026-12-10T14:06:27.170Z",
+            "odds": -200,
+            "fair": 0.6624
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -768,34 +806,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 5,
+        "n": 6,
         "open": {
           "line": 0,
           "odds": 132
         },
         "now": {
           "line": 0,
-          "odds": 120
+          "odds": 124
         },
         "moved": "toward",
-        "label": "The market (5 books) opened 0 (+132), now 0 (+120)"
+        "label": "The market (6 books) opened 0 (+132), now 0 (+124)"
       },
       "sgo": {
-        "at": "2026-12-09T20:36:03.890Z",
-        "n": 5,
+        "at": "2026-12-10T14:06:27.170Z",
+        "n": 6,
         "best": {
           "book": "BetMGM",
           "odds": -200
         },
-        "fair": 0.6465,
-        "vendorFair": 0.4545,
+        "fair": 0.6554,
+        "vendorFair": 0.4464,
         "open": {
           "line": 0,
           "odds": 132
         },
         "now": {
           "line": 0,
-          "odds": 120
+          "odds": 124
         }
       },
       "sgoHistory": [
@@ -807,6 +845,15 @@ window.PICKS_DATA = {
           "odds": 120,
           "best": -200,
           "n": 5
+        },
+        {
+          "at": "2026-12-10T14:06:27.170Z",
+          "fair": 0.6554,
+          "vendorFair": 0.4464,
+          "line": 0,
+          "odds": 124,
+          "best": -200,
+          "n": 6
         }
       ],
       "status": "pending",
@@ -825,8 +872,15 @@ window.PICKS_DATA = {
         "gp": 31,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-10T14:06:27.170Z",
+        "odds": -200,
+        "book": "BetMGM",
+        "modelProb": 0.7375,
+        "edge": 0.0708,
+        "bar": 0.0517
+      },
+      "standing": "clears",
       "availability": null
     },
     {
@@ -858,7 +912,7 @@ window.PICKS_DATA = {
         "ESPN BET": -190,
         "Bovada": -200
       },
-      "pricesAt": "2026-12-10T13:48:41.480Z",
+      "pricesAt": "2026-12-10T14:06:27.170Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.6976,
@@ -922,10 +976,12 @@ window.PICKS_DATA = {
         ],
         "risks": [
           "Columbus Blue Jackets rate -0.1 a game over 28 (13-15), Minnesota Wild +0.5 over 33 (21-12); last season 0 and +0.4 a game.",
-          "Projected margin -0.04 for Columbus Blue Jackets against +1.5."
+          "Projected margin -0.04 for Columbus Blue Jackets against +1.5.",
+          "At current prices our edge is 4.9 points, under its bar of 5.5 points; the pick stays posted and is graded at the price it was posted at."
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 62.5% (-1.1 points against the best price). For reference only.",
+          "Market: the sharp line has moved toward this side since it was logged (62.5% → 64.5%).",
           "Market: DraftKings opened +1.5 (-198), now +1.5 (-205), moving toward this side since the open.",
           "Market: The market (6 books) opened 0 (+142), now 0 (+138), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
@@ -1049,7 +1105,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": -175,
+        "loggedFair": 0.6976,
+        "currentOdds": -185,
+        "currentBook": "BetMGM",
+        "currentFair": 0.6446,
+        "currentEdge": 0.0485,
+        "checkedAt": "2026-12-10T14:06:27.170Z",
+        "history": [
+          {
+            "at": "2026-12-09T20:36:03.890Z",
+            "odds": -175,
+            "fair": 0.6254
+          },
+          {
+            "at": "2026-12-10T14:06:27.170Z",
+            "odds": -185,
+            "fair": 0.6446
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -1094,7 +1170,7 @@ window.PICKS_DATA = {
         "label": "The market (6 books) opened 0 (+142), now 0 (+138)"
       },
       "sgo": {
-        "at": "2026-12-10T13:48:41.480Z",
+        "at": "2026-12-10T14:06:27.170Z",
         "n": 6,
         "best": {
           "book": "BetMGM",
@@ -1147,8 +1223,15 @@ window.PICKS_DATA = {
         "gp": 28,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-10T14:06:27.170Z",
+        "odds": -185,
+        "book": "BetMGM",
+        "modelProb": 0.6976,
+        "edge": 0.0485,
+        "bar": 0.0553
+      },
+      "standing": "below",
       "availability": null
     },
     {
@@ -1183,7 +1266,7 @@ window.PICKS_DATA = {
         "Bovada": 117,
         "PointsBet": 115
       },
-      "pricesAt": "2026-12-10T13:48:41.480Z",
+      "pricesAt": "2026-12-10T14:06:27.170Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5023,
@@ -1235,7 +1318,8 @@ window.PICKS_DATA = {
         "support": [
           "Combined scoring 5.8 a game in Montréal Canadiens's games, 7.6 in Anaheim Ducks's (league average 6.4).",
           "Projected total 6.47 against 6.5.",
-          "Scorers out: Zack Bolduc (RW), undisclosed; Mike Matheson (D), lower body; Chris Kreider (LW), lower body and 1 more. Fewer healthy scorers leans under."
+          "A better price is now available: +122 at BetOnline.ag.",
+          "Scorers out: Zack Bolduc (RW), undisclosed; Mike Matheson (D), lower body; Tim Washe (C), hamstring. Fewer healthy scorers leans under."
         ],
         "risks": [],
         "notes": [
@@ -1302,21 +1386,9 @@ window.PICKS_DATA = {
               "status": "Injured Reserve",
               "type": "Lower Body",
               "detail": "",
-              "returnDate": "2026-12-12",
+              "returnDate": "2026-12-10",
               "date": "2026-11-24T14:59Z",
               "note": "Matheson (lower body) was placed on long-term injured reserve Tuesday, Renaud Lavoie of TVA Sports reports."
-            },
-            {
-              "name": "Chris Kreider",
-              "pos": "LW",
-              "athleteId": "5833",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5833.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2026-11-15T18:04Z",
-              "note": "ir"
             }
           ],
           "Anaheim Ducks": [
@@ -1325,12 +1397,12 @@ window.PICKS_DATA = {
               "pos": "C",
               "athleteId": "4996085",
               "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4996085.png",
-              "status": "Out",
+              "status": "Injured Reserve",
               "type": "Hamstring",
               "detail": "",
               "returnDate": "2026-12-27",
-              "date": "2026-12-08T23:38Z",
-              "note": "out"
+              "date": "2026-12-09T21:09Z",
+              "note": "ir"
             }
           ]
         },
@@ -1388,7 +1460,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 117,
+        "loggedFair": 0.5023,
+        "currentOdds": 122,
+        "currentBook": "BetOnline.ag",
+        "currentFair": 0.4554,
+        "currentEdge": 0.0516,
+        "checkedAt": "2026-12-10T14:06:27.170Z",
+        "history": [
+          {
+            "at": "2026-12-09T20:36:03.890Z",
+            "odds": 117,
+            "fair": 0.4564
+          },
+          {
+            "at": "2026-12-10T14:06:27.170Z",
+            "odds": 122,
+            "fair": 0.4554
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -1427,7 +1519,7 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened 6.5 (-106), now 7 (-132)"
       },
       "sgo": {
-        "at": "2026-12-10T13:48:41.480Z",
+        "at": "2026-12-10T14:06:27.170Z",
         "n": 7,
         "best": {
           "book": "Bovada",
@@ -1480,8 +1572,15 @@ window.PICKS_DATA = {
         "gp": 32,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-10T14:06:27.170Z",
+        "odds": 122,
+        "book": "BetOnline.ag",
+        "modelProb": 0.5021,
+        "edge": 0.0516,
+        "bar": 0.03
+      },
+      "standing": "clears",
       "availability": null
     },
     {
@@ -1513,7 +1612,7 @@ window.PICKS_DATA = {
         "ESPN BET": -125,
         "PointsBet": -120
       },
-      "pricesAt": "2026-12-10T13:48:41.480Z",
+      "pricesAt": "2026-12-10T14:06:27.170Z",
       "books": 4,
       "anchor": null,
       "modelProb": 0.5845,
@@ -1565,6 +1664,7 @@ window.PICKS_DATA = {
         "support": [
           "Combined scoring 6 a game in Ottawa Senators's games, 6.5 in Vegas Golden Knights's (league average 6.4).",
           "Projected total 6.3 against 5.5.",
+          "A better price is now available: -120 at BetRivers.",
           "A better price is available now: -119 at Unibet."
         ],
         "risks": [
@@ -1695,7 +1795,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": -122,
+        "loggedFair": 0.5845,
+        "currentOdds": -120,
+        "currentBook": "BetRivers",
+        "currentFair": 0.5261,
+        "currentEdge": 0.0392,
+        "checkedAt": "2026-12-10T14:06:27.170Z",
+        "history": [
+          {
+            "at": "2026-12-09T20:36:03.890Z",
+            "odds": -122,
+            "fair": 0.5307
+          },
+          {
+            "at": "2026-12-10T14:06:27.170Z",
+            "odds": -120,
+            "fair": 0.5261
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -1740,7 +1860,7 @@ window.PICKS_DATA = {
         "label": "The market (5 books) opened 5.5 (-116), now 6 (+110)"
       },
       "sgo": {
-        "at": "2026-12-10T13:48:41.480Z",
+        "at": "2026-12-10T14:06:27.170Z",
         "n": 5,
         "best": {
           "book": "Unibet",
@@ -1793,8 +1913,15 @@ window.PICKS_DATA = {
         "gp": 32,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-10T14:06:27.170Z",
+        "odds": -120,
+        "book": "BetRivers",
+        "modelProb": 0.5847,
+        "edge": 0.0392,
+        "bar": 0.03
+      },
+      "standing": "clears",
       "availability": null
     },
     {
