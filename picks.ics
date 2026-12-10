@@ -2299,8 +2299,50 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:0127f11f2b-h2h-Detroit-Pistons@edgeline
+DTSTAMP:20261210T203559Z
+DTSTART:20261211T001000Z
+DTEND:20261211T031000Z
+SUMMARY:Detroit Pistons ML +161 at BetOnline.ag · Low
+DESCRIPTION:NBA · Detroit Pistons @ Philadelphia 76ers · Thu Dec 10\, 7:1
+ 0 PM ET\nMoneyline: Detroit Pistons ML at +161 (BetOnline.ag). Our probabi
+ lity 49.8% from game data\, the price implies 38.3%\, edge +11.5 pts\, EV 
+ +30.1% per unit. Confidence: Lean.\nOur probability is 49.8%\, from the ga
+ me data: this season's results and margins\, recent form\, rest\, the inju
+ ry report and home edge (projected margin +0.3 for the home side). BetOnli
+ ne.ag offers +161\, which implies only 38.3%. Its bar is 11.3 points: the 
+ model's own margin of error on this side\, with 22 games behind the thinne
+ r team (±3.52 points on the margin). It clears it by 0.2. Not graded agai
+ nst other books' prices\; for reference the market makes it 37.6%.\nWhat s
+ upports it:\n- Philadelphia 76ers rate +1 a game over 24 (18-6)\, Detroit 
+ Pistons +4.8 over 22 (14-8)\; last season -0.2 and +8.2 a game.\n- Detroit
+  Pistons are rested (5 days).\n- Philadelphia 76ers without Jaylen Brown (
+ G)\, Dean Wade (F) (-2.1)\, out per the 3:30 PM ET official report.\nWhat 
+ could go wrong:\n- Home edge +1.9 for Philadelphia 76ers.\n- Philadelphia 
+ 76ers are rested (6 days).\n- Philadelphia 76ers have Adem Bona (C) probab
+ le per the 3:30 PM ET official report (ESPN still lists him day-to-day).\n
+ - Detroit Pistons without Cade Cunningham (G)\, Javonte Green (G)\, Paul R
+ eed (F) (+4.3)\, out per the 3:30 PM ET official report.\n- Projected marg
+ in -0.3 for Detroit Pistons.\nVerdict: More working against this one than 
+ for it\; size down.\nPrices: BetOnline.ag +161\, Caesars +160\, PointsBet 
+ +160\, ESPN BET +160\, DraftKings +159 and 5 more.\nFull breakdown: https:
+ //ajur21.github.io/edgeline-ai/picks.html#0127f11f2b-h2h-Detroit-Pistons
+LOCATION:Xfinity Mobile Arena\, Philadelphia
+URL:https://ajur21.github.io/edgeline-ai/picks.html#0127f11f2b-h2h-Detroit-
+ Pistons
+CATEGORIES:NBA
+LAST-MODIFIED:20261210T203559Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Detroit Pistons ML +161 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ef46f626f7-h2h-Boston-Bruins@edgeline
-DTSTAMP:20261210T140627Z
+DTSTAMP:20261210T203559Z
 DTSTART:20261211T001000Z
 DTEND:20261211T031000Z
 SUMMARY:Boston Bruins ML +128 at BetRivers · Medium
@@ -2320,19 +2362,19 @@ DESCRIPTION:NHL · Boston Bruins @ Tampa Bay Lightning · Thu Dec 10\, 7:10
  ing without Nikita Kucherov (RW)\, Anthony Cirelli (C)\, Emil Lilleberg (D
  ) and 3 more (-0.6).\n- Tampa Bay Lightning have Sam O'Reilly (RW) listed 
  day-to-day or questionable.\n- Projected margin +0.2 for Boston Bruins.\n-
-  A better price is now available: +133 at Bovada.\n- A better price is ava
- ilable now: +133 at Bovada.\nWhat could go wrong:\n- Boston Bruins trendin
- g: last five -1 vs +0.5 on the season.\n- Home edge +0.2 for Tampa Bay Lig
- htning.\n- Tampa Bay Lightning are rested (3 days).\n- Boston Bruins witho
- ut Elias Lindholm (C) (+0.1).\nVerdict: The game data lines up behind this
-  side at this price.\nPrices: Bovada +133\, DraftKings +130\, PointsBet +1
- 30\, BetRivers +128\, FanDuel +126 and 5 more.\nFull breakdown: https://aj
- ur21.github.io/edgeline-ai/picks.html#ef46f626f7-h2h-Boston-Bruins
+  A better price is now available: +147 at BetOnline.ag.\n- A better price 
+ is available now: +140 at DraftKings.\nWhat could go wrong:\n- Boston Brui
+ ns trending: last five -1 vs +0.5 on the season.\n- Home edge +0.2 for Tam
+ pa Bay Lightning.\n- Tampa Bay Lightning are rested (3 days).\n- Boston Br
+ uins without Elias Lindholm (C) (+0.1).\nVerdict: The game data lines up b
+ ehind this side at this price.\nPrices: DraftKings +140\, BetMGM +140\, ES
+ PN BET +140\, PointsBet +140\, Bovada +140 and 5 more.\nFull breakdown: ht
+ tps://ajur21.github.io/edgeline-ai/picks.html#ef46f626f7-h2h-Boston-Bruins
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ef46f626f7-h2h-Boston-B
  ruins
 CATEGORIES:NHL
-LAST-MODIFIED:20261210T140627Z
+LAST-MODIFIED:20261210T203559Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2343,7 +2385,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1b64dc41da-spreads-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261210T140627Z
+DTSTAMP:20261210T203559Z
 DTSTART:20261211T001000Z
 DTEND:20261211T031000Z
 SUMMARY:Columbus Blue Jackets +1.5 -175 at DraftKings · Low
@@ -2364,18 +2406,18 @@ DESCRIPTION:NHL · Minnesota Wild @ Columbus Blue Jackets · Thu Dec 10\, 7
  a Yurov (RW)\, Olli Maatta (D) (+0.3).\nWhat could go wrong:\n- Columbus B
  lue Jackets rate -0.1 a game over 28 (13-15)\, Minnesota Wild +0.5 over 33
   (21-12)\; last season 0 and +0.4 a game.\n- Projected margin -0.04 for Co
- lumbus Blue Jackets against +1.5.\n- At current prices our edge is 4.9 poi
- nts\, under its bar of 5.5 points\; the pick stays posted and is graded at
+ lumbus Blue Jackets against +1.5.\n- At current prices our edge is 3.6 poi
+ nts\, under its bar of 5.4 points\; the pick stays posted and is graded at
   the price it was posted at.\nVerdict: The game data lines up behind this 
- side at this price.\nPrices: BetMGM -185\, theScore Bet -190\, ESPN BET -1
- 90\, Caesars -197\, Bovada -200 and 3 more.\nFull breakdown: https://ajur2
- 1.github.io/edgeline-ai/picks.html#1b64dc41da-spreads-Columbus-Blue-Jacket
- s
+ side at this price.\nPrices: theScore Bet -190\, Caesars -209\, BetMGM -21
+ 0\, BetRivers -210\, ESPN BET -210 and 3 more.\nFull breakdown: https://aj
+ ur21.github.io/edgeline-ai/picks.html#1b64dc41da-spreads-Columbus-Blue-Jac
+ kets
 LOCATION:Nationwide Arena\, Columbus
 URL:https://ajur21.github.io/edgeline-ai/picks.html#1b64dc41da-spreads-Colu
  mbus-Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261210T140627Z
+LAST-MODIFIED:20261210T203559Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2386,7 +2428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdc77c491b-totals-Under@edgeline
-DTSTAMP:20261210T140627Z
+DTSTAMP:20261210T203559Z
 DTSTART:20261211T001000Z
 DTEND:20261211T031000Z
 SUMMARY:Under 6.5 +117 at BetOnline.ag · Low
@@ -2401,17 +2443,18 @@ DESCRIPTION:NHL · Anaheim Ducks @ Montréal Canadiens · Thu Dec 10\, 7:10
  ooks' prices\; for reference the market makes it 45.6%.\nWhat supports it:
  \n- Combined scoring 5.8 a game in Montréal Canadiens's games\, 7.6 in An
  aheim Ducks's (league average 6.4).\n- Projected total 6.47 against 6.5.\n
- - A better price is now available: +122 at BetOnline.ag.\n- Scorers out: Z
- ack Bolduc (RW)\, undisclosed\; Mike Matheson (D)\, lower body\; Tim Washe
-  (C)\, hamstring. Fewer healthy scorers leans under.\nVerdict: The game da
- ta lines up behind this side at this price.\nPrices: BetOnline.ag +117\, B
- ovada +117\, theScore Bet +115\, ESPN BET +115\, PointsBet +115 and 6 more
- .\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#fdc77c4
- 91b-totals-Under
+ - A better price is now available: +122 at BetOnline.ag.\n- A better price
+  is available now: +120 at DraftKings.\n- Scorers out: Zack Bolduc (RW)\, 
+ undisclosed\; Chris Kreider (LW)\, lower body\; David Reinbacher (D)\, ill
+ ness and 2 more. Fewer healthy scorers leans under.\nVerdict: The game dat
+ a lines up behind this side at this price.\nPrices: DraftKings +120\, ESPN
+  BET +120\, PointsBet +120\, Caesars +118\, BetOnline.ag +117 and 6 more.\
+ nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#fdc77c491
+ b-totals-Under
 LOCATION:Bell Centre\, Montreal
 URL:https://ajur21.github.io/edgeline-ai/picks.html#fdc77c491b-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261210T140627Z
+LAST-MODIFIED:20261210T203559Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2422,7 +2465,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:75b087a69c-totals-Over@edgeline
-DTSTAMP:20261210T140627Z
+DTSTAMP:20261210T203559Z
 DTSTART:20261211T001000Z
 DTEND:20261211T031000Z
 SUMMARY:Over 5.5 -122 at DraftKings · Low
@@ -2437,17 +2480,17 @@ DESCRIPTION:NHL · Vegas Golden Knights @ Ottawa Senators · Thu Dec 10\, 7
  ks' prices\; for reference the market makes it 53.1%.\nWhat supports it:\n
  - Combined scoring 6 a game in Ottawa Senators's games\, 6.5 in Vegas Gold
  en Knights's (league average 6.4).\n- Projected total 6.3 against 5.5.\n- 
- A better price is now available: -120 at BetRivers.\n- A better price is a
- vailable now: -119 at Unibet.\nWhat could go wrong:\n- Scorers out: Warren
-  Foegele (LW)\, jaw\; William Eklund (LW)\, ankle. Fewer healthy scorers l
- eans under.\nVerdict: The game data lines up behind this side at this pric
- e.\nPrices: Unibet -119\, PointsBet -120\, FanDuel -122\, DraftKings -125\
- , BetRivers -125 and 3 more.\nFull breakdown: https://ajur21.github.io/edg
+ A better price is now available: -115 at BetOnline.ag.\n- A better price i
+ s available now: -115 at FanDuel.\nWhat could go wrong:\n- Scorers out: Wa
+ rren Foegele (LW)\, jaw\; William Eklund (LW)\, ankle. Fewer healthy score
+ rs leans under.\nVerdict: The game data lines up behind this side at this 
+ price.\nPrices: FanDuel -115\, ESPN BET -115\, Bovada -117\, DraftKings -1
+ 18\, BetMGM -118 and 5 more.\nFull breakdown: https://ajur21.github.io/edg
  eline-ai/picks.html#75b087a69c-totals-Over
 LOCATION:Canadian Tire Centre\, Ottawa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#75b087a69c-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261210T140627Z
+LAST-MODIFIED:20261210T203559Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2458,7 +2501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2710c71fe1-spreads-St-Louis-Blues@edgeline
-DTSTAMP:20261210T140627Z
+DTSTAMP:20261210T203559Z
 DTSTART:20261211T021000Z
 DTEND:20261211T051000Z
 SUMMARY:St Louis Blues +1.5 -200 at BetMGM · Medium
@@ -2479,20 +2522,128 @@ DESCRIPTION:NHL · St Louis Blues @ Utah Mammoth · Thu Dec 10\, 9:10 PM ET
  moth have Kailer Yamamoto (RW) listed day-to-day or questionable.\n- Proje
  cted margin +0.3 for St Louis Blues against +1.5.\nWhat could go wrong:\n-
   Home edge +0.2 for Utah Mammoth.\n- Utah Mammoth are rested (5 days).\nVe
- rdict: The game data lines up behind this side at this price.\nPrices: Bet
- MGM -200\, theScore Bet -215\, ESPN BET -215\, FanDuel -220\, DraftKings -
- 225 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pick
- s.html#2710c71fe1-spreads-St-Louis-Blues
+ rdict: The game data lines up behind this side at this price.\nPrices: ESP
+ N BET -200\, BetMGM -210\, Caesars -210\, Bovada -210\, FanDuel -215 and 3
+  more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#27
+ 10c71fe1-spreads-St-Louis-Blues
 LOCATION:Delta Center\, Salt Lake City
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2710c71fe1-spreads-St-L
  ouis-Blues
 CATEGORIES:NHL
-LAST-MODIFIED:20261210T140627Z
+LAST-MODIFIED:20261210T203559Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:St Louis Blues +1.5 -200 at BetMGM · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-10@edgeline
+DTSTAMP:20261210T203559Z
+DTSTART:20261211T021000Z
+DTEND:20261211T061000Z
+SUMMARY:Parlay lean of the day: 2 legs -124 at BetMGM
+DESCRIPTION:All legs priced at BetMGM. Fair 65.8%\, implied 55.4%\, EV +18.
+ 6% per unit.\n- NBA: Minnesota Timberwolves ML -450 · Minnesota Timberwol
+ ves @ Sacramento Kings\n- NHL: St Louis Blues +1.5 -210 · St Louis Blues 
+ @ Utah Mammoth\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks
+ .html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261210T203559Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs -124 at BetMGM
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ab300cf206-h2h-Minnesota-Timberwolves@edgeline
+DTSTAMP:20261210T203559Z
+DTSTART:20261211T031000Z
+DTEND:20261211T061000Z
+SUMMARY:Lean of the day: Minnesota Timberwolves ML -400 at BetRivers · Med
+ ium
+DESCRIPTION:NBA · Minnesota Timberwolves @ Sacramento Kings · Thu Dec 10\
+ , 10:10 PM ET\nMoneyline: Minnesota Timberwolves ML at -400 (BetRivers). O
+ ur probability 88.2% from game data\, the price implies 80.0%\, edge +8.2 
+ pts\, EV +10.2% per unit. Confidence: Medium.\nOur probability is 88.2%\, 
+ from the game data: this season's results and margins\, recent form\, rest
+ \, the injury report and home edge (projected margin -14.5 for the home si
+ de). BetRivers offers -400\, which implies only 80.0%. Its bar is 5.5 poin
+ ts: the model's own margin of error on this side\, with 22 games behind th
+ e thinner team (±3.52 points on the margin). It clears it by 2.7. Not gra
+ ded against other books' prices\; for reference the market makes it 78.8%.
+ \nWhat supports it:\n- Sacramento Kings rate -10.9 a game over 22 (2-20)\,
+  Minnesota Timberwolves +6.8 over 24 (18-6)\; last season -10 and +3.4 a g
+ ame.\n- Minnesota Timberwolves are rested (4 days).\n- Sacramento Kings wi
+ thout Zach LaVine (G)\, Jonathan Mogbo (F) (-1.9)\, out per the 3:30 PM ET
+  official report.\n- Projected margin +14.5 for Minnesota Timberwolves.\n-
+  A better price is available now: -385 at Unibet.\nWhat could go wrong:\n-
+  Minnesota Timberwolves trending: last five +5 vs +9.3 on the season.\n- H
+ ome edge +1.9 for Sacramento Kings.\n- Sacramento Kings are rested (4 days
+ ).\n- Minnesota Timberwolves without LaMelo Ball (G)\, Joan Beringer (F)\,
+  Jaylen Clark (G) (+3.2)\, out per the 3:30 PM ET official report.\nVerdic
+ t: The game data lines up behind this side at this price.\nPrices: Unibet 
+ -385\, BetRivers -400\, DraftKings -440\, FanDuel -450\, BetOnline.ag -450
+  and 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.h
+ tml#ab300cf206-h2h-Minnesota-Timberwolves
+LOCATION:Golden 1 Center\, Sacramento
+URL:https://ajur21.github.io/edgeline-ai/picks.html#ab300cf206-h2h-Minnesot
+ a-Timberwolves
+CATEGORIES:NBA
+LAST-MODIFIED:20261210T203559Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Minnesota Timberwolves ML -400 at BetRivers ·
+  Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4563ee0548-h2h-Calgary-Flames@edgeline
+DTSTAMP:20261210T203559Z
+DTSTART:20261212T001000Z
+DTEND:20261212T031000Z
+SUMMARY:Calgary Flames ML +160 at FanDuel · Low
+DESCRIPTION:NHL · Calgary Flames @ Philadelphia Flyers · Fri Dec 11\, 7:1
+ 0 PM ET\nMoneyline: Calgary Flames ML at +160 (FanDuel). Our probability 4
+ 5.8% from game data\, the price implies 38.5%\, edge +7.3 pts\, EV +19.1% 
+ per unit. Confidence: Lean.\nOur probability is 45.8%\, from the game data
+ : this season's results and margins\, recent form\, rest\, the injury repo
+ rt and home edge (projected margin +0.3 for the home side). FanDuel offers
+  +160\, which implies only 38.5%. Its bar is 6.6 points: the model's own m
+ argin of error on this side\, with 32 games behind the thinner team (±0.4
+  goals on the margin). It clears it by 0.7. Not graded against other books
+ ' prices\; for reference the market makes it 37.6%.\nWhat supports it:\n- 
+ Calgary Flames are rested (3 days).\n- Philadelphia Flyers without Dan Vla
+ dar (G) (-0.3).\n- Philadelphia Flyers have Porter Martone (RW) listed day
+ -to-day or questionable.\nWhat could go wrong:\n- Philadelphia Flyers rate
+  -0.4 a game over 33 (10-23)\, Calgary Flames -0.6 over 32 (13-19)\; last 
+ season +0.1 and -0.6 a game.\n- Calgary Flames trending: last five -1.8 vs
+  -1 on the season.\n- Home edge +0.2 for Philadelphia Flyers.\n- Philadelp
+ hia Flyers are rested (3 days).\n- Calgary Flames without Brennan Othmann 
+ (LW)\, Kevin Bahl (D) (+0.1).\n- Projected margin -0.3 for Calgary Flames.
+ \nVerdict: More working against this one than for it\; size down.\nPrices:
+  FanDuel +160\, BetRivers +155\, DraftKings +154\, BetMGM +154\, BetOnline
+ .ag +153 and 1 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai
+ /picks.html#4563ee0548-h2h-Calgary-Flames
+LOCATION:Xfinity Mobile Arena\, Philadelphia
+URL:https://ajur21.github.io/edgeline-ai/picks.html#4563ee0548-h2h-Calgary-
+ Flames
+CATEGORIES:NHL
+LAST-MODIFIED:20261210T203559Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Calgary Flames ML +160 at FanDuel · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

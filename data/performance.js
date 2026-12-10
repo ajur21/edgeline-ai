@@ -704,7 +704,7 @@ window.PERF_DATA = {
       "units": 36.05,
       "n": 116,
       "roi": 31.1,
-      "pending": 5,
+      "pending": 8,
       "since": "2026-11-05"
     },
     "price": {
