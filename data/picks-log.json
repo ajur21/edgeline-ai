@@ -64383,17 +64383,17 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 164,
-      "away": -198
+      "home": 170,
+      "away": -205
      },
-     "total": 6.5,
+     "total": 5.5,
      "totalOdds": {
-      "over": 105,
-      "under": -125
+      "over": -130,
+      "under": 110
      },
      "ml": {
-      "home": -135,
-      "away": 114
+      "home": -155,
+      "away": 130
      },
      "draw": null
     },
@@ -64422,6 +64422,12 @@
     "line": null,
     "odds": 114,
     "fair": 0.4486
+   },
+   {
+    "at": "2026-12-10T05:35:40.873Z",
+    "line": null,
+    "odds": 130,
+    "fair": 0.417
    }
   ],
   "dk": {
@@ -64433,11 +64439,11 @@
    },
    "now": {
     "line": null,
-    "odds": 114,
-    "fair": 0.448558885283451
+    "odds": 130,
+    "fair": 0.4170073589533933
    },
    "moved": "toward",
-   "label": "DraftKings opened +140, now +114"
+   "label": "DraftKings opened +140, now +130"
   },
   "mkt": {
    "book": "Market consensus",
@@ -64472,7 +64478,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 44.2% (+0.3 points against the best price). For reference only.",
-    "Market: DraftKings opened +140, now +114, moving toward this side since the open.",
+    "Market: DraftKings opened +140, now +130, moving toward this side since the open.",
     "Market: The market (5 books) opened +140, now +125, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Lightning Andrei Vasilevskiy · Bruins Jeremy Swayman.",
@@ -64809,8 +64815,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 170,
-      "away": -205
+      "home": 190,
+      "away": -230
      },
      "total": 6.5,
      "totalOdds": {
@@ -64848,6 +64854,12 @@
     "line": 1.5,
     "odds": -205,
     "fair": 0.6447
+   },
+   {
+    "at": "2026-12-10T05:35:40.873Z",
+    "line": 1.5,
+    "odds": -230,
+    "fair": 0.669
    }
   ],
   "dk": {
@@ -64859,11 +64871,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": -205,
-    "fair": 0.644729178800233
+    "odds": -230,
+    "fair": 0.6690070210631895
    },
    "moved": "toward",
-   "label": "DraftKings opened +1.5 (-198), now +1.5 (-205)"
+   "label": "DraftKings opened +1.5 (-198), now +1.5 (-230)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -64896,7 +64908,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 65.2% (-1.5 points against the best price). For reference only.",
-    "Market: DraftKings opened +1.5 (-198), now +1.5 (-205), moving toward this side since the open.",
+    "Market: DraftKings opened +1.5 (-198), now +1.5 (-230), moving toward this side since the open.",
     "Market: The market (5 books) opened 0 (+132), now 0 (+120), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Mammoth Karel Vejmelka · Blues Joel Hofer.",
@@ -65037,8 +65049,8 @@
    "Edge 5.4 points over the price, 2.4 past its bar of 3.0",
    "Market reference 47.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.07,
   "loggedAt": "2026-12-09T20:36:03.890Z",
   "availability": null,
   "current": {
@@ -65362,7 +65374,30 @@
    }
   ],
   "potd": "2026-12-09",
-  "potdAt": "2026-12-09T20:40:06.400Z"
+  "potdAt": "2026-12-09T20:40:06.400Z",
+  "result": "Win",
+  "score": "1-7",
+  "finalScore": {
+   "home": 7,
+   "away": 1
+  },
+  "gradedAt": "2026-12-10T05:35:40.873Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892891",
+   "line": 5.5,
+   "odds": -125,
+   "fair": null,
+   "moved": "away",
+   "open": {
+    "line": 5.5,
+    "odds": -135,
+    "fair": 0.5514
+   },
+   "samples": 1
+  },
+  "clv": null,
+  "lineMove": "away"
  },
  {
   "key": "fdc77c491b14b9cce2d565849c6b7bf9|totals|Under|6.5",
@@ -65580,8 +65615,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 136,
-      "away": -162
+      "home": 142,
+      "away": -170
      },
      "total": 6.5,
      "totalOdds": {
@@ -65915,8 +65950,8 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -175,
-      "away": 145
+      "home": -205,
+      "away": 170
      },
      "total": 5.5,
      "totalOdds": {
@@ -65954,6 +65989,12 @@
     "line": 1.5,
     "odds": -175,
     "fair": 0.6092
+   },
+   {
+    "at": "2026-12-10T05:35:40.873Z",
+    "line": 1.5,
+    "odds": -205,
+    "fair": 0.6447
    }
   ],
   "dk": {
@@ -65965,11 +66006,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": -175,
-    "fair": 0.6092362344582594
+    "odds": -205,
+    "fair": 0.644729178800233
    },
-   "moved": "away",
-   "label": "DraftKings opened +1.5 (-198), now +1.5 (-175)"
+   "moved": "toward",
+   "label": "DraftKings opened +1.5 (-198), now +1.5 (-205)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -66002,7 +66043,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 62.5% (-1.1 points against the best price). For reference only.",
-    "Market: DraftKings opened +1.5 (-198), now +1.5 (-175), moving against this side since the open.",
+    "Market: DraftKings opened +1.5 (-198), now +1.5 (-205), moving toward this side since the open.",
     "Market: The market (5 books) opened 0 (+142), now +1 (+100), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Jackets Cam Talbot · Wild Jesper Wallstedt.",
@@ -66253,8 +66294,8 @@
      },
      "total": 5.5,
      "totalOdds": {
-      "over": -122,
-      "under": 102
+      "over": -125,
+      "under": 105
      },
      "ml": {
       "home": -125,
@@ -66287,6 +66328,12 @@
     "line": 5.5,
     "odds": -122,
     "fair": 0.5261
+   },
+   {
+    "at": "2026-12-10T05:35:40.873Z",
+    "line": 5.5,
+    "odds": -125,
+    "fair": 0.5325
    }
   ],
   "dk": {
@@ -66298,11 +66345,11 @@
    },
    "now": {
     "line": 5.5,
-    "odds": -122,
-    "fair": 0.5260865852617197
+    "odds": -125,
+    "fair": 0.5324675324675325
    },
    "moved": "away",
-   "label": "DraftKings opened 5.5 (-130), now 5.5 (-122)"
+   "label": "DraftKings opened 5.5 (-130), now 5.5 (-125)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -66331,7 +66378,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 53.1% (-1.9 points against the best price). For reference only.",
-    "Market: DraftKings opened 5.5 (-130), now 5.5 (-122), moving against this side since the open.",
+    "Market: DraftKings opened 5.5 (-130), now 5.5 (-125), moving against this side since the open.",
     "Market: The market (5 books) opened 5.5 (-116), now 6 (+109), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Senators Linus Ullmark · Knights Carter Hart.",

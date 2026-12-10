@@ -2283,38 +2283,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d1338a5a4-totals-Over@edgeline
-DTSTAMP:20261209T203603Z
+DTSTAMP:20261210T053540Z
 DTSTART:20261210T001000Z
 DTEND:20261210T031000Z
-SUMMARY:Lean of the day: Over 6 +107 at BetOnline.ag · Medium
+SUMMARY:Over 6 +107 at BetOnline.ag · Won +1.07u
 DESCRIPTION:NHL · Detroit Red Wings @ New Jersey Devils · Wed Dec 9\, 7:1
- 0 PM ET\nTotal: Over 6 at +107 (BetOnline.ag). Our probability 53.7% from 
- game data\, the price implies 48.3%\, edge +5.4 pts\, EV +11.1% per unit. 
- Confidence: Medium.\nOur probability at 6 is 53.7%\, from the game data: t
- his season's results and margins\, recent form\, rest\, the injury report 
- and home edge (projected total 6.4). BetOnline.ag offers +107\, which impl
- ies only 48.3%. Its bar is 3.0 points (the floor: the model's own margin o
- f error here is smaller). It clears it by 2.4. Not graded against other bo
- oks' prices\; for reference the market makes it 47.8%.\nWhat supports it:\
- n- Combined scoring 7 a game in New Jersey Devils's games\, 5.6 in Detroit
-  Red Wings's (league average 6.4).\n- Projected total 6.4 against 6.\nWhat
-  could go wrong:\n- Scorers out: Evan Rodrigues (C)\, illness\; Cody Glass
-  (C)\, lower body\; Brett Pesce (D)\, neck and 7 more. Fewer healthy score
- rs leans under.\nVerdict: The game data lines up behind this side at this 
- price.\nPrices: BetOnline.ag +107\, Bovada +102\, BetMGM -105\, Caesars -1
- 05.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#1d133
- 8a5a4-totals-Over
+ 0 PM ET\nTotal: Over 6 at +107 (BetOnline.ag). Won +1.07u.\nFinal: 1-7\nTh
+ e line moved away the lean before close.\nRecord and every graded lean: ht
+ tps://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Prudential Center\, Newark
-URL:https://ajur21.github.io/edgeline-ai/picks.html#1d1338a5a4-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261209T203603Z
+LAST-MODIFIED:20261210T053540Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Over 6 +107 at BetOnline.ag · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ef46f626f7-h2h-Boston-Bruins@edgeline

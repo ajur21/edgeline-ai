@@ -2,17 +2,17 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "windowDays": 30,
   "record": {
-    "wins": 62,
+    "wins": 63,
     "losses": 52,
     "pushes": 1
   },
-  "units": 34.98,
-  "roi": 30.4,
+  "units": 36.05,
+  "roi": 31.1,
   "avgEdge": 8.2,
-  "graded": 115,
+  "graded": 116,
   "daily": [
     {
       "date": "2026-11-10",
@@ -125,13 +125,17 @@ window.PERF_DATA = {
     {
       "date": "2026-12-08",
       "units": 34.98
+    },
+    {
+      "date": "2026-12-09",
+      "units": 36.05
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 16.51,
-      "record": "39-27"
+      "units": 17.58,
+      "record": "40-27"
     },
     {
       "sport": "NBA",
@@ -150,6 +154,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-09",
+      "sport": "NHL",
+      "event": "Detroit Red Wings @ New Jersey Devils",
+      "pick": "Over 6",
+      "odds": 107,
+      "result": "Win",
+      "units": 1.07,
+      "clv": null,
+      "closeOdds": -125,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
     {
       "date": "2026-12-08",
       "sport": "NHL",
@@ -310,21 +329,6 @@ window.PERF_DATA = {
       "units": 1.36,
       "clv": -0.0197,
       "closeOdds": 130,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-05",
-      "sport": "NHL",
-      "event": "Utah Mammoth @ Los Angeles Kings",
-      "pick": "Los Angeles Kings ML",
-      "odds": -105,
-      "result": "Win",
-      "units": 0.95,
-      "clv": -0.023,
-      "closeOdds": -105,
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
@@ -555,16 +559,33 @@ window.PERF_DATA = {
       "wins": 1,
       "losses": 0,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-09",
+      "units": 1.07,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0
     }
   ],
   "potd": {
-    "wins": 13,
+    "wins": 14,
     "losses": 13,
     "pushes": 0,
-    "units": -1.73,
-    "n": 26,
+    "units": -0.66,
+    "n": 27,
     "props": 11,
     "recent": [
+      {
+        "date": "2026-12-09",
+        "kind": "lean",
+        "sport": "NHL",
+        "event": "Detroit Red Wings @ New Jersey Devils",
+        "pick": "Over 6",
+        "odds": 107,
+        "result": "Win",
+        "units": 1.07
+      },
       {
         "date": "2026-12-08",
         "kind": "prop",
@@ -654,16 +675,6 @@ window.PERF_DATA = {
         "odds": -127,
         "result": "Win",
         "units": 0.79
-      },
-      {
-        "date": "2026-11-27",
-        "kind": "lean",
-        "sport": "NHL",
-        "event": "Utah Mammoth @ Nashville Predators",
-        "pick": "Nashville Predators ML",
-        "odds": 100,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
@@ -679,21 +690,21 @@ window.PERF_DATA = {
     "avg": -0.77,
     "beat": 38,
     "beatPct": 36.5,
-    "graded": 115,
+    "graded": 116,
     "lineToward": 2,
-    "lineAway": 9,
-    "espnCloses": 115,
+    "lineAway": 10,
+    "espnCloses": 116,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 62,
+      "wins": 63,
       "losses": 52,
       "pushes": 1,
-      "units": 34.98,
-      "n": 115,
-      "roi": 30.4,
-      "pending": 6,
+      "units": 36.05,
+      "n": 116,
+      "roi": 31.1,
+      "pending": 5,
       "since": "2026-11-05"
     },
     "price": {
