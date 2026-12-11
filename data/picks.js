@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-10T20:35:59.154Z",
-  "trackedAt": "2026-12-11T07:31:15.304Z",
+  "generatedAt": "2026-12-11T14:06:26.285Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-11T14:08:28.957Z",
     "last": {
       "play": {
         "date": "2026-12-10",
@@ -56,14 +55,17 @@ window.PICKS_DATA = {
       "odds": 160,
       "book": "FanDuel",
       "prices": {
-        "DraftKings": 154,
-        "FanDuel": 160,
+        "DraftKings": 160,
+        "FanDuel": 158,
         "BetRivers": 155,
-        "BetMGM": 154,
+        "BetMGM": 155,
         "BetOnline.ag": 153,
-        "Caesars": 150
+        "Caesars": 150,
+        "Bovada": 170,
+        "ESPN BET": 160,
+        "PointsBet": 150
       },
-      "pricesAt": "2026-12-10T20:35:59.154Z",
+      "pricesAt": "2026-12-11T14:06:26.285Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.4579,
@@ -123,7 +125,8 @@ window.PICKS_DATA = {
         "support": [
           "Calgary Flames are rested (3 days).",
           "Philadelphia Flyers without Dan Vladar (G) (-0.3).",
-          "Philadelphia Flyers have Porter Martone (RW) listed day-to-day or questionable."
+          "Philadelphia Flyers have Porter Martone (RW) listed day-to-day or questionable.",
+          "A better price is available now: +170 at Bovada."
         ],
         "risks": [
           "Philadelphia Flyers rate -0.4 a game over 33 (10-23), Calgary Flames -0.6 over 32 (13-19); last season +0.1 and -0.6 a game.",
@@ -131,14 +134,17 @@ window.PICKS_DATA = {
           "Home edge +0.2 for Philadelphia Flyers.",
           "Philadelphia Flyers are rested (3 days).",
           "Calgary Flames without Brennan Othmann (LW), Kevin Bahl (D) (+0.1).",
-          "Projected margin -0.3 for Calgary Flames."
+          "Projected margin -0.3 for Calgary Flames.",
+          "At current prices our edge is 4.4 points, under its bar of 6.5 points; the pick stays posted and is graded at the price it was posted at."
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 37.6% (-0.9 points against the best price). For reference only.",
-          "Market: The market (4 books) opened +166, now +165, the consensus moving toward this side since the open.",
+          "Market: the sharp line has moved away since it was logged (37.6% → 35.7%).",
+          "Market: DraftKings opened +154, now +160, moving against this side since the open.",
+          "Market: The market (7 books) opened +166, now +170, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Flyers Joseph Woll · Flames Devin Cooley.",
-          "Records: Calgary Flames 13-17-2 · Philadelphia Flyers 10-17-6 · Xfinity Mobile Arena, Philadelphia."
+          "Records: Calgary Flames 14-17-2 · Philadelphia Flyers 10-17-6 · Xfinity Mobile Arena, Philadelphia."
         ],
         "verdict": "More working against this one than for it; size down."
       },
@@ -153,9 +159,9 @@ window.PICKS_DATA = {
             "away": "5-10-3"
           },
           "Calgary Flames": {
-            "overall": "13-17-2",
+            "overall": "14-17-2",
             "home": "7-8-1",
-            "away": "6-9-1"
+            "away": "7-9-1"
           }
         },
         "probables": {
@@ -187,18 +193,6 @@ window.PICKS_DATA = {
               "returnDate": "2027-01-03",
               "date": "2026-12-07T16:44Z",
               "note": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday."
-            },
-            {
-              "name": "Nikita Grebenkin",
-              "pos": "RW",
-              "athleteId": "5188490",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5188490.png",
-              "status": "Injured Reserve",
-              "type": "Back",
-              "detail": "",
-              "returnDate": "2027-02-13",
-              "date": "2026-10-10T16:58Z",
-              "note": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
             }
           ],
           "Calgary Flames": [
@@ -248,10 +242,10 @@ window.PICKS_DATA = {
             "gamesLast7": 2
           },
           "Calgary Flames": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-09",
-            "gamesLast7": 2
+            "restDays": 1,
+            "b2b": true,
+            "lastGame": "2026-12-11",
+            "gamesLast7": 3
           }
         },
         "weather": null,
@@ -261,8 +255,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 142,
-              "away": -170
+              "home": 136,
+              "away": -162
             },
             "total": 5.5,
             "totalOdds": {
@@ -270,8 +264,8 @@ window.PICKS_DATA = {
               "under": 110
             },
             "ml": {
-              "home": -185,
-              "away": 154
+              "home": -192,
+              "away": 160
             },
             "draw": null
           },
@@ -294,7 +288,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 160,
+        "loggedFair": 0.4579,
+        "currentOdds": 170,
+        "currentBook": "Bovada",
+        "currentFair": 0.357,
+        "currentEdge": 0.0444,
+        "checkedAt": "2026-12-11T14:06:26.285Z",
+        "history": [
+          {
+            "at": "2026-12-10T20:35:59.154Z",
+            "odds": 160,
+            "fair": 0.3757
+          },
+          {
+            "at": "2026-12-11T14:06:26.285Z",
+            "odds": 170,
+            "fair": 0.357
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -304,11 +318,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 154,
-          "fair": 0.3775334481388264
+          "odds": 160,
+          "fair": 0.3690596562184025
         },
-        "moved": null,
-        "label": "DraftKings opened +154, now +154"
+        "moved": "away",
+        "label": "DraftKings opened +154, now +160"
       },
       "dkHistory": [
         {
@@ -316,38 +330,44 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 154,
           "fair": 0.3775
+        },
+        {
+          "at": "2026-12-11T14:06:26.285Z",
+          "line": null,
+          "odds": 160,
+          "fair": 0.3691
         }
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 4,
+        "n": 7,
         "open": {
           "line": null,
           "odds": 166
         },
         "now": {
           "line": null,
-          "odds": 165
+          "odds": 170
         },
-        "moved": "toward",
-        "label": "The market (4 books) opened +166, now +165"
+        "moved": "away",
+        "label": "The market (7 books) opened +166, now +170"
       },
       "sgo": {
-        "at": "2026-12-10T20:35:59.154Z",
-        "n": 4,
+        "at": "2026-12-11T14:06:26.285Z",
+        "n": 7,
         "best": {
-          "book": "FanDuel",
-          "odds": 160
+          "book": "Bovada",
+          "odds": 170
         },
-        "fair": 0.3753,
-        "vendorFair": 0.3774,
+        "fair": 0.3722,
+        "vendorFair": 0.3704,
         "open": {
           "line": null,
           "odds": 166
         },
         "now": {
           "line": null,
-          "odds": 165
+          "odds": 170
         }
       },
       "sgoHistory": [
@@ -359,6 +379,15 @@ window.PICKS_DATA = {
           "odds": 165,
           "best": 160,
           "n": 4
+        },
+        {
+          "at": "2026-12-11T14:06:26.285Z",
+          "fair": 0.3722,
+          "vendorFair": 0.3704,
+          "line": null,
+          "odds": 170,
+          "best": 170,
+          "n": 7
         }
       ],
       "status": "pending",
@@ -377,8 +406,15 @@ window.PICKS_DATA = {
         "gp": 32,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-11T14:06:26.285Z",
+        "odds": 170,
+        "book": "Bovada",
+        "modelProb": 0.4148,
+        "edge": 0.0444,
+        "bar": 0.0648
+      },
+      "standing": "below",
       "availability": null
     },
     {
