@@ -2281,24 +2281,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:0127f11f2b-h2h-Detroit-Pistons@edgeline
-DTSTAMP:20261211T073115Z
-DTSTART:20261211T001000Z
-DTEND:20261211T031000Z
-SUMMARY:Detroit Pistons ML +161 at BetOnline.ag · Won +1.61u
-DESCRIPTION:NBA · Detroit Pistons @ Philadelphia 76ers · Thu Dec 10\, 7:1
- 0 PM ET\nMoneyline: Detroit Pistons ML at +161 (BetOnline.ag). Won +1.61u.
- \nFinal: 110-93\nClosing line value: -1.2 pts (closed +159\, DraftKings cl
- ose (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgel
- ine-ai/performance.html
-LOCATION:Xfinity Mobile Arena\, Philadelphia
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NBA
-LAST-MODIFIED:20261211T073115Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ef46f626f7-h2h-Boston-Bruins@edgeline
 DTSTAMP:20261211T073115Z
 DTSTART:20261211T001000Z
@@ -2310,24 +2292,6 @@ DESCRIPTION:NHL · Boston Bruins @ Tampa Bay Lightning · Thu Dec 10\, 7:10
  )).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/pe
  rformance.html
 LOCATION:Benchmark International Arena\, Tampa
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261211T073115Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1b64dc41da-spreads-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261211T073115Z
-DTSTART:20261211T001000Z
-DTEND:20261211T031000Z
-SUMMARY:Columbus Blue Jackets +1.5 -175 at DraftKings · Won +0.57u
-DESCRIPTION:NHL · Minnesota Wild @ Columbus Blue Jackets · Thu Dec 10\, 7
- :10 PM ET\nPuck line: Columbus Blue Jackets +1.5 at -175 (DraftKings). Won
-  +0.57u.\nFinal: 4-7\nClosing line value: +2.7 pts (closed -225\, DraftKin
- gs close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/
- edgeline-ai/performance.html
-LOCATION:Nationwide Arena\, Columbus
 URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
 LAST-MODIFIED:20261211T073115Z
@@ -2353,6 +2317,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1b64dc41da-spreads-Columbus-Blue-Jackets@edgeline
+DTSTAMP:20261211T073115Z
+DTSTART:20261211T001000Z
+DTEND:20261211T031000Z
+SUMMARY:Columbus Blue Jackets +1.5 -175 at DraftKings · Won +0.57u
+DESCRIPTION:NHL · Minnesota Wild @ Columbus Blue Jackets · Thu Dec 10\, 7
+ :10 PM ET\nPuck line: Columbus Blue Jackets +1.5 at -175 (DraftKings). Won
+  +0.57u.\nFinal: 4-7\nClosing line value: +2.7 pts (closed -225\, DraftKin
+ gs close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/
+ edgeline-ai/performance.html
+LOCATION:Nationwide Arena\, Columbus
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:NHL
+LAST-MODIFIED:20261211T073115Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:75b087a69c-totals-Over@edgeline
 DTSTAMP:20261211T073115Z
 DTSTART:20261211T001000Z
@@ -2366,6 +2348,24 @@ DESCRIPTION:NHL · Vegas Golden Knights @ Ottawa Senators · Thu Dec 10\, 7
 LOCATION:Canadian Tire Centre\, Ottawa
 URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
+LAST-MODIFIED:20261211T073115Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0127f11f2b-h2h-Detroit-Pistons@edgeline
+DTSTAMP:20261211T073115Z
+DTSTART:20261211T001000Z
+DTEND:20261211T031000Z
+SUMMARY:Detroit Pistons ML +161 at BetOnline.ag · Won +1.61u
+DESCRIPTION:NBA · Detroit Pistons @ Philadelphia 76ers · Thu Dec 10\, 7:1
+ 0 PM ET\nMoneyline: Detroit Pistons ML at +161 (BetOnline.ag). Won +1.61u.
+ \nFinal: 110-93\nClosing line value: -1.2 pts (closed +159\, DraftKings cl
+ ose (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgel
+ ine-ai/performance.html
+LOCATION:Xfinity Mobile Arena\, Philadelphia
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:NBA
 LAST-MODIFIED:20261211T073115Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2408,7 +2408,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4563ee0548-h2h-Calgary-Flames@edgeline
-DTSTAMP:20261211T141948Z
+DTSTAMP:20261211T203042Z
 DTSTART:20261212T001000Z
 DTEND:20261212T031000Z
 SUMMARY:Calgary Flames ML +160 at FanDuel · Low
@@ -2424,29 +2424,273 @@ DESCRIPTION:NHL · Calgary Flames @ Philadelphia Flyers · Fri Dec 11\, 7:1
  ' prices\; for reference the market makes it 37.6%.\nWhat supports it:\n- 
  Calgary Flames are rested (3 days).\n- Philadelphia Flyers without Dan Vla
  dar (G) (-0.3).\n- Philadelphia Flyers have Porter Martone (RW) listed day
- -to-day or questionable.\n- A better price is available now: +170 at Bovad
- a.\nWhat could go wrong:\n- Philadelphia Flyers rate -0.4 a game over 33 (
- 10-23)\, Calgary Flames -0.6 over 32 (13-19)\; last season +0.1 and -0.6 a
-  game.\n- Calgary Flames trending: last five -1.8 vs -1 on the season.\n- 
- Home edge +0.2 for Philadelphia Flyers.\n- Philadelphia Flyers are rested 
- (3 days).\n- Calgary Flames without Brennan Othmann (LW)\, Kevin Bahl (D) 
- (+0.1).\n- Projected margin -0.3 for Calgary Flames.\n- At current prices 
- our edge is 4.4 points\, under its bar of 6.5 points\; the pick stays post
- ed and is graded at the price it was posted at.\nVerdict: More working aga
- inst this one than for it\; size down.\nPrices: Bovada +170\, DraftKings +
- 160\, ESPN BET +160\, FanDuel +158\, BetRivers +155 and 4 more.\nFull brea
- kdown: https://ajur21.github.io/edgeline-ai/picks.html#4563ee0548-h2h-Calg
- ary-Flames
+ -to-day or questionable.\n- A better price is available now: +170 at Draft
+ Kings.\nWhat could go wrong:\n- Philadelphia Flyers rate -0.4 a game over 
+ 33 (10-23)\, Calgary Flames -0.6 over 32 (13-19)\; last season +0.1 and -0
+ .6 a game.\n- Calgary Flames trending: last five -1.8 vs -1 on the season.
+ \n- Home edge +0.2 for Philadelphia Flyers.\n- Philadelphia Flyers are res
+ ted (3 days).\n- Calgary Flames without Brennan Othmann (LW)\, Kevin Bahl 
+ (D) (+0.1).\n- Projected margin -0.3 for Calgary Flames.\n- At current pri
+ ces our edge is 5.5 points\, under its bar of 6.5 points\; the pick stays 
+ posted and is graded at the price it was posted at.\nVerdict: More working
+  against this one than for it\; size down.\nPrices: DraftKings +170\, BetM
+ GM +170\, Bovada +170\, ESPN BET +165\, PointsBet +165 and 4 more.\nFull b
+ reakdown: https://ajur21.github.io/edgeline-ai/picks.html#4563ee0548-h2h-C
+ algary-Flames
 LOCATION:Xfinity Mobile Arena\, Philadelphia
 URL:https://ajur21.github.io/edgeline-ai/picks.html#4563ee0548-h2h-Calgary-
  Flames
 CATEGORIES:NHL
-LAST-MODIFIED:20261211T141948Z
+LAST-MODIFIED:20261211T203042Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Calgary Flames ML +160 at FanDuel · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prop-NBA-401909456-4845367-pts-over-16.5@edgeline
+DTSTAMP:20261211T203411Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
+SUMMARY:Lean of the day: Stephon Castle over 16.5 points -105 at BetMGM · 
+ Medium
+DESCRIPTION:NBA · San Antonio Spurs @ Boston Celtics · Fri Dec 11\, 8:00 
+ PM ET\nPlayer prop: Stephon Castle over 16.5 points at -105 (BetMGM). Our 
+ chance 54.3% (the model's own 69.7%\, cut to the 22% of an edge that grade
+ d props have borne out)\, the price implies 51.2%\, EV +6.0% per unit. Gra
+ de: Medium.\n- Cleared 16.5 in 8 of the last 10\n- Projects 20.5 (last 5: 
+ 20.8\, last 10: 20.2\, season: 17.6)\n- Minutes up: 33.8 last 5 vs 30.9 se
+ ason\nEvery prop\, ranked: https://ajur21.github.io/edgeline-ai/props.html
+URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+CATEGORIES:NBA,Prop
+LAST-MODIFIED:20261211T203411Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Stephon Castle over 16.5 points -105 at BetMGM
+  · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f104e29ae-totals-Under@edgeline
+DTSTAMP:20261211T203042Z
+DTSTART:20261212T173000Z
+DTEND:20261212T203000Z
+SUMMARY:Under 3.5 goals -130 at Bovada · Medium
+DESCRIPTION:Soccer · Manchester City vs. Chelsea · Sat Dec 12\, 12:30 PM 
+ ET\nTotal: Under 3.5 goals at -130 (Bovada). Our probability 64.7% from ga
+ me data\, the price implies 56.5%\, edge +8.2 pts\, EV +14.5% per unit. Co
+ nfidence: Medium.\nOur probability at 3.5 is 64.7%\, from the game data: t
+ his season's results and margins\, recent form\, rest\, the injury report 
+ and home edge (projected total 3). Bovada offers -130\, which implies only
+  56.5%. Its bar is 4.1 points: the model's own margin of error on this sid
+ e\, with 14 games behind the thinner team (±0.17 goals on the total). It 
+ clears it by 4.1. Not graded against other books' prices\; for reference t
+ he market makes it 54.7%.\nWhat supports it:\n- Combined scoring 3.1 a gam
+ e in Manchester City's games\, 3.6 in Chelsea's (league average 2.8).\n- P
+ rojected total 3 against 3.5.\n- Weather at kickoff: Overcast\, 49°F\, wi
+ nd 8 mph\, 86% rain. Wind\, rain or cold suppresses scoring.\nVerdict: The
+  game data lines up behind this side at this price.\nPrices: Bovada -130\,
+  BetOnline.ag -135\, BetMGM -140\, BetRivers -143.\nFull breakdown: https:
+ //ajur21.github.io/edgeline-ai/picks.html#6f104e29ae-totals-Under
+LOCATION:Etihad Stadium\, Manchester
+URL:https://ajur21.github.io/edgeline-ai/picks.html#6f104e29ae-totals-Under
+CATEGORIES:Soccer
+LAST-MODIFIED:20261211T203042Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 3.5 goals -130 at Bovada · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25ac7d9752-h2h-Columbus-Blue-Jackets@edgeline
+DTSTAMP:20261211T203042Z
+DTSTART:20261212T181000Z
+DTEND:20261212T211000Z
+SUMMARY:Columbus Blue Jackets ML +109 at BetOnline.ag · High
+DESCRIPTION:NHL · Montréal Canadiens @ Columbus Blue Jackets · Sat Dec 1
+ 2\, 1:10 PM ET\nMoneyline: Columbus Blue Jackets ML at +109 (BetOnline.ag)
+ . Our probability 60.1% from game data\, the price implies 47.8%\, edge +1
+ 2.3 pts\, EV +25.7% per unit. Confidence: High.\nOur probability is 60.1%\
+ , from the game data: this season's results and margins\, recent form\, re
+ st\, the injury report and home edge (projected margin +0.6 for the home s
+ ide). BetOnline.ag offers +109\, which implies only 47.8%. Its bar is 6.5 
+ points: the model's own margin of error on this side\, with 29 games behin
+ d the thinner team (±0.4 goals on the margin). It clears it by 5.7. Not g
+ raded against other books' prices\; for reference the market makes it 46.5
+ %.\nWhat supports it:\n- Columbus Blue Jackets rate -0.1 a game over 29 (1
+ 4-15)\, Montréal Canadiens -0.1 over 33 (15-18)\; last season 0 and +0.3 
+ a game.\n- Columbus Blue Jackets trending: last five +1.6 vs -0.3 on the s
+ eason.\n- Home edge +0.2 for Columbus Blue Jackets.\n- Montréal Canadiens
+  without Kaiden Guhle (D)\, Zack Bolduc (RW)\, Chris Kreider (LW) (+0.3).\
+ n- Montréal Canadiens have Alexandre Texier (LW)\, David Reinbacher (D) l
+ isted day-to-day or questionable.\n- Projected margin +0.6 for Columbus Bl
+ ue Jackets.\nVerdict: The game data lines up behind this side at this pric
+ e.\nPrices: BetOnline.ag +109\, DraftKings +105\, Bovada +105\, BetMGM +10
+ 5\, FanDuel +105 and 3 more.\nFull breakdown: https://ajur21.github.io/edg
+ eline-ai/picks.html#25ac7d9752-h2h-Columbus-Blue-Jackets
+LOCATION:Nationwide Arena\, Columbus
+URL:https://ajur21.github.io/edgeline-ai/picks.html#25ac7d9752-h2h-Columbus
+ -Blue-Jackets
+CATEGORIES:NHL
+LAST-MODIFIED:20261211T203042Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Columbus Blue Jackets ML +109 at BetOnline.ag · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:841609ac3b-spreads-Pittsburgh-Penguins@edgeline
+DTSTAMP:20261211T203042Z
+DTSTART:20261212T204000Z
+DTEND:20261212T234000Z
+SUMMARY:Pittsburgh Penguins +1.5 -175 at BetMGM · Low
+DESCRIPTION:NHL · Pittsburgh Penguins @ Tampa Bay Lightning · Sat Dec 12\
+ , 3:40 PM ET\nPuck line: Pittsburgh Penguins +1.5 at -175 (BetMGM). Our pr
+ obability 69.6% from game data\, the price implies 63.6%\, edge +5.9 pts\,
+  EV +9.3% per unit. Confidence: Lean.\nOur probability at +1.5 is 69.6%\, 
+ from the game data: this season's results and margins\, recent form\, rest
+ \, the injury report and home edge (projected margin +0.1 for the home sid
+ e). BetMGM offers -175\, which implies only 63.6%. Its bar is 5.5 points: 
+ the model's own margin of error on this side\, with 30 games behind the th
+ inner team (±0.4 goals on the margin). It clears it by 0.4. Not graded ag
+ ainst other books' prices\; for reference the market makes it 63.1%.\nWhat
+  supports it:\n- Tampa Bay Lightning trending: last five -1.4 vs +0.1 on t
+ he season.\n- Tampa Bay Lightning without Nikita Kucherov (RW)\, Anthony C
+ irelli (C)\, Sam O'Reilly (RW) and 4 more (-0.6).\nWhat could go wrong:\n-
+  Tampa Bay Lightning rate +0.1 a game over 30 (17-13)\, Pittsburgh Penguin
+ s -0.2 over 32 (12-20)\; last season +0.7 and +0.3 a game.\n- Home edge +0
+ .2 for Tampa Bay Lightning.\n- Pittsburgh Penguins without Egor Chinakhov 
+ (RW) (+0.1).\n- Pittsburgh Penguins have Trevor van Riemsdyk (D) listed da
+ y-to-day or questionable.\n- Projected margin -0.1 for Pittsburgh Penguins
+  against +1.5.\nVerdict: More working against this one than for it\; size 
+ down.\nPrices: BetMGM -175\, DraftKings -185\, FanDuel -188\, BetRivers -1
+ 90\, Bovada -190 and 1 more.\nFull breakdown: https://ajur21.github.io/edg
+ eline-ai/picks.html#841609ac3b-spreads-Pittsburgh-Penguins
+LOCATION:Benchmark International Arena\, Tampa
+URL:https://ajur21.github.io/edgeline-ai/picks.html#841609ac3b-spreads-Pitt
+ sburgh-Penguins
+CATEGORIES:NHL
+LAST-MODIFIED:20261211T203042Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pittsburgh Penguins +1.5 -175 at BetMGM · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d9795ac995-totals-Over@edgeline
+DTSTAMP:20261211T203042Z
+DTSTART:20261212T233000Z
+DTEND:20261213T023000Z
+SUMMARY:Over 2.5 goals -136 at BetOnline.ag · Medium
+DESCRIPTION:Soccer · New England Revolution vs. Charlotte FC · Sat Dec 12
+ \, 6:30 PM ET\nTotal: Over 2.5 goals at -136 (BetOnline.ag). Our probabili
+ ty 64.5% from game data\, the price implies 57.6%\, edge +6.9 pts\, EV +12
+ .0% per unit. Confidence: Medium.\nOur probability at 2.5 is 64.5%\, from 
+ the game data: this season's results and margins\, recent form\, rest\, th
+ e injury report and home edge (projected total 3.2). BetOnline.ag offers -
+ 136\, which implies only 57.6%. Its bar is 3.6 points: the model's own mar
+ gin of error on this side\, with 37 games behind the thinner team (±0.17 
+ goals on the total). It clears it by 3.3. Not graded against other books' 
+ prices\; for reference the market makes it 55.4%.\nWhat supports it:\n- Co
+ mbined scoring 2.9 a game in New England Revolution's games\, 3.4 in Charl
+ otte FC's (league average 3.2).\n- Projected total 3.2 against 2.5.\nVerdi
+ ct: The game data lines up behind this side at this price.\nPrices: BetOnl
+ ine.ag -136\, BetRivers -148\, BetMGM -160.\nFull breakdown: https://ajur2
+ 1.github.io/edgeline-ai/picks.html#d9795ac995-totals-Over
+LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
+URL:https://ajur21.github.io/edgeline-ai/picks.html#d9795ac995-totals-Over
+CATEGORIES:Soccer
+LAST-MODIFIED:20261211T203042Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 2.5 goals -136 at BetOnline.ag · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9b364c91ba-totals-Over@edgeline
+DTSTAMP:20261211T203042Z
+DTSTART:20261213T001000Z
+DTEND:20261213T031000Z
+SUMMARY:Over 6 +104 at BetOnline.ag · Low
+DESCRIPTION:NHL · Edmonton Oilers @ Ottawa Senators · Sat Dec 12\, 7:10 P
+ M ET\nTotal: Over 6 at +104 (BetOnline.ag). Our probability 53.7% from gam
+ e data\, the price implies 49.0%\, edge +4.7 pts\, EV +9.5% per unit. Conf
+ idence: Lean.\nOur probability at 6 is 53.7%\, from the game data: this se
+ ason's results and margins\, recent form\, rest\, the injury report and ho
+ me edge (projected total 6.4). BetOnline.ag offers +104\, which implies on
+ ly 49.0%. Its bar is 3.0 points (the floor: the model's own margin of erro
+ r here is smaller). It clears it by 1.7. Not graded against other books' p
+ rices\; for reference the market makes it 47.9%.\nWhat supports it:\n- Com
+ bined scoring 6 a game in Ottawa Senators's games\, 6.6 in Edmonton Oilers
+ 's (league average 6.4).\n- Projected total 6.4 against 6.\nWhat could go 
+ wrong:\n- Scorers out: Warren Foegele (LW)\, jaw\; William Eklund (LW)\, a
+ nkle\; Mattias Janmark (C)\, undisclosed and 3 more. Fewer healthy scorers
+  leans under.\nVerdict: The game data lines up behind this side at this pr
+ ice.\nPrices: BetOnline.ag +104\, Bovada +102\, Caesars -104\, BetMGM -105
+ .\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#9b364c9
+ 1ba-totals-Over
+LOCATION:Canadian Tire Centre\, Ottawa
+URL:https://ajur21.github.io/edgeline-ai/picks.html#9b364c91ba-totals-Over
+CATEGORIES:NHL
+LAST-MODIFIED:20261211T203042Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 6 +104 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87338bd471-totals-Over@edgeline
+DTSTAMP:20261211T203042Z
+DTSTART:20261213T011000Z
+DTEND:20261213T041000Z
+SUMMARY:Over 5.5 -114 at FanDuel · Low
+DESCRIPTION:NHL · St Louis Blues @ Dallas Stars · Sat Dec 12\, 8:10 PM ET
+ \nTotal: Over 5.5 at -114 (FanDuel). Our probability 57.3% from game data\
+ , the price implies 53.3%\, edge +4.0 pts\, EV +7.5% per unit. Confidence:
+  Lean.\nOur probability at 5.5 is 57.3%\, from the game data: this season'
+ s results and margins\, recent form\, rest\, the injury report and home ed
+ ge (projected total 6.3). FanDuel offers -114\, which implies only 53.3%. 
+ Its bar is 3.0 points (the floor: the model's own margin of error here is 
+ smaller). It clears it by 1.0. Not graded against other books' prices\; fo
+ r reference the market makes it 52.1%.\nWhat supports it:\n- Combined scor
+ ing 5.6 a game in Dallas Stars's games\, 6.4 in St Louis Blues's (league a
+ verage 6.4).\n- Projected total 6.3 against 5.5.\nWhat could go wrong:\n- 
+ Scorers out: Kyle Capobianco (D)\, leg\; Radek Faksa (C)\, lower body\; Ma
+ tt Duchene (C)\, abdomen and 3 more. Fewer healthy scorers leans under.\nV
+ erdict: The game data lines up behind this side at this price.\nPrices: Fa
+ nDuel -114\, BetMGM -115\, DraftKings -120\, BetOnline.ag -120\, Bovada -1
+ 20 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks
+ .html#87338bd471-totals-Over
+LOCATION:American Airlines Center\, Dallas
+URL:https://ajur21.github.io/edgeline-ai/picks.html#87338bd471-totals-Over
+CATEGORIES:NHL
+LAST-MODIFIED:20261211T203042Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 5.5 -114 at FanDuel · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
