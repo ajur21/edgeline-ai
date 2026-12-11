@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-11T14:06:26.285Z",
+  "trackedAt": "2026-12-11T14:19:48.467Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -65,7 +66,7 @@ window.PICKS_DATA = {
         "ESPN BET": 160,
         "PointsBet": 150
       },
-      "pricesAt": "2026-12-11T14:06:26.285Z",
+      "pricesAt": "2026-12-11T14:19:48.467Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.4579,
@@ -141,7 +142,7 @@ window.PICKS_DATA = {
           "Where the market sits: the de-vigged consensus of 5 books makes this side 37.6% (-0.9 points against the best price). For reference only.",
           "Market: the sharp line has moved away since it was logged (37.6% → 35.7%).",
           "Market: DraftKings opened +154, now +160, moving against this side since the open.",
-          "Market: The market (7 books) opened +166, now +170, the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened +166, now +169, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Flyers Joseph Woll · Flames Devin Cooley.",
           "Records: Calgary Flames 14-17-2 · Philadelphia Flyers 10-17-6 · Xfinity Mobile Arena, Philadelphia."
@@ -347,27 +348,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 170
+          "odds": 169
         },
         "moved": "away",
-        "label": "The market (7 books) opened +166, now +170"
+        "label": "The market (7 books) opened +166, now +169"
       },
       "sgo": {
-        "at": "2026-12-11T14:06:26.285Z",
+        "at": "2026-12-11T14:19:48.467Z",
         "n": 7,
         "best": {
           "book": "Bovada",
           "odds": 170
         },
         "fair": 0.3722,
-        "vendorFair": 0.3704,
+        "vendorFair": 0.3717,
         "open": {
           "line": null,
           "odds": 166
         },
         "now": {
           "line": null,
-          "odds": 170
+          "odds": 169
         }
       },
       "sgoHistory": [
@@ -386,6 +387,15 @@ window.PICKS_DATA = {
           "vendorFair": 0.3704,
           "line": null,
           "odds": 170,
+          "best": 170,
+          "n": 7
+        },
+        {
+          "at": "2026-12-11T14:19:48.467Z",
+          "fair": 0.3722,
+          "vendorFair": 0.3717,
+          "line": null,
+          "odds": 169,
           "best": 170,
           "n": 7
         }
