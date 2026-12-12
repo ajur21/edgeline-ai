@@ -2395,7 +2395,7 @@ UID:6f104e29ae-totals-Under@edgeline
 DTSTAMP:20261211T203042Z
 DTSTART:20261212T173000Z
 DTEND:20261212T203000Z
-SUMMARY:Under 3.5 goals -130 at Bovada · Medium
+SUMMARY:Lean of the day: Under 3.5 goals -130 at Bovada · Medium
 DESCRIPTION:Soccer · Manchester City vs. Chelsea · Sat Dec 12\, 12:30 PM 
  ET\nTotal: Under 3.5 goals at -130 (Bovada). Our probability 64.7% from ga
  me data\, the price implies 56.5%\, edge +8.2 pts\, EV +14.5% per unit. Co
@@ -2407,8 +2407,8 @@ DESCRIPTION:Soccer · Manchester City vs. Chelsea · Sat Dec 12\, 12:30 PM
  clears it by 4.1. Not graded against other books' prices\; for reference t
  he market makes it 54.7%.\nWhat supports it:\n- Combined scoring 3.1 a gam
  e in Manchester City's games\, 3.6 in Chelsea's (league average 2.8).\n- P
- rojected total 3 against 3.5.\n- Weather at kickoff: Overcast\, 49°F\, wi
- nd 8 mph\, 86% rain. Wind\, rain or cold suppresses scoring.\nVerdict: The
+ rojected total 3 against 3.5.\n- Weather at kickoff: Overcast\, 47°F\, wi
+ nd 6 mph\, 77% rain. Wind\, rain or cold suppresses scoring.\nVerdict: The
   game data lines up behind this side at this price.\nPrices: Bovada -130\,
   BetOnline.ag -135\, BetMGM -140\, BetRivers -143.\nFull breakdown: https:
  //ajur21.github.io/edgeline-ai/picks.html#6f104e29ae-totals-Under
@@ -2420,13 +2420,35 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Under 3.5 goals -130 at Bovada · Medium
+DESCRIPTION:Lean of the day: Under 3.5 goals -130 at Bovada · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-12@edgeline
+DTSTAMP:20261212T140627Z
+DTSTART:20261212T173000Z
+DTEND:20261213T023000Z
+SUMMARY:Parlay lean of the day: 2 legs +202 at BetOnline.ag
+DESCRIPTION:All legs priced at BetOnline.ag. Fair 41.8%\, implied 33.1%\, E
+ V +26.1% per unit.\n- Soccer: Under 3.5 goals -135 · Manchester City vs. 
+ Chelsea\n- Soccer: Over 2.5 goals -136 · New England Revolution vs. Charl
+ otte FC\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#p
+ arlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261212T140627Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +202 at BetOnline.ag
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:25ac7d9752-h2h-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261212T073201Z
+DTSTAMP:20261212T140627Z
 DTSTART:20261212T181000Z
 DTEND:20261212T211000Z
 SUMMARY:Columbus Blue Jackets ML +109 at BetOnline.ag · High
@@ -2448,14 +2470,14 @@ DESCRIPTION:NHL · Montréal Canadiens @ Columbus Blue Jackets · Sat Dec 1
  n- Montréal Canadiens have Alexandre Texier (LW)\, David Reinbacher (D) l
  isted day-to-day or questionable.\n- Projected margin +0.6 for Columbus Bl
  ue Jackets.\nVerdict: The game data lines up behind this side at this pric
- e.\nPrices: BetOnline.ag +109\, Bovada +107\, DraftKings +105\, BetMGM +10
- 5\, PointsBet +105 and 4 more.\nFull breakdown: https://ajur21.github.io/e
- dgeline-ai/picks.html#25ac7d9752-h2h-Columbus-Blue-Jackets
+ e.\nPrices: BetOnline.ag +109\, DraftKings +105\, BetMGM +105\, PointsBet 
+ +105\, ESPN BET +105 and 4 more.\nFull breakdown: https://ajur21.github.io
+ /edgeline-ai/picks.html#25ac7d9752-h2h-Columbus-Blue-Jackets
 LOCATION:Nationwide Arena\, Columbus
 URL:https://ajur21.github.io/edgeline-ai/picks.html#25ac7d9752-h2h-Columbus
  -Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261212T073201Z
+LAST-MODIFIED:20261212T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2466,7 +2488,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:841609ac3b-spreads-Pittsburgh-Penguins@edgeline
-DTSTAMP:20261211T203042Z
+DTSTAMP:20261212T140627Z
 DTSTART:20261212T204000Z
 DTEND:20261212T234000Z
 SUMMARY:Pittsburgh Penguins +1.5 -175 at BetMGM · Low
@@ -2488,15 +2510,17 @@ DESCRIPTION:NHL · Pittsburgh Penguins @ Tampa Bay Lightning · Sat Dec 12\
  .2 for Tampa Bay Lightning.\n- Pittsburgh Penguins without Egor Chinakhov 
  (RW) (+0.1).\n- Pittsburgh Penguins have Trevor van Riemsdyk (D) listed da
  y-to-day or questionable.\n- Projected margin -0.1 for Pittsburgh Penguins
-  against +1.5.\nVerdict: More working against this one than for it\; size 
- down.\nPrices: BetMGM -175\, DraftKings -185\, FanDuel -188\, BetRivers -1
- 90\, Bovada -190 and 1 more.\nFull breakdown: https://ajur21.github.io/edg
- eline-ai/picks.html#841609ac3b-spreads-Pittsburgh-Penguins
+  against +1.5.\n- At current prices our edge is 4.7 points\, under its bar
+  of 5.5 points\; the pick stays posted and is graded at the price it was p
+ osted at.\nVerdict: More working against this one than for it\; size down.
+ \nPrices: BetMGM -185\, BetRivers -190\, ESPN BET -190\, Caesars -197\, Dr
+ aftKings -198 and 2 more.\nFull breakdown: https://ajur21.github.io/edgeli
+ ne-ai/picks.html#841609ac3b-spreads-Pittsburgh-Penguins
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#841609ac3b-spreads-Pitt
  sburgh-Penguins
 CATEGORIES:NHL
-LAST-MODIFIED:20261211T203042Z
+LAST-MODIFIED:20261212T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2540,7 +2564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b364c91ba-totals-Over@edgeline
-DTSTAMP:20261211T203042Z
+DTSTAMP:20261212T140627Z
 DTSTART:20261213T001000Z
 DTEND:20261213T031000Z
 SUMMARY:Over 6 +104 at BetOnline.ag · Low
@@ -2558,13 +2582,13 @@ DESCRIPTION:NHL · Edmonton Oilers @ Ottawa Senators · Sat Dec 12\, 7:10 P
  wrong:\n- Scorers out: Warren Foegele (LW)\, jaw\; William Eklund (LW)\, a
  nkle\; Mattias Janmark (C)\, undisclosed and 3 more. Fewer healthy scorers
   leans under.\nVerdict: The game data lines up behind this side at this pr
- ice.\nPrices: BetOnline.ag +104\, Bovada +102\, Caesars -104\, BetMGM -105
+ ice.\nPrices: BetOnline.ag +104\, Bovada +100\, BetMGM -102\, Caesars -104
  .\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#9b364c9
  1ba-totals-Over
 LOCATION:Canadian Tire Centre\, Ottawa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#9b364c91ba-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261211T203042Z
+LAST-MODIFIED:20261212T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2574,8 +2598,43 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1b921c60ae-totals-Under@edgeline
+DTSTAMP:20261212T140627Z
+DTSTART:20261213T001000Z
+DTEND:20261213T031000Z
+SUMMARY:Under 6.5 +125 at theScore Bet · Low
+DESCRIPTION:NHL · Anaheim Ducks @ Buffalo Sabres · Sat Dec 12\, 7:10 PM E
+ T\nTotal: Under 6.5 at +125 (theScore Bet). Our probability 48.5% from gam
+ e data\, the price implies 44.4%\, edge +4.1 pts\, EV +9.2% per unit. Conf
+ idence: Lean.\nOur probability at 6.5 is 48.5%\, from the game data: this 
+ season's results and margins\, recent form\, rest\, the injury report and 
+ home edge (projected total 6.6). theScore Bet offers +125\, which implies 
+ only 44.4%. Its bar is 3.0 points (the floor: the model's own margin of er
+ ror here is smaller). It clears it by 1.1. Not graded against other books'
+  prices\; for reference the market makes it 43.4%.\nWhat supports it:\n- C
+ ombined scoring 6.5 a game in Buffalo Sabres's games\, 7.5 in Anaheim Duck
+ s's (league average 6.4).\n- Scorers out: Mattias Samuelsson (D)\, lower b
+ ody\; Noah Ostlund (C)\, undisclosed\; Matt Grzelcyk (D)\, lower body and 
+ 2 more. Fewer healthy scorers leans under.\nWhat could go wrong:\n- Projec
+ ted total 6.6 against 6.5.\nVerdict: The game data lines up behind this si
+ de at this price.\nPrices: theScore Bet +125\, ESPN BET +125\, DraftKings 
+ +120\, FanDuel +120\, PointsBet +120 and 4 more.\nFull breakdown: https://
+ ajur21.github.io/edgeline-ai/picks.html#1b921c60ae-totals-Under
+LOCATION:KeyBank Center\, Buffalo
+URL:https://ajur21.github.io/edgeline-ai/picks.html#1b921c60ae-totals-Under
+CATEGORIES:NHL
+LAST-MODIFIED:20261212T140627Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 6.5 +125 at theScore Bet · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:87338bd471-totals-Over@edgeline
-DTSTAMP:20261211T203042Z
+DTSTAMP:20261212T140627Z
 DTSTART:20261213T011000Z
 DTEND:20261213T041000Z
 SUMMARY:Over 5.5 -114 at FanDuel · Low
@@ -2590,21 +2649,56 @@ DESCRIPTION:NHL · St Louis Blues @ Dallas Stars · Sat Dec 12\, 8:10 PM ET
  r reference the market makes it 52.1%.\nWhat supports it:\n- Combined scor
  ing 5.6 a game in Dallas Stars's games\, 6.4 in St Louis Blues's (league a
  verage 6.4).\n- Projected total 6.3 against 5.5.\nWhat could go wrong:\n- 
- Scorers out: Kyle Capobianco (D)\, leg\; Radek Faksa (C)\, lower body\; Ma
- tt Duchene (C)\, abdomen and 3 more. Fewer healthy scorers leans under.\nV
- erdict: The game data lines up behind this side at this price.\nPrices: Fa
- nDuel -114\, BetMGM -115\, DraftKings -120\, BetOnline.ag -120\, Bovada -1
- 20 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks
- .html#87338bd471-totals-Over
+ At current prices our edge is 2.7 points\, under its bar of 3.0 points\; t
+ he pick stays posted and is graded at the price it was posted at.\n- Score
+ rs out: Kyle Capobianco (D)\, leg\; Radek Faksa (C)\, lower body\; Matt Du
+ chene (C)\, abdomen and 4 more. Fewer healthy scorers leans under.\nVerdic
+ t: The game data lines up behind this side at this price.\nPrices: DraftKi
+ ngs -120\, BetOnline.ag -120\, Bovada -120\, FanDuel -120\, BetMGM -120 an
+ d 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html
+ #87338bd471-totals-Over
 LOCATION:American Airlines Center\, Dallas
 URL:https://ajur21.github.io/edgeline-ai/picks.html#87338bd471-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261211T203042Z
+LAST-MODIFIED:20261212T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Over 5.5 -114 at FanDuel · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34d1c7380c-totals-Over@edgeline
+DTSTAMP:20261212T140627Z
+DTSTART:20261213T140000Z
+DTEND:20261213T170000Z
+SUMMARY:Over 2 goals -132 at Bovada · Medium
+DESCRIPTION:Soccer · Sunderland vs. Nottingham Forest · Sun Dec 13\, 9:00
+  AM ET\nTotal: Over 2 goals at -132 (Bovada). Our probability 66.0% from g
+ ame data\, the price implies 56.9%\, edge +9.2 pts\, EV +16.1% per unit. C
+ onfidence: Medium.\nOur probability at 2 is 66.0%\, from the game data: th
+ is season's results and margins\, recent form\, rest\, the injury report a
+ nd home edge (projected total 2.6). Bovada offers -132\, which implies onl
+ y 56.9%. Its bar is 5.2 points: the model's own margin of error on this si
+ de\, with 14 games behind the thinner team (±0.17 goals on the total). It
+  clears it by 4.0. Not graded against other books' prices\; for reference 
+ the market makes it 54.0%.\nWhat supports it:\n- Combined scoring 2.2 a ga
+ me in Sunderland's games\, 2.2 in Nottingham Forest's (league average 2.8)
+ .\n- Projected total 2.6 against 2.\nVerdict: The game data lines up behin
+ d this side at this price.\nPrices: Bovada -132\, BetOnline.ag -136.\nFull
+  breakdown: https://ajur21.github.io/edgeline-ai/picks.html#34d1c7380c-tot
+ als-Over
+LOCATION:Stadium of Light\, Sunderland
+URL:https://ajur21.github.io/edgeline-ai/picks.html#34d1c7380c-totals-Over
+CATEGORIES:Soccer
+LAST-MODIFIED:20261212T140627Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 2 goals -132 at Bovada · Medium
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
