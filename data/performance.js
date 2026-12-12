@@ -6,13 +6,13 @@ window.PERF_DATA = {
   "windowDays": 30,
   "record": {
     "wins": 65,
-    "losses": 54,
+    "losses": 55,
     "pushes": 1
   },
-  "units": 35.94,
-  "roi": 30,
+  "units": 34.94,
+  "roi": 28.9,
   "avgEdge": 8.2,
-  "graded": 120,
+  "graded": 121,
   "daily": [
     {
       "date": "2026-11-12",
@@ -129,6 +129,10 @@ window.PERF_DATA = {
     {
       "date": "2026-12-11",
       "units": 35.94
+    },
+    {
+      "date": "2026-12-12",
+      "units": 34.94
     }
   ],
   "bySport": [
@@ -149,11 +153,26 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 23.88,
-      "record": "17-12"
+      "units": 22.88,
+      "record": "17-13"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-12",
+      "sport": "Soccer",
+      "event": "Manchester City vs. Chelsea",
+      "pick": "Under 3.5 goals",
+      "odds": -130,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0124,
+      "closeOdds": -155,
+      "closeLine": 3.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-11",
       "sport": "NHL",
@@ -314,21 +333,6 @@ window.PERF_DATA = {
       "units": -1,
       "clv": -0.0601,
       "closeOdds": 136,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-07",
-      "sport": "NHL",
-      "event": "Columbus Blue Jackets @ Tampa Bay Lightning",
-      "pick": "Columbus Blue Jackets ML",
-      "odds": 136,
-      "result": "Win",
-      "units": 1.36,
-      "clv": 0.0249,
-      "closeOdds": 114,
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
@@ -580,16 +584,33 @@ window.PERF_DATA = {
       "wins": 0,
       "losses": 1,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-12",
+      "units": -1,
+      "wins": 0,
+      "losses": 1,
+      "pushes": 0
     }
   ],
   "potd": {
     "wins": 13,
-    "losses": 14,
+    "losses": 15,
     "pushes": 0,
-    "units": -2.84,
-    "n": 27,
+    "units": -3.84,
+    "n": 28,
     "props": 12,
     "recent": [
+      {
+        "date": "2026-12-12",
+        "kind": "lean",
+        "sport": "Soccer",
+        "event": "Manchester City vs. Chelsea",
+        "pick": "Under 3.5 goals",
+        "odds": -130,
+        "result": "Loss",
+        "units": -1
+      },
       {
         "date": "2026-12-11",
         "kind": "prop",
@@ -679,16 +700,6 @@ window.PERF_DATA = {
         "odds": -110,
         "result": "Win",
         "units": 0.91
-      },
-      {
-        "date": "2026-12-01",
-        "kind": "prop",
-        "sport": "NBA",
-        "event": "Indiana Pacers @ Cleveland Cavaliers",
-        "pick": "Kelly Oubre Jr. over 10.5 points",
-        "odds": -120,
-        "result": "Win",
-        "units": 0.83
       }
     ]
   },
@@ -700,25 +711,25 @@ window.PERF_DATA = {
     "n": 26
   },
   "clv": {
-    "n": 108,
-    "avg": -0.83,
-    "beat": 39,
-    "beatPct": 36.1,
-    "graded": 120,
+    "n": 109,
+    "avg": -0.81,
+    "beat": 40,
+    "beatPct": 36.7,
+    "graded": 121,
     "lineToward": 2,
     "lineAway": 10,
-    "espnCloses": 120,
+    "espnCloses": 121,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 65,
-      "losses": 54,
+      "losses": 55,
       "pushes": 1,
-      "units": 35.94,
-      "n": 120,
-      "roi": 30,
-      "pending": 8,
+      "units": 34.94,
+      "n": 121,
+      "roi": 28.9,
+      "pending": 12,
       "since": "2026-11-05"
     },
     "price": {
