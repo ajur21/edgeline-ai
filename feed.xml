@@ -5,16 +5,24 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 20:30:42 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:32:01 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Lean of the day: Stephon Castle over 16.5 points -105 at BetMGM (Medium, 54.3% to hit)</title>
-<link>https://ajur21.github.io/edgeline-ai/index.html#plays</link>
-<guid isPermaLink="false">prop-NBA-401909456-4845367-pts-over-16.5</guid>
-<pubDate>Fri, 11 Dec 2026 20:34:11 GMT</pubDate>
+<title>Graded: Stephon Castle over 16.5 points -105 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">prop-NBA-401909456-4845367-pts-over-16.5#graded</guid>
+<pubDate>Sat, 12 Dec 2026 07:32:01 GMT</pubDate>
 <category>NBA</category>
-<description>&lt;p&gt;NBA · San Antonio Spurs @ Boston Celtics · Fri Dec 11, 8:00 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Stephon Castle over 16.5 points at -105 (BetMGM). Our chance 54.3% (the model's own 69.7%, cut to the 22% of an edge that graded props have borne out), the price implies 51.2%, EV +6.0% per unit. Grade: Medium.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Cleared 16.5 in 8 of the last 10&lt;/li&gt;&lt;li&gt;Projects 20.5 (last 5: 20.8, last 10: 20.2, season: 17.6)&lt;/li&gt;&lt;li&gt;Minutes up: 33.8 last 5 vs 30.9 season&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every prop, ranked: https://ajur21.github.io/edgeline-ai/props.html&lt;/p&gt;</description>
+<description>&lt;p&gt;NBA · San Antonio Spurs @ Boston Celtics · Fri Dec 11, 8:00 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Stephon Castle over 16.5 points at -105 (BetMGM). Our chance 54.3% (the model's own 69.7%, cut to the 22% of an edge that graded props have borne out), the price implies 51.2%, EV +6.0% per unit. Grade: Medium.&lt;/p&gt;&lt;p&gt;Lost -1.00u: finished on 15 points, graded on the box score.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Calgary Flames ML +160 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">4563ee0548-h2h-Calgary-Flames#graded</guid>
+<pubDate>Sat, 12 Dec 2026 07:32:01 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Calgary Flames @ Philadelphia Flyers · Fri Dec 11, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Calgary Flames ML at +160 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 0-4&lt;/p&gt;&lt;p&gt;Closing line value: -4.2 pts (closed +180, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
 <title>Fri Dec 11 slate: 7 leans tonight from 174 priced sides</title>
@@ -30,7 +38,7 @@
 <guid isPermaLink="false">25ac7d9752-h2h-Columbus-Blue-Jackets</guid>
 <pubDate>Fri, 11 Dec 2026 20:30:42 GMT</pubDate>
 <category>NHL</category>
-<description>&lt;p&gt;NHL · Montréal Canadiens @ Columbus Blue Jackets · Sat Dec 12, 1:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +109 (BetOnline.ag). Our probability 60.1% from game data, the price implies 47.8%, edge +12.3 pts, EV +25.7% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 60.1%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.6 for the home side). BetOnline.ag offers +109, which implies only 47.8%. Its bar is 6.5 points: the model's own margin of error on this side, with 29 games behind the thinner team (±0.4 goals on the margin). It clears it by 5.7. Not graded against other books' prices; for reference the market makes it 46.5%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Columbus Blue Jackets rate -0.1 a game over 29 (14-15), Montréal Canadiens -0.1 over 33 (15-18); last season 0 and +0.3 a game.&lt;/li&gt;&lt;li&gt;Columbus Blue Jackets trending: last five +1.6 vs -0.3 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Columbus Blue Jackets.&lt;/li&gt;&lt;li&gt;Montréal Canadiens without Kaiden Guhle (D), Zack Bolduc (RW), Chris Kreider (LW) (+0.3).&lt;/li&gt;&lt;li&gt;Montréal Canadiens have Alexandre Texier (LW), David Reinbacher (D) listed day-to-day or questionable.&lt;/li&gt;&lt;li&gt;Projected margin +0.6 for Columbus Blue Jackets.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag +109, DraftKings +105, Bovada +105, BetMGM +105, FanDuel +105 and 3 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#25ac7d9752-h2h-Columbus-Blue-Jackets&lt;/p&gt;</description>
+<description>&lt;p&gt;NHL · Montréal Canadiens @ Columbus Blue Jackets · Sat Dec 12, 1:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +109 (BetOnline.ag). Our probability 60.1% from game data, the price implies 47.8%, edge +12.3 pts, EV +25.7% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 60.1%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.6 for the home side). BetOnline.ag offers +109, which implies only 47.8%. Its bar is 6.5 points: the model's own margin of error on this side, with 29 games behind the thinner team (±0.4 goals on the margin). It clears it by 5.7. Not graded against other books' prices; for reference the market makes it 46.5%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Columbus Blue Jackets rate -0.1 a game over 29 (14-15), Montréal Canadiens -0.1 over 33 (15-18); last season 0 and +0.3 a game.&lt;/li&gt;&lt;li&gt;Columbus Blue Jackets trending: last five +1.6 vs -0.3 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Columbus Blue Jackets.&lt;/li&gt;&lt;li&gt;Montréal Canadiens without Kaiden Guhle (D), Zack Bolduc (RW), Chris Kreider (LW) (+0.3).&lt;/li&gt;&lt;li&gt;Montréal Canadiens have Alexandre Texier (LW), David Reinbacher (D) listed day-to-day or questionable.&lt;/li&gt;&lt;li&gt;Projected margin +0.6 for Columbus Blue Jackets.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag +109, Bovada +107, DraftKings +105, BetMGM +105, PointsBet +105 and 4 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#25ac7d9752-h2h-Columbus-Blue-Jackets&lt;/p&gt;</description>
 </item>
 <item>
 <title>Soccer: Under 3.5 goals -130 at Bovada (Medium, +8.2 pts)</title>
@@ -73,14 +81,6 @@
 <description>&lt;p&gt;NHL · St Louis Blues @ Dallas Stars · Sat Dec 12, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -114 (FanDuel). Our probability 57.3% from game data, the price implies 53.3%, edge +4.0 pts, EV +7.5% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 57.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). FanDuel offers -114, which implies only 53.3%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.0. Not graded against other books' prices; for reference the market makes it 52.1%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 5.6 a game in Dallas Stars's games, 6.4 in St Louis Blues's (league average 6.4).&lt;/li&gt;&lt;li&gt;Projected total 6.3 against 5.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Scorers out: Kyle Capobianco (D), leg; Radek Faksa (C), lower body; Matt Duchene (C), abdomen and 3 more. Fewer healthy scorers leans under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: FanDuel -114, BetMGM -115, DraftKings -120, BetOnline.ag -120, Bovada -120 and 3 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#87338bd471-totals-Over&lt;/p&gt;</description>
 </item>
 <item>
-<title>Graded: Minnesota Timberwolves ML -400 · Lost -1.00u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">ab300cf206-h2h-Minnesota-Timberwolves#graded</guid>
-<pubDate>Fri, 11 Dec 2026 07:31:15 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · Minnesota Timberwolves @ Sacramento Kings · Thu Dec 10, 10:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Minnesota Timberwolves ML at -400 (BetRivers). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 106-109&lt;/p&gt;&lt;p&gt;Closing line value: -1.7 pts (closed -440, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
 <title>Graded: Boston Bruins ML +128 · Won +1.28u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
 <guid isPermaLink="false">ef46f626f7-h2h-Boston-Bruins#graded</guid>
@@ -121,20 +121,20 @@
 <description>&lt;p&gt;NHL · Vegas Golden Knights @ Ottawa Senators · Thu Dec 10, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -122 (DraftKings). Won +0.82u.&lt;/p&gt;&lt;p&gt;Final: 2-5&lt;/p&gt;&lt;p&gt;Closing line value: -3.2 pts (closed -118, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
+<title>Graded: Minnesota Timberwolves ML -400 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">ab300cf206-h2h-Minnesota-Timberwolves#graded</guid>
+<pubDate>Fri, 11 Dec 2026 07:31:15 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Minnesota Timberwolves @ Sacramento Kings · Thu Dec 10, 10:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Minnesota Timberwolves ML at -400 (BetRivers). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 106-109&lt;/p&gt;&lt;p&gt;Closing line value: -1.7 pts (closed -440, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
 <title>Graded: Detroit Pistons ML +161 · Won +1.61u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
 <guid isPermaLink="false">0127f11f2b-h2h-Detroit-Pistons#graded</guid>
 <pubDate>Fri, 11 Dec 2026 07:31:15 GMT</pubDate>
 <category>NBA</category>
 <description>&lt;p&gt;NBA · Detroit Pistons @ Philadelphia 76ers · Thu Dec 10, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Detroit Pistons ML at +161 (BetOnline.ag). Won +1.61u.&lt;/p&gt;&lt;p&gt;Final: 110-93&lt;/p&gt;&lt;p&gt;Closing line value: -1.2 pts (closed +159, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>NHL: Calgary Flames ML +160 at FanDuel (Low, +7.3 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#4563ee0548-h2h-Calgary-Flames</link>
-<guid isPermaLink="false">4563ee0548-h2h-Calgary-Flames</guid>
-<pubDate>Thu, 10 Dec 2026 20:35:59 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Calgary Flames @ Philadelphia Flyers · Fri Dec 11, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Calgary Flames ML at +160 (FanDuel). Our probability 45.8% from game data, the price implies 38.5%, edge +7.3 pts, EV +19.1% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability is 45.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.3 for the home side). FanDuel offers +160, which implies only 38.5%. Its bar is 6.6 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 0.7. Not graded against other books' prices; for reference the market makes it 37.6%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Calgary Flames are rested (3 days).&lt;/li&gt;&lt;li&gt;Philadelphia Flyers without Dan Vladar (G) (-0.3).&lt;/li&gt;&lt;li&gt;Philadelphia Flyers have Porter Martone (RW) listed day-to-day or questionable.&lt;/li&gt;&lt;li&gt;A better price is available now: +170 at DraftKings.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Philadelphia Flyers rate -0.4 a game over 33 (10-23), Calgary Flames -0.6 over 32 (13-19); last season +0.1 and -0.6 a game.&lt;/li&gt;&lt;li&gt;Calgary Flames trending: last five -1.8 vs -1 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Philadelphia Flyers.&lt;/li&gt;&lt;li&gt;Philadelphia Flyers are rested (3 days).&lt;/li&gt;&lt;li&gt;Calgary Flames without Brennan Othmann (LW), Kevin Bahl (D) (+0.1).&lt;/li&gt;&lt;li&gt;Projected margin -0.3 for Calgary Flames.&lt;/li&gt;&lt;li&gt;At current prices our edge is 5.5 points, under its bar of 6.5 points; the pick stays posted and is graded at the price it was posted at.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: DraftKings +170, BetMGM +170, Bovada +170, ESPN BET +165, PointsBet +165 and 4 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#4563ee0548-h2h-Calgary-Flames&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Over 6 +107 · Won +1.07u</title>

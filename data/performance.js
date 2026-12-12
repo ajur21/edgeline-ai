@@ -2,140 +2,140 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "windowDays": 30,
   "record": {
-    "wins": 67,
+    "wins": 65,
     "losses": 54,
     "pushes": 1
   },
-  "units": 38.33,
-  "roi": 31.4,
+  "units": 35.94,
+  "roi": 30,
   "avgEdge": 8.2,
-  "graded": 122,
+  "graded": 120,
   "daily": [
     {
-      "date": "2026-11-11",
-      "units": 1.39
-    },
-    {
       "date": "2026-11-12",
-      "units": 1.24
+      "units": -0.15
     },
     {
       "date": "2026-11-13",
-      "units": -0.76
+      "units": -2.15
     },
     {
       "date": "2026-11-14",
-      "units": 0.15
+      "units": -1.24
     },
     {
       "date": "2026-11-15",
-      "units": 0.5
+      "units": -0.89
     },
     {
       "date": "2026-11-16",
-      "units": 0.66
+      "units": -0.73
     },
     {
       "date": "2026-11-17",
-      "units": 1.93
+      "units": 0.54
     },
     {
       "date": "2026-11-18",
-      "units": 2.37
+      "units": 0.98
     },
     {
       "date": "2026-11-19",
-      "units": 1.28
+      "units": -0.11
     },
     {
       "date": "2026-11-21",
-      "units": 5.96
+      "units": 4.57
     },
     {
       "date": "2026-11-22",
-      "units": 16.98
+      "units": 15.59
     },
     {
       "date": "2026-11-23",
-      "units": 18.16
+      "units": 16.77
     },
     {
       "date": "2026-11-24",
-      "units": 17.16
+      "units": 15.77
     },
     {
       "date": "2026-11-25",
-      "units": 16.88
+      "units": 15.49
     },
     {
       "date": "2026-11-26",
-      "units": 15.88
+      "units": 14.49
     },
     {
       "date": "2026-11-27",
-      "units": 18.91
+      "units": 17.52
     },
     {
       "date": "2026-11-28",
-      "units": 23.97
+      "units": 22.58
     },
     {
       "date": "2026-11-29",
-      "units": 25.23
+      "units": 23.84
     },
     {
       "date": "2026-11-30",
-      "units": 27.73
+      "units": 26.34
     },
     {
       "date": "2026-12-01",
-      "units": 28.45
+      "units": 27.06
     },
     {
       "date": "2026-12-02",
-      "units": 26.14
+      "units": 24.75
     },
     {
       "date": "2026-12-03",
-      "units": 25.93
+      "units": 24.54
     },
     {
       "date": "2026-12-04",
-      "units": 24.97
+      "units": 23.58
     },
     {
       "date": "2026-12-05",
-      "units": 32.16
+      "units": 30.77
     },
     {
       "date": "2026-12-06",
-      "units": 34.79
+      "units": 33.4
     },
     {
       "date": "2026-12-07",
-      "units": 35.15
+      "units": 33.76
     },
     {
       "date": "2026-12-08",
-      "units": 35.98
+      "units": 34.59
     },
     {
       "date": "2026-12-09",
-      "units": 37.05
+      "units": 35.66
     },
     {
       "date": "2026-12-10",
-      "units": 38.33
+      "units": 36.94
+    },
+    {
+      "date": "2026-12-11",
+      "units": 35.94
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 19.25,
-      "record": "43-28"
+      "units": 16.86,
+      "record": "41-28"
     },
     {
       "sport": "NBA",
@@ -154,6 +154,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-11",
+      "sport": "NHL",
+      "event": "Calgary Flames @ Philadelphia Flyers",
+      "pick": "Calgary Flames ML",
+      "odds": 160,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0421,
+      "closeOdds": 180,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-10",
       "sport": "NBA",
@@ -315,21 +330,6 @@ window.PERF_DATA = {
       "clv": 0.0249,
       "closeOdds": 114,
       "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-06",
-      "sport": "NHL",
-      "event": "Winnipeg Jets @ Anaheim Ducks",
-      "pick": "Under 6.5",
-      "odds": 120,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0059,
-      "closeOdds": 114,
-      "closeLine": 6.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -573,16 +573,33 @@ window.PERF_DATA = {
       "wins": 4,
       "losses": 3,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-11",
+      "units": -1,
+      "wins": 0,
+      "losses": 1,
+      "pushes": 0
     }
   ],
   "potd": {
-    "wins": 14,
-    "losses": 13,
+    "wins": 13,
+    "losses": 14,
     "pushes": 0,
-    "units": -0.66,
+    "units": -2.84,
     "n": 27,
-    "props": 11,
+    "props": 12,
     "recent": [
+      {
+        "date": "2026-12-11",
+        "kind": "prop",
+        "sport": "NBA",
+        "event": "San Antonio Spurs @ Boston Celtics",
+        "pick": "Stephon Castle over 16.5 points",
+        "odds": -105,
+        "result": "Loss",
+        "units": -1
+      },
       {
         "date": "2026-12-10",
         "kind": "lean",
@@ -672,46 +689,36 @@ window.PERF_DATA = {
         "odds": -120,
         "result": "Win",
         "units": 0.83
-      },
-      {
-        "date": "2026-11-30",
-        "kind": "prop",
-        "sport": "NBA",
-        "event": "San Antonio Spurs @ Milwaukee Bucks",
-        "pick": "De'Aaron Fox under 16.5 points",
-        "odds": -114,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
   "parlays": {
     "wins": 6,
-    "losses": 21,
+    "losses": 20,
     "pushes": 0,
-    "units": -5.78,
-    "n": 27
+    "units": -4.78,
+    "n": 26
   },
   "clv": {
-    "n": 110,
+    "n": 108,
     "avg": -0.83,
     "beat": 39,
-    "beatPct": 35.5,
-    "graded": 122,
+    "beatPct": 36.1,
+    "graded": 120,
     "lineToward": 2,
     "lineAway": 10,
-    "espnCloses": 122,
+    "espnCloses": 120,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 67,
+      "wins": 65,
       "losses": 54,
       "pushes": 1,
-      "units": 38.33,
-      "n": 122,
-      "roi": 31.4,
-      "pending": 7,
+      "units": 35.94,
+      "n": 120,
+      "roi": 30,
+      "pending": 6,
       "since": "2026-11-05"
     },
     "price": {

@@ -67614,8 +67614,8 @@
    "Edge 7.3 points over the price, 0.7 past its bar of 6.6",
    "Market reference 37.6%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-10T20:35:59.154Z",
   "availability": null,
   "current": {
@@ -67965,7 +67965,30 @@
      "fair": 0.3557
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "0-4",
+  "finalScore": {
+   "home": 4,
+   "away": 0
+  },
+  "gradedAt": "2026-12-12T07:32:01.938Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892906",
+   "line": null,
+   "odds": 180,
+   "fair": 0.3425,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 154,
+    "fair": 0.3775
+   },
+   "samples": 3
+  },
+  "clv": -0.0421,
+  "lineMove": null
  },
  {
   "key": "0127f11f2b5ec6f56a381eb4782930f2|h2h|Detroit Pistons|null",
@@ -68628,11 +68651,12 @@
    "DraftKings": 105,
    "BetOnline.ag": 109,
    "BetRivers": 100,
-   "Bovada": 105,
+   "Bovada": 107,
    "BetMGM": 105,
-   "FanDuel": 105,
+   "FanDuel": 104,
    "Caesars": 100,
-   "PointsBet": 105
+   "PointsBet": 105,
+   "ESPN BET": 105
   },
   "books": 7,
   "anchor": "Pinnacle",
@@ -68832,8 +68856,8 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -258,
-      "away": 210
+      "home": -250,
+      "away": 205
      },
      "total": 6.5,
      "totalOdds": {
@@ -68890,7 +68914,7 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 6,
+   "n": 7,
    "open": {
     "line": null,
     "odds": 116
@@ -68900,7 +68924,7 @@
     "odds": 114
    },
    "moved": "toward",
-   "label": "The market (6 books) opened +116, now +114"
+   "label": "The market (7 books) opened +116, now +114"
   },
   "breakdown": {
    "tier": "High",
@@ -68918,7 +68942,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 46.5% (-1.3 points against the best price). For reference only.",
     "Market: DraftKings opened +100, now +105, moving against this side since the open.",
-    "Market: The market (6 books) opened +116, now +114, the consensus moving toward this side since the open.",
+    "Market: The market (7 books) opened +116, now +114, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Jackets Cam Talbot · Canadiens Jakub Dobes.",
     "Records: Montréal Canadiens 15-12-6 · Columbus Blue Jackets 14-14-1 · Nationwide Arena, Columbus."
@@ -68929,22 +68953,23 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "26xcDcPmpcAme4xt5tbT",
-   "at": "2026-12-11T20:30:42.008Z",
+   "at": "2026-12-12T07:32:01.938Z",
    "books": {
     "DraftKings": 105,
     "Caesars": 100,
     "PointsBet": 105,
-    "Bovada": 105,
+    "Bovada": 107,
     "BetMGM": 105,
-    "FanDuel": 105
+    "FanDuel": 104,
+    "ESPN BET": 105
    },
-   "n": 6,
+   "n": 7,
    "best": {
-    "book": "DraftKings",
-    "odds": 105
+    "book": "Bovada",
+    "odds": 107
    },
-   "fair": 0.4684,
-   "fairBooks": 6,
+   "fair": 0.4673,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
     "odds": 114,
@@ -68962,7 +68987,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-11T20:30:42.008Z",
+  "pricesAt": "2026-12-12T07:32:01.938Z",
   "sgoHistory": [
    {
     "at": "2026-12-11T20:30:42.008Z",
@@ -68972,6 +68997,15 @@
     "odds": 114,
     "best": 105,
     "n": 6
+   },
+   {
+    "at": "2026-12-12T07:32:01.938Z",
+    "fair": 0.4673,
+    "vendorFair": 0.4673,
+    "line": null,
+    "odds": 114,
+    "best": 107,
+    "n": 7
    }
   ]
  },
@@ -69128,13 +69162,13 @@
     "now": {
      "spread": -0.5,
      "spreadOdds": {
-      "home": -175,
-      "away": 125
+      "home": -180,
+      "away": 130
      },
      "total": 3.5,
      "totalOdds": {
-      "over": 110,
-      "under": -135
+      "over": 115,
+      "under": -145
      },
      "ml": {
       "home": -165,
@@ -69167,6 +69201,12 @@
     "line": 3.5,
     "odds": -135,
     "fair": 0.5468
+   },
+   {
+    "at": "2026-12-12T07:32:01.938Z",
+    "line": 3.5,
+    "odds": -145,
+    "fair": 0.5599
    }
   ],
   "dk": {
@@ -69178,11 +69218,11 @@
    },
    "now": {
     "line": 3.5,
-    "odds": -135,
-    "fair": 0.5467695274831245
+    "odds": -145,
+    "fair": 0.5599461158509206
    },
-   "moved": null,
-   "label": "DraftKings opened 3.5 (-135), now 3.5 (-135)"
+   "moved": "toward",
+   "label": "DraftKings opened 3.5 (-135), now 3.5 (-145)"
   },
   "mkt": null,
   "breakdown": {
@@ -69197,6 +69237,7 @@
    "risks": [],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 54.7% (-1.9 points against the best price). For reference only.",
+    "Market: DraftKings opened 3.5 (-135), now 3.5 (-145), moving toward this side since the open.",
     "Records: Chelsea 7-1-6 · Manchester City 8-3-3 · Etihad Stadium, Manchester."
    ],
    "verdict": "The game data lines up behind this side at this price."
@@ -69355,7 +69396,7 @@
      "spread": -0.5,
      "spreadOdds": {
       "home": 100,
-      "away": -135
+      "away": -140
      },
      "total": 2.5,
      "totalOdds": {
@@ -70511,8 +70552,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 154,
-      "away": -185
+      "home": 164,
+      "away": -198
      },
      "total": 6.5,
      "totalOdds": {
@@ -70550,6 +70591,12 @@
     "line": 1.5,
     "odds": -185,
     "fair": 0.6225
+   },
+   {
+    "at": "2026-12-12T07:32:01.938Z",
+    "line": 1.5,
+    "odds": -198,
+    "fair": 0.6369
    }
   ],
   "dk": {
@@ -70561,11 +70608,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": -185,
-    "fair": 0.6224665518611737
+    "odds": -198,
+    "fair": 0.6369041816941223
    },
    "moved": "toward",
-   "label": "DraftKings opened +1.5 (-148), now +1.5 (-185)"
+   "label": "DraftKings opened +1.5 (-148), now +1.5 (-198)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -70598,7 +70645,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 63.1% (-0.5 points against the best price). For reference only.",
-    "Market: DraftKings opened +1.5 (-148), now +1.5 (-185), moving toward this side since the open.",
+    "Market: DraftKings opened +1.5 (-148), now +1.5 (-198), moving toward this side since the open.",
     "Market: The market (5 books) opened 0 (+155), now +1 (+100), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Lightning Andrei Vasilevskiy · Penguins Sergei Murashov.",
@@ -70711,12 +70758,13 @@
   ],
   "proj": 20.5,
   "linesAt": "2026-12-11T20:33:27.772Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
+  "status": "graded",
+  "actual": 15,
+  "result": "Loss",
+  "units": -1,
   "lockedAt": "2026-12-11T20:34:11.016Z",
   "potd": "2026-12-11",
-  "potdAt": "2026-12-11T20:34:11.016Z"
+  "potdAt": "2026-12-11T20:34:11.016Z",
+  "gradedAt": "2026-12-12T07:32:01.938Z"
  }
 ]
