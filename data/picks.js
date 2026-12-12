@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-12T14:06:27.282Z",
+  "trackedAt": "2026-12-12T14:12:27.479Z",
   "playOfDay": {
     "id": "6f104e29ae-totals-Under",
     "sport": "Soccer",
@@ -360,7 +361,7 @@ window.PICKS_DATA = {
         "PointsBet": 105,
         "ESPN BET": 105
       },
-      "pricesAt": "2026-12-12T14:06:27.282Z",
+      "pricesAt": "2026-12-12T14:12:27.479Z",
       "books": 7,
       "anchor": "Pinnacle",
       "modelProb": 0.6012,
@@ -642,7 +643,7 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened +116, now +114"
       },
       "sgo": {
-        "at": "2026-12-12T14:06:27.282Z",
+        "at": "2026-12-12T14:12:27.479Z",
         "n": 7,
         "best": {
           "book": "DraftKings",
@@ -1392,7 +1393,7 @@ window.PICKS_DATA = {
         "label": "The market (0 books) opened 3 (-104), now 3 (+121)"
       },
       "sgo": {
-        "at": "2026-12-12T14:06:27.282Z",
+        "at": "2026-12-12T14:12:27.479Z",
         "n": 0,
         "best": null,
         "fair": null,
@@ -1465,7 +1466,7 @@ window.PICKS_DATA = {
         "Caesars": -197,
         "ESPN BET": -190
       },
-      "pricesAt": "2026-12-12T14:06:27.282Z",
+      "pricesAt": "2026-12-12T14:12:27.479Z",
       "books": 6,
       "anchor": "Pinnacle",
       "modelProb": 0.6958,
@@ -1820,7 +1821,7 @@ window.PICKS_DATA = {
         "label": "The market (6 books) opened 0 (+155), now 0 (+135)"
       },
       "sgo": {
-        "at": "2026-12-12T14:06:27.282Z",
+        "at": "2026-12-12T14:12:27.479Z",
         "n": 6,
         "best": {
           "book": "BetMGM",
@@ -1909,7 +1910,7 @@ window.PICKS_DATA = {
         "BetMGM": -102,
         "Caesars": -104
       },
-      "pricesAt": "2026-12-12T14:06:27.282Z",
+      "pricesAt": "2026-12-12T14:12:27.479Z",
       "books": 4,
       "anchor": "Pinnacle",
       "modelProb": 0.5368,
@@ -2197,7 +2198,7 @@ window.PICKS_DATA = {
         "label": "The market (3 books) opened 6.5 (+100), now 6 (+109)"
       },
       "sgo": {
-        "at": "2026-12-12T14:06:27.282Z",
+        "at": "2026-12-12T14:12:27.479Z",
         "n": 3,
         "best": {
           "book": "Bovada",
@@ -2291,7 +2292,7 @@ window.PICKS_DATA = {
         "ESPN BET": 125,
         "PointsBet": 120
       },
-      "pricesAt": "2026-12-12T14:06:27.282Z",
+      "pricesAt": "2026-12-12T14:12:27.479Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.4854,
@@ -2549,7 +2550,7 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened 5.5 (+100), now 7 (-114)"
       },
       "sgo": {
-        "at": "2026-12-12T14:06:27.282Z",
+        "at": "2026-12-12T14:12:27.479Z",
         "n": 7,
         "best": {
           "book": "ESPN BET",
@@ -2628,7 +2629,7 @@ window.PICKS_DATA = {
         "ESPN BET": -125,
         "PointsBet": -120
       },
-      "pricesAt": "2026-12-12T14:06:27.282Z",
+      "pricesAt": "2026-12-12T14:12:27.479Z",
       "books": 7,
       "anchor": "Pinnacle",
       "modelProb": 0.5726,
@@ -2930,7 +2931,7 @@ window.PICKS_DATA = {
         "label": "The market (8 books) opened 5.5 (-120), now 6 (+116)"
       },
       "sgo": {
-        "at": "2026-12-12T14:06:27.282Z",
+        "at": "2026-12-12T14:12:27.479Z",
         "n": 8,
         "best": {
           "book": "DraftKings",
