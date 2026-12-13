@@ -2513,7 +2513,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2c6added71-h2h-Miami-Dolphins@edgeline
-DTSTAMP:20261212T203048Z
+DTSTAMP:20261213T123243Z
 DTSTART:20261213T180000Z
 DTEND:20261213T210000Z
 SUMMARY:Miami Dolphins ML +1200 at FanDuel · Medium
@@ -2536,14 +2536,14 @@ DESCRIPTION:NFL · Chicago Bears @ Miami Dolphins · Sun Dec 13\, 1:00 PM E
  Miami Dolphins without Austin Jackson (OT)\, Ollie Gordon II (RB)\, Bradle
  y Pinion (P) and 3 more (-3).\n- Projected margin -13.9 for Miami Dolphins
  .\nVerdict: More working against this one than for it\; size down.\nPrices
- : FanDuel +1200\, theScore Bet +1100\, ESPN BET +1100\, BetMGM +1050\, Cae
- sars +950 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-a
- i/picks.html#2c6added71-h2h-Miami-Dolphins
+ : BetMGM +1100\, theScore Bet +1100\, ESPN BET +1100\, PointsBet +1050\, F
+ anDuel +1040 and 6 more.\nFull breakdown: https://ajur21.github.io/edgelin
+ e-ai/picks.html#2c6added71-h2h-Miami-Dolphins
 LOCATION:Hard Rock Stadium\, Miami Gardens
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2c6added71-h2h-Miami-Do
  lphins
 CATEGORIES:NFL
-LAST-MODIFIED:20261212T203048Z
+LAST-MODIFIED:20261213T123243Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2554,7 +2554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6074c2820b-spreads-Boston-Bruins@edgeline
-DTSTAMP:20261212T203048Z
+DTSTAMP:20261213T123243Z
 DTSTART:20261213T181000Z
 DTEND:20261213T211000Z
 SUMMARY:Boston Bruins +1.5 +120 at FanDuel · Low
@@ -2569,20 +2569,21 @@ DESCRIPTION:NHL · Boston Bruins @ Carolina Hurricanes · Sun Dec 13\, 1:10
  m (±0.4 goals on the margin). It clears it by 1.5. Not graded against oth
  er books' prices\; for reference the market makes it 44.8%.\nWhat supports
   it:\n- Boston Bruins are rested (3 days).\n- Carolina Hurricanes have Nik
- olaj Ehlers (LW) listed day-to-day or questionable.\nWhat could go wrong:\
- n- Carolina Hurricanes rate +1 a game over 31 (24-7)\, Boston Bruins +0.3 
- over 30 (18-12)\; last season +0.7 and +0.3 a game.\n- Home edge +0.2 for 
- Carolina Hurricanes.\n- Boston Bruins without Nikita Zadorov (D)\, David P
- astrnak (RW)\, Elias Lindholm (C) (+0.3).\n- Projected margin -1.1 for Bos
- ton Bruins against +1.5.\nVerdict: More working against this one than for 
- it\; size down.\nPrices: FanDuel +120\, theScore Bet +120\, ESPN BET +120\
- , Caesars +118\, DraftKings +110 and 1 more.\nFull breakdown: https://ajur
- 21.github.io/edgeline-ai/picks.html#6074c2820b-spreads-Boston-Bruins
+ olaj Ehlers (LW) listed day-to-day or questionable.\n- A better price is a
+ vailable now: +130 at DraftKings.\nWhat could go wrong:\n- Carolina Hurric
+ anes rate +1 a game over 31 (24-7)\, Boston Bruins +0.3 over 30 (18-12)\; 
+ last season +0.7 and +0.3 a game.\n- Home edge +0.2 for Carolina Hurricane
+ s.\n- Boston Bruins without Nikita Zadorov (D)\, David Pastrnak (RW)\, Eli
+ as Lindholm (C) (+0.3).\n- Projected margin -1.1 for Boston Bruins against
+  +1.5.\nVerdict: More working against this one than for it\; size down.\nP
+ rices: DraftKings +130\, Bovada +130\, BetMGM +125\, FanDuel +120\, theSco
+ re Bet +120 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline
+ -ai/picks.html#6074c2820b-spreads-Boston-Bruins
 LOCATION:Lenovo Center\, Raleigh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#6074c2820b-spreads-Bost
  on-Bruins
 CATEGORIES:NHL
-LAST-MODIFIED:20261212T203048Z
+LAST-MODIFIED:20261213T123243Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2593,7 +2594,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c35f76b7aa-h2h-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261212T203048Z
+DTSTAMP:20261213T123243Z
 DTSTART:20261213T231000Z
 DTEND:20261214T021000Z
 SUMMARY:Columbus Blue Jackets ML +124 at DraftKings · High
@@ -2615,15 +2616,15 @@ DESCRIPTION:NHL · Columbus Blue Jackets @ New York Rangers · Sun Dec 13\,
  anen (RW)\, Pavel Dorofeyev (RW)\, Gabe Perreault (RW) and 2 more (-0.5).\
  n- Projected margin +0.5 for Columbus Blue Jackets.\nWhat could go wrong:\
  n- Home edge +0.2 for New York Rangers.\nVerdict: The game data lines up b
- ehind this side at this price.\nPrices: DraftKings +124\, FanDuel +122\, B
- etOnline.ag +120\, theScore Bet +120\, BetMGM +120 and 3 more.\nFull break
- down: https://ajur21.github.io/edgeline-ai/picks.html#c35f76b7aa-h2h-Colum
- bus-Blue-Jackets
+ ehind this side at this price.\nPrices: DraftKings +120\, FanDuel +120\, B
+ etOnline.ag +120\, theScore Bet +120\, ESPN BET +120 and 5 more.\nFull bre
+ akdown: https://ajur21.github.io/edgeline-ai/picks.html#c35f76b7aa-h2h-Col
+ umbus-Blue-Jackets
 LOCATION:Madison Square Garden\, New York
 URL:https://ajur21.github.io/edgeline-ai/picks.html#c35f76b7aa-h2h-Columbus
  -Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261212T203048Z
+LAST-MODIFIED:20261213T123243Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2634,7 +2635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:40386ec9a7-totals-Under@edgeline
-DTSTAMP:20261212T203048Z
+DTSTAMP:20261213T123243Z
 DTSTART:20261214T001000Z
 DTEND:20261214T031000Z
 SUMMARY:Under 6.5 +120 at FanDuel · Low
@@ -2648,17 +2649,18 @@ DESCRIPTION:NHL · Anaheim Ducks @ Toronto Maple Leafs · Sun Dec 13\, 7:10
  ere is smaller). It clears it by 0.7. Not graded against other books' pric
  es\; for reference the market makes it 45.1%.\nWhat supports it:\n- Combin
  ed scoring 6.3 a game in Toronto Maple Leafs's games\, 7.5 in Anaheim Duck
- s's (league average 6.4).\n- Scorers out: Chris Tanev (D)\, lower body\; M
- iles Wood (LW)\, undisclosed\; Marshall Rifai (D)\, lower body and 6 more.
-  Fewer healthy scorers leans under.\nWhat could go wrong:\n- Projected tot
- al 6.53 against 6.5.\nVerdict: The game data lines up behind this side at 
- this price.\nPrices: FanDuel +120\, theScore Bet +115\, BetMGM +115\, ESPN
-  BET +115\, Caesars +111 and 3 more.\nFull breakdown: https://ajur21.githu
- b.io/edgeline-ai/picks.html#40386ec9a7-totals-Under
+ s's (league average 6.4).\n- A better price is available now: +125 at ESPN
+  BET.\n- Scorers out: Chris Tanev (D)\, lower body\; Miles Wood (LW)\, und
+ isclosed\; Marshall Rifai (D)\, lower body and 6 more. Fewer healthy score
+ rs leans under.\nWhat could go wrong:\n- Projected total 6.53 against 6.5.
+ \nVerdict: The game data lines up behind this side at this price.\nPrices:
+  ESPN BET +125\, PointsBet +125\, DraftKings +120\, FanDuel +118\, theScor
+ e Bet +115 and 4 more.\nFull breakdown: https://ajur21.github.io/edgeline-
+ ai/picks.html#40386ec9a7-totals-Under
 LOCATION:Scotiabank Arena\, Toronto
 URL:https://ajur21.github.io/edgeline-ai/picks.html#40386ec9a7-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261212T203048Z
+LAST-MODIFIED:20261213T123243Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

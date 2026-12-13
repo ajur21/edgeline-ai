@@ -71341,11 +71341,11 @@
      },
      "total": 2.5,
      "totalOdds": {
-      "over": 140,
-      "under": -175
+      "over": 145,
+      "under": -185
      },
      "ml": {
-      "home": 275,
+      "home": 280,
       "away": 115
      },
      "draw": 215
@@ -71381,6 +71381,12 @@
     "line": 2.5,
     "odds": 140,
     "fair": 0.3957
+   },
+   {
+    "at": "2026-12-13T12:32:43.755Z",
+    "line": 2.5,
+    "odds": 145,
+    "fair": 0.386
    }
   ],
   "dk": {
@@ -71392,11 +71398,11 @@
    },
    "now": {
     "line": 2.5,
-    "odds": 140,
-    "fair": 0.3956834532374101
+    "odds": 145,
+    "fair": 0.38604808669150015
    },
    "moved": "away",
-   "label": "DraftKings opened 2.5 (+100), now 2.5 (+140)"
+   "label": "DraftKings opened 2.5 (+100), now 2.5 (+145)"
   },
   "mkt": null,
   "breakdown": {
@@ -71411,7 +71417,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 54.0% (-2.9 points against the best price). For reference only.",
     "Market: the sharp line has moved away since it was logged (54.0% → 52.8%).",
-    "Market: DraftKings opened 2.5 (+100), now 2.5 (+140), moving against this side since the open.",
+    "Market: DraftKings opened 2.5 (+100), now 2.5 (+145), moving against this side since the open.",
     "Weather at kickoff: Overcast, 48°F, wind 9 mph, 7% rain.",
     "Records: Nottingham Forest 3-5-6 · Sunderland 3-3-8 · Stadium of Light, Sunderland."
    ],
@@ -72194,8 +72200,8 @@
       "under": -125
      },
      "ml": {
-      "home": 110,
-      "away": -130
+      "home": 105,
+      "away": -125
      },
      "draw": null
     },
@@ -72230,6 +72236,12 @@
     "line": null,
     "odds": 110,
     "fair": 0.4573
+   },
+   {
+    "at": "2026-12-13T12:32:43.755Z",
+    "line": null,
+    "odds": 105,
+    "fair": 0.4675
    }
   ],
   "dk": {
@@ -72241,11 +72253,11 @@
    },
    "now": {
     "line": null,
-    "odds": 110,
-    "fair": 0.4572564612326044
+    "odds": 105,
+    "fair": 0.4675324675324675
    },
    "moved": "toward",
-   "label": "DraftKings opened +114, now +110"
+   "label": "DraftKings opened +114, now +105"
   },
   "mkt": {
    "book": "Market consensus",
@@ -72279,7 +72291,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 44.9% (-1.6 points against the best price). For reference only.",
-    "Market: DraftKings opened +114, now +110, moving toward this side since the open.",
+    "Market: DraftKings opened +114, now +105, moving toward this side since the open.",
     "Market: The market (4 books) opened +114, now +122, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Blues Jordan Binnington · Lightning Dennis Hildeby.",
@@ -72358,14 +72370,16 @@
   "odds": 124,
   "book": "DraftKings",
   "prices": {
-   "DraftKings": 124,
-   "FanDuel": 122,
+   "DraftKings": 120,
+   "FanDuel": 120,
    "BetOnline.ag": 120,
    "BetRivers": 118,
    "theScore Bet": 120,
-   "BetMGM": 120,
-   "Caesars": 120,
-   "ESPN BET": 120
+   "BetMGM": 118,
+   "Caesars": 110,
+   "ESPN BET": 120,
+   "Bovada": 120,
+   "PointsBet": 115
   },
   "books": 6,
   "anchor": null,
@@ -72667,17 +72681,17 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 5,
+   "n": 7,
    "open": {
     "line": null,
     "odds": 117
    },
    "now": {
     "line": null,
-    "odds": 130
+    "odds": 129
    },
    "moved": "away",
-   "label": "The market (5 books) opened +117, now +130"
+   "label": "The market (7 books) opened +117, now +129"
   },
   "breakdown": {
    "tier": "High",
@@ -72697,7 +72711,7 @@
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 43.6% (-1.1 points against the best price). For reference only.",
     "Market: DraftKings opened +124, now +120, moving toward this side since the open.",
-    "Market: The market (5 books) opened +117, now +130, the consensus moving against this side since the open.",
+    "Market: The market (7 books) opened +117, now +129, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Rangers Joonas Korpisalo · Jackets Jet Greaves.",
     "Records: Columbus Blue Jackets 14-14-1 · New York Rangers 16-14-2 · Madison Square Garden, New York."
@@ -72708,25 +72722,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "SulWBc7SvMqEbyVUbs9s",
-   "at": "2026-12-12T20:30:48.432Z",
+   "at": "2026-12-13T12:32:43.755Z",
    "books": {
-    "DraftKings": 124,
-    "Caesars": 120,
-    "FanDuel": 122,
+    "DraftKings": 120,
+    "Caesars": 110,
+    "FanDuel": 120,
     "ESPN BET": 120,
-    "BetMGM": 120
+    "BetMGM": 118,
+    "Bovada": 120,
+    "PointsBet": 115
    },
-   "n": 5,
+   "n": 7,
    "best": {
     "book": "DraftKings",
-    "odds": 124
+    "odds": 120
    },
-   "fair": 0.4326,
-   "fairBooks": 5,
+   "fair": 0.4404,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 130,
-    "fair": 0.4348,
+    "odds": 129,
+    "fair": 0.4367,
     "sameLine": true
    },
    "open": {
@@ -72735,12 +72751,12 @@
    },
    "now": {
     "line": null,
-    "odds": 130
+    "odds": 129
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-12T20:30:48.432Z",
+  "pricesAt": "2026-12-13T12:32:43.755Z",
   "sgoHistory": [
    {
     "at": "2026-12-12T20:30:48.432Z",
@@ -72750,6 +72766,15 @@
     "odds": 130,
     "best": 124,
     "n": 5
+   },
+   {
+    "at": "2026-12-13T12:32:43.755Z",
+    "fair": 0.4404,
+    "vendorFair": 0.4367,
+    "line": null,
+    "odds": 129,
+    "best": 120,
+    "n": 7
    }
   ]
  },
@@ -72776,16 +72801,16 @@
   "odds": 1200,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 860,
-   "FanDuel": 1200,
+   "DraftKings": 940,
+   "FanDuel": 1040,
    "BetOnline.ag": 945,
    "BetRivers": 900,
-   "BetMGM": 1050,
+   "BetMGM": 1100,
    "theScore Bet": 1100,
-   "Bovada": 900,
+   "Bovada": 1000,
    "Caesars": 950,
-   "Unibet": 900,
-   "PointsBet": 900,
+   "Unibet": 950,
+   "PointsBet": 1050,
    "ESPN BET": 1100
   },
   "books": 8,
@@ -73105,8 +73130,8 @@
       "under": -107
      },
      "ml": {
-      "home": 950,
-      "away": -1760
+      "home": 940,
+      "away": -1720
      },
      "draw": null
     },
@@ -73141,6 +73166,12 @@
     "line": null,
     "odds": 950,
     "fair": 0.0914
+   },
+   {
+    "at": "2026-12-13T12:32:43.755Z",
+    "line": null,
+    "odds": 940,
+    "fair": 0.0923
    }
   ],
   "dk": {
@@ -73152,11 +73183,11 @@
    },
    "now": {
     "line": null,
-    "odds": 950,
-    "fair": 0.09144542772861355
+    "odds": 940,
+    "fair": 0.09234828496042216
    },
    "moved": "away",
-   "label": "DraftKings opened +200, now +950"
+   "label": "DraftKings opened +200, now +940"
   },
   "mkt": {
    "book": "Market consensus",
@@ -73167,10 +73198,10 @@
    },
    "now": {
     "line": null,
-    "odds": 943
+    "odds": 1048
    },
    "moved": "away",
-   "label": "The market (8 books) opened +205, now +943"
+   "label": "The market (8 books) opened +205, now +1048"
   },
   "breakdown": {
    "tier": "Medium",
@@ -73188,8 +73219,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 9.0% (+1.4 points against the best price). For reference only.",
-    "Market: DraftKings opened +200, now +950, moving against this side since the open.",
-    "Market: The market (8 books) opened +205, now +943, the consensus moving against this side since the open.",
+    "Market: DraftKings opened +200, now +940, moving against this side since the open.",
+    "Market: The market (8 books) opened +205, now +1048, the consensus moving against this side since the open.",
     "Weather at kickoff: Overcast, 80°F, wind 13 mph, 2% rain.",
     "Records: Chicago Bears 10-2 · Miami Dolphins 1-11 · Hard Rock Stadium, Miami Gardens."
    ],
@@ -73199,28 +73230,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "1qK1Osjnmf1kvBJmSfTH",
-   "at": "2026-12-12T20:30:48.432Z",
+   "at": "2026-12-13T12:32:43.755Z",
    "books": {
     "Caesars": 950,
-    "DraftKings": 860,
-    "FanDuel": 1200,
-    "Unibet": 900,
-    "PointsBet": 900,
-    "BetMGM": 1050,
+    "DraftKings": 940,
+    "FanDuel": 1040,
+    "Unibet": 950,
+    "PointsBet": 1050,
+    "BetMGM": 1100,
     "ESPN BET": 1100,
-    "Bovada": 900
+    "Bovada": 1000
    },
    "n": 8,
    "best": {
-    "book": "FanDuel",
-    "odds": 1200
+    "book": "BetMGM",
+    "odds": 1100
    },
-   "fair": 0.0897,
+   "fair": 0.0863,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": 943,
-    "fair": 0.0959,
+    "odds": 1048,
+    "fair": 0.0871,
     "sameLine": true
    },
    "open": {
@@ -73229,12 +73260,12 @@
    },
    "now": {
     "line": null,
-    "odds": 943
+    "odds": 1048
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-12T20:30:48.432Z",
+  "pricesAt": "2026-12-13T12:32:43.755Z",
   "sgoHistory": [
    {
     "at": "2026-12-12T20:30:48.432Z",
@@ -73243,6 +73274,15 @@
     "line": null,
     "odds": 943,
     "best": 1200,
+    "n": 8
+   },
+   {
+    "at": "2026-12-13T12:32:43.755Z",
+    "fair": 0.0863,
+    "vendorFair": 0.0871,
+    "line": null,
+    "odds": 1048,
+    "best": 1100,
     "n": 8
    }
   ]
@@ -73270,12 +73310,14 @@
   "odds": 120,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 110,
+   "DraftKings": 130,
    "BetRivers": 102,
    "FanDuel": 120,
    "theScore Bet": 120,
    "Caesars": 118,
-   "ESPN BET": 120
+   "ESPN BET": 120,
+   "BetMGM": 125,
+   "Bovada": 130
   },
   "books": 4,
   "anchor": null,
@@ -73453,8 +73495,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -142,
-      "away": 120
+      "home": -155,
+      "away": 130
      },
      "total": 6.5,
      "totalOdds": {
@@ -73498,6 +73540,12 @@
     "line": 1.5,
     "odds": 120,
     "fair": 0.4365
+   },
+   {
+    "at": "2026-12-13T12:32:43.755Z",
+    "line": 1.5,
+    "odds": 130,
+    "fair": 0.417
    }
   ],
   "dk": {
@@ -73509,11 +73557,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": 120,
-    "fair": 0.43650793650793646
+    "odds": 130,
+    "fair": 0.4170073589533933
    },
    "moved": "away",
-   "label": "DraftKings opened +1.5 (+114), now +1.5 (+120)"
+   "label": "DraftKings opened +1.5 (+114), now +1.5 (+130)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -73524,10 +73572,10 @@
    },
    "now": {
     "line": 1.5,
-    "odds": 122
+    "odds": 136
    },
    "moved": "away",
-   "label": "The market (4 books) opened 0 (+259), now +1.5 (+122)"
+   "label": "The market (4 books) opened 0 (+259), now +1.5 (+136)"
   },
   "breakdown": {
    "tier": "Lean",
@@ -73535,7 +73583,8 @@
    "price": "Our probability at +1.5 is 53.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +1.1 for the home side). FanDuel offers +120, which implies only 45.5%. Its bar is 6.4 points: the model's own margin of error on this side, with 30 games behind the thinner team (±0.4 goals on the margin). It clears it by 1.5. Not graded against other books' prices; for reference the market makes it 44.8%.",
    "support": [
     "Boston Bruins are rested (3 days).",
-    "Carolina Hurricanes have Nikolaj Ehlers (LW) listed day-to-day or questionable."
+    "Carolina Hurricanes have Nikolaj Ehlers (LW) listed day-to-day or questionable.",
+    "A better price is available now: +130 at DraftKings."
    ],
    "risks": [
     "Carolina Hurricanes rate +1 a game over 31 (24-7), Boston Bruins +0.3 over 30 (18-12); last season +0.7 and +0.3 a game.",
@@ -73545,8 +73594,8 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 44.8% (-0.6 points against the best price). For reference only.",
-    "Market: DraftKings opened +1.5 (+114), now +1.5 (+120), moving against this side since the open.",
-    "Market: The market (4 books) opened 0 (+259), now +1.5 (+122), the consensus moving against this side since the open.",
+    "Market: DraftKings opened +1.5 (+114), now +1.5 (+130), moving against this side since the open.",
+    "Market: The market (4 books) opened 0 (+259), now +1.5 (+136), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Hurricanes Pyotr Kochetkov · Bruins Michael DiPietro.",
     "Records: Boston Bruins 18-11-1 · Carolina Hurricanes 24-4-3 · Lenovo Center, Raleigh."
@@ -73557,24 +73606,24 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "6qMrKkO4E98UpFiwdLuU",
-   "at": "2026-12-12T20:30:48.432Z",
+   "at": "2026-12-13T12:32:43.755Z",
    "books": {
-    "DraftKings": 110,
+    "DraftKings": 130,
     "FanDuel": 120,
-    "Caesars": 118,
-    "ESPN BET": 120
+    "BetMGM": 125,
+    "Bovada": 130
    },
    "n": 4,
    "best": {
-    "book": "FanDuel",
-    "odds": 120
+    "book": "DraftKings",
+    "odds": 130
    },
-   "fair": 0.4414,
+   "fair": 0.4238,
    "fairBooks": 4,
    "vendor": {
     "line": 1.5,
-    "odds": 122,
-    "fair": 0.4505,
+    "odds": 136,
+    "fair": 0.4237,
     "sameLine": true
    },
    "open": {
@@ -73583,12 +73632,12 @@
    },
    "now": {
     "line": 1.5,
-    "odds": 122
+    "odds": 136
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-12T20:30:48.432Z",
+  "pricesAt": "2026-12-13T12:32:43.755Z",
   "sgoHistory": [
    {
     "at": "2026-12-12T20:30:48.432Z",
@@ -73597,6 +73646,15 @@
     "line": 1.5,
     "odds": 122,
     "best": 120,
+    "n": 4
+   },
+   {
+    "at": "2026-12-13T12:32:43.755Z",
+    "fair": 0.4238,
+    "vendorFair": 0.4237,
+    "line": 1.5,
+    "odds": 136,
+    "best": 130,
     "n": 4
    }
   ]
@@ -73624,14 +73682,15 @@
   "odds": 120,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 105,
-   "FanDuel": 120,
+   "DraftKings": 120,
+   "FanDuel": 118,
    "BetRivers": 104,
    "theScore Bet": 115,
    "BetMGM": 115,
    "Caesars": 111,
-   "Unibet": -125,
-   "ESPN BET": 115
+   "Unibet": -116,
+   "ESPN BET": 125,
+   "PointsBet": 125
   },
   "books": 5,
   "anchor": null,
@@ -73877,8 +73936,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 180,
-      "away": -218
+      "home": 185,
+      "away": -225
      },
      "total": 6.5,
      "totalOdds": {
@@ -73941,17 +74000,17 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 6,
+   "n": 5,
    "open": {
     "line": 4.5,
     "odds": 383
    },
    "now": {
-    "line": 6.5,
-    "odds": 115
+    "line": 7,
+    "odds": -115
    },
    "moved": "away",
-   "label": "The market (6 books) opened 4.5 (+383), now 6.5 (+115)"
+   "label": "The market (5 books) opened 4.5 (+383), now 7 (-115)"
   },
   "breakdown": {
    "tier": "Lean",
@@ -73959,6 +74018,7 @@
    "price": "Our probability at 6.5 is 49.1%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.5). FanDuel offers +120, which implies only 45.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.7. Not graded against other books' prices; for reference the market makes it 45.1%.",
    "support": [
     "Combined scoring 6.3 a game in Toronto Maple Leafs's games, 7.5 in Anaheim Ducks's (league average 6.4).",
+    "A better price is available now: +125 at ESPN BET.",
     "Scorers out: Chris Tanev (D), lower body; Miles Wood (LW), undisclosed; Marshall Rifai (D), lower body and 6 more. Fewer healthy scorers leans under."
    ],
    "risks": [
@@ -73967,7 +74027,7 @@
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 45.1% (-0.3 points against the best price). For reference only.",
     "Market: DraftKings opened 6.5 (+100), now 6.5 (+120), moving against this side since the open.",
-    "Market: The market (6 books) opened 4.5 (+383), now 6.5 (+115), the consensus moving against this side since the open.",
+    "Market: The market (5 books) opened 4.5 (+383), now 7 (-115), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Leafs Sergei Bobrovsky · Ducks Ville Husso.",
     "Records: Anaheim Ducks 15-16-2 · Toronto Maple Leafs 11-16-5 · Scotiabank Arena, Toronto."
@@ -73978,40 +74038,39 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "gtCjgXeF8oS5zRjrGj73",
-   "at": "2026-12-12T20:30:48.432Z",
+   "at": "2026-12-13T12:32:43.755Z",
    "books": {
-    "DraftKings": 105,
-    "FanDuel": 120,
-    "Caesars": 111,
-    "Unibet": -125,
-    "ESPN BET": 115,
-    "BetMGM": 115
+    "DraftKings": 120,
+    "FanDuel": 118,
+    "Unibet": -116,
+    "ESPN BET": 125,
+    "PointsBet": 125
    },
-   "n": 6,
+   "n": 5,
    "best": {
-    "book": "FanDuel",
-    "odds": 120
+    "book": "ESPN BET",
+    "odds": 125
    },
-   "fair": 0.4626,
-   "fairBooks": 6,
+   "fair": 0.4472,
+   "fairBooks": 5,
    "vendor": {
-    "line": 6.5,
-    "odds": 115,
-    "fair": 0.4651,
-    "sameLine": true
+    "line": 7,
+    "odds": -115,
+    "fair": 0.5349,
+    "sameLine": false
    },
    "open": {
     "line": 4.5,
     "odds": 383
    },
    "now": {
-    "line": 6.5,
-    "odds": 115
+    "line": 7,
+    "odds": -115
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-12T20:30:48.432Z",
+  "pricesAt": "2026-12-13T12:32:43.755Z",
   "sgoHistory": [
    {
     "at": "2026-12-12T20:30:48.432Z",
@@ -74021,6 +74080,15 @@
     "odds": 115,
     "best": 120,
     "n": 6
+   },
+   {
+    "at": "2026-12-13T12:32:43.755Z",
+    "fair": 0.4472,
+    "vendorFair": 0.5349,
+    "line": 7,
+    "odds": -115,
+    "best": 125,
+    "n": 5
    }
   ]
  }
