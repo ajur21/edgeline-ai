@@ -68718,8 +68718,8 @@
    "Edge 12.3 points over the price, 5.7 past its bar of 6.5",
    "Market reference 46.5%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-11T20:30:42.008Z",
   "availability": null,
   "current": {
@@ -69042,7 +69042,30 @@
      "fair": 0.4738
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "5-2",
+  "finalScore": {
+   "home": 2,
+   "away": 5
+  },
+  "gradedAt": "2026-12-13T05:52:55.518Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892910",
+   "line": null,
+   "odds": 114,
+   "fair": 0.4486,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 100,
+    "fair": 0.4783
+   },
+   "samples": 2
+  },
+  "clv": -0.0299,
+  "lineMove": null
  },
  {
   "key": "6f104e29ae14ebba34d3b1059afbb51b|totals|Under|3.5",
@@ -69419,8 +69442,8 @@
    "Edge 6.9 points over the price, 3.3 past its bar of 3.6",
    "Market reference 55.4%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-11T20:30:42.008Z",
   "availability": null,
   "current": {
@@ -69638,7 +69661,30 @@
      "fair": 0.5623
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "0-2",
+  "finalScore": {
+   "home": 2,
+   "away": 0
+  },
+  "gradedAt": "2026-12-13T05:52:55.518Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401938766",
+   "line": 2.5,
+   "odds": -155,
+   "fair": 0.5776,
+   "moved": null,
+   "open": {
+    "line": 3.5,
+    "odds": 135,
+    "fair": 0.4007
+   },
+   "samples": 2
+  },
+  "clv": 0.0013,
+  "lineMove": null
  },
  {
   "key": "9b364c91baaa73e1c8f6e30294dcaf0e|totals|Over|6",
@@ -69724,8 +69770,8 @@
    "Edge 4.7 points over the price, 1.7 past its bar of 3.0",
    "Market reference 47.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-11T20:30:42.008Z",
   "availability": null,
   "current": {
@@ -70042,7 +70088,30 @@
      "fair": 0.4885
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "1-0",
+  "finalScore": {
+   "home": 0,
+   "away": 1
+  },
+  "gradedAt": "2026-12-13T05:52:55.518Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892915",
+   "line": 5.5,
+   "odds": -102,
+   "fair": null,
+   "moved": "away",
+   "open": {
+    "line": 5.5,
+    "odds": -130,
+    "fair": 0.5427
+   },
+   "samples": 2
+  },
+  "clv": null,
+  "lineMove": "away"
  },
  {
   "key": "87338bd47177a7e0825e609914a42ca2|totals|Over|5.5",
@@ -70134,8 +70203,8 @@
    "Edge 4.0 points over the price, 1.0 past its bar of 3.0",
    "Market reference 52.1%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.88,
   "loggedAt": "2026-12-11T20:30:42.008Z",
   "availability": null,
   "current": {
@@ -70493,7 +70562,30 @@
      "fair": 0.5206
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "4-8",
+  "finalScore": {
+   "home": 8,
+   "away": 4
+  },
+  "gradedAt": "2026-12-13T05:52:55.518Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892918",
+   "line": 5.5,
+   "odds": -115,
+   "fair": 0.5108,
+   "moved": null,
+   "open": {
+    "line": 5.5,
+    "odds": -135,
+    "fair": 0.5514
+   },
+   "samples": 3
+  },
+  "clv": -0.0219,
+  "lineMove": null
  },
  {
   "key": "841609ac3b663bebe3c992a14ad278a8|spreads|Pittsburgh Penguins|1.5",
@@ -70588,8 +70680,8 @@
    "Edge 5.9 points over the price, 0.4 past its bar of 5.5",
    "Market reference 63.1%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.57,
   "loggedAt": "2026-12-11T20:30:42.008Z",
   "availability": null,
   "current": {
@@ -70998,7 +71090,30 @@
      "fair": 0.6474
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-1",
+  "finalScore": {
+   "home": 1,
+   "away": 2
+  },
+  "gradedAt": "2026-12-13T05:52:55.518Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892911",
+   "line": 1.5,
+   "odds": -205,
+   "fair": 0.6447,
+   "moved": null,
+   "open": {
+    "line": 1.5,
+    "odds": -148,
+    "fair": 0.5721
+   },
+   "samples": 3
+  },
+  "clv": 0.0083,
+  "lineMove": null
  },
  {
   "type": "prop",
@@ -71226,8 +71341,8 @@
      },
      "total": 2.5,
      "totalOdds": {
-      "over": 135,
-      "under": -170
+      "over": 140,
+      "under": -175
      },
      "ml": {
       "home": 275,
@@ -71260,6 +71375,12 @@
     "line": 2.5,
     "odds": 135,
     "fair": 0.4033
+   },
+   {
+    "at": "2026-12-13T05:52:55.518Z",
+    "line": 2.5,
+    "odds": 140,
+    "fair": 0.3957
    }
   ],
   "dk": {
@@ -71271,11 +71392,11 @@
    },
    "now": {
     "line": 2.5,
-    "odds": 135,
-    "fair": 0.4032860343539955
+    "odds": 140,
+    "fair": 0.3956834532374101
    },
    "moved": "away",
-   "label": "DraftKings opened 2.5 (+100), now 2.5 (+135)"
+   "label": "DraftKings opened 2.5 (+100), now 2.5 (+140)"
   },
   "mkt": null,
   "breakdown": {
@@ -71290,7 +71411,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 54.0% (-2.9 points against the best price). For reference only.",
     "Market: the sharp line has moved away since it was logged (54.0% → 52.8%).",
-    "Market: DraftKings opened 2.5 (+100), now 2.5 (+135), moving against this side since the open.",
+    "Market: DraftKings opened 2.5 (+100), now 2.5 (+140), moving against this side since the open.",
     "Weather at kickoff: Overcast, 48°F, wind 9 mph, 7% rain.",
     "Records: Nottingham Forest 3-5-6 · Sunderland 3-3-8 · Stadium of Light, Sunderland."
    ],
@@ -71408,8 +71529,8 @@
    "Edge 4.1 points over the price, 1.1 past its bar of 3.0",
    "Market reference 43.4%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.25,
   "loggedAt": "2026-12-12T14:06:27.282Z",
   "availability": null,
   "current": {
@@ -71714,14 +71835,37 @@
      "fair": 0.4305
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-3",
+  "finalScore": {
+   "home": 3,
+   "away": 2
+  },
+  "gradedAt": "2026-12-13T05:52:55.518Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892913",
+   "line": 6.5,
+   "odds": 130,
+   "fair": 0.417,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": 114,
+    "fair": 0.4486
+   },
+   "samples": 2
+  },
+  "clv": -0.0274,
+  "lineMove": null
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-12",
   "date": "2026-12-12",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-12T14:09:36.597Z",
   "book": "BetOnline.ag",
   "legs": [
@@ -71735,7 +71879,9 @@
   "decimal": 3.0207,
   "odds": 202,
   "fairProb": 0.4176,
-  "ev": 0.2614
+  "ev": 0.2614,
+  "gradedAt": "2026-12-13T05:52:55.518Z",
+  "result": "Loss"
  },
  {
   "type": "day",
@@ -72039,17 +72185,17 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -218,
-      "away": 180
+      "home": -230,
+      "away": 190
      },
      "total": 6.5,
      "totalOdds": {
-      "over": 114,
-      "under": -135
+      "over": 105,
+      "under": -125
      },
      "ml": {
-      "home": 114,
-      "away": -135
+      "home": 110,
+      "away": -130
      },
      "draw": null
     },
@@ -72078,6 +72224,12 @@
     "line": null,
     "odds": 114,
     "fair": 0.4486
+   },
+   {
+    "at": "2026-12-13T05:52:55.518Z",
+    "line": null,
+    "odds": 110,
+    "fair": 0.4573
    }
   ],
   "dk": {
@@ -72089,11 +72241,11 @@
    },
    "now": {
     "line": null,
-    "odds": 114,
-    "fair": 0.448558885283451
+    "odds": 110,
+    "fair": 0.4572564612326044
    },
-   "moved": null,
-   "label": "DraftKings opened +114, now +114"
+   "moved": "toward",
+   "label": "DraftKings opened +114, now +110"
   },
   "mkt": {
    "book": "Market consensus",
@@ -72127,6 +72279,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 44.9% (-1.6 points against the best price). For reference only.",
+    "Market: DraftKings opened +114, now +110, moving toward this side since the open.",
     "Market: The market (4 books) opened +114, now +122, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Blues Jordan Binnington · Lightning Dennis Hildeby.",
@@ -72450,17 +72603,17 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 170,
-      "away": -205
+      "home": 180,
+      "away": -218
      },
-     "total": 6.5,
+     "total": 5.5,
      "totalOdds": {
-      "over": 120,
-      "under": -142
+      "over": -135,
+      "under": 114
      },
      "ml": {
-      "home": -148,
-      "away": 124
+      "home": -142,
+      "away": 120
      },
      "draw": null
     },
@@ -72489,6 +72642,12 @@
     "line": null,
     "odds": 124,
     "fair": 0.4279
+   },
+   {
+    "at": "2026-12-13T05:52:55.518Z",
+    "line": null,
+    "odds": 120,
+    "fair": 0.4365
    }
   ],
   "dk": {
@@ -72500,11 +72659,11 @@
    },
    "now": {
     "line": null,
-    "odds": 124,
-    "fair": 0.42794036443953615
+    "odds": 120,
+    "fair": 0.43650793650793646
    },
-   "moved": null,
-   "label": "DraftKings opened +124, now +124"
+   "moved": "toward",
+   "label": "DraftKings opened +124, now +120"
   },
   "mkt": {
    "book": "Market consensus",
@@ -72537,6 +72696,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 43.6% (-1.1 points against the best price). For reference only.",
+    "Market: DraftKings opened +124, now +120, moving toward this side since the open.",
     "Market: The market (5 books) opened +117, now +130, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Rangers Joonas Korpisalo · Jackets Jet Greaves.",
@@ -72934,19 +73094,19 @@
    "odds": {
     "provider": "DraftKings",
     "now": {
-     "spread": 15.5,
+     "spread": 16.5,
      "spreadOdds": {
-      "home": -109,
-      "away": -110
+      "home": -101,
+      "away": -119
      },
-     "total": 40.5,
+     "total": 39.5,
      "totalOdds": {
-      "over": -115,
-      "under": -104
+      "over": -112,
+      "under": -107
      },
      "ml": {
-      "home": 860,
-      "away": -1500
+      "home": 950,
+      "away": -1760
      },
      "draw": null
     },
@@ -72975,6 +73135,12 @@
     "line": null,
     "odds": 860,
     "fair": 0.1
+   },
+   {
+    "at": "2026-12-13T05:52:55.518Z",
+    "line": null,
+    "odds": 950,
+    "fair": 0.0914
    }
   ],
   "dk": {
@@ -72986,11 +73152,11 @@
    },
    "now": {
     "line": null,
-    "odds": 860,
-    "fair": 0.09999999999999999
+    "odds": 950,
+    "fair": 0.09144542772861355
    },
    "moved": "away",
-   "label": "DraftKings opened +200, now +860"
+   "label": "DraftKings opened +200, now +950"
   },
   "mkt": {
    "book": "Market consensus",
@@ -73022,7 +73188,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 9.0% (+1.4 points against the best price). For reference only.",
-    "Market: DraftKings opened +200, now +860, moving against this side since the open.",
+    "Market: DraftKings opened +200, now +950, moving against this side since the open.",
     "Market: The market (8 books) opened +205, now +943, the consensus moving against this side since the open.",
     "Weather at kickoff: Overcast, 80°F, wind 13 mph, 2% rain.",
     "Records: Chicago Bears 10-2 · Miami Dolphins 1-11 · Hard Rock Stadium, Miami Gardens."
@@ -73287,8 +73453,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -130,
-      "away": 110
+      "home": -142,
+      "away": 120
      },
      "total": 6.5,
      "totalOdds": {
@@ -73296,8 +73462,8 @@
       "under": -122
      },
      "ml": {
-      "home": -340,
-      "away": 270
+      "home": -395,
+      "away": 310
      },
      "draw": null
     },
@@ -73326,6 +73492,12 @@
     "line": 1.5,
     "odds": 110,
     "fair": 0.4573
+   },
+   {
+    "at": "2026-12-13T05:52:55.518Z",
+    "line": 1.5,
+    "odds": 120,
+    "fair": 0.4365
    }
   ],
   "dk": {
@@ -73337,11 +73509,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": 110,
-    "fair": 0.4572564612326044
+    "odds": 120,
+    "fair": 0.43650793650793646
    },
-   "moved": "toward",
-   "label": "DraftKings opened +1.5 (+114), now +1.5 (+110)"
+   "moved": "away",
+   "label": "DraftKings opened +1.5 (+114), now +1.5 (+120)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -73373,7 +73545,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 44.8% (-0.6 points against the best price). For reference only.",
-    "Market: DraftKings opened +1.5 (+114), now +1.5 (+110), moving toward this side since the open.",
+    "Market: DraftKings opened +1.5 (+114), now +1.5 (+120), moving against this side since the open.",
     "Market: The market (4 books) opened 0 (+259), now +1.5 (+122), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Hurricanes Pyotr Kochetkov · Bruins Michael DiPietro.",
@@ -73710,8 +73882,8 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -125,
-      "under": 105
+      "over": -142,
+      "under": 120
      },
      "ml": {
       "home": -130,
@@ -73744,6 +73916,12 @@
     "line": 6.5,
     "odds": 105,
     "fair": 0.4675
+   },
+   {
+    "at": "2026-12-13T05:52:55.518Z",
+    "line": 6.5,
+    "odds": 120,
+    "fair": 0.4365
    }
   ],
   "dk": {
@@ -73755,11 +73933,11 @@
    },
    "now": {
     "line": 6.5,
-    "odds": 105,
-    "fair": 0.4675324675324675
+    "odds": 120,
+    "fair": 0.43650793650793646
    },
    "moved": "away",
-   "label": "DraftKings opened 6.5 (+100), now 6.5 (+105)"
+   "label": "DraftKings opened 6.5 (+100), now 6.5 (+120)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -73788,7 +73966,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 45.1% (-0.3 points against the best price). For reference only.",
-    "Market: DraftKings opened 6.5 (+100), now 6.5 (+105), moving against this side since the open.",
+    "Market: DraftKings opened 6.5 (+100), now 6.5 (+120), moving against this side since the open.",
     "Market: The market (6 books) opened 4.5 (+383), now 6.5 (+115), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Leafs Sergei Bobrovsky · Ducks Ville Husso.",
