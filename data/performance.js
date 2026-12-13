@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-13",
   "windowDays": 30,
   "record": {
-    "wins": 67,
+    "wins": 68,
     "losses": 57,
     "pushes": 1
   },
-  "units": 34.79,
-  "roi": 27.8,
+  "units": 35.55,
+  "roi": 28.2,
   "avgEdge": 8.2,
-  "graded": 125,
+  "graded": 126,
   "daily": [
     {
       "date": "2026-11-13",
@@ -129,6 +129,10 @@ window.PERF_DATA = {
     {
       "date": "2026-12-12",
       "units": 34.79
+    },
+    {
+      "date": "2026-12-13",
+      "units": 35.55
     }
   ],
   "bySport": [
@@ -149,11 +153,26 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 21.88,
-      "record": "17-14"
+      "units": 22.64,
+      "record": "18-14"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-13",
+      "sport": "Soccer",
+      "event": "Sunderland vs. Nottingham Forest",
+      "pick": "Over 2 goals",
+      "odds": -132,
+      "result": "Win",
+      "units": 0.76,
+      "clv": null,
+      "closeOdds": 145,
+      "closeLine": 2.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "toward",
+      "basis": "game"
+    },
     {
       "date": "2026-12-12",
       "sport": "NHL",
@@ -315,21 +334,6 @@ window.PERF_DATA = {
       "clv": -0.0123,
       "closeOdds": 159,
       "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-10",
-      "sport": "NHL",
-      "event": "Vegas Golden Knights @ Ottawa Senators",
-      "pick": "Over 5.5",
-      "odds": -122,
-      "result": "Win",
-      "units": 0.82,
-      "clv": -0.0321,
-      "closeOdds": -118,
-      "closeLine": 5.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -587,6 +591,13 @@ window.PERF_DATA = {
       "wins": 3,
       "losses": 4,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-13",
+      "units": 0.76,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0
     }
   ],
   "potd": {
@@ -711,20 +722,20 @@ window.PERF_DATA = {
     "avg": -0.84,
     "beat": 41,
     "beatPct": 36.6,
-    "graded": 125,
-    "lineToward": 2,
+    "graded": 126,
+    "lineToward": 3,
     "lineAway": 11,
-    "espnCloses": 125,
+    "espnCloses": 126,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 67,
+      "wins": 68,
       "losses": 57,
       "pushes": 1,
-      "units": 34.79,
-      "n": 125,
-      "roi": 27.8,
+      "units": 35.55,
+      "n": 126,
+      "roi": 28.2,
       "pending": 7,
       "since": "2026-11-05"
     },

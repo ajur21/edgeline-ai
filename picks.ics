@@ -2480,29 +2480,60 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:34d1c7380c-totals-Over@edgeline
-DTSTAMP:20261213T140627Z
+DTSTAMP:20261213T203049Z
 DTSTART:20261213T140000Z
 DTEND:20261213T170000Z
-SUMMARY:Over 2 goals -132 at Bovada · in play
+SUMMARY:Over 2 goals -132 at Bovada · Won +0.76u
 DESCRIPTION:Soccer · Sunderland vs. Nottingham Forest · Sun Dec 13\, 9:00
-  AM ET\nTotal: Over 2 goals at -132 (Bovada). Our probability 66.0% from g
- ame data\, the price implies 56.9%\, edge +9.2 pts\, EV +16.1% per unit. C
- onfidence: Medium.\nOur probability at 2 is 66.0%\, from the game data: th
- is season's results and margins\, recent form\, rest\, the injury report a
- nd home edge (projected total 2.6). Bovada offers -132\, which implies onl
- y 56.9%. Its bar is 5.2 points: the model's own margin of error on this si
- de\, with 14 games behind the thinner team (±0.17 goals on the total). It
-  clears it by 4.0. Not graded against other books' prices\; for reference 
- the market makes it 54.0%.\nWhat supports it:\n- Combined scoring 2.2 a ga
- me in Sunderland's games\, 2.2 in Nottingham Forest's (league average 2.8)
- .\n- Projected total 2.6 against 2.\nVerdict: The game data lines up behin
- d this side at this price.\nPrices: Bovada -132\, BetOnline.ag -136.\nFull
-  breakdown: https://ajur21.github.io/edgeline-ai/picks.html#34d1c7380c-tot
- als-Over
+  AM ET\nTotal: Over 2 goals at -132 (Bovada). Won +0.76u.\nFinal: 2-2\nThe
+  line moved toward the lean before close.\nRecord and every graded lean: h
+ ttps://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Stadium of Light\, Sunderland
-URL:https://ajur21.github.io/edgeline-ai/picks.html#34d1c7380c-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261213T140627Z
+LAST-MODIFIED:20261213T203049Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-13@edgeline
+DTSTAMP:20261213T203049Z
+DTSTART:20261213T180000Z
+DTEND:20261214T041000Z
+SUMMARY:Parlay lean of the day: 2 legs +277 at DraftKings
+DESCRIPTION:All legs priced at DraftKings. Fair 37.4%\, implied 26.5%\, EV 
+ +41.2% per unit.\n- NFL: Raheim Sanders under 8.5 carries -119 · Atlanta 
+ Falcons @ Cleveland Browns\n- NHL: St Louis Blues ML +105 · Tampa Bay Lig
+ htning @ St Louis Blues\n\nEvery parlay: https://ajur21.github.io/edgeline
+ -ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261213T203049Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +277 at DraftKings
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prop-NFL-401873110-4601080-car-under-8.5@edgeline
+DTSTAMP:20261213T140927Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Lean of the day: Raheim Sanders under 8.5 carries -119 at DraftKing
+ s · in play
+DESCRIPTION:NFL · Atlanta Falcons @ Cleveland Browns · Sun Dec 13\, 1:00 
+ PM ET\nPlayer prop: Raheim Sanders under 8.5 carries at -119 (DraftKings).
+  Our chance 61.5% (the model's own 85.3%\, cut to the 33% of an edge that 
+ graded props have borne out)\, the price implies 54.3%\, EV +13.1% per uni
+ t. Grade: High.\n- Stayed under 8.5 in 6 of the last 6\n- Projects 3.5 (3.
+ 4 carries a game\, +3% at home\; season 2.2)\nEvery prop\, ranked: https:/
+ /ajur21.github.io/edgeline-ai/props.html
+URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+CATEGORIES:NFL,Prop
+LAST-MODIFIED:20261213T140927Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2511,7 +2542,7 @@ UID:2c6added71-h2h-Miami-Dolphins@edgeline
 DTSTAMP:20261213T140627Z
 DTSTART:20261213T180000Z
 DTEND:20261213T210000Z
-SUMMARY:Miami Dolphins ML +1200 at FanDuel · Medium
+SUMMARY:Miami Dolphins ML +1200 at FanDuel · in play
 DESCRIPTION:NFL · Chicago Bears @ Miami Dolphins · Sun Dec 13\, 1:00 PM E
  T\nMoneyline: Miami Dolphins ML at +1200 (FanDuel). Our probability 16.8% 
  from game data\, the price implies 7.7%\, edge +9.1 pts\, EV +118.1% per u
@@ -2542,66 +2573,13 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261213T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Miami Dolphins ML +1200 at FanDuel · Medium
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-12-13@edgeline
-DTSTAMP:20261213T140627Z
-DTSTART:20261213T180000Z
-DTEND:20261214T041000Z
-SUMMARY:Parlay lean of the day: 2 legs +277 at DraftKings
-DESCRIPTION:All legs priced at DraftKings. Fair 37.4%\, implied 26.5%\, EV 
- +41.2% per unit.\n- NFL: Raheim Sanders under 8.5 carries -119 · Atlanta 
- Falcons @ Cleveland Browns\n- NHL: St Louis Blues ML +105 · Tampa Bay Lig
- htning @ St Louis Blues\n\nEvery parlay: https://ajur21.github.io/edgeline
- -ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261213T140627Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +277 at DraftKings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:prop-NFL-401873110-4601080-car-under-8.5@edgeline
-DTSTAMP:20261213T140927Z
-DTSTART:20261213T180000Z
-DTEND:20261213T210000Z
-SUMMARY:Lean of the day: Raheim Sanders under 8.5 carries -119 at DraftKing
- s · High
-DESCRIPTION:NFL · Atlanta Falcons @ Cleveland Browns · Sun Dec 13\, 1:00 
- PM ET\nPlayer prop: Raheim Sanders under 8.5 carries at -119 (DraftKings).
-  Our chance 61.5% (the model's own 85.3%\, cut to the 33% of an edge that 
- graded props have borne out)\, the price implies 54.3%\, EV +13.1% per uni
- t. Grade: High.\n- Stayed under 8.5 in 6 of the last 6\n- Projects 3.5 (3.
- 4 carries a game\, +3% at home\; season 2.2)\nEvery prop\, ranked: https:/
- /ajur21.github.io/edgeline-ai/props.html
-URL:https://ajur21.github.io/edgeline-ai/index.html#plays
-CATEGORIES:NFL,Prop
-LAST-MODIFIED:20261213T140927Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Raheim Sanders under 8.5 carries -119 at Draft
- Kings · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6074c2820b-spreads-Boston-Bruins@edgeline
 DTSTAMP:20261213T140627Z
 DTSTART:20261213T181000Z
 DTEND:20261213T211000Z
-SUMMARY:Boston Bruins +1.5 +120 at FanDuel · Low
+SUMMARY:Boston Bruins +1.5 +120 at FanDuel · in play
 DESCRIPTION:NHL · Boston Bruins @ Carolina Hurricanes · Sun Dec 13\, 1:10
   PM ET\nPuck line: Boston Bruins +1.5 at +120 (FanDuel). Our probability 5
  3.4% from game data\, the price implies 45.5%\, edge +7.9 pts\, EV +17.4% 
@@ -2632,15 +2610,10 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261213T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Boston Bruins +1.5 +120 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c35f76b7aa-h2h-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261213T140627Z
+DTSTAMP:20261213T203049Z
 DTSTART:20261213T231000Z
 DTEND:20261214T021000Z
 SUMMARY:Columbus Blue Jackets ML +124 at DraftKings · High
@@ -2661,18 +2634,18 @@ DESCRIPTION:NHL · Columbus Blue Jackets @ New York Rangers · Sun Dec 13\,
  us Blue Jackets are rested (3 days).\n- New York Rangers without Eeli Tolv
  anen (RW)\, Pavel Dorofeyev (RW)\, Gabe Perreault (RW) and 2 more (-0.5).\
  n- Projected margin +0.5 for Columbus Blue Jackets.\nWhat could go wrong:\
- n- Home edge +0.2 for New York Rangers.\n- At current prices our edge is 6
- .1 points\, under its bar of 6.7 points\; the pick stays posted and is gra
+ n- Home edge +0.2 for New York Rangers.\n- At current prices our edge is 4
+ .8 points\, under its bar of 6.7 points\; the pick stays posted and is gra
  ded at the price it was posted at.\nVerdict: The game data lines up behind
-  this side at this price.\nPrices: DraftKings +120\, BetOnline.ag +120\, t
- heScore Bet +120\, ESPN BET +120\, FanDuel +118 and 5 more.\nFull breakdow
- n: https://ajur21.github.io/edgeline-ai/picks.html#c35f76b7aa-h2h-Columbus
- -Blue-Jackets
+  this side at this price.\nPrices: BetOnline.ag +120\, theScore Bet +120\,
+  BetRivers +118\, BetMGM +115\, FanDuel +112 and 5 more.\nFull breakdown: 
+ https://ajur21.github.io/edgeline-ai/picks.html#c35f76b7aa-h2h-Columbus-Bl
+ ue-Jackets
 LOCATION:Madison Square Garden\, New York
 URL:https://ajur21.github.io/edgeline-ai/picks.html#c35f76b7aa-h2h-Columbus
  -Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261213T140627Z
+LAST-MODIFIED:20261213T203049Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2683,7 +2656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:40386ec9a7-totals-Under@edgeline
-DTSTAMP:20261213T140627Z
+DTSTAMP:20261213T203049Z
 DTSTART:20261214T001000Z
 DTEND:20261214T031000Z
 SUMMARY:Under 6.5 +120 at FanDuel · Low
@@ -2704,13 +2677,13 @@ DESCRIPTION:NHL · Anaheim Ducks @ Toronto Maple Leafs · Sun Dec 13\, 7:10
  r.\n- Toronto Maple Leafs and Anaheim Ducks on a back-to-back\; tired legs
   lean under.\nWhat could go wrong:\n- Projected total 6.53 against 6.5.\nV
  erdict: The game data lines up behind this side at this price.\nPrices: ES
- PN BET +125\, PointsBet +125\, DraftKings +120\, FanDuel +118\, theScore B
+ PN BET +125\, PointsBet +125\, FanDuel +122\, DraftKings +120\, theScore B
  et +115 and 4 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/
  picks.html#40386ec9a7-totals-Under
 LOCATION:Scotiabank Arena\, Toronto
 URL:https://ajur21.github.io/edgeline-ai/picks.html#40386ec9a7-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261213T140627Z
+LAST-MODIFIED:20261213T203049Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2721,7 +2694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:276ad67172-h2h-St-Louis-Blues@edgeline
-DTSTAMP:20261213T140627Z
+DTSTAMP:20261213T203049Z
 DTSTART:20261214T011000Z
 DTEND:20261214T041000Z
 SUMMARY:St Louis Blues ML +115 at BetMGM · High
@@ -2743,14 +2716,14 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ St Louis Blues · Sun Dec 13\, 8:1
  -15)\, Tampa Bay Lightning +0.1 over 30 (17-13)\; last season -0.3 and +0.
  7 a game.\n- Tampa Bay Lightning are rested (3 days).\n- St Louis Blues wi
  thout Robert Thomas (C) (-0.1).\nVerdict: The game data lines up behind th
- is side at this price.\nPrices: BetRivers +114\, theScore Bet +110\, Caesa
- rs +108\, DraftKings +105\, BetMGM +105 and 4 more.\nFull breakdown: https
- ://ajur21.github.io/edgeline-ai/picks.html#276ad67172-h2h-St-Louis-Blues
+ is side at this price.\nPrices: BetRivers +114\, theScore Bet +110\, ESPN 
+ BET +110\, Bovada +107\, DraftKings +105 and 4 more.\nFull breakdown: http
+ s://ajur21.github.io/edgeline-ai/picks.html#276ad67172-h2h-St-Louis-Blues
 LOCATION:Enterprise Center\, St. Louis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#276ad67172-h2h-St-Louis
  -Blues
 CATEGORIES:NHL
-LAST-MODIFIED:20261213T140627Z
+LAST-MODIFIED:20261213T203049Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2794,6 +2767,45 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hull City ML +360 at FanDuel · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c7ed911153-h2h-Edmonton-Oilers@edgeline
+DTSTAMP:20261213T203049Z
+DTSTART:20261215T004000Z
+DTEND:20261215T034000Z
+SUMMARY:Edmonton Oilers ML +106 at BetOnline.ag · Low
+DESCRIPTION:NHL · Edmonton Oilers @ Montréal Canadiens · Mon Dec 14\, 7:
+ 40 PM ET\nMoneyline: Edmonton Oilers ML at +106 (BetOnline.ag). Our probab
+ ility 56.0% from game data\, the price implies 48.5%\, edge +7.4 pts\, EV 
+ +15.3% per unit. Confidence: Lean.\nOur probability is 56.0%\, from the ga
+ me data: this season's results and margins\, recent form\, rest\, the inju
+ ry report and home edge (projected margin -0.4 for the home side). BetOnli
+ ne.ag offers +106\, which implies only 48.5%. Its bar is 6.5 points: the m
+ odel's own margin of error on this side\, with 34 games behind the thinner
+  team (±0.39 goals on the margin). It clears it by 1.0. Not graded agains
+ t other books' prices\; for reference the market makes it 46.7%.\nWhat sup
+ ports it:\n- Montréal Canadiens rate 0 a game over 34 (16-18)\, Edmonton 
+ Oilers +0.5 over 35 (24-11)\; last season +0.3 and +0.2 a game.\n- Edmonto
+ n Oilers trending: last five +2.2 vs +0.9 on the season.\n- Montréal Cana
+ diens without Kaiden Guhle (D)\, Chris Kreider (LW) (-0.2).\n- Projected m
+ argin +0.4 for Edmonton Oilers.\nWhat could go wrong:\n- Home edge +0.2 fo
+ r Montréal Canadiens.\n- Edmonton Oilers without Zach Hyman (LW)\, Filip 
+ Hallander (C) (+0.1).\nVerdict: The game data lines up behind this side at
+  this price.\nPrices: BetOnline.ag +106\, theScore Bet +105\, Bovada +105\
+ , ESPN BET +105\, DraftKings +102 and 4 more.\nFull breakdown: https://aju
+ r21.github.io/edgeline-ai/picks.html#c7ed911153-h2h-Edmonton-Oilers
+LOCATION:Bell Centre\, Montreal
+URL:https://ajur21.github.io/edgeline-ai/picks.html#c7ed911153-h2h-Edmonton
+ -Oilers
+CATEGORIES:NHL
+LAST-MODIFIED:20261213T203049Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Edmonton Oilers ML +106 at BetOnline.ag · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

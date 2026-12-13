@@ -1771,8 +1771,9 @@
     "model": "nflverse",
     "marginSd": 3.82
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-13T18:00Z"
   },
   "401873111": {
    "id": "401873111",
@@ -1794,8 +1795,9 @@
     "model": "nflverse",
     "marginSd": 3.82
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-13T18:00Z"
   },
   "401873112": {
    "id": "401873112",
@@ -1817,8 +1819,9 @@
     "model": "nflverse",
     "marginSd": 3.82
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-13T18:00Z"
   },
   "401873113": {
    "id": "401873113",
@@ -1840,8 +1843,9 @@
     "model": "nflverse",
     "marginSd": 3.82
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-13T18:00Z"
   },
   "401873114": {
    "id": "401873114",
@@ -1863,8 +1867,9 @@
     "model": "nflverse",
     "marginSd": 3.82
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-13T18:00Z"
   },
   "401873115": {
    "id": "401873115",
@@ -1886,8 +1891,9 @@
     "model": "nflverse",
     "marginSd": 3.74
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-13T18:00Z"
   },
   "401873116": {
    "id": "401873116",
@@ -1909,8 +1915,9 @@
     "model": "nflverse",
     "marginSd": 3.81
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-13T18:00Z"
   },
   "401873117": {
    "id": "401873117",
@@ -1932,8 +1939,9 @@
     "model": "nflverse",
     "marginSd": 3.84
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-13T18:00Z"
   },
   "401873118": {
    "id": "401873118",
@@ -1944,11 +1952,11 @@
    "home": "LV",
    "away": "LAC",
    "forecast": {
-    "at": "2026-12-13T14:07:28.232Z",
+    "at": "2026-12-13T20:31:28.067Z",
     "winner": "home",
     "team": "LV",
-    "prob": 0.5405,
-    "margin": 1.47,
+    "prob": 0.5417,
+    "margin": 1.51,
     "total": 47.1,
     "home": 24.3,
     "away": 22.8,
@@ -1978,8 +1986,9 @@
     "model": "nflverse",
     "marginSd": 3.83
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-13T18:00Z"
   },
   "401873120": {
    "id": "401873120",
@@ -1990,11 +1999,11 @@
    "home": "SF",
    "away": "LAR",
    "forecast": {
-    "at": "2026-12-13T14:07:28.232Z",
+    "at": "2026-12-13T20:31:28.067Z",
     "winner": "home",
     "team": "SF",
-    "prob": 0.6419,
-    "margin": 5.25,
+    "prob": 0.643,
+    "margin": 5.29,
     "total": 46.3,
     "home": 25.8,
     "away": 20.5,
@@ -2013,14 +2022,14 @@
    "home": "SEA",
    "away": "NYG",
    "forecast": {
-    "at": "2026-12-13T14:07:28.232Z",
+    "at": "2026-12-13T20:31:28.067Z",
     "winner": "home",
     "team": "SEA",
-    "prob": 0.7043,
-    "margin": 7.75,
+    "prob": 0.7441,
+    "margin": 9.48,
     "total": 43.8,
-    "home": 25.8,
-    "away": 18,
+    "home": 26.6,
+    "away": 17.2,
     "model": "nflverse",
     "marginSd": 3.82
    },
@@ -2036,7 +2045,7 @@
    "home": "GB",
    "away": "BUF",
    "forecast": {
-    "at": "2026-12-13T14:07:28.232Z",
+    "at": "2026-12-13T20:31:28.067Z",
     "winner": "away",
     "team": "BUF",
     "prob": 0.5845,
@@ -2059,7 +2068,7 @@
    "home": "JAX",
    "away": "PIT",
    "forecast": {
-    "at": "2026-12-13T14:07:28.232Z",
+    "at": "2026-12-13T20:31:28.067Z",
     "winner": "home",
     "team": "JAX",
     "prob": 0.7414,
