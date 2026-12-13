@@ -2480,10 +2480,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:34d1c7380c-totals-Over@edgeline
-DTSTAMP:20261212T140627Z
+DTSTAMP:20261213T140627Z
 DTSTART:20261213T140000Z
 DTEND:20261213T170000Z
-SUMMARY:Over 2 goals -132 at Bovada · Medium
+SUMMARY:Over 2 goals -132 at Bovada · in play
 DESCRIPTION:Soccer · Sunderland vs. Nottingham Forest · Sun Dec 13\, 9:00
   AM ET\nTotal: Over 2 goals at -132 (Bovada). Our probability 66.0% from g
  ame data\, the price implies 56.9%\, edge +9.2 pts\, EV +16.1% per unit. C
@@ -2502,18 +2502,13 @@ DESCRIPTION:Soccer · Sunderland vs. Nottingham Forest · Sun Dec 13\, 9:00
 LOCATION:Stadium of Light\, Sunderland
 URL:https://ajur21.github.io/edgeline-ai/picks.html#34d1c7380c-totals-Over
 CATEGORIES:Soccer
-LAST-MODIFIED:20261212T140627Z
+LAST-MODIFIED:20261213T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 2 goals -132 at Bovada · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2c6added71-h2h-Miami-Dolphins@edgeline
-DTSTAMP:20261213T123243Z
+DTSTAMP:20261213T140627Z
 DTSTART:20261213T180000Z
 DTEND:20261213T210000Z
 SUMMARY:Miami Dolphins ML +1200 at FanDuel · Medium
@@ -2535,15 +2530,16 @@ DESCRIPTION:NFL · Chicago Bears @ Miami Dolphins · Sun Dec 13\, 1:00 PM E
  -0.15 EPA a dropback against -0.04 behind their numbers (-3.3 points).\n- 
  Miami Dolphins without Austin Jackson (OT)\, Ollie Gordon II (RB)\, Bradle
  y Pinion (P) and 3 more (-3).\n- Projected margin -13.9 for Miami Dolphins
- .\nVerdict: More working against this one than for it\; size down.\nPrices
- : BetMGM +1100\, theScore Bet +1100\, ESPN BET +1100\, PointsBet +1050\, F
- anDuel +1040 and 6 more.\nFull breakdown: https://ajur21.github.io/edgelin
- e-ai/picks.html#2c6added71-h2h-Miami-Dolphins
+ .\n- Weather at kickoff: Mainly clear\, 81°F\, wind 16 mph\, 1% rain. Rou
+ gh conditions add variance.\nVerdict: More working against this one than f
+ or it\; size down.\nPrices: ESPN BET +1200\, BetMGM +1150\, FanDuel +1100\
+ , theScore Bet +1100\, PointsBet +1100 and 6 more.\nFull breakdown: https:
+ //ajur21.github.io/edgeline-ai/picks.html#2c6added71-h2h-Miami-Dolphins
 LOCATION:Hard Rock Stadium\, Miami Gardens
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2c6added71-h2h-Miami-Do
  lphins
 CATEGORIES:NFL
-LAST-MODIFIED:20261213T123243Z
+LAST-MODIFIED:20261213T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2553,8 +2549,56 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:parlay-2026-12-13@edgeline
+DTSTAMP:20261213T140627Z
+DTSTART:20261213T180000Z
+DTEND:20261214T041000Z
+SUMMARY:Parlay lean of the day: 2 legs +277 at DraftKings
+DESCRIPTION:All legs priced at DraftKings. Fair 37.4%\, implied 26.5%\, EV 
+ +41.2% per unit.\n- NFL: Raheim Sanders under 8.5 carries -119 · Atlanta 
+ Falcons @ Cleveland Browns\n- NHL: St Louis Blues ML +105 · Tampa Bay Lig
+ htning @ St Louis Blues\n\nEvery parlay: https://ajur21.github.io/edgeline
+ -ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261213T140627Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +277 at DraftKings
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prop-NFL-401873110-4601080-car-under-8.5@edgeline
+DTSTAMP:20261213T140927Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Lean of the day: Raheim Sanders under 8.5 carries -119 at DraftKing
+ s · High
+DESCRIPTION:NFL · Atlanta Falcons @ Cleveland Browns · Sun Dec 13\, 1:00 
+ PM ET\nPlayer prop: Raheim Sanders under 8.5 carries at -119 (DraftKings).
+  Our chance 61.5% (the model's own 85.3%\, cut to the 33% of an edge that 
+ graded props have borne out)\, the price implies 54.3%\, EV +13.1% per uni
+ t. Grade: High.\n- Stayed under 8.5 in 6 of the last 6\n- Projects 3.5 (3.
+ 4 carries a game\, +3% at home\; season 2.2)\nEvery prop\, ranked: https:/
+ /ajur21.github.io/edgeline-ai/props.html
+URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+CATEGORIES:NFL,Prop
+LAST-MODIFIED:20261213T140927Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Raheim Sanders under 8.5 carries -119 at Draft
+ Kings · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:6074c2820b-spreads-Boston-Bruins@edgeline
-DTSTAMP:20261213T123243Z
+DTSTAMP:20261213T140627Z
 DTSTART:20261213T181000Z
 DTEND:20261213T211000Z
 SUMMARY:Boston Bruins +1.5 +120 at FanDuel · Low
@@ -2570,20 +2614,22 @@ DESCRIPTION:NHL · Boston Bruins @ Carolina Hurricanes · Sun Dec 13\, 1:10
  er books' prices\; for reference the market makes it 44.8%.\nWhat supports
   it:\n- Boston Bruins are rested (3 days).\n- Carolina Hurricanes have Nik
  olaj Ehlers (LW) listed day-to-day or questionable.\n- A better price is a
- vailable now: +130 at DraftKings.\nWhat could go wrong:\n- Carolina Hurric
+ vailable now: +136 at DraftKings.\nWhat could go wrong:\n- Carolina Hurric
  anes rate +1 a game over 31 (24-7)\, Boston Bruins +0.3 over 30 (18-12)\; 
  last season +0.7 and +0.3 a game.\n- Home edge +0.2 for Carolina Hurricane
  s.\n- Boston Bruins without Nikita Zadorov (D)\, David Pastrnak (RW)\, Eli
  as Lindholm (C) (+0.3).\n- Projected margin -1.1 for Boston Bruins against
-  +1.5.\nVerdict: More working against this one than for it\; size down.\nP
- rices: DraftKings +130\, Bovada +130\, BetMGM +125\, FanDuel +120\, theSco
- re Bet +120 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline
- -ai/picks.html#6074c2820b-spreads-Boston-Bruins
+  +1.5.\n- At current prices our edge is 6.2 points\, under its bar of 6.5 
+ points\; the pick stays posted and is graded at the price it was posted at
+ .\nVerdict: More working against this one than for it\; size down.\nPrices
+ : DraftKings +136\, Bovada +135\, FanDuel +130\, BetMGM +125\, theScore Be
+ t +120 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/p
+ icks.html#6074c2820b-spreads-Boston-Bruins
 LOCATION:Lenovo Center\, Raleigh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#6074c2820b-spreads-Bost
  on-Bruins
 CATEGORIES:NHL
-LAST-MODIFIED:20261213T123243Z
+LAST-MODIFIED:20261213T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2594,7 +2640,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c35f76b7aa-h2h-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261213T123243Z
+DTSTAMP:20261213T140627Z
 DTSTART:20261213T231000Z
 DTEND:20261214T021000Z
 SUMMARY:Columbus Blue Jackets ML +124 at DraftKings · High
@@ -2615,16 +2661,18 @@ DESCRIPTION:NHL · Columbus Blue Jackets @ New York Rangers · Sun Dec 13\,
  us Blue Jackets are rested (3 days).\n- New York Rangers without Eeli Tolv
  anen (RW)\, Pavel Dorofeyev (RW)\, Gabe Perreault (RW) and 2 more (-0.5).\
  n- Projected margin +0.5 for Columbus Blue Jackets.\nWhat could go wrong:\
- n- Home edge +0.2 for New York Rangers.\nVerdict: The game data lines up b
- ehind this side at this price.\nPrices: DraftKings +120\, FanDuel +120\, B
- etOnline.ag +120\, theScore Bet +120\, ESPN BET +120 and 5 more.\nFull bre
- akdown: https://ajur21.github.io/edgeline-ai/picks.html#c35f76b7aa-h2h-Col
- umbus-Blue-Jackets
+ n- Home edge +0.2 for New York Rangers.\n- At current prices our edge is 6
+ .1 points\, under its bar of 6.7 points\; the pick stays posted and is gra
+ ded at the price it was posted at.\nVerdict: The game data lines up behind
+  this side at this price.\nPrices: DraftKings +120\, BetOnline.ag +120\, t
+ heScore Bet +120\, ESPN BET +120\, FanDuel +118 and 5 more.\nFull breakdow
+ n: https://ajur21.github.io/edgeline-ai/picks.html#c35f76b7aa-h2h-Columbus
+ -Blue-Jackets
 LOCATION:Madison Square Garden\, New York
 URL:https://ajur21.github.io/edgeline-ai/picks.html#c35f76b7aa-h2h-Columbus
  -Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261213T123243Z
+LAST-MODIFIED:20261213T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2635,7 +2683,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:40386ec9a7-totals-Under@edgeline
-DTSTAMP:20261213T123243Z
+DTSTAMP:20261213T140627Z
 DTSTART:20261214T001000Z
 DTEND:20261214T031000Z
 SUMMARY:Under 6.5 +120 at FanDuel · Low
@@ -2649,18 +2697,20 @@ DESCRIPTION:NHL · Anaheim Ducks @ Toronto Maple Leafs · Sun Dec 13\, 7:10
  ere is smaller). It clears it by 0.7. Not graded against other books' pric
  es\; for reference the market makes it 45.1%.\nWhat supports it:\n- Combin
  ed scoring 6.3 a game in Toronto Maple Leafs's games\, 7.5 in Anaheim Duck
- s's (league average 6.4).\n- A better price is available now: +125 at ESPN
-  BET.\n- Scorers out: Chris Tanev (D)\, lower body\; Miles Wood (LW)\, und
- isclosed\; Marshall Rifai (D)\, lower body and 6 more. Fewer healthy score
- rs leans under.\nWhat could go wrong:\n- Projected total 6.53 against 6.5.
- \nVerdict: The game data lines up behind this side at this price.\nPrices:
-  ESPN BET +125\, PointsBet +125\, DraftKings +120\, FanDuel +118\, theScor
- e Bet +115 and 4 more.\nFull breakdown: https://ajur21.github.io/edgeline-
- ai/picks.html#40386ec9a7-totals-Under
+ s's (league average 6.4).\n- A better price is now available: +128 at BetR
+ ivers.\n- A better price is available now: +125 at ESPN BET.\n- Scorers ou
+ t: Oliver Ekman-Larsson (D)\, upper body\; Chris Tanev (D)\, lower body\; 
+ Miles Wood (LW)\, undisclosed and 7 more. Fewer healthy scorers leans unde
+ r.\n- Toronto Maple Leafs and Anaheim Ducks on a back-to-back\; tired legs
+  lean under.\nWhat could go wrong:\n- Projected total 6.53 against 6.5.\nV
+ erdict: The game data lines up behind this side at this price.\nPrices: ES
+ PN BET +125\, PointsBet +125\, DraftKings +120\, FanDuel +118\, theScore B
+ et +115 and 4 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/
+ picks.html#40386ec9a7-totals-Under
 LOCATION:Scotiabank Arena\, Toronto
 URL:https://ajur21.github.io/edgeline-ai/picks.html#40386ec9a7-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261213T123243Z
+LAST-MODIFIED:20261213T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2671,7 +2721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:276ad67172-h2h-St-Louis-Blues@edgeline
-DTSTAMP:20261212T203048Z
+DTSTAMP:20261213T140627Z
 DTSTART:20261214T011000Z
 DTEND:20261214T041000Z
 SUMMARY:St Louis Blues ML +115 at BetMGM · High
@@ -2693,19 +2743,57 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ St Louis Blues · Sun Dec 13\, 8:1
  -15)\, Tampa Bay Lightning +0.1 over 30 (17-13)\; last season -0.3 and +0.
  7 a game.\n- Tampa Bay Lightning are rested (3 days).\n- St Louis Blues wi
  thout Robert Thomas (C) (-0.1).\nVerdict: The game data lines up behind th
- is side at this price.\nPrices: BetMGM +115\, DraftKings +114\, BetRivers 
- +114\, Caesars +112\, theScore Bet +110 and 1 more.\nFull breakdown: https
+ is side at this price.\nPrices: BetRivers +114\, theScore Bet +110\, Caesa
+ rs +108\, DraftKings +105\, BetMGM +105 and 4 more.\nFull breakdown: https
  ://ajur21.github.io/edgeline-ai/picks.html#276ad67172-h2h-St-Louis-Blues
 LOCATION:Enterprise Center\, St. Louis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#276ad67172-h2h-St-Louis
  -Blues
 CATEGORIES:NHL
-LAST-MODIFIED:20261212T203048Z
+LAST-MODIFIED:20261213T140627Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:St Louis Blues ML +115 at BetMGM · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3687b7421a-h2h-Hull-City@edgeline
+DTSTAMP:20261213T140627Z
+DTSTART:20261214T200000Z
+DTEND:20261214T230000Z
+SUMMARY:Hull City ML +360 at FanDuel · High
+DESCRIPTION:Soccer · Hull City vs. Tottenham Hotspur · Mon Dec 14\, 3:00 
+ PM ET\nMoneyline: Hull City ML at +360 (FanDuel). Our probability 48.3% fr
+ om game data\, the price implies 21.7%\, edge +26.5 pts\, EV +122.0% per u
+ nit. Confidence: High.\nOur probability is 48.3%\, from the game data: thi
+ s season's results and margins\, recent form\, rest\, the injury report an
+ d home edge (projected margin +0.5 for the home side). FanDuel offers +360
+ \, which implies only 21.7%. Its bar is 10.5 points: the model's own margi
+ n of error on this side\, with 14 games behind the thinner team (±0.48 go
+ als on the margin). It clears it by 16.0. Not graded against other books' 
+ prices\; for reference the market makes it 21.1%.\nWhat supports it:\n- Hu
+ ll City rate +0.3 a game over 14 (5-3)\, Tottenham Hotspur +0 over 14 (5-4
+ )\; last season none and -0.2 a game.\n- Hull City trending: last five +0.
+ 8 vs +0.4 on the season.\n- Home edge +0.2 for Hull City.\n- Hull City are
+  rested (9 days).\n- Projected margin +0.5 for Hull City.\nWhat could go w
+ rong:\n- Tottenham Hotspur are rested (8 days).\nVerdict: The game data li
+ nes up behind this side at this price.\nPrices: FanDuel +360\, BetOnline.a
+ g +355\, BetRivers +350\, Bovada +340\, DraftKings +340 and 2 more.\nFull 
+ breakdown: https://ajur21.github.io/edgeline-ai/picks.html#3687b7421a-h2h-
+ Hull-City
+LOCATION:The MKM Stadium\, Hull
+URL:https://ajur21.github.io/edgeline-ai/picks.html#3687b7421a-h2h-Hull-Cit
+ y
+CATEGORIES:Soccer
+LAST-MODIFIED:20261213T140627Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hull City ML +360 at FanDuel · High
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
