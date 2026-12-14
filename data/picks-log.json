@@ -72018,8 +72018,8 @@
    "Edge 14.4 points over the price, 7.9 past its bar of 6.5",
    "Market reference 44.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-12T20:30:48.432Z",
   "availability": null,
   "current": {
@@ -72427,7 +72427,30 @@
      "fair": 0.452
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "7-2",
+  "finalScore": {
+   "home": 2,
+   "away": 7
+  },
+  "gradedAt": "2026-12-14T05:30:57.480Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892925",
+   "line": null,
+   "odds": 114,
+   "fair": 0.4486,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 114,
+    "fair": 0.4486
+   },
+   "samples": 3
+  },
+  "clv": -0.0165,
+  "lineMove": null
  },
  {
   "key": "c35f76b7aad73245afb8028e7cd16eac|h2h|Columbus Blue Jackets|null",
@@ -72525,8 +72548,8 @@
    "Edge 12.9 points over the price, 6.3 past its bar of 6.6",
    "Market reference 43.6%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-12T20:30:48.432Z",
   "availability": null,
   "current": {
@@ -72920,7 +72943,30 @@
      "fair": 0.4601
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "1-2",
+  "finalScore": {
+   "home": 2,
+   "away": 1
+  },
+  "gradedAt": "2026-12-14T05:30:57.480Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892923",
+   "line": null,
+   "odds": 110,
+   "fair": 0.4573,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 124,
+    "fair": 0.4279
+   },
+   "samples": 3
+  },
+  "clv": 0.0109,
+  "lineMove": null
  },
  {
   "key": "2c6added7199a59f1e9dae8492c29da4|h2h|Miami Dolphins|null",
@@ -73026,8 +73072,8 @@
    "Edge 9.1 points over the price, 2.3 past its bar of 6.8",
    "Market reference 9.0%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-12T20:30:48.432Z",
   "availability": null,
   "current": {
@@ -73471,7 +73517,30 @@
      "fair": 0.0776
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "29-23",
+  "finalScore": {
+   "home": 23,
+   "away": 29
+  },
+  "gradedAt": "2026-12-14T05:30:57.480Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401873111",
+   "line": null,
+   "odds": 890,
+   "fair": 0.0971,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 200,
+    "fair": 0.3194
+   },
+   "samples": 2
+  },
+  "clv": 0.0202,
+  "lineMove": null
  },
  {
   "key": "6074c2820bced8cf7d8d9bc4e218cbdc|spreads|Boston Bruins|1.5",
@@ -73566,8 +73635,8 @@
    "Edge 7.9 points over the price, 1.5 past its bar of 6.4",
    "Market reference 44.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-12T20:30:48.432Z",
   "availability": null,
   "current": {
@@ -73885,7 +73954,30 @@
      "fair": 0.408
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "1-4",
+  "finalScore": {
+   "home": 4,
+   "away": 1
+  },
+  "gradedAt": "2026-12-14T05:30:57.480Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892922",
+   "line": 1.5,
+   "odds": 140,
+   "fair": 0.4004,
+   "moved": null,
+   "open": {
+    "line": 1.5,
+    "odds": 114,
+    "fair": 0.4486
+   },
+   "samples": 2
+  },
+  "clv": -0.0541,
+  "lineMove": null
  },
  {
   "key": "40386ec9a74f06ef333feb616ce2e470|totals|Under|6.5",
@@ -73977,8 +74069,8 @@
    "Edge 3.7 points over the price, 0.7 past its bar of 3.0",
    "Market reference 45.1%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-12T20:30:48.432Z",
   "availability": null,
   "current": {
@@ -74375,7 +74467,30 @@
      "fair": 0.4261
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "4-3",
+  "finalScore": {
+   "home": 3,
+   "away": 4
+  },
+  "gradedAt": "2026-12-14T05:30:57.480Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892924",
+   "line": 6.5,
+   "odds": 120,
+   "fair": 0.4365,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": 100,
+    "fair": 0.4783
+   },
+   "samples": 3
+  },
+  "clv": -0.018,
+  "lineMove": null
  },
  {
   "key": "3687b7421ae896a7d4f204ac3a424207|h2h|Hull City|null",
@@ -74543,19 +74658,19 @@
     "now": {
      "spread": 0.5,
      "spreadOdds": {
-      "home": -105,
-      "away": -130
+      "home": -110,
+      "away": -125
      },
      "total": 2.5,
      "totalOdds": {
-      "over": -105,
-      "under": -120
+      "over": -110,
+      "under": -110
      },
      "ml": {
-      "home": 340,
-      "away": -120
+      "home": 330,
+      "away": -115
      },
-     "draw": 265
+     "draw": 260
     },
     "open": {
      "spread": 0.5,
@@ -74582,6 +74697,12 @@
     "line": null,
     "odds": 340,
     "fair": 0.2171
+   },
+   {
+    "at": "2026-12-14T05:30:57.480Z",
+    "line": null,
+    "odds": 330,
+    "fair": 0.2225
    }
   ],
   "dk": {
@@ -74593,11 +74714,11 @@
    },
    "now": {
     "line": null,
-    "odds": 340,
-    "fair": 0.21713265913146937
+    "odds": 330,
+    "fair": 0.22249690976514216
    },
    "moved": "toward",
-   "label": "DraftKings opened +400, now +340"
+   "label": "DraftKings opened +400, now +330"
   },
   "mkt": null,
   "breakdown": {
@@ -74616,7 +74737,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 21.1% (-0.6 points against the best price). For reference only.",
-    "Market: DraftKings opened +400, now +340, moving toward this side since the open.",
+    "Market: DraftKings opened +400, now +330, moving toward this side since the open.",
     "Weather at kickoff: Overcast, 53°F, wind 13 mph, 26% rain.",
     "Records: Tottenham Hotspur 5-5-4 · Hull City 5-6-3 · The MKM Stadium, Hull."
    ],
@@ -74698,20 +74819,21 @@
   ],
   "proj": 3.5,
   "linesAt": "2026-12-13T14:08:35.574Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
+  "status": "graded",
+  "actual": 24,
+  "result": "Loss",
+  "units": -1,
   "lockedAt": "2026-12-13T14:09:27.219Z",
   "potd": "2026-12-13",
-  "potdAt": "2026-12-13T14:09:27.219Z"
+  "potdAt": "2026-12-13T14:09:27.219Z",
+  "gradedAt": "2026-12-14T05:30:57.480Z"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-13",
   "date": "2026-12-13",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-13T14:09:27.219Z",
   "book": "DraftKings",
   "legs": [
@@ -74725,7 +74847,9 @@
   "decimal": 3.7727,
   "odds": 277,
   "fairProb": 0.3742,
-  "ev": 0.4116
+  "ev": 0.4116,
+  "gradedAt": "2026-12-14T05:30:57.480Z",
+  "result": "Loss"
  },
  {
   "type": "day",
@@ -74982,13 +75106,13 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 195,
-      "away": -238
+      "home": 200,
+      "away": -245
      },
      "total": 6.5,
      "totalOdds": {
-      "over": 105,
-      "under": -125
+      "over": 110,
+      "under": -130
      },
      "ml": {
       "home": -122,

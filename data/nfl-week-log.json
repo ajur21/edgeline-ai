@@ -1772,7 +1772,13 @@
     "marginSd": 3.82
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 27,
+    "away": 13,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
    "lockedAt": "2026-12-13T18:00Z"
   },
   "401873111": {
@@ -1796,7 +1802,13 @@
     "marginSd": 3.82
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 23,
+    "away": 29,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
    "lockedAt": "2026-12-13T18:00Z"
   },
   "401873112": {
@@ -1820,7 +1832,13 @@
     "marginSd": 3.82
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 22,
+    "away": 24,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
    "lockedAt": "2026-12-13T18:00Z"
   },
   "401873113": {
@@ -1844,7 +1862,13 @@
     "marginSd": 3.82
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 22,
+    "away": 19,
+    "winner": "home",
+    "call": "Loss",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
    "lockedAt": "2026-12-13T18:00Z"
   },
   "401873114": {
@@ -1868,7 +1892,13 @@
     "marginSd": 3.82
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 0,
+    "away": 27,
+    "winner": "away",
+    "call": "Loss",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
    "lockedAt": "2026-12-13T18:00Z"
   },
   "401873115": {
@@ -1892,7 +1922,13 @@
     "marginSd": 3.74
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 52,
+    "away": 35,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
    "lockedAt": "2026-12-13T18:00Z"
   },
   "401873116": {
@@ -1916,7 +1952,13 @@
     "marginSd": 3.81
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 32,
+    "away": 33,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
    "lockedAt": "2026-12-13T18:00Z"
   },
   "401873117": {
@@ -1940,7 +1982,13 @@
     "marginSd": 3.84
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 31,
+    "away": 24,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
    "lockedAt": "2026-12-13T18:00Z"
   },
   "401873118": {
@@ -1963,8 +2011,15 @@
     "model": "nflverse",
     "marginSd": 3.74
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": {
+    "home": 18,
+    "away": 41,
+    "winner": "away",
+    "call": "Loss",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
+   "lockedAt": "2026-12-13T21:05Z"
   },
   "401873119": {
    "id": "401873119",
@@ -1987,7 +2042,13 @@
     "marginSd": 3.83
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 30,
+    "away": 20,
+    "winner": "home",
+    "call": "Loss",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
    "lockedAt": "2026-12-13T18:00Z"
   },
   "401873120": {
@@ -2010,8 +2071,15 @@
     "model": "nflverse",
     "marginSd": 3.74
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": {
+    "home": 27,
+    "away": 12,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
+   "lockedAt": "2026-12-13T21:25Z"
   },
   "401873121": {
    "id": "401873121",
@@ -2033,8 +2101,15 @@
     "model": "nflverse",
     "marginSd": 3.82
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": {
+    "home": 38,
+    "away": 10,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
+   "lockedAt": "2026-12-13T21:25Z"
   },
   "401873122": {
    "id": "401873122",
@@ -2056,8 +2131,15 @@
     "model": "nflverse",
     "marginSd": 3.82
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": {
+    "home": 37,
+    "away": 40,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-14T05:31:06.721Z"
+   },
+   "lockedAt": "2026-12-14T01:20Z"
   },
   "401873123": {
    "id": "401873123",
