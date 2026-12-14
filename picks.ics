@@ -2589,11 +2589,12 @@ DESCRIPTION:Soccer · Hull City vs. Tottenham Hotspur · Mon Dec 14\, 3:00
  )\; last season none and -0.2 a game.\n- Hull City trending: last five +0.
  8 vs +0.4 on the season.\n- Home edge +0.2 for Hull City.\n- Hull City are
   rested (9 days).\n- Projected margin +0.5 for Hull City.\nWhat could go w
- rong:\n- Tottenham Hotspur are rested (8 days).\nVerdict: The game data li
- nes up behind this side at this price.\nPrices: FanDuel +360\, BetOnline.a
- g +355\, BetRivers +350\, Bovada +340\, DraftKings +340 and 2 more.\nFull 
- breakdown: https://ajur21.github.io/edgeline-ai/picks.html#3687b7421a-h2h-
- Hull-City
+ rong:\n- Tottenham Hotspur are rested (8 days).\n- Weather at kickoff: Ove
+ rcast\, 53°F\, wind 10 mph\, 52% rain. Rough conditions add variance.\nVe
+ rdict: The game data lines up behind this side at this price.\nPrices: Fan
+ Duel +360\, BetOnline.ag +355\, BetRivers +350\, Bovada +340\, DraftKings 
+ +340 and 2 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pic
+ ks.html#3687b7421a-h2h-Hull-City
 LOCATION:The MKM Stadium\, Hull
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3687b7421a-h2h-Hull-Cit
  y
@@ -2608,8 +2609,30 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:parlay-2026-12-14@edgeline
+DTSTAMP:20261214T140646Z
+DTSTART:20261214T200000Z
+DTEND:20261215T041500Z
+SUMMARY:Parlay lean of the day: 2 legs +764 at FanDuel
+DESCRIPTION:All legs priced at FanDuel. Fair 26.4%\, implied 11.6%\, EV +12
+ 8.3% per unit.\n- NFL: Rico Dowdle under 8.5 carries -114 · Pittsburgh St
+ eelers @ Jacksonville Jaguars\n- Soccer: Hull City ML +360 · Hull City vs
+ . Tottenham Hotspur\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/
+ picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261214T140646Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +764 at FanDuel
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c7ed911153-h2h-Edmonton-Oilers@edgeline
-DTSTAMP:20261214T131511Z
+DTSTAMP:20261214T140646Z
 DTSTART:20261215T004000Z
 DTEND:20261215T034000Z
 SUMMARY:Edmonton Oilers ML +106 at BetOnline.ag · Low
@@ -2629,15 +2652,17 @@ DESCRIPTION:NHL · Edmonton Oilers @ Montréal Canadiens · Mon Dec 14\, 7:
  diens without Kaiden Guhle (D)\, Chris Kreider (LW) (-0.2).\n- Projected m
  argin +0.4 for Edmonton Oilers.\nWhat could go wrong:\n- Home edge +0.2 fo
  r Montréal Canadiens.\n- Edmonton Oilers without Zach Hyman (LW)\, Filip 
- Hallander (C) (+0.1).\nVerdict: The game data lines up behind this side at
-  this price.\nPrices: BetOnline.ag +106\, theScore Bet +105\, Bovada +105\
- , BetRivers +102\, DraftKings -105 and 5 more.\nFull breakdown: https://aj
- ur21.github.io/edgeline-ai/picks.html#c7ed911153-h2h-Edmonton-Oilers
+ Hallander (C) (+0.1).\n- At current prices our edge is 5.5 points\, under 
+ its bar of 6.5 points\; the pick stays posted and is graded at the price i
+ t was posted at.\nVerdict: The game data lines up behind this side at this
+  price.\nPrices: BetOnline.ag +106\, theScore Bet +105\, Bovada +105\, Bet
+ Rivers +102\, FanDuel -102 and 5 more.\nFull breakdown: https://ajur21.git
+ hub.io/edgeline-ai/picks.html#c7ed911153-h2h-Edmonton-Oilers
 LOCATION:Bell Centre\, Montreal
 URL:https://ajur21.github.io/edgeline-ai/picks.html#c7ed911153-h2h-Edmonton
  -Oilers
 CATEGORIES:NHL
-LAST-MODIFIED:20261214T131511Z
+LAST-MODIFIED:20261214T140646Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

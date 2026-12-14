@@ -74647,8 +74647,8 @@
    "weather": {
     "city": "Hull, England",
     "tempF": 53,
-    "windMph": 13,
-    "precipPct": 26,
+    "windMph": 10,
+    "precipPct": 52,
     "summary": "Overcast",
     "source": "Open-Meteo"
    },
@@ -74659,7 +74659,7 @@
      "spread": 0.5,
      "spreadOdds": {
       "home": -110,
-      "away": -130
+      "away": -125
      },
      "total": 2.5,
      "totalOdds": {
@@ -74667,10 +74667,10 @@
       "under": -115
      },
      "ml": {
-      "home": 320,
+      "home": 330,
       "away": -115
      },
-     "draw": 265
+     "draw": 255
     },
     "open": {
      "spread": 0.5,
@@ -74709,6 +74709,12 @@
     "line": null,
     "odds": 320,
     "fair": 0.2274
+   },
+   {
+    "at": "2026-12-14T14:06:46.014Z",
+    "line": null,
+    "odds": 330,
+    "fair": 0.2217
    }
   ],
   "dk": {
@@ -74720,11 +74726,11 @@
    },
    "now": {
     "line": null,
-    "odds": 320,
-    "fair": 0.22741762540933724
+    "odds": 330,
+    "fair": 0.2216671870121761
    },
    "moved": "toward",
-   "label": "DraftKings opened +400, now +320"
+   "label": "DraftKings opened +400, now +330"
   },
   "mkt": null,
   "breakdown": {
@@ -74739,12 +74745,12 @@
     "Projected margin +0.5 for Hull City."
    ],
    "risks": [
-    "Tottenham Hotspur are rested (8 days)."
+    "Tottenham Hotspur are rested (8 days).",
+    "Weather at kickoff: Overcast, 53°F, wind 10 mph, 52% rain. Rough conditions add variance."
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 21.1% (-0.6 points against the best price). For reference only.",
-    "Market: DraftKings opened +400, now +320, moving toward this side since the open.",
-    "Weather at kickoff: Overcast, 53°F, wind 13 mph, 26% rain.",
+    "Market: DraftKings opened +400, now +330, moving toward this side since the open.",
     "Records: Tottenham Hotspur 5-5-4 · Hull City 5-6-3 · The MKM Stadium, Hull."
    ],
    "verdict": "The game data lines up behind this side at this price."
@@ -74893,7 +74899,7 @@
    "DraftKings": -105,
    "BetOnline.ag": 106,
    "BetMGM": -105,
-   "FanDuel": -108,
+   "FanDuel": -102,
    "BetRivers": 102,
    "theScore Bet": 105,
    "Bovada": 105,
@@ -74967,11 +74973,11 @@
   "loggedAt": "2026-12-13T20:30:49.793Z",
   "availability": null,
   "current": {
-   "at": "2026-12-13T20:30:49.793Z",
-   "odds": 106,
-   "book": "BetOnline.ag",
-   "fair": 0.4673,
-   "edge": 0.0743,
+   "at": "2026-12-14T14:06:46.014Z",
+   "odds": -102,
+   "book": "FanDuel",
+   "fair": 0.4884,
+   "edge": 0.0547,
    "modelProb": 0.5597,
    "bar": 0.0647
   },
@@ -74980,6 +74986,11 @@
     "at": "2026-12-13T20:30:49.793Z",
     "odds": 106,
     "fair": 0.4673
+   },
+   {
+    "at": "2026-12-14T14:06:46.014Z",
+    "odds": -102,
+    "fair": 0.4884
    }
   ],
   "context": {
@@ -75201,10 +75212,12 @@
    ],
    "risks": [
     "Home edge +0.2 for Montréal Canadiens.",
-    "Edmonton Oilers without Zach Hyman (LW), Filip Hallander (C) (+0.1)."
+    "Edmonton Oilers without Zach Hyman (LW), Filip Hallander (C) (+0.1).",
+    "At current prices our edge is 5.5 points, under its bar of 6.5 points; the pick stays posted and is graded at the price it was posted at."
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 46.7% (-1.8 points against the best price). For reference only.",
+    "Market: the sharp line has moved toward this side since it was logged (46.7% → 48.8%).",
     "Market: DraftKings opened -102, now -105, moving toward this side since the open.",
     "Market: The market (6 books) opened +114, now +104, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
@@ -75217,21 +75230,21 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "QdiRtykXonHo2TEeNHUP",
-   "at": "2026-12-14T13:15:11.673Z",
+   "at": "2026-12-14T14:06:46.014Z",
    "books": {
     "DraftKings": -105,
     "Caesars": -110,
     "BetMGM": -105,
-    "FanDuel": -108,
+    "FanDuel": -102,
     "ESPN BET": -105,
     "PointsBet": -111
    },
    "n": 6,
    "best": {
-    "book": "DraftKings",
-    "odds": -105
+    "book": "FanDuel",
+    "odds": -102
    },
-   "fair": 0.494,
+   "fair": 0.4917,
    "fairBooks": 6,
    "vendor": {
     "line": null,
@@ -75250,7 +75263,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-14T13:15:11.673Z",
+  "pricesAt": "2026-12-14T14:06:46.014Z",
   "sgoHistory": [
    {
     "at": "2026-12-13T20:30:49.793Z",
@@ -75269,7 +75282,125 @@
     "odds": 104,
     "best": -105,
     "n": 6
+   },
+   {
+    "at": "2026-12-14T14:06:46.014Z",
+    "fair": 0.4917,
+    "vendorFair": 0.4902,
+    "line": null,
+    "odds": 104,
+    "best": -102,
+    "n": 6
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": 106,
+   "loggedFair": 0.5597,
+   "currentOdds": -102,
+   "currentBook": "FanDuel",
+   "currentFair": 0.4884,
+   "currentEdge": 0.0547,
+   "checkedAt": "2026-12-14T14:06:46.014Z",
+   "history": [
+    {
+     "at": "2026-12-13T20:30:49.793Z",
+     "odds": 106,
+     "fair": 0.4673
+    },
+    {
+     "at": "2026-12-14T14:06:46.014Z",
+     "odds": -102,
+     "fair": 0.4884
+    }
+   ]
+  }
+ },
+ {
+  "type": "prop",
+  "id": "prop-NFL-401873123-4038815-car-under-8.5",
+  "date": "2026-12-14",
+  "sport": "NFL",
+  "league": "NFL",
+  "sportKey": "americanfootball_nfl",
+  "event": "Pittsburgh Steelers @ Jacksonville Jaguars",
+  "home": "Jacksonville Jaguars",
+  "away": "Pittsburgh Steelers",
+  "gameId": "401873123",
+  "commence": "2026-12-15T01:15:00.000Z",
+  "pick": "Rico Dowdle under 8.5 carries",
+  "market": "Carries",
+  "player": {
+   "id": "4038815",
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "teamId": "23",
+   "teamAbbr": "PIT",
+   "oppAbbr": "JAX",
+   "home": false,
+   "headshot": null
+  },
+  "stat": "car",
+  "statLabel": "Carries",
+  "statShort": "CAR",
+  "side": "under",
+  "line": 8.5,
+  "prob": 0.548,
+  "stated": 0.6285,
+  "keep": 0.3733,
+  "checkedOn": 1092,
+  "tier": "Medium",
+  "odds": -114,
+  "book": "FanDuel",
+  "prices": {
+   "FanDuel": -114
+  },
+  "ev": 0.0287,
+  "reasons": [
+   "Stayed under 8.5 in 6 of the last 9",
+   "Projects 6.6 (7.5 carries a game, -3% on the road; season 7.7)",
+   "JAX allows 19.8 carries to backs a game, 3rd fewest (-5%)"
+  ],
+  "l10": [
+   6,
+   9
+  ],
+  "proj": 6.6,
+  "linesAt": "2026-12-14T14:08:19.184Z",
+  "status": "pending",
+  "actual": null,
+  "result": null,
+  "units": 0,
+  "lockedAt": "2026-12-14T14:09:15.898Z"
+ },
+ {
+  "type": "parlay",
+  "id": "parlay-2026-12-14",
+  "date": "2026-12-14",
+  "status": "pending",
+  "units": 0,
+  "loggedAt": "2026-12-14T14:09:15.898Z",
+  "book": "FanDuel",
+  "legs": [
+   "prop-NFL-401873123-4038815-car-under-8.5",
+   "3687b7421a-h2h-Hull-City"
+  ],
+  "legPrices": [
+   -114,
+   360
+  ],
+  "decimal": 8.6351,
+  "odds": 764,
+  "fairProb": 0.2644,
+  "ev": 1.2832
+ },
+ {
+  "type": "day",
+  "id": "day-2026-12-14",
+  "date": "2026-12-14",
+  "checkedAt": "2026-12-14T14:09:15.898Z",
+  "closedAt": null,
+  "candidates": 11,
+  "leans": 1,
+  "props": 10
  }
 ]

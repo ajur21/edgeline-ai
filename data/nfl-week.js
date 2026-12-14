@@ -3,8 +3,8 @@ window.NFL_WEEK_DATA = {
  "sample": false,
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
- "generatedAt": "2026-12-13T20:31:28.067Z",
- "checkedAt": "2026-12-14T05:31:06.721Z",
+ "generatedAt": "2026-12-14T14:07:23.468Z",
+ "checkedAt": null,
  "season": 2026,
  "week": {
   "type": 2,
@@ -253,14 +253,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "CLE",
     "name": "Cleveland Browns",
     "short": "Browns",
-    "record": "7-5"
+    "record": "8-5"
    },
    "away": {
     "id": "1",
     "abbr": "ATL",
     "name": "Atlanta Falcons",
     "short": "Falcons",
-    "record": "3-9"
+    "record": "3-10"
    },
    "venue": {
     "name": "Huntington Bank Field",
@@ -435,14 +435,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "MIA",
     "name": "Miami Dolphins",
     "short": "Dolphins",
-    "record": "1-11"
+    "record": "1-12"
    },
    "away": {
     "id": "3",
     "abbr": "CHI",
     "name": "Chicago Bears",
     "short": "Bears",
-    "record": "10-2"
+    "record": "11-2"
    },
    "venue": {
     "name": "Hard Rock Stadium",
@@ -626,14 +626,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "NYJ",
     "name": "New York Jets",
     "short": "Jets",
-    "record": "4-8"
+    "record": "4-9"
    },
    "away": {
     "id": "7",
     "abbr": "DEN",
     "name": "Denver Broncos",
     "short": "Broncos",
-    "record": "9-3"
+    "record": "10-3"
    },
    "venue": {
     "name": "MetLife Stadium",
@@ -790,14 +790,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "WSH",
     "name": "Washington Commanders",
     "short": "Commanders",
-    "record": "5-6-1"
+    "record": "6-6-1"
    },
    "away": {
     "id": "34",
     "abbr": "HOU",
     "name": "Houston Texans",
     "short": "Texans",
-    "record": "5-7"
+    "record": "5-8"
    },
    "venue": {
     "name": "Northwest Stadium",
@@ -978,14 +978,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "PHI",
     "name": "Philadelphia Eagles",
     "short": "Eagles",
-    "record": "4-8"
+    "record": "4-9"
    },
    "away": {
     "id": "11",
     "abbr": "IND",
     "name": "Indianapolis Colts",
     "short": "Colts",
-    "record": "3-9"
+    "record": "4-9"
    },
    "venue": {
     "name": "Lincoln Financial Field",
@@ -1166,14 +1166,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "CAR",
     "name": "Carolina Panthers",
     "short": "Panthers",
-    "record": "6-6"
+    "record": "7-6"
    },
    "away": {
     "id": "18",
     "abbr": "NO",
     "name": "New Orleans Saints",
     "short": "Saints",
-    "record": "3-9"
+    "record": "3-10"
    },
    "venue": {
     "name": "Bank of America Stadium",
@@ -1354,14 +1354,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "BAL",
     "name": "Baltimore Ravens",
     "short": "Ravens",
-    "record": "4-8"
+    "record": "4-9"
    },
    "away": {
     "id": "27",
     "abbr": "TB",
     "name": "Tampa Bay Buccaneers",
     "short": "Buccaneers",
-    "record": "4-8"
+    "record": "5-8"
    },
    "venue": {
     "name": "M&T Bank Stadium",
@@ -1542,14 +1542,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "DET",
     "name": "Detroit Lions",
     "short": "Lions",
-    "record": "9-3"
+    "record": "10-3"
    },
    "away": {
     "id": "10",
     "abbr": "TEN",
     "name": "Tennessee Titans",
     "short": "Titans",
-    "record": "2-10"
+    "record": "2-11"
    },
    "venue": {
     "name": "Ford Field",
@@ -1721,14 +1721,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "CIN",
     "name": "Cincinnati Bengals",
     "short": "Bengals",
-    "record": "8-4"
+    "record": "9-4"
    },
    "away": {
     "id": "12",
     "abbr": "KC",
     "name": "Kansas City Chiefs",
     "short": "Chiefs",
-    "record": "9-3"
+    "record": "9-4"
    },
    "venue": {
     "name": "Paycor Stadium",
@@ -1872,14 +1872,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "LV",
     "name": "Las Vegas Raiders",
     "short": "Raiders",
-    "record": "5-7"
+    "record": "5-8"
    },
    "away": {
     "id": "24",
     "abbr": "LAC",
     "name": "Los Angeles Chargers",
     "short": "Chargers",
-    "record": "1-11"
+    "record": "2-11"
    },
    "venue": {
     "name": "Allegiant Stadium",
@@ -2051,14 +2051,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "SF",
     "name": "San Francisco 49ers",
     "short": "49ers",
-    "record": "11-1"
+    "record": "12-1"
    },
    "away": {
     "id": "14",
     "abbr": "LAR",
     "name": "Los Angeles Rams",
     "short": "Rams",
-    "record": "7-5"
+    "record": "7-6"
    },
    "venue": {
     "name": "Levi's Stadium",
@@ -2239,14 +2239,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "SEA",
     "name": "Seattle Seahawks",
     "short": "Seahawks",
-    "record": "7-5"
+    "record": "8-5"
    },
    "away": {
     "id": "19",
     "abbr": "NYG",
     "name": "New York Giants",
     "short": "Giants",
-    "record": "7-4-1"
+    "record": "7-5-1"
    },
    "venue": {
     "name": "Lumen Field",
@@ -2427,14 +2427,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "GB",
     "name": "Green Bay Packers",
     "short": "Packers",
-    "record": "7-5"
+    "record": "7-6"
    },
    "away": {
     "id": "2",
     "abbr": "BUF",
     "name": "Buffalo Bills",
     "short": "Bills",
-    "record": "10-2"
+    "record": "11-2"
    },
    "venue": {
     "name": "Lambeau Field",
@@ -2620,13 +2620,13 @@ window.NFL_WEEK_DATA = {
    "tv": "ESPN",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-13T20:31:28.067Z",
+    "at": "2026-12-14T14:07:23.468Z",
     "locked": false,
     "margin": 9.36,
-    "total": 43.4,
+    "total": 43.5,
     "marginSd": 3.81,
     "home": 26.4,
-    "away": 17,
+    "away": 17.1,
     "winner": "home",
     "prob": 0.7414,
     "probHome": 0.7414,
@@ -2746,11 +2746,11 @@ window.NFL_WEEK_DATA = {
    },
    "weather": {
     "mph": 10,
-    "dir": "S",
+    "dir": "SW",
     "temp": 68,
     "unit": "F",
-    "precip": 73,
-    "text": "Showers And Thunderstorms Likely",
+    "precip": 100,
+    "text": "Showers And Thunderstorms",
     "at": "2026-12-14T20:00:00-05:00",
     "source": "National Weather Service"
    },

@@ -2,17 +2,75 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-13T20:30:49.793Z",
-  "trackedAt": "2026-12-14T13:15:11.673Z",
+  "generatedAt": "2026-12-14T14:06:46.014Z",
   "playOfDay": null,
-  "parlayOfDay": null,
+  "parlayOfDay": {
+    "id": "parlay-2026-12-14",
+    "date": "2026-12-14",
+    "book": "FanDuel",
+    "odds": 764,
+    "decimal": 8.6351,
+    "fairProb": 0.2644,
+    "ev": 1.2832,
+    "status": "pending",
+    "result": null,
+    "units": null,
+    "lockedAt": "2026-12-14T14:09:15.898Z",
+    "legs": [
+      {
+        "id": "prop-NFL-401873123-4038815-car-under-8.5",
+        "kind": "prop",
+        "pick": "Rico Dowdle under 8.5 carries",
+        "event": "Pittsburgh Steelers @ Jacksonville Jaguars",
+        "sport": "NFL",
+        "price": -114,
+        "commence": "2026-12-15T01:15:00.000Z",
+        "started": false,
+        "result": null,
+        "void": false,
+        "league": "NFL",
+        "sportKey": "americanfootball_nfl",
+        "home": "Jacksonville Jaguars",
+        "away": "Pittsburgh Steelers",
+        "gameId": "401873123",
+        "player": {
+          "id": "4038815",
+          "name": "Rico Dowdle",
+          "pos": "RB",
+          "teamId": "23",
+          "teamAbbr": "PIT",
+          "oppAbbr": "JAX",
+          "home": false,
+          "headshot": null
+        },
+        "stat": "car",
+        "statShort": "CAR",
+        "side": "under",
+        "line": 8.5,
+        "modelProb": 0.548,
+        "actual": null
+      },
+      {
+        "id": "3687b7421a-h2h-Hull-City",
+        "kind": "lean",
+        "pick": "Hull City ML",
+        "event": "Hull City vs. Tottenham Hotspur",
+        "sport": "Soccer",
+        "price": 360,
+        "commence": "2026-12-14T20:00:00Z",
+        "started": false,
+        "result": null,
+        "void": false
+      }
+    ]
+  },
   "ofDay": {
     "date": "2026-12-14",
     "lockAt": "2026-12-14T20:30:00.000Z",
     "playLocked": false,
-    "parlayLocked": false,
+    "parlayLocked": true,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-14T14:09:15.898Z",
     "last": {
       "play": {
         "date": "2026-12-13",
@@ -126,12 +184,12 @@ window.PICKS_DATA = {
           "Projected margin +0.5 for Hull City."
         ],
         "risks": [
-          "Tottenham Hotspur are rested (8 days)."
+          "Tottenham Hotspur are rested (8 days).",
+          "Weather at kickoff: Overcast, 53°F, wind 10 mph, 52% rain. Rough conditions add variance."
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 21.1% (-0.6 points against the best price). For reference only.",
-          "Market: DraftKings opened +400, now +320, moving toward this side since the open.",
-          "Weather at kickoff: Overcast, 53°F, wind 13 mph, 26% rain.",
+          "Market: DraftKings opened +400, now +330, moving toward this side since the open.",
           "Records: Tottenham Hotspur 5-5-4 · Hull City 5-6-3 · The MKM Stadium, Hull."
         ],
         "verdict": "The game data lines up behind this side at this price."
@@ -174,8 +232,8 @@ window.PICKS_DATA = {
         "weather": {
           "city": "Hull, England",
           "tempF": 53,
-          "windMph": 13,
-          "precipPct": 26,
+          "windMph": 10,
+          "precipPct": 52,
           "summary": "Overcast",
           "source": "Open-Meteo"
         },
@@ -186,7 +244,7 @@ window.PICKS_DATA = {
             "spread": 0.5,
             "spreadOdds": {
               "home": -110,
-              "away": -130
+              "away": -125
             },
             "total": 2.5,
             "totalOdds": {
@@ -194,10 +252,10 @@ window.PICKS_DATA = {
               "under": -115
             },
             "ml": {
-              "home": 320,
+              "home": 330,
               "away": -115
             },
-            "draw": 265
+            "draw": 255
           },
           "open": {
             "spread": 0.5,
@@ -248,11 +306,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 320,
-          "fair": 0.22741762540933724
+          "odds": 330,
+          "fair": 0.2216671870121761
         },
         "moved": "toward",
-        "label": "DraftKings opened +400, now +320"
+        "label": "DraftKings opened +400, now +330"
       },
       "dkHistory": [
         {
@@ -272,6 +330,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 320,
           "fair": 0.2274
+        },
+        {
+          "at": "2026-12-14T14:06:46.014Z",
+          "line": null,
+          "odds": 330,
+          "fair": 0.2217
         }
       ],
       "mkt": null,
@@ -327,7 +391,7 @@ window.PICKS_DATA = {
         "DraftKings": -105,
         "BetOnline.ag": 106,
         "BetMGM": -105,
-        "FanDuel": -108,
+        "FanDuel": -102,
         "BetRivers": 102,
         "theScore Bet": 105,
         "Bovada": 105,
@@ -335,7 +399,7 @@ window.PICKS_DATA = {
         "ESPN BET": -105,
         "PointsBet": -111
       },
-      "pricesAt": "2026-12-14T13:15:11.673Z",
+      "pricesAt": "2026-12-14T14:06:46.014Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.5597,
@@ -397,10 +461,12 @@ window.PICKS_DATA = {
         ],
         "risks": [
           "Home edge +0.2 for Montréal Canadiens.",
-          "Edmonton Oilers without Zach Hyman (LW), Filip Hallander (C) (+0.1)."
+          "Edmonton Oilers without Zach Hyman (LW), Filip Hallander (C) (+0.1).",
+          "At current prices our edge is 5.5 points, under its bar of 6.5 points; the pick stays posted and is graded at the price it was posted at."
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 46.7% (-1.8 points against the best price). For reference only.",
+          "Market: the sharp line has moved toward this side since it was logged (46.7% → 48.8%).",
           "Market: DraftKings opened -102, now -105, moving toward this side since the open.",
           "Market: The market (6 books) opened +114, now +104, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
@@ -573,7 +639,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 106,
+        "loggedFair": 0.5597,
+        "currentOdds": -102,
+        "currentBook": "FanDuel",
+        "currentFair": 0.4884,
+        "currentEdge": 0.0547,
+        "checkedAt": "2026-12-14T14:06:46.014Z",
+        "history": [
+          {
+            "at": "2026-12-13T20:30:49.793Z",
+            "odds": 106,
+            "fair": 0.4673
+          },
+          {
+            "at": "2026-12-14T14:06:46.014Z",
+            "odds": -102,
+            "fair": 0.4884
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -618,13 +704,13 @@ window.PICKS_DATA = {
         "label": "The market (6 books) opened +114, now +104"
       },
       "sgo": {
-        "at": "2026-12-14T13:15:11.673Z",
+        "at": "2026-12-14T14:06:46.014Z",
         "n": 6,
         "best": {
-          "book": "DraftKings",
-          "odds": -105
+          "book": "FanDuel",
+          "odds": -102
         },
-        "fair": 0.494,
+        "fair": 0.4917,
         "vendorFair": 0.4902,
         "open": {
           "line": null,
@@ -653,6 +739,15 @@ window.PICKS_DATA = {
           "odds": 104,
           "best": -105,
           "n": 6
+        },
+        {
+          "at": "2026-12-14T14:06:46.014Z",
+          "fair": 0.4917,
+          "vendorFair": 0.4902,
+          "line": null,
+          "odds": 104,
+          "best": -102,
+          "n": 6
         }
       ],
       "status": "pending",
@@ -671,8 +766,15 @@ window.PICKS_DATA = {
         "gp": 34,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-14T14:06:46.014Z",
+        "odds": -102,
+        "book": "FanDuel",
+        "modelProb": 0.5597,
+        "edge": 0.0547,
+        "bar": 0.0647
+      },
+      "standing": "below",
       "availability": null
     },
     {
