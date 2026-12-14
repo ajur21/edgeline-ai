@@ -74659,18 +74659,18 @@
      "spread": 0.5,
      "spreadOdds": {
       "home": -110,
-      "away": -125
+      "away": -130
      },
      "total": 2.5,
      "totalOdds": {
-      "over": -110,
-      "under": -110
+      "over": -105,
+      "under": -115
      },
      "ml": {
-      "home": 330,
+      "home": 320,
       "away": -115
      },
-     "draw": 260
+     "draw": 265
     },
     "open": {
      "spread": 0.5,
@@ -74703,6 +74703,12 @@
     "line": null,
     "odds": 330,
     "fair": 0.2225
+   },
+   {
+    "at": "2026-12-14T13:15:11.673Z",
+    "line": null,
+    "odds": 320,
+    "fair": 0.2274
    }
   ],
   "dk": {
@@ -74714,11 +74720,11 @@
    },
    "now": {
     "line": null,
-    "odds": 330,
-    "fair": 0.22249690976514216
+    "odds": 320,
+    "fair": 0.22741762540933724
    },
    "moved": "toward",
-   "label": "DraftKings opened +400, now +330"
+   "label": "DraftKings opened +400, now +320"
   },
   "mkt": null,
   "breakdown": {
@@ -74737,7 +74743,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 21.1% (-0.6 points against the best price). For reference only.",
-    "Market: DraftKings opened +400, now +330, moving toward this side since the open.",
+    "Market: DraftKings opened +400, now +320, moving toward this side since the open.",
     "Weather at kickoff: Overcast, 53°F, wind 13 mph, 26% rain.",
     "Records: Tottenham Hotspur 5-5-4 · Hull City 5-6-3 · The MKM Stadium, Hull."
    ],
@@ -74884,15 +74890,16 @@
   "odds": 106,
   "book": "BetOnline.ag",
   "prices": {
-   "DraftKings": 102,
+   "DraftKings": -105,
    "BetOnline.ag": 106,
-   "BetMGM": 100,
-   "FanDuel": 100,
+   "BetMGM": -105,
+   "FanDuel": -108,
    "BetRivers": 102,
    "theScore Bet": 105,
    "Bovada": 105,
-   "Caesars": 100,
-   "ESPN BET": 105
+   "Caesars": -110,
+   "ESPN BET": -105,
+   "PointsBet": -111
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -75106,8 +75113,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 200,
-      "away": -245
+      "home": 205,
+      "away": -250
      },
      "total": 6.5,
      "totalOdds": {
@@ -75115,8 +75122,8 @@
       "under": -130
      },
      "ml": {
-      "home": -122,
-      "away": 102
+      "home": -115,
+      "away": -105
      },
      "draw": null
     },
@@ -75145,6 +75152,12 @@
     "line": null,
     "odds": 102,
     "fair": 0.4739
+   },
+   {
+    "at": "2026-12-14T13:15:11.673Z",
+    "line": null,
+    "odds": -105,
+    "fair": 0.4892
    }
   ],
   "dk": {
@@ -75156,11 +75169,11 @@
    },
    "now": {
     "line": null,
-    "odds": 102,
-    "fair": 0.4739134147382802
+    "odds": -105,
+    "fair": 0.4891657638136511
    },
-   "moved": "away",
-   "label": "DraftKings opened -102, now +102"
+   "moved": "toward",
+   "label": "DraftKings opened -102, now -105"
   },
   "mkt": {
    "book": "Market consensus",
@@ -75171,10 +75184,10 @@
    },
    "now": {
     "line": null,
-    "odds": 110
+    "odds": 104
    },
    "moved": "toward",
-   "label": "The market (6 books) opened +114, now +110"
+   "label": "The market (6 books) opened +114, now +104"
   },
   "breakdown": {
    "tier": "Lean",
@@ -75192,8 +75205,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 46.7% (-1.8 points against the best price). For reference only.",
-    "Market: DraftKings opened -102, now +102, moving against this side since the open.",
-    "Market: The market (6 books) opened +114, now +110, the consensus moving toward this side since the open.",
+    "Market: DraftKings opened -102, now -105, moving toward this side since the open.",
+    "Market: The market (6 books) opened +114, now +104, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Canadiens Jacob Fowler · Oilers Devon Levi.",
     "Records: Edmonton Oilers 24-7-4 · Montréal Canadiens 16-12-6 · Bell Centre, Montreal."
@@ -75204,26 +75217,26 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "QdiRtykXonHo2TEeNHUP",
-   "at": "2026-12-13T20:30:49.793Z",
+   "at": "2026-12-14T13:15:11.673Z",
    "books": {
-    "DraftKings": 102,
-    "Caesars": 100,
-    "BetMGM": 100,
-    "FanDuel": 100,
-    "ESPN BET": 105,
-    "Bovada": 105
+    "DraftKings": -105,
+    "Caesars": -110,
+    "BetMGM": -105,
+    "FanDuel": -108,
+    "ESPN BET": -105,
+    "PointsBet": -111
    },
    "n": 6,
    "best": {
-    "book": "ESPN BET",
-    "odds": 105
+    "book": "DraftKings",
+    "odds": -105
    },
-   "fair": 0.4732,
+   "fair": 0.494,
    "fairBooks": 6,
    "vendor": {
     "line": null,
-    "odds": 110,
-    "fair": 0.4762,
+    "odds": 104,
+    "fair": 0.4902,
     "sameLine": true
    },
    "open": {
@@ -75232,12 +75245,12 @@
    },
    "now": {
     "line": null,
-    "odds": 110
+    "odds": 104
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-13T20:30:49.793Z",
+  "pricesAt": "2026-12-14T13:15:11.673Z",
   "sgoHistory": [
    {
     "at": "2026-12-13T20:30:49.793Z",
@@ -75246,6 +75259,15 @@
     "line": null,
     "odds": 110,
     "best": 105,
+    "n": 6
+   },
+   {
+    "at": "2026-12-14T13:15:11.673Z",
+    "fair": 0.494,
+    "vendorFair": 0.4902,
+    "line": null,
+    "odds": 104,
+    "best": -105,
     "n": 6
    }
   ]

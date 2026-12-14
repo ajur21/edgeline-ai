@@ -2609,7 +2609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c7ed911153-h2h-Edmonton-Oilers@edgeline
-DTSTAMP:20261213T203049Z
+DTSTAMP:20261214T131511Z
 DTSTART:20261215T004000Z
 DTEND:20261215T034000Z
 SUMMARY:Edmonton Oilers ML +106 at BetOnline.ag · Low
@@ -2631,13 +2631,13 @@ DESCRIPTION:NHL · Edmonton Oilers @ Montréal Canadiens · Mon Dec 14\, 7:
  r Montréal Canadiens.\n- Edmonton Oilers without Zach Hyman (LW)\, Filip 
  Hallander (C) (+0.1).\nVerdict: The game data lines up behind this side at
   this price.\nPrices: BetOnline.ag +106\, theScore Bet +105\, Bovada +105\
- , ESPN BET +105\, DraftKings +102 and 4 more.\nFull breakdown: https://aju
- r21.github.io/edgeline-ai/picks.html#c7ed911153-h2h-Edmonton-Oilers
+ , BetRivers +102\, DraftKings -105 and 5 more.\nFull breakdown: https://aj
+ ur21.github.io/edgeline-ai/picks.html#c7ed911153-h2h-Edmonton-Oilers
 LOCATION:Bell Centre\, Montreal
 URL:https://ajur21.github.io/edgeline-ai/picks.html#c7ed911153-h2h-Edmonton
  -Oilers
 CATEGORIES:NHL
-LAST-MODIFIED:20261213T203049Z
+LAST-MODIFIED:20261214T131511Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
