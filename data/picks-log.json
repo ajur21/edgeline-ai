@@ -74584,8 +74584,8 @@
    "Edge 26.5 points over the price, 16.0 past its bar of 10.5",
    "Market reference 21.1%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 3.6,
   "loggedAt": "2026-12-13T14:06:27.770Z",
   "availability": null,
   "current": {
@@ -74775,7 +74775,30 @@
      "fair": 0.2121
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "0-2",
+  "finalScore": {
+   "home": 2,
+   "away": 0
+  },
+  "gradedAt": "2026-12-15T11:54:47.138Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401879205",
+   "line": null,
+   "odds": 380,
+   "fair": 0.1989,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 400,
+    "fair": 0.1863
+   },
+   "samples": 2
+  },
+  "clv": -0.0185,
+  "lineMove": null
  },
  {
   "type": "prop",
@@ -74968,8 +74991,8 @@
    "Edge 7.4 points over the price, 1.0 past its bar of 6.5",
    "Market reference 46.7%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-13T20:30:49.793Z",
   "availability": null,
   "current": {
@@ -75332,7 +75355,30 @@
      "fair": 0.4896
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "1-4",
+  "finalScore": {
+   "home": 4,
+   "away": 1
+  },
+  "gradedAt": "2026-12-15T11:54:47.138Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892928",
+   "line": null,
+   "odds": 100,
+   "fair": 0.4783,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -102,
+    "fair": 0.4826
+   },
+   "samples": 3
+  },
+  "clv": -0.0071,
+  "lineMove": null
  },
  {
   "type": "prop",
@@ -75385,18 +75431,19 @@
   ],
   "proj": 6.6,
   "linesAt": "2026-12-14T14:08:19.184Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-12-14T14:09:15.898Z"
+  "status": "graded",
+  "actual": 6,
+  "result": "Win",
+  "units": 0.88,
+  "lockedAt": "2026-12-14T14:09:15.898Z",
+  "gradedAt": "2026-12-15T11:54:47.138Z"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-14",
   "date": "2026-12-14",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 7.64,
   "loggedAt": "2026-12-14T14:09:15.898Z",
   "book": "FanDuel",
   "legs": [
@@ -75410,7 +75457,9 @@
   "decimal": 8.6351,
   "odds": 764,
   "fairProb": 0.2644,
-  "ev": 1.2832
+  "ev": 1.2832,
+  "gradedAt": "2026-12-15T11:54:47.138Z",
+  "result": "Win"
  },
  {
   "type": "day",
@@ -75519,8 +75568,8 @@
    "Edge 11.4 points over the price, 4.8 past its bar of 6.6",
    "Market reference 70.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.37,
   "loggedAt": "2026-12-14T20:30:47.661Z",
   "availability": {
    "posted": {
@@ -76070,7 +76119,30 @@
    }
   ],
   "potd": "2026-12-14",
-  "potdAt": "2026-12-14T20:33:36.233Z"
+  "potdAt": "2026-12-14T20:33:36.233Z",
+  "result": "Win",
+  "score": "104-119",
+  "finalScore": {
+   "home": 119,
+   "away": 104
+  },
+  "gradedAt": "2026-12-15T11:54:47.138Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401910109",
+   "line": null,
+   "odds": -305,
+   "fair": 0.7232,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -253,
+    "fair": 0.6882
+   },
+   "samples": 1
+  },
+  "clv": -0.0065,
+  "lineMove": null
  },
  {
   "key": "7ba233f382e63016355e276684b26426|totals|Under|6.5",
@@ -76160,8 +76232,8 @@
    "Edge 5.7 points over the price, 2.7 past its bar of 3.0",
    "Market reference 42.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-14T20:30:47.661Z",
   "availability": null,
   "current": {
@@ -76474,7 +76546,30 @@
     "best": 130,
     "n": 5
    }
-  ]
+  ],
+  "result": "Loss",
+  "score": "2-5",
+  "finalScore": {
+   "home": 5,
+   "away": 2
+  },
+  "gradedAt": "2026-12-15T11:54:47.138Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892930",
+   "line": 6.5,
+   "odds": 124,
+   "fair": 0.4279,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": 100,
+    "fair": 0.4783
+   },
+   "samples": 1
+  },
+  "clv": -0.0107,
+  "lineMove": null
  },
  {
   "key": "9374d22f89ae34b8218d8c85399c96bf|h2h|Pittsburgh Penguins|null",
@@ -76777,12 +76872,12 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": 105,
-      "under": -125
+      "over": 110,
+      "under": -130
      },
      "ml": {
-      "home": 114,
-      "away": -135
+      "home": 110,
+      "away": -130
      },
      "draw": null
     },
@@ -76811,6 +76906,12 @@
     "line": null,
     "odds": 114,
     "fair": 0.4486
+   },
+   {
+    "at": "2026-12-15T11:54:47.138Z",
+    "line": null,
+    "odds": 110,
+    "fair": 0.4573
    }
   ],
   "dk": {
@@ -76822,11 +76923,11 @@
    },
    "now": {
     "line": null,
-    "odds": 114,
-    "fair": 0.448558885283451
+    "odds": 110,
+    "fair": 0.4572564612326044
    },
-   "moved": null,
-   "label": "DraftKings opened +114, now +114"
+   "moved": "toward",
+   "label": "DraftKings opened +114, now +110"
   },
   "mkt": {
    "book": "Market consensus",
@@ -76861,6 +76962,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 45.4% (-1.1 points against the best price). For reference only.",
+    "Market: DraftKings opened +114, now +110, moving toward this side since the open.",
     "Market: The market (6 books) opened +112, now +120, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Penguins Arturs Silovs · Lightning Andrei Vasilevskiy.",

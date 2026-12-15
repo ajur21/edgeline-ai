@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-14T20:32:02.183Z",
- "checkedAt": null,
+ "checkedAt": "2026-12-15T11:54:53.113Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -56,20 +56,20 @@ window.NFL_WEEK_DATA = {
   },
   "week": {
    "label": "Week 14",
-   "w": 10,
+   "w": 11,
    "l": 4,
    "p": 0,
-   "pending": 1,
-   "pct": 0.7143,
-   "avgProb": 0.6271
+   "pending": 0,
+   "pct": 0.7333,
+   "avgProb": 0.6347
   },
   "season": {
-   "w": 46,
+   "w": 47,
    "l": 25,
    "p": 0,
-   "pending": 1,
-   "pct": 0.6479,
-   "avgProb": 0.6512
+   "pending": 0,
+   "pct": 0.6528,
+   "avgProb": 0.6524
   }
  },
  "games": [
@@ -2591,10 +2591,13 @@ window.NFL_WEEK_DATA = {
    "week": 14,
    "kickoff": "2026-12-15T01:15Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "12/14 - 8:15 PM EST",
-   "score": null,
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
+   "score": {
+    "home": 27,
+    "away": 9
+   },
    "home": {
     "id": "30",
     "abbr": "JAX",
@@ -2621,7 +2624,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-12-14T20:32:02.183Z",
-    "locked": false,
+    "locked": true,
     "margin": 9.36,
     "total": 43.5,
     "marginSd": 3.81,
@@ -2754,32 +2757,16 @@ window.NFL_WEEK_DATA = {
     "at": "2026-12-14T20:00:00-05:00",
     "source": "National Weather Service"
    },
-   "leanFrom": {
-    "home": {
-     "prob": 0.7414,
-     "bar": 0.0849,
-     "price": -191
-    },
-    "away": {
-     "prob": 0.2586,
-     "bar": 0.0849,
-     "price": 476
-    }
-   },
-   "board": {
-    "eventId": "690e2ee2ed5f0875f7cbaecdc51373f5",
-    "pricedAt": "2026-12-14T20:30:47.661Z",
-    "home": {
-     "odds": -250,
-     "book": "Bovada"
-    },
-    "away": {
-     "odds": 230,
-     "book": "BetRivers"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": null,
-   "result": null
+   "result": {
+    "home": 27,
+    "away": 9,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-15T11:54:53.113Z"
+   }
   }
  ]
 };
