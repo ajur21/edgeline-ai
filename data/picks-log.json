@@ -76594,15 +76594,16 @@
   "odds": 115,
   "book": "BetOnline.ag",
   "prices": {
-   "DraftKings": 114,
+   "DraftKings": 110,
    "BetOnline.ag": 115,
    "BetRivers": 112,
-   "FanDuel": 114,
+   "FanDuel": 108,
    "theScore Bet": 110,
    "Bovada": 112,
    "BetMGM": 110,
    "Caesars": 110,
-   "ESPN BET": 110
+   "ESPN BET": 110,
+   "PointsBet": 110
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -76673,12 +76674,12 @@
   "loggedAt": "2026-12-14T20:30:47.661Z",
   "availability": null,
   "current": {
-   "at": "2026-12-14T20:30:47.661Z",
-   "odds": 115,
+   "at": "2026-12-15T14:06:45.306Z",
+   "odds": 116,
    "book": "BetOnline.ag",
-   "fair": 0.454,
-   "edge": 0.0847,
-   "modelProb": 0.5498,
+   "fair": 0.45,
+   "edge": 0.0817,
+   "modelProb": 0.5447,
    "bar": 0.0657
   },
   "history": [
@@ -76686,6 +76687,11 @@
     "at": "2026-12-14T20:30:47.661Z",
     "odds": 115,
     "fair": 0.454
+   },
+   {
+    "at": "2026-12-15T14:06:45.306Z",
+    "odds": 116,
+    "fair": 0.45
    }
   ],
   "context": {
@@ -76715,12 +76721,12 @@
       "pos": "D",
       "athleteId": "3025524",
       "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3025524.png",
-      "status": "Day-To-Day",
+      "status": "Injured Reserve",
       "type": "Upper Body",
       "detail": "",
-      "returnDate": "2026-12-15",
-      "date": "2026-12-13T14:25Z",
-      "note": "day-to-day"
+      "returnDate": "2026-12-17",
+      "date": "2026-12-14T21:58Z",
+      "note": "ir"
      },
      {
       "name": "Elmer Soderblom",
@@ -76872,8 +76878,8 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": 110,
-      "under": -130
+      "over": 114,
+      "under": -135
      },
      "ml": {
       "home": 110,
@@ -76931,17 +76937,17 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 6,
+   "n": 7,
    "open": {
     "line": null,
     "odds": 112
    },
    "now": {
     "line": null,
-    "odds": 120
+    "odds": 119
    },
    "moved": "away",
-   "label": "The market (6 books) opened +112, now +120"
+   "label": "The market (7 books) opened +112, now +119"
   },
   "breakdown": {
    "tier": "Lean",
@@ -76953,7 +76959,8 @@
     "Pittsburgh Penguins are rested (3 days).",
     "Tampa Bay Lightning without Sam O'Reilly (RW), Emil Lilleberg (D), Brandon Hagel (LW) and 2 more (+0.4).",
     "Tampa Bay Lightning have Nikita Kucherov (RW), Anthony Cirelli (C) listed day-to-day or questionable.",
-    "Projected margin +0.3 for Pittsburgh Penguins."
+    "Projected margin +0.3 for Pittsburgh Penguins.",
+    "A better price is now available: +116 at BetOnline.ag."
    ],
    "risks": [
     "Pittsburgh Penguins rate -0.2 a game over 33 (13-20), Tampa Bay Lightning +0.1 over 32 (18-14); last season +0.3 and +0.7 a game.",
@@ -76963,7 +76970,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 45.4% (-1.1 points against the best price). For reference only.",
     "Market: DraftKings opened +114, now +110, moving toward this side since the open.",
-    "Market: The market (6 books) opened +112, now +120, the consensus moving against this side since the open.",
+    "Market: The market (7 books) opened +112, now +119, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Penguins Arturs Silovs · Lightning Andrei Vasilevskiy.",
     "Records: Tampa Bay Lightning 18-10-4 · Pittsburgh Penguins 13-18-2 · PPG Paints Arena, Pittsburgh."
@@ -76974,26 +76981,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "u2CWQtGAPcOR8lJZEhS0",
-   "at": "2026-12-14T20:30:47.661Z",
+   "at": "2026-12-15T14:06:45.306Z",
    "books": {
-    "DraftKings": 114,
+    "DraftKings": 110,
     "Caesars": 110,
-    "FanDuel": 114,
+    "FanDuel": 108,
     "ESPN BET": 110,
     "Bovada": 112,
-    "BetMGM": 110
+    "BetMGM": 110,
+    "PointsBet": 110
    },
-   "n": 6,
+   "n": 7,
    "best": {
-    "book": "DraftKings",
-    "odds": 114
+    "book": "Bovada",
+    "odds": 112
    },
-   "fair": 0.4516,
-   "fairBooks": 6,
+   "fair": 0.4554,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 120,
-    "fair": 0.4545,
+    "odds": 119,
+    "fair": 0.4566,
     "sameLine": true
    },
    "open": {
@@ -77002,12 +77010,12 @@
    },
    "now": {
     "line": null,
-    "odds": 120
+    "odds": 119
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-14T20:30:47.661Z",
+  "pricesAt": "2026-12-15T14:06:45.306Z",
   "sgoHistory": [
    {
     "at": "2026-12-14T20:30:47.661Z",
@@ -77017,7 +77025,47 @@
     "odds": 120,
     "best": 114,
     "n": 6
+   },
+   {
+    "at": "2026-12-15T14:06:45.306Z",
+    "fair": 0.4554,
+    "vendorFair": 0.4566,
+    "line": null,
+    "odds": 119,
+    "best": 112,
+    "n": 7
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": 115,
+   "loggedFair": 0.5498,
+   "currentOdds": 116,
+   "currentBook": "BetOnline.ag",
+   "currentFair": 0.45,
+   "currentEdge": 0.0817,
+   "checkedAt": "2026-12-15T14:06:45.306Z",
+   "history": [
+    {
+     "at": "2026-12-14T20:30:47.661Z",
+     "odds": 115,
+     "fair": 0.454
+    },
+    {
+     "at": "2026-12-15T14:06:45.306Z",
+     "odds": 116,
+     "fair": 0.45
+    }
+   ]
+  }
+ },
+ {
+  "type": "day",
+  "id": "day-2026-12-15",
+  "date": "2026-12-15",
+  "checkedAt": "2026-12-15T14:08:41.708Z",
+  "closedAt": null,
+  "candidates": 1,
+  "leans": 1,
+  "props": 0
  }
 ]

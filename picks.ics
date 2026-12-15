@@ -2535,7 +2535,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9374d22f89-h2h-Pittsburgh-Penguins@edgeline
-DTSTAMP:20261214T203047Z
+DTSTAMP:20261215T140645Z
 DTSTART:20261216T001000Z
 DTEND:20261216T031000Z
 SUMMARY:Pittsburgh Penguins ML +115 at BetOnline.ag · Low
@@ -2554,20 +2554,21 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Pittsburgh Penguins · Tue Dec 15\
  ins are rested (3 days).\n- Tampa Bay Lightning without Sam O'Reilly (RW)\
  , Emil Lilleberg (D)\, Brandon Hagel (LW) and 2 more (+0.4).\n- Tampa Bay 
  Lightning have Nikita Kucherov (RW)\, Anthony Cirelli (C) listed day-to-da
- y or questionable.\n- Projected margin +0.3 for Pittsburgh Penguins.\nWhat
-  could go wrong:\n- Pittsburgh Penguins rate -0.2 a game over 33 (13-20)\,
-  Tampa Bay Lightning +0.1 over 32 (18-14)\; last season +0.3 and +0.7 a ga
- me.\n- Pittsburgh Penguins without Egor Chinakhov (RW) (-0.1).\n- Pittsbur
- gh Penguins have Trevor van Riemsdyk (D) listed day-to-day or questionable
- .\nVerdict: The game data lines up behind this side at this price.\nPrices
- : BetOnline.ag +115\, DraftKings +114\, FanDuel +114\, BetRivers +112\, Bo
- vada +112 and 4 more.\nFull breakdown: https://ajur21.github.io/edgeline-a
- i/picks.html#9374d22f89-h2h-Pittsburgh-Penguins
+ y or questionable.\n- Projected margin +0.3 for Pittsburgh Penguins.\n- A 
+ better price is now available: +116 at BetOnline.ag.\nWhat could go wrong:
+ \n- Pittsburgh Penguins rate -0.2 a game over 33 (13-20)\, Tampa Bay Light
+ ning +0.1 over 32 (18-14)\; last season +0.3 and +0.7 a game.\n- Pittsburg
+ h Penguins without Egor Chinakhov (RW) (-0.1).\n- Pittsburgh Penguins have
+  Trevor van Riemsdyk (D) listed day-to-day or questionable.\nVerdict: The 
+ game data lines up behind this side at this price.\nPrices: BetOnline.ag +
+ 115\, BetRivers +112\, Bovada +112\, DraftKings +110\, theScore Bet +110 a
+ nd 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
+ l#9374d22f89-h2h-Pittsburgh-Penguins
 LOCATION:PPG Paints Arena\, Pittsburgh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#9374d22f89-h2h-Pittsbur
  gh-Penguins
 CATEGORIES:NHL
-LAST-MODIFIED:20261214T203047Z
+LAST-MODIFIED:20261215T140645Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

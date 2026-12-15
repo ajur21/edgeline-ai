@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-14T20:30:47.661Z",
-  "trackedAt": "2026-12-15T11:54:47.138Z",
+  "generatedAt": "2026-12-15T14:06:45.306Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-15T14:08:41.708Z",
     "last": {
       "play": {
         "date": "2026-12-14",
@@ -56,17 +55,18 @@ window.PICKS_DATA = {
       "odds": 115,
       "book": "BetOnline.ag",
       "prices": {
-        "DraftKings": 114,
+        "DraftKings": 110,
         "BetOnline.ag": 115,
         "BetRivers": 112,
-        "FanDuel": 114,
+        "FanDuel": 108,
         "theScore Bet": 110,
         "Bovada": 112,
         "BetMGM": 110,
         "Caesars": 110,
-        "ESPN BET": 110
+        "ESPN BET": 110,
+        "PointsBet": 110
       },
-      "pricesAt": "2026-12-14T20:30:47.661Z",
+      "pricesAt": "2026-12-15T14:06:45.306Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.5498,
@@ -129,7 +129,8 @@ window.PICKS_DATA = {
           "Pittsburgh Penguins are rested (3 days).",
           "Tampa Bay Lightning without Sam O'Reilly (RW), Emil Lilleberg (D), Brandon Hagel (LW) and 2 more (+0.4).",
           "Tampa Bay Lightning have Nikita Kucherov (RW), Anthony Cirelli (C) listed day-to-day or questionable.",
-          "Projected margin +0.3 for Pittsburgh Penguins."
+          "Projected margin +0.3 for Pittsburgh Penguins.",
+          "A better price is now available: +116 at BetOnline.ag."
         ],
         "risks": [
           "Pittsburgh Penguins rate -0.2 a game over 33 (13-20), Tampa Bay Lightning +0.1 over 32 (18-14); last season +0.3 and +0.7 a game.",
@@ -139,7 +140,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 45.4% (-1.1 points against the best price). For reference only.",
           "Market: DraftKings opened +114, now +110, moving toward this side since the open.",
-          "Market: The market (6 books) opened +112, now +120, the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened +112, now +119, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Penguins Arturs Silovs · Lightning Andrei Vasilevskiy.",
           "Records: Tampa Bay Lightning 18-10-4 · Pittsburgh Penguins 13-18-2 · PPG Paints Arena, Pittsburgh."
@@ -173,12 +174,12 @@ window.PICKS_DATA = {
               "pos": "D",
               "athleteId": "3025524",
               "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3025524.png",
-              "status": "Day-To-Day",
+              "status": "Injured Reserve",
               "type": "Upper Body",
               "detail": "",
-              "returnDate": "2026-12-15",
-              "date": "2026-12-13T14:25Z",
-              "note": "day-to-day"
+              "returnDate": "2026-12-17",
+              "date": "2026-12-14T21:58Z",
+              "note": "ir"
             },
             {
               "name": "Elmer Soderblom",
@@ -330,8 +331,8 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": 110,
-              "under": -130
+              "over": 114,
+              "under": -135
             },
             "ml": {
               "home": 110,
@@ -358,7 +359,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 115,
+        "loggedFair": 0.5498,
+        "currentOdds": 116,
+        "currentBook": "BetOnline.ag",
+        "currentFair": 0.45,
+        "currentEdge": 0.0817,
+        "checkedAt": "2026-12-15T14:06:45.306Z",
+        "history": [
+          {
+            "at": "2026-12-14T20:30:47.661Z",
+            "odds": 115,
+            "fair": 0.454
+          },
+          {
+            "at": "2026-12-15T14:06:45.306Z",
+            "odds": 116,
+            "fair": 0.45
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -390,34 +411,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 6,
+        "n": 7,
         "open": {
           "line": null,
           "odds": 112
         },
         "now": {
           "line": null,
-          "odds": 120
+          "odds": 119
         },
         "moved": "away",
-        "label": "The market (6 books) opened +112, now +120"
+        "label": "The market (7 books) opened +112, now +119"
       },
       "sgo": {
-        "at": "2026-12-14T20:30:47.661Z",
-        "n": 6,
+        "at": "2026-12-15T14:06:45.306Z",
+        "n": 7,
         "best": {
-          "book": "DraftKings",
-          "odds": 114
+          "book": "Bovada",
+          "odds": 112
         },
-        "fair": 0.4516,
-        "vendorFair": 0.4545,
+        "fair": 0.4554,
+        "vendorFair": 0.4566,
         "open": {
           "line": null,
           "odds": 112
         },
         "now": {
           "line": null,
-          "odds": 120
+          "odds": 119
         }
       },
       "sgoHistory": [
@@ -429,6 +450,15 @@ window.PICKS_DATA = {
           "odds": 120,
           "best": 114,
           "n": 6
+        },
+        {
+          "at": "2026-12-15T14:06:45.306Z",
+          "fair": 0.4554,
+          "vendorFair": 0.4566,
+          "line": null,
+          "odds": 119,
+          "best": 112,
+          "n": 7
         }
       ],
       "status": "pending",
@@ -447,283 +477,13 @@ window.PICKS_DATA = {
         "gp": 32,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
-      "id": "3687b7421a-h2h-Hull-City",
-      "sport": "Soccer",
-      "league": "Premier League",
-      "sportKey": "soccer_epl",
-      "event": "Hull City vs. Tottenham Hotspur",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Hull City",
-        "point": null
-      },
-      "commence": "2026-12-14T20:00:00Z",
-      "start": "Yesterday 3:00 PM ET",
-      "market": "Moneyline",
-      "pick": "Hull City ML",
-      "odds": 360,
-      "book": "FanDuel",
-      "prices": {
-        "Bovada": 340,
-        "FanDuel": 360,
-        "DraftKings": 340,
-        "BetRivers": 350,
-        "BetMGM": 320,
-        "theScore Bet": 340,
-        "BetOnline.ag": 355
-      },
-      "pricesAt": "2026-12-13T14:06:27.770Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.4825,
-      "ev": 1.2195,
-      "confidence": "High",
-      "basis": "game",
-      "model": {
-        "margin": 0.5,
-        "total": 2.6,
-        "sd": 1.7,
-        "sdTotal": 1.6,
-        "gp": 14,
-        "gpHome": 14,
-        "gpAway": 14,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0.3,
-          "ratingAway": 0,
-          "lastHome": null,
-          "lastAway": -0.2,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0,
-          "scoringOut": 0,
-          "pace": 2.2
-        },
-        "reasons": {
-          "for": [
-            "Hull City rate +0.3 a game over 14 (5-3), Tottenham Hotspur +0 over 14 (5-4); last season none and -0.2 a game",
-            "Hull City trending: last five +0.8 vs +0.4 on the season",
-            "Home edge +0.2 for Hull City",
-            "Hull City are rested (9 days)",
-            "Projected margin +0.5 for Hull City"
-          ],
-          "against": [
-            "Tottenham Hotspur are rested (8 days)"
-          ]
-        }
-      },
-      "marketFair": 0.2114,
-      "marketEdge": -0.006,
-      "rationale": "Our probability is 48.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.5 for the home side). FanDuel offers +360, which implies only 21.7%. Its bar is 10.5 points: the model's own margin of error on this side, with 14 games behind the thinner team (±0.48 goals on the margin). It clears it by 16.0. Not graded against other books' prices; for reference the market makes it 21.1%.",
-      "factors": [
-        "Best price +360 at FanDuel",
-        "Probability 48.3% from game data, not other books",
-        "Edge 26.5 points over the price, 16.0 past its bar of 10.5",
-        "Market reference 21.1%"
-      ],
-      "breakdown": {
-        "tier": "High",
-        "tierWhy": "Our probability for this side is 48.3%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 21.7%, so the edge is 26.5 points. Its bar is 10.5 points: the model's own margin of error on this side, with 14 games behind the thinner team (±0.48 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 16.0 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 48.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.5 for the home side). FanDuel offers +360, which implies only 21.7%. Its bar is 10.5 points: the model's own margin of error on this side, with 14 games behind the thinner team (±0.48 goals on the margin). It clears it by 16.0. Not graded against other books' prices; for reference the market makes it 21.1%.",
-        "support": [
-          "Hull City rate +0.3 a game over 14 (5-3), Tottenham Hotspur +0 over 14 (5-4); last season none and -0.2 a game.",
-          "Hull City trending: last five +0.8 vs +0.4 on the season.",
-          "Home edge +0.2 for Hull City.",
-          "Hull City are rested (9 days).",
-          "Projected margin +0.5 for Hull City."
-        ],
-        "risks": [
-          "Tottenham Hotspur are rested (8 days).",
-          "Weather at kickoff: Overcast, 53°F, wind 10 mph, 52% rain. Rough conditions add variance."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 21.1% (-0.6 points against the best price). For reference only.",
-          "Market: DraftKings opened +400, now +330, moving toward this side since the open.",
-          "Records: Tottenham Hotspur 5-5-4 · Hull City 5-6-3 · The MKM Stadium, Hull."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401879205",
-        "venue": "The MKM Stadium, Hull",
-        "indoor": false,
-        "records": {
-          "Hull City": {
-            "overall": "5-6-3",
-            "home": null,
-            "away": null
-          },
-          "Tottenham Hotspur": {
-            "overall": "5-5-4",
-            "home": null,
-            "away": null
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Hull City": [],
-          "Tottenham Hotspur": []
-        },
-        "rest": {
-          "Hull City": {
-            "restDays": 9,
-            "b2b": false,
-            "lastGame": "2026-12-05",
-            "gamesLast7": 0
-          },
-          "Tottenham Hotspur": {
-            "restDays": 8,
-            "b2b": false,
-            "lastGame": "2026-12-06",
-            "gamesLast7": 0
-          }
-        },
-        "weather": {
-          "city": "Hull, England",
-          "tempF": 53,
-          "windMph": 10,
-          "precipPct": 52,
-          "summary": "Overcast",
-          "source": "Open-Meteo"
-        },
-        "broadcast": "USA Net, Universo",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": -110,
-              "away": -125
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": -105,
-              "under": -115
-            },
-            "ml": {
-              "home": 330,
-              "away": -115
-            },
-            "draw": 255
-          },
-          "open": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": 120,
-              "away": -185
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": -155,
-              "under": 115
-            },
-            "ml": {
-              "home": 400,
-              "away": -170
-            },
-            "draw": 310
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": 360,
-        "loggedFair": 0.4825,
-        "currentOdds": 360,
-        "currentBook": "FanDuel",
-        "currentFair": 0.2121,
-        "currentEdge": 0.2651,
-        "checkedAt": "2026-12-13T20:30:49.793Z",
-        "history": [
-          {
-            "at": "2026-12-13T14:06:27.770Z",
-            "odds": 360,
-            "fair": 0.2114
-          },
-          {
-            "at": "2026-12-13T20:30:49.793Z",
-            "odds": 360,
-            "fair": 0.2121
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": 400,
-          "fair": 0.1863009087849209
-        },
-        "now": {
-          "line": null,
-          "odds": 330,
-          "fair": 0.2216671870121761
-        },
-        "moved": "toward",
-        "label": "DraftKings opened +400, now +330"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-13T14:06:27.770Z",
-          "line": null,
-          "odds": 340,
-          "fair": 0.2171
-        },
-        {
-          "at": "2026-12-14T05:30:57.480Z",
-          "line": null,
-          "odds": 330,
-          "fair": 0.2225
-        },
-        {
-          "at": "2026-12-14T13:15:11.673Z",
-          "line": null,
-          "odds": 320,
-          "fair": 0.2274
-        },
-        {
-          "at": "2026-12-14T14:06:46.014Z",
-          "line": null,
-          "odds": 330,
-          "fair": 0.2217
-        }
-      ],
-      "mkt": null,
-      "sgo": null,
-      "sgoHistory": [],
-      "status": "graded",
-      "started": true,
-      "result": "Win",
-      "units": 3.6,
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "loggedAt": "2026-12-13T14:06:27.770Z",
-      "valueTo": 166,
-      "bar": 0.1052,
-      "past": 0.1599,
-      "barParts": {
-        "error": 0.1052,
-        "units": 0.48,
-        "unit": "goals",
-        "gp": 14,
-        "floor": 0.03
-      },
       "now": {
-        "at": "2026-12-13T20:30:49.793Z",
-        "odds": 360,
-        "book": "FanDuel",
-        "modelProb": 0.4825,
-        "edge": 0.2651,
-        "bar": 0.1052
+        "at": "2026-12-15T14:06:45.306Z",
+        "odds": 116,
+        "book": "BetOnline.ag",
+        "modelProb": 0.5447,
+        "edge": 0.0817,
+        "bar": 0.0657
       },
       "standing": "clears",
       "availability": null
