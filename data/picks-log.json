@@ -76594,16 +76594,16 @@
   "odds": 115,
   "book": "BetOnline.ag",
   "prices": {
-   "DraftKings": 110,
+   "DraftKings": 120,
    "BetOnline.ag": 115,
    "BetRivers": 112,
-   "FanDuel": 108,
+   "FanDuel": 116,
    "theScore Bet": 110,
-   "Bovada": 112,
-   "BetMGM": 110,
-   "Caesars": 110,
-   "ESPN BET": 110,
-   "PointsBet": 110
+   "Bovada": 127,
+   "BetMGM": 120,
+   "Caesars": 120,
+   "ESPN BET": 120,
+   "PointsBet": 120
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -76873,17 +76873,17 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -230,
-      "away": 190
+      "home": -218,
+      "away": 180
      },
-     "total": 6.5,
+     "total": 5.5,
      "totalOdds": {
-      "over": 114,
-      "under": -135
+      "over": -122,
+      "under": 102
      },
      "ml": {
-      "home": 110,
-      "away": -130
+      "home": 120,
+      "away": -142
      },
      "draw": null
     },
@@ -76918,6 +76918,12 @@
     "line": null,
     "odds": 110,
     "fair": 0.4573
+   },
+   {
+    "at": "2026-12-15T19:00:16.529Z",
+    "line": null,
+    "odds": 120,
+    "fair": 0.4365
    }
   ],
   "dk": {
@@ -76929,11 +76935,11 @@
    },
    "now": {
     "line": null,
-    "odds": 110,
-    "fair": 0.4572564612326044
+    "odds": 120,
+    "fair": 0.43650793650793646
    },
-   "moved": "toward",
-   "label": "DraftKings opened +114, now +110"
+   "moved": "away",
+   "label": "DraftKings opened +114, now +120"
   },
   "mkt": {
    "book": "Market consensus",
@@ -76944,10 +76950,10 @@
    },
    "now": {
     "line": null,
-    "odds": 119
+    "odds": 128
    },
    "moved": "away",
-   "label": "The market (7 books) opened +112, now +119"
+   "label": "The market (7 books) opened +112, now +128"
   },
   "breakdown": {
    "tier": "Lean",
@@ -76960,7 +76966,8 @@
     "Tampa Bay Lightning without Sam O'Reilly (RW), Emil Lilleberg (D), Brandon Hagel (LW) and 2 more (+0.4).",
     "Tampa Bay Lightning have Nikita Kucherov (RW), Anthony Cirelli (C) listed day-to-day or questionable.",
     "Projected margin +0.3 for Pittsburgh Penguins.",
-    "A better price is now available: +116 at BetOnline.ag."
+    "A better price is now available: +116 at BetOnline.ag.",
+    "A better price is available now: +127 at Bovada."
    ],
    "risks": [
     "Pittsburgh Penguins rate -0.2 a game over 33 (13-20), Tampa Bay Lightning +0.1 over 32 (18-14); last season +0.3 and +0.7 a game.",
@@ -76969,8 +76976,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 45.4% (-1.1 points against the best price). For reference only.",
-    "Market: DraftKings opened +114, now +110, moving toward this side since the open.",
-    "Market: The market (7 books) opened +112, now +119, the consensus moving against this side since the open.",
+    "Market: DraftKings opened +114, now +120, moving against this side since the open.",
+    "Market: The market (7 books) opened +112, now +128, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Penguins Arturs Silovs · Lightning Andrei Vasilevskiy.",
     "Records: Tampa Bay Lightning 18-10-4 · Pittsburgh Penguins 13-18-2 · PPG Paints Arena, Pittsburgh."
@@ -76981,27 +76988,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "u2CWQtGAPcOR8lJZEhS0",
-   "at": "2026-12-15T14:06:45.306Z",
+   "at": "2026-12-15T19:00:16.529Z",
    "books": {
-    "DraftKings": 110,
-    "Caesars": 110,
-    "FanDuel": 108,
-    "ESPN BET": 110,
-    "Bovada": 112,
-    "BetMGM": 110,
-    "PointsBet": 110
+    "DraftKings": 120,
+    "Caesars": 120,
+    "FanDuel": 116,
+    "ESPN BET": 120,
+    "Bovada": 127,
+    "BetMGM": 120,
+    "PointsBet": 120
    },
    "n": 7,
    "best": {
     "book": "Bovada",
-    "odds": 112
+    "odds": 127
    },
-   "fair": 0.4554,
+   "fair": 0.435,
    "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 119,
-    "fair": 0.4566,
+    "odds": 128,
+    "fair": 0.4386,
     "sameLine": true
    },
    "open": {
@@ -77010,12 +77017,12 @@
    },
    "now": {
     "line": null,
-    "odds": 119
+    "odds": 128
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-15T14:06:45.306Z",
+  "pricesAt": "2026-12-15T19:00:16.529Z",
   "sgoHistory": [
    {
     "at": "2026-12-14T20:30:47.661Z",
@@ -77033,6 +77040,15 @@
     "line": null,
     "odds": 119,
     "best": 112,
+    "n": 7
+   },
+   {
+    "at": "2026-12-15T19:00:16.529Z",
+    "fair": 0.435,
+    "vendorFair": 0.4386,
+    "line": null,
+    "odds": 128,
+    "best": 127,
     "n": 7
    }
   ],

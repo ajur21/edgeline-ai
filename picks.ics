@@ -13,42 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:b5700b4d93-h2h-Miami-Dolphins@edgeline
-DTSTAMP:20261116T005327Z
-DTSTART:20261115T180000Z
-DTEND:20261115T210000Z
-SUMMARY:Miami Dolphins ML +180 at DraftKings · Lost -1.00u
-DESCRIPTION:NFL · Miami Dolphins @ Indianapolis Colts · Sun Nov 15\, 1:00
-  PM ET\nMoneyline: Miami Dolphins ML at +180 (DraftKings). Lost -1.00u.\nF
- inal: 22-24\nClosing line value: -3.2 pts (closed +195\, DraftKings close 
- (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-
- ai/performance.html
-LOCATION:Lucas Oil Stadium\, Indianapolis
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NFL
-LAST-MODIFIED:20261116T005327Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:be0e03cc42-h2h-Cleveland-Browns@edgeline
-DTSTAMP:20261116T005327Z
-DTSTART:20261115T180000Z
-DTEND:20261115T210000Z
-SUMMARY:Cleveland Browns ML +195 at theScore Bet · Won +1.95u
-DESCRIPTION:NFL · Houston Texans @ Cleveland Browns · Sun Nov 15\, 1:00 P
- M ET\nMoneyline: Cleveland Browns ML at +195 (theScore Bet). Won +1.95u.\n
- Final: 24-27\nClosing line value: +1.6 pts (closed +170\, DraftKings close
-  (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline
- -ai/performance.html
-LOCATION:Huntington Bank Field\, Cleveland
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NFL
-LAST-MODIFIED:20261116T005327Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:prop-NFL-401873061-4710855-rec-under-2.5@edgeline
 DTSTAMP:20261116T005327Z
 DTSTART:20261115T210500Z
@@ -2535,7 +2499,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9374d22f89-h2h-Pittsburgh-Penguins@edgeline
-DTSTAMP:20261215T140645Z
+DTSTAMP:20261215T190016Z
 DTSTART:20261216T001000Z
 DTEND:20261216T031000Z
 SUMMARY:Pittsburgh Penguins ML +115 at BetOnline.ag · Low
@@ -2555,20 +2519,21 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Pittsburgh Penguins · Tue Dec 15\
  , Emil Lilleberg (D)\, Brandon Hagel (LW) and 2 more (+0.4).\n- Tampa Bay 
  Lightning have Nikita Kucherov (RW)\, Anthony Cirelli (C) listed day-to-da
  y or questionable.\n- Projected margin +0.3 for Pittsburgh Penguins.\n- A 
- better price is now available: +116 at BetOnline.ag.\nWhat could go wrong:
- \n- Pittsburgh Penguins rate -0.2 a game over 33 (13-20)\, Tampa Bay Light
- ning +0.1 over 32 (18-14)\; last season +0.3 and +0.7 a game.\n- Pittsburg
- h Penguins without Egor Chinakhov (RW) (-0.1).\n- Pittsburgh Penguins have
-  Trevor van Riemsdyk (D) listed day-to-day or questionable.\nVerdict: The 
- game data lines up behind this side at this price.\nPrices: BetOnline.ag +
- 115\, BetRivers +112\, Bovada +112\, DraftKings +110\, theScore Bet +110 a
- nd 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
- l#9374d22f89-h2h-Pittsburgh-Penguins
+ better price is now available: +116 at BetOnline.ag.\n- A better price is 
+ available now: +127 at Bovada.\nWhat could go wrong:\n- Pittsburgh Penguin
+ s rate -0.2 a game over 33 (13-20)\, Tampa Bay Lightning +0.1 over 32 (18-
+ 14)\; last season +0.3 and +0.7 a game.\n- Pittsburgh Penguins without Ego
+ r Chinakhov (RW) (-0.1).\n- Pittsburgh Penguins have Trevor van Riemsdyk (
+ D) listed day-to-day or questionable.\nVerdict: The game data lines up beh
+ ind this side at this price.\nPrices: Bovada +127\, DraftKings +120\, BetM
+ GM +120\, Caesars +120\, ESPN BET +120 and 5 more.\nFull breakdown: https:
+ //ajur21.github.io/edgeline-ai/picks.html#9374d22f89-h2h-Pittsburgh-Pengui
+ ns
 LOCATION:PPG Paints Arena\, Pittsburgh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#9374d22f89-h2h-Pittsbur
  gh-Penguins
 CATEGORIES:NHL
-LAST-MODIFIED:20261215T140645Z
+LAST-MODIFIED:20261215T190016Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
