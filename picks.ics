@@ -2499,7 +2499,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9374d22f89-h2h-Pittsburgh-Penguins@edgeline
-DTSTAMP:20261215T190016Z
+DTSTAMP:20261215T203052Z
 DTSTART:20261216T001000Z
 DTEND:20261216T031000Z
 SUMMARY:Pittsburgh Penguins ML +115 at BetOnline.ag · Low
@@ -2519,26 +2519,200 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Pittsburgh Penguins · Tue Dec 15\
  , Emil Lilleberg (D)\, Brandon Hagel (LW) and 2 more (+0.4).\n- Tampa Bay 
  Lightning have Nikita Kucherov (RW)\, Anthony Cirelli (C) listed day-to-da
  y or questionable.\n- Projected margin +0.3 for Pittsburgh Penguins.\n- A 
- better price is now available: +116 at BetOnline.ag.\n- A better price is 
- available now: +127 at Bovada.\nWhat could go wrong:\n- Pittsburgh Penguin
- s rate -0.2 a game over 33 (13-20)\, Tampa Bay Lightning +0.1 over 32 (18-
- 14)\; last season +0.3 and +0.7 a game.\n- Pittsburgh Penguins without Ego
- r Chinakhov (RW) (-0.1).\n- Pittsburgh Penguins have Trevor van Riemsdyk (
- D) listed day-to-day or questionable.\nVerdict: The game data lines up beh
- ind this side at this price.\nPrices: Bovada +127\, DraftKings +120\, BetM
- GM +120\, Caesars +120\, ESPN BET +120 and 5 more.\nFull breakdown: https:
- //ajur21.github.io/edgeline-ai/picks.html#9374d22f89-h2h-Pittsburgh-Pengui
- ns
+ better price is now available: +123 at BetOnline.ag.\n- A better price is 
+ available now: +120 at DraftKings.\nWhat could go wrong:\n- Pittsburgh Pen
+ guins rate -0.2 a game over 33 (13-20)\, Tampa Bay Lightning +0.1 over 32 
+ (18-14)\; last season +0.3 and +0.7 a game.\n- Pittsburgh Penguins without
+  Egor Chinakhov (RW) (-0.1).\n- Pittsburgh Penguins have Trevor van Riemsd
+ yk (D) listed day-to-day or questionable.\nVerdict: The game data lines up
+  behind this side at this price.\nPrices: DraftKings +120\, Bovada +120\, 
+ BetMGM +120\, Caesars +120\, ESPN BET +120 and 5 more.\nFull breakdown: ht
+ tps://ajur21.github.io/edgeline-ai/picks.html#9374d22f89-h2h-Pittsburgh-Pe
+ nguins
 LOCATION:PPG Paints Arena\, Pittsburgh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#9374d22f89-h2h-Pittsbur
  gh-Penguins
 CATEGORIES:NHL
-LAST-MODIFIED:20261215T190016Z
+LAST-MODIFIED:20261215T203052Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pittsburgh Penguins ML +115 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-15@edgeline
+DTSTAMP:20261215T203052Z
+DTSTART:20261216T001000Z
+DTEND:20261216T034000Z
+SUMMARY:Parlay lean of the day: 2 legs +208 at BetMGM
+DESCRIPTION:All legs priced at BetMGM. Fair 42.2%\, implied 32.5%\, EV +30.
+ 0% per unit.\n- NHL: Los Angeles Kings +1.5 -250 · Los Angeles Kings @ De
+ troit Red Wings\n- NHL: Pittsburgh Penguins ML +120 · Tampa Bay Lightning
+  @ Pittsburgh Penguins\n\nEvery parlay: https://ajur21.github.io/edgeline-
+ ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261215T203052Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +208 at BetMGM
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a4e48c120-spreads-Los-Angeles-Kings@edgeline
+DTSTAMP:20261215T203052Z
+DTSTART:20261216T004000Z
+DTEND:20261216T034000Z
+SUMMARY:Lean of the day: Los Angeles Kings +1.5 -250 at BetMGM · Low
+DESCRIPTION:NHL · Los Angeles Kings @ Detroit Red Wings · Tue Dec 15\, 7:
+ 40 PM ET\nPuck line: Los Angeles Kings +1.5 at -250 (BetMGM). Our probabil
+ ity 76.8% from game data\, the price implies 71.4%\, edge +5.3 pts\, EV +7
+ .4% per unit. Confidence: Lean.\nOur probability at +1.5 is 76.8%\, from t
+ he game data: this season's results and margins\, recent form\, rest\, the
+  injury report and home edge (projected margin -0.5 for the home side). Be
+ tMGM offers -250\, which implies only 71.4%. Its bar is 4.9 points: the mo
+ del's own margin of error on this side\, with 30 games behind the thinner 
+ team (±0.4 goals on the margin). It clears it by 0.4. Not graded against 
+ other books' prices\; for reference the market makes it 70.3%.\nWhat suppo
+ rts it:\n- Detroit Red Wings rate -0.4 a game over 32 (10-22)\, Los Angele
+ s Kings -0.1 over 30 (13-17)\; last season -0.2 and -0.3 a game.\n- Detroi
+ t Red Wings trending: last five -3 vs -0.7 on the season.\n- Los Angeles K
+ ings are rested (3 days).\n- Detroit Red Wings without John Gibson (G)\, M
+ ichael Rasmussen (C)\, Mason Appleton (C) (-0.4).\n- Projected margin +0.5
+  for Los Angeles Kings against +1.5.\nWhat could go wrong:\n- Home edge +0
+ .2 for Detroit Red Wings.\n- Detroit Red Wings are rested (3 days).\nVerdi
+ ct: The game data lines up behind this side at this price.\nPrices: BetMGM
+  -250\, BetOnline.ag -280\, DraftKings -290\, BetRivers -295.\nFull breakd
+ own: https://ajur21.github.io/edgeline-ai/picks.html#6a4e48c120-spreads-Lo
+ s-Angeles-Kings
+LOCATION:Little Caesars Arena\, Detroit
+URL:https://ajur21.github.io/edgeline-ai/picks.html#6a4e48c120-spreads-Los-
+ Angeles-Kings
+CATEGORIES:NHL
+LAST-MODIFIED:20261215T203052Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Los Angeles Kings +1.5 -250 at BetMGM · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:130069486e-totals-Over@edgeline
+DTSTAMP:20261215T203052Z
+DTSTART:20261216T011000Z
+DTEND:20261216T041000Z
+SUMMARY:Over 6 +101 at BetOnline.ag · Low
+DESCRIPTION:NHL · Toronto Maple Leafs @ Minnesota Wild · Tue Dec 15\, 8:1
+ 0 PM ET\nTotal: Over 6 at +101 (BetOnline.ag). Our probability 52.8% from 
+ game data\, the price implies 49.8%\, edge +3.1 pts\, EV +6.2% per unit. C
+ onfidence: Lean.\nOur probability at 6 is 52.8%\, from the game data: this
+  season's results and margins\, recent form\, rest\, the injury report and
+  home edge (projected total 6.3). BetOnline.ag offers +101\, which implies
+  only 49.8%. Its bar is 3.0 points (the floor: the model's own margin of e
+ rror here is smaller). It clears it by 0.1. Not graded against other books
+ ' prices\; for reference the market makes it 48.3%.\nWhat supports it:\n- 
+ Combined scoring 6.1 a game in Minnesota Wild's games\, 6.3 in Toronto Map
+ le Leafs's (league average 6.4).\n- Projected total 6.3 against 6.\nWhat c
+ ould go wrong:\n- Scorers out: Yakov Trenin (C)\, lower body\; Kirill Kapr
+ izov (LW)\, lower body\; Chris Tanev (D)\, lower body and 6 more. Fewer he
+ althy scorers leans under.\nVerdict: The game data lines up behind this si
+ de at this price.\nPrices: BetOnline.ag +101\, Caesars +100\, Bovada -103\
+ , BetMGM -105.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks
+ .html#130069486e-totals-Over
+LOCATION:Grand Casino Arena\, Saint Paul
+URL:https://ajur21.github.io/edgeline-ai/picks.html#130069486e-totals-Over
+CATEGORIES:NHL
+LAST-MODIFIED:20261215T203052Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 6 +101 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7271b99624-h2h-New-York-Islanders@edgeline
+DTSTAMP:20261215T203052Z
+DTSTART:20261217T021000Z
+DTEND:20261217T051000Z
+SUMMARY:New York Islanders ML +220 at BetMGM · Low
+DESCRIPTION:NHL · New York Islanders @ Colorado Avalanche · Wed Dec 16\, 
+ 9:10 PM ET\nMoneyline: New York Islanders ML at +220 (BetMGM). Our probabi
+ lity 39.7% from game data\, the price implies 31.3%\, edge +8.4 pts\, EV +
+ 26.9% per unit. Confidence: Lean.\nOur probability is 39.7%\, from the gam
+ e data: this season's results and margins\, recent form\, rest\, the injur
+ y report and home edge (projected margin +0.6 for the home side). BetMGM o
+ ffers +220\, which implies only 31.3%. Its bar is 6.5 points: the model's 
+ own margin of error on this side\, with 32 games behind the thinner team (
+ ±0.4 goals on the margin). It clears it by 2.0. Not graded against other 
+ books' prices\; for reference the market makes it 30.8%.\nWhat supports it
+ :\n- Colorado Avalanche trending: last five -0.8 vs +1.1 on the season.\n-
+  New York Islanders are rested (5 days).\n- Colorado Avalanche without Nat
+ han MacKinnon (C)\, Josh Manson (D)\, Mackenzie Blackwood (G) (-0.4).\nWha
+ t could go wrong:\n- Colorado Avalanche rate +0.6 a game over 33 (20-13)\,
+  New York Islanders 0 over 32 (14-18)\; last season +1.2 and -0.1 a game.\
+ n- New York Islanders trending: last five -0.6 vs 0 on the season.\n- Home
+  edge +0.2 for Colorado Avalanche.\n- New York Islanders without Ryan Pulo
+ ck (D)\, Anthony Duclair (LW)\, Kyle Palmieri (C) (+0.3).\n- Projected mar
+ gin -0.6 for New York Islanders.\nVerdict: More working against this one t
+ han for it\; size down.\nPrices: BetMGM +220\, BetOnline.ag +216\, DraftKi
+ ngs +210\, FanDuel +210\, theScore Bet +210 and 3 more.\nFull breakdown: h
+ ttps://ajur21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York-Isl
+ anders
+LOCATION:Ball Arena\, Denver
+URL:https://ajur21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York
+ -Islanders
+CATEGORIES:NHL
+LAST-MODIFIED:20261215T203052Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New York Islanders ML +220 at BetMGM · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a49a0cb4d2-totals-Under@edgeline
+DTSTAMP:20261215T203052Z
+DTSTART:20261217T021000Z
+DTEND:20261217T051000Z
+SUMMARY:Under 6.5 +134 at FanDuel · Low
+DESCRIPTION:NHL · Vancouver Canucks @ Anaheim Ducks · Wed Dec 16\, 9:10 P
+ M ET\nTotal: Under 6.5 at +134 (FanDuel). Our probability 47.5% from game 
+ data\, the price implies 42.7%\, edge +4.8 pts\, EV +11.2% per unit. Confi
+ dence: Lean.\nOur probability at 6.5 is 47.5%\, from the game data: this s
+ eason's results and margins\, recent form\, rest\, the injury report and h
+ ome edge (projected total 6.6). FanDuel offers +134\, which implies only 4
+ 2.7%. Its bar is 3.0 points (the floor: the model's own margin of error he
+ re is smaller). It clears it by 1.8. Not graded against other books' price
+ s\; for reference the market makes it 42.3%.\nWhat supports it:\n- Combine
+ d scoring 7.5 a game in Anaheim Ducks's games\, 7 in Vancouver Canucks's (
+ league average 6.4).\n- Scorers out: Troy Terry (RW)\, lower body\; Tim Wa
+ she (C)\, hamstring\; Jake DeBrusk (LW)\, upper body and 5 more. Fewer hea
+ lthy scorers leans under.\nWhat could go wrong:\n- Projected total 6.6 aga
+ inst 6.5.\nVerdict: The game data lines up behind this side at this price.
+ \nPrices: FanDuel +134\, theScore Bet +125\, ESPN BET +125\, DraftKings +1
+ 24\, BetRivers +120 and 1 more.\nFull breakdown: https://ajur21.github.io/
+ edgeline-ai/picks.html#a49a0cb4d2-totals-Under
+LOCATION:Honda Center\, Anaheim
+URL:https://ajur21.github.io/edgeline-ai/picks.html#a49a0cb4d2-totals-Under
+CATEGORIES:NHL
+LAST-MODIFIED:20261215T203052Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 6.5 +134 at FanDuel · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
