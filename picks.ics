@@ -2479,7 +2479,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:049474ab26-h2h-Boston-Celtics@edgeline
-DTSTAMP:20261216T203100Z
+DTSTAMP:20261216T223256Z
 DTSTART:20261217T001000Z
 DTEND:20261217T031000Z
 SUMMARY:Boston Celtics ML -530 at BetOnline.ag · Low
@@ -2506,7 +2506,7 @@ LOCATION:TD Garden\, Boston
 URL:https://ajur21.github.io/edgeline-ai/picks.html#049474ab26-h2h-Boston-C
  eltics
 CATEGORIES:NBA
-LAST-MODIFIED:20261216T203100Z
+LAST-MODIFIED:20261216T223256Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2517,7 +2517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-16@edgeline
-DTSTAMP:20261216T203100Z
+DTSTAMP:20261216T223256Z
 DTSTART:20261217T001000Z
 DTEND:20261217T044000Z
 SUMMARY:Parlay lean of the day: 2 legs -319 at BetOnline.ag
@@ -2528,7 +2528,7 @@ DESCRIPTION:All legs priced at BetOnline.ag. Fair 85.4%\, implied 76.1%\, E
  #parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261216T203100Z
+LAST-MODIFIED:20261216T223256Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2539,7 +2539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7e166451c3-h2h-Houston-Rockets@edgeline
-DTSTAMP:20261216T203100Z
+DTSTAMP:20261216T223256Z
 DTSTART:20261217T014000Z
 DTEND:20261217T044000Z
 SUMMARY:Lean of the day: Houston Rockets ML -920 at DraftKings · Low
@@ -2559,18 +2559,18 @@ DESCRIPTION:NBA · Milwaukee Bucks @ Houston Rockets · Wed Dec 16\, 8:40 P
   Kasparas Jakucionis (G)\, Jaime Jaquez Jr. (F) and 1 more (+4.3)\, out pe
  r the 3:30 PM ET official report.\n- Milwaukee Bucks have Kyle Kuzma (F) q
  uestionable per the 3:30 PM ET official report.\n- Projected margin +20.7 
- for Houston Rockets.\nWhat could go wrong:\n- Houston Rockets trending: la
- st five +3.2 vs +8.2 on the season.\n- Houston Rockets have Alperen Sengun
-  (C) questionable per the 3:30 PM ET official report.\nVerdict: The game d
- ata lines up behind this side at this price.\nPrices: DraftKings -920\, Fa
- nDuel -950\, Bovada -950\, BetOnline.ag -950\, Unibet -1000 and 6 more.\nF
- ull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#7e166451c3-
- h2h-Houston-Rockets
+ for Houston Rockets.\n- A better price is available now: -900 at FanDuel.\
+ nWhat could go wrong:\n- Houston Rockets trending: last five +3.2 vs +8.2 
+ on the season.\n- Houston Rockets have Alperen Sengun (C) questionable per
+  the 3:30 PM ET official report.\nVerdict: The game data lines up behind t
+ his side at this price.\nPrices: FanDuel -900\, DraftKings -920\, Bovada -
+ 950\, BetOnline.ag -950\, BetMGM -1000 and 6 more.\nFull breakdown: https:
+ //ajur21.github.io/edgeline-ai/picks.html#7e166451c3-h2h-Houston-Rockets
 LOCATION:Toyota Center (Houston)\, Houston
 URL:https://ajur21.github.io/edgeline-ai/picks.html#7e166451c3-h2h-Houston-
  Rockets
 CATEGORIES:NBA
-LAST-MODIFIED:20261216T203100Z
+LAST-MODIFIED:20261216T223256Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2581,7 +2581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7271b99624-h2h-New-York-Islanders@edgeline
-DTSTAMP:20261216T203100Z
+DTSTAMP:20261216T223256Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
 SUMMARY:New York Islanders ML +220 at BetMGM · Low
@@ -2597,24 +2597,23 @@ DESCRIPTION:NHL · New York Islanders @ Colorado Avalanche · Wed Dec 16\,
  books' prices\; for reference the market makes it 30.8%.\nWhat supports it
  :\n- Colorado Avalanche trending: last five -0.8 vs +1.1 on the season.\n-
   New York Islanders are rested (5 days).\n- Colorado Avalanche without Nat
- han MacKinnon (C)\, Josh Manson (D)\, Mackenzie Blackwood (G) (-0.4).\n- A
-  better price is available now: +225 at BetMGM.\nWhat could go wrong:\n- C
- olorado Avalanche rate +0.6 a game over 33 (20-13)\, New York Islanders 0 
- over 32 (14-18)\; last season +1.2 and -0.1 a game.\n- New York Islanders 
- trending: last five -0.6 vs 0 on the season.\n- Home edge +0.2 for Colorad
- o Avalanche.\n- New York Islanders without Ryan Pulock (D)\, Anthony Ducla
- ir (LW)\, Kyle Palmieri (C) (+0.3).\n- Projected margin -0.6 for New York 
- Islanders.\n- At current prices our edge is 5.9 points\, under its bar of 
- 6.3 points\; the pick stays posted and is graded at the price it was poste
- d at.\nVerdict: More working against this one than for it\; size down.\nPr
- ices: BetMGM +225\, BetOnline.ag +216\, DraftKings +215\, FanDuel +210\, t
- heScore Bet +210 and 5 more.\nFull breakdown: https://ajur21.github.io/edg
- eline-ai/picks.html#7271b99624-h2h-New-York-Islanders
+ han MacKinnon (C)\, Josh Manson (D)\, Mackenzie Blackwood (G) (-0.4).\nWha
+ t could go wrong:\n- Colorado Avalanche rate +0.6 a game over 33 (20-13)\,
+  New York Islanders 0 over 32 (14-18)\; last season +1.2 and -0.1 a game.\
+ n- New York Islanders trending: last five -0.6 vs 0 on the season.\n- Home
+  edge +0.2 for Colorado Avalanche.\n- New York Islanders without Ryan Pulo
+ ck (D)\, Anthony Duclair (LW)\, Kyle Palmieri (C) (+0.3).\n- Projected mar
+ gin -0.6 for New York Islanders.\n- At current prices our edge is 5.9 poin
+ ts\, under its bar of 6.3 points\; the pick stays posted and is graded at 
+ the price it was posted at.\nVerdict: More working against this one than f
+ or it\; size down.\nPrices: BetMGM +220\, BetOnline.ag +216\, DraftKings +
+ 215\, Bovada +215\, FanDuel +210 and 5 more.\nFull breakdown: https://ajur
+ 21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York-Islanders
 LOCATION:Ball Arena\, Denver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York
  -Islanders
 CATEGORIES:NHL
-LAST-MODIFIED:20261216T203100Z
+LAST-MODIFIED:20261216T223256Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2625,7 +2624,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a49a0cb4d2-totals-Under@edgeline
-DTSTAMP:20261216T203100Z
+DTSTAMP:20261216T223256Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
 SUMMARY:Under 6.5 +134 at FanDuel · Low
@@ -2643,13 +2642,13 @@ DESCRIPTION:NHL · Vancouver Canucks @ Anaheim Ducks · Wed Dec 16\, 9:10 P
  she (C)\, hamstring\; Jake DeBrusk (LW)\, upper body and 4 more. Fewer hea
  lthy scorers leans under.\nWhat could go wrong:\n- Projected total 6.6 aga
  inst 6.5.\nVerdict: The game data lines up behind this side at this price.
- \nPrices: theScore Bet +125\, ESPN BET +125\, PointsBet +125\, DraftKings 
- +124\, FanDuel +122 and 2 more.\nFull breakdown: https://ajur21.github.io/
+ \nPrices: FanDuel +128\, theScore Bet +125\, ESPN BET +125\, PointsBet +12
+ 5\, DraftKings +124 and 2 more.\nFull breakdown: https://ajur21.github.io/
  edgeline-ai/picks.html#a49a0cb4d2-totals-Under
 LOCATION:Honda Center\, Anaheim
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a49a0cb4d2-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261216T203100Z
+LAST-MODIFIED:20261216T223256Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2660,7 +2659,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8c681e403b-totals-Under@edgeline
-DTSTAMP:20261216T203100Z
+DTSTAMP:20261216T223256Z
 DTSTART:20261217T031000Z
 DTEND:20261217T061000Z
 SUMMARY:Under 6.5 +114 at DraftKings · Low
@@ -2679,13 +2678,13 @@ DESCRIPTION:NHL · San Jose Sharks @ Vegas Golden Knights · Wed Dec 16\, 1
  t Howden (C)\, arm\; Igor Chernyshov (LW)\, upper body\; Quentin Musty (LW
  )\, upper body. Fewer healthy scorers leans under.\nVerdict: The game data
   lines up behind this side at this price.\nPrices: Caesars +115\, DraftKin
- gs +114\, BetOnline.ag +112\, BetMGM +110\, theScore Bet +110 and 6 more.\
- nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8c681e403
- b-totals-Under
+ gs +114\, BetOnline.ag +112\, Bovada +112\, BetMGM +110 and 6 more.\nFull 
+ breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8c681e403b-tota
+ ls-Under
 LOCATION:T-Mobile Arena\, Las Vegas
 URL:https://ajur21.github.io/edgeline-ai/picks.html#8c681e403b-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261216T203100Z
+LAST-MODIFIED:20261216T223256Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
