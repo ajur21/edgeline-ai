@@ -3,392 +3,760 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-15T20:30:52.211Z",
-  "playOfDay": {
-    "id": "6a4e48c120-spreads-Los-Angeles-Kings",
-    "sport": "NHL",
-    "league": "NHL",
-    "sportKey": "icehockey_nhl",
-    "event": "Los Angeles Kings @ Detroit Red Wings",
-    "home": "Detroit Red Wings",
-    "away": "Los Angeles Kings",
-    "marketKey": "spreads",
-    "outcome": {
-      "name": "Los Angeles Kings",
-      "point": 1.5
-    },
-    "commence": "2026-12-16T00:40:00Z",
-    "start": "Today 7:40 PM ET",
-    "market": "Puck line",
-    "pick": "Los Angeles Kings +1.5",
-    "odds": -250,
-    "book": "BetMGM",
-    "prices": {
-      "DraftKings": -290,
-      "BetOnline.ag": -280,
-      "BetRivers": -295,
-      "BetMGM": -250
-    },
-    "pricesAt": "2026-12-15T20:30:52.211Z",
-    "books": 4,
-    "anchor": null,
-    "modelProb": 0.7675,
-    "ev": 0.0745,
-    "confidence": "Lean",
-    "basis": "game",
-    "model": {
-      "margin": -0.5,
-      "total": 6.3,
-      "sd": 2.4,
-      "sdTotal": 2.3,
-      "gp": 30,
-      "gpHome": 32,
-      "gpAway": 30,
-      "thin": false,
-      "parts": {
-        "ratingHome": -0.4,
-        "ratingAway": -0.1,
-        "lastHome": -0.2,
-        "lastAway": -0.3,
-        "homeEdge": 0.24,
-        "rest": 0,
-        "injuriesHome": -0.4,
-        "injuriesAway": 0,
-        "scoringOut": 0,
-        "pace": 6.1
-      },
-      "reasons": {
-        "for": [
-          "Detroit Red Wings rate -0.4 a game over 32 (10-22), Los Angeles Kings -0.1 over 30 (13-17); last season -0.2 and -0.3 a game",
-          "Detroit Red Wings trending: last five -3 vs -0.7 on the season",
-          "Los Angeles Kings are rested (3 days)",
-          "Detroit Red Wings without John Gibson (G), Michael Rasmussen (C), Mason Appleton (C) (-0.4)",
-          "Projected margin +0.5 for Los Angeles Kings against +1.5"
-        ],
-        "against": [
-          "Home edge +0.2 for Detroit Red Wings",
-          "Detroit Red Wings are rested (3 days)"
-        ]
-      }
-    },
-    "marketFair": 0.703,
-    "marketEdge": -0.0112,
-    "rationale": "Our probability at +1.5 is 76.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.5 for the home side). BetMGM offers -250, which implies only 71.4%. Its bar is 4.9 points: the model's own margin of error on this side, with 30 games behind the thinner team (±0.4 goals on the margin). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 70.3%.",
-    "factors": [
-      "Best price -250 at BetMGM",
-      "Probability 76.8% from game data, not other books",
-      "Edge 5.3 points over the price, 0.4 past its bar of 4.9",
-      "Market reference 70.3%"
-    ],
-    "breakdown": {
-      "tier": "Lean",
-      "tierWhy": "Our probability for this side is 76.8%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetMGM implies 71.4%, so the edge is 5.3 points. Its bar is 4.9 points: the model's own margin of error on this side, with 30 games behind the thinner team (±0.4 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 0.4 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-      "price": "Our probability at +1.5 is 76.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.5 for the home side). BetMGM offers -250, which implies only 71.4%. Its bar is 4.9 points: the model's own margin of error on this side, with 30 games behind the thinner team (±0.4 goals on the margin). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 70.3%.",
-      "support": [
-        "Detroit Red Wings rate -0.4 a game over 32 (10-22), Los Angeles Kings -0.1 over 30 (13-17); last season -0.2 and -0.3 a game.",
-        "Detroit Red Wings trending: last five -3 vs -0.7 on the season.",
-        "Los Angeles Kings are rested (3 days).",
-        "Detroit Red Wings without John Gibson (G), Michael Rasmussen (C), Mason Appleton (C) (-0.4).",
-        "Projected margin +0.5 for Los Angeles Kings against +1.5."
-      ],
-      "risks": [
-        "Home edge +0.2 for Detroit Red Wings.",
-        "Detroit Red Wings are rested (3 days)."
-      ],
-      "notes": [
-        "Where the market sits: the de-vigged consensus of 4 books makes this side 70.3% (-1.1 points against the best price). For reference only.",
-        "Market: DraftKings opened -1.5 (+195), now +1.5 (-290), moving against this side since the open.",
-        "Market: The market (2 books) opened 0 (-101), now 0 (+100), the consensus moving against this side since the open.",
-        "Indoor venue; weather is not a factor.",
-        "Probable pitchers: Wings Michal Postava · Kings Darcy Kuemper.",
-        "Records: Los Angeles Kings 13-15-2 · Detroit Red Wings 10-17-5 · Little Caesars Arena, Detroit."
-      ],
-      "verdict": "The game data lines up behind this side at this price."
-    },
-    "context": {
-      "espnEventId": "401892933",
-      "venue": "Little Caesars Arena, Detroit",
-      "indoor": true,
-      "records": {
-        "Detroit Red Wings": {
-          "overall": "10-17-5",
-          "home": "5-10-3",
-          "away": "5-7-2"
-        },
-        "Los Angeles Kings": {
-          "overall": "13-15-2",
-          "home": "6-10-0",
-          "away": "7-5-2"
-        }
-      },
-      "probables": {
-        "Detroit Red Wings": "Michal Postava",
-        "Los Angeles Kings": "Darcy Kuemper"
-      },
-      "injuries": {
-        "Detroit Red Wings": [
-          {
-            "name": "John Gibson",
-            "pos": "G",
-            "athleteId": "2590824",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2590824.png",
-            "status": "Out",
-            "type": "Undisclosed",
-            "detail": "",
-            "returnDate": "2026-12-17",
-            "date": "2026-12-15T17:04Z",
-            "note": "Gibson (undisclosed) is day-to-day and won't be in the lineup for Tuesday's home matchup against the Kings, Ansar Khan of MLive.com reports."
-          },
-          {
-            "name": "Michael Rasmussen",
-            "pos": "C",
-            "athleteId": "4233576",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233576.png",
-            "status": "Out",
-            "type": "Lower Body",
-            "detail": "",
-            "returnDate": "2026-12-17",
-            "date": "2026-12-07T17:30Z",
-            "note": "Rasmussen (lower body) will miss at least one week, per Ansar Khan of MLive.com on Monday."
-          },
-          {
-            "name": "Mason Appleton",
-            "pos": "C",
-            "athleteId": "3942043",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942043.png",
-            "status": "Injured Reserve",
-            "type": "Undisclosed",
-            "detail": "",
-            "returnDate": "2026-12-20",
-            "date": "2026-12-05T03:26Z",
-            "note": "Appleton (undisclosed) was placed on injured reserve Friday."
-          },
-          {
-            "name": "Sam Montembeault",
-            "pos": "G",
-            "athleteId": "3942714",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942714.png",
-            "status": "Injured Reserve",
-            "type": "Lower Body",
-            "detail": "",
-            "returnDate": "2026-12-20",
-            "date": "2026-11-23T02:02Z",
-            "note": "Montembeault (lower body), Kirby Dach, Michael Hage, a 2027 first-round pick, a 2029 first-round pick, a 2027 second-round pick and a 2028 fourth-round pick wer"
-          }
-        ],
-        "Los Angeles Kings": []
-      },
-      "rest": {
-        "Detroit Red Wings": {
-          "restDays": 3,
-          "b2b": false,
-          "lastGame": "2026-12-13",
-          "gamesLast7": 3
-        },
-        "Los Angeles Kings": {
-          "restDays": 3,
-          "b2b": false,
-          "lastGame": "2026-12-13",
-          "gamesLast7": 3
-        }
-      },
-      "weather": null,
-      "broadcast": "Disney+, ESPN+, Hulu",
-      "odds": {
-        "provider": "DraftKings",
-        "now": {
-          "spread": -1.5,
-          "spreadOdds": {
-            "home": 235,
-            "away": -290
-          },
-          "total": 6.5,
-          "totalOdds": {
-            "over": 114,
-            "under": -135
-          },
-          "ml": {
-            "home": -112,
-            "away": -108
-          },
-          "draw": null
-        },
-        "open": {
-          "spread": 1.5,
-          "spreadOdds": {
-            "home": -238,
-            "away": 195
-          },
-          "total": 5.5,
-          "totalOdds": {
-            "over": -118,
-            "under": -102
-          },
-          "ml": {
-            "home": 102,
-            "away": -122
-          },
-          "draw": null
-        }
-      }
-    },
-    "movement": null,
-    "dk": {
-      "book": "DraftKings",
-      "open": {
-        "line": -1.5,
-        "odds": 195,
-        "fair": 0.3249687530045188
-      },
-      "now": {
-        "line": 1.5,
-        "odds": -290,
-        "fair": 0.7135512302607419
-      },
-      "moved": "away",
-      "label": "DraftKings opened -1.5 (+195), now +1.5 (-290)"
-    },
-    "dkHistory": [
-      {
-        "at": "2026-12-15T20:30:52.211Z",
-        "line": 1.5,
-        "odds": -290,
-        "fair": 0.7136
-      }
-    ],
-    "mkt": {
-      "book": "Market consensus",
-      "n": 2,
-      "open": {
-        "line": 0,
-        "odds": -101
-      },
-      "now": {
-        "line": 0,
-        "odds": 100
-      },
-      "moved": "away",
-      "label": "The market (2 books) opened 0 (-101), now 0 (+100)"
-    },
-    "sgo": {
-      "at": "2026-12-15T20:30:52.211Z",
-      "n": 2,
-      "best": {
-        "book": "BetMGM",
-        "odds": -250
-      },
-      "fair": 0.6977,
-      "vendorFair": 0.5,
-      "open": {
-        "line": 0,
-        "odds": -101
-      },
-      "now": {
-        "line": 0,
-        "odds": 100
-      }
-    },
-    "sgoHistory": [
-      {
-        "at": "2026-12-15T20:30:52.211Z",
-        "fair": 0.6977,
-        "vendorFair": 0.5,
-        "line": 0,
-        "odds": 100,
-        "best": -250,
-        "n": 2
-      }
-    ],
-    "status": "pending",
-    "started": false,
-    "result": null,
-    "units": null,
-    "score": null,
-    "loggedAt": "2026-12-15T20:30:52.211Z",
-    "valueTo": -254,
-    "bar": 0.0492,
-    "past": 0.004,
-    "barParts": {
-      "error": 0.0492,
-      "units": 0.4,
-      "unit": "goals",
-      "gp": 30,
-      "floor": 0.03
-    },
-    "now": null,
-    "standing": null,
-    "availability": null,
-    "kind": "lean",
-    "lockedAt": "2026-12-15T20:33:50.647Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-15",
-    "date": "2026-12-15",
-    "book": "BetMGM",
-    "odds": 208,
-    "decimal": 3.08,
-    "fairProb": 0.422,
-    "ev": 0.2997,
-    "status": "pending",
-    "result": null,
-    "units": null,
-    "lockedAt": "2026-12-15T20:33:50.647Z",
-    "legs": [
-      {
-        "id": "6a4e48c120-spreads-Los-Angeles-Kings",
-        "kind": "lean",
-        "pick": "Los Angeles Kings +1.5",
-        "event": "Los Angeles Kings @ Detroit Red Wings",
-        "sport": "NHL",
-        "price": -250,
-        "commence": "2026-12-16T00:40:00Z",
-        "started": false,
-        "result": null,
-        "void": false
-      },
-      {
-        "id": "9374d22f89-h2h-Pittsburgh-Penguins",
-        "kind": "lean",
-        "pick": "Pittsburgh Penguins ML",
-        "event": "Tampa Bay Lightning @ Pittsburgh Penguins",
-        "sport": "NHL",
-        "price": 120,
-        "commence": "2026-12-16T00:10:00Z",
-        "started": false,
-        "result": null,
-        "void": false
-      }
-    ]
-  },
+  "trackedAt": "2026-12-16T07:19:31.208Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-15",
-    "lockAt": "2026-12-15T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-15T20:33:50.647Z",
+    "date": "2026-12-16",
+    "lockAt": "2026-12-16T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "kind": "lean",
-        "sport": "NBA",
-        "event": "Milwaukee Bucks @ Dallas Mavericks",
-        "pick": "Dallas Mavericks ML",
-        "odds": -270,
+        "sport": "NHL",
+        "event": "Los Angeles Kings @ Detroit Red Wings",
+        "pick": "Los Angeles Kings +1.5",
+        "odds": -250,
         "status": "graded",
-        "result": "Win",
-        "units": 0.37
+        "result": "Loss",
+        "units": -1
       },
       "parlay": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "legs": 2,
-        "odds": 764,
+        "odds": 208,
         "status": "graded",
-        "result": "Win",
-        "units": 7.64
+        "result": "Loss",
+        "units": -1
       }
     }
   },
   "picks": [
+    {
+      "id": "7271b99624-h2h-New-York-Islanders",
+      "sport": "NHL",
+      "league": "NHL",
+      "sportKey": "icehockey_nhl",
+      "event": "New York Islanders @ Colorado Avalanche",
+      "home": "Colorado Avalanche",
+      "away": "New York Islanders",
+      "marketKey": "h2h",
+      "outcome": {
+        "name": "New York Islanders",
+        "point": null
+      },
+      "commence": "2026-12-17T02:10:00Z",
+      "start": "Today 9:10 PM ET",
+      "market": "Moneyline",
+      "pick": "New York Islanders ML",
+      "odds": 220,
+      "book": "BetMGM",
+      "prices": {
+        "DraftKings": 210,
+        "BetMGM": 220,
+        "FanDuel": 210,
+        "BetRivers": 205,
+        "theScore Bet": 210,
+        "BetOnline.ag": 216,
+        "Caesars": 190,
+        "ESPN BET": 210
+      },
+      "pricesAt": "2026-12-15T20:30:52.211Z",
+      "books": 6,
+      "anchor": null,
+      "modelProb": 0.3967,
+      "ev": 0.2694,
+      "confidence": "Lean",
+      "basis": "game",
+      "model": {
+        "margin": 0.6,
+        "total": 6.3,
+        "sd": 2.4,
+        "sdTotal": 2.3,
+        "gp": 32,
+        "gpHome": 33,
+        "gpAway": 32,
+        "thin": false,
+        "parts": {
+          "ratingHome": 0.6,
+          "ratingAway": 0,
+          "lastHome": 1.2,
+          "lastAway": -0.1,
+          "homeEdge": 0.24,
+          "rest": 0,
+          "injuriesHome": -0.4,
+          "injuriesAway": 0.3,
+          "scoringOut": 0,
+          "pace": 6.2
+        },
+        "reasons": {
+          "for": [
+            "Colorado Avalanche trending: last five -0.8 vs +1.1 on the season",
+            "New York Islanders are rested (5 days)",
+            "Colorado Avalanche without Nathan MacKinnon (C), Josh Manson (D), Mackenzie Blackwood (G) (-0.4)"
+          ],
+          "against": [
+            "Colorado Avalanche rate +0.6 a game over 33 (20-13), New York Islanders 0 over 32 (14-18); last season +1.2 and -0.1 a game",
+            "New York Islanders trending: last five -0.6 vs 0 on the season",
+            "Home edge +0.2 for Colorado Avalanche",
+            "New York Islanders without Ryan Pulock (D), Anthony Duclair (LW), Kyle Palmieri (C) (+0.3)",
+            "Projected margin -0.6 for New York Islanders"
+          ]
+        }
+      },
+      "marketFair": 0.3082,
+      "marketEdge": -0.0043,
+      "rationale": "Our probability is 39.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.6 for the home side). BetMGM offers +220, which implies only 31.3%. Its bar is 6.5 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 2.0. Not graded against other books' prices; for reference the market makes it 30.8%.",
+      "factors": [
+        "Best price +220 at BetMGM",
+        "Probability 39.7% from game data, not other books",
+        "Edge 8.4 points over the price, 2.0 past its bar of 6.5",
+        "Market reference 30.8%"
+      ],
+      "breakdown": {
+        "tier": "Lean",
+        "tierWhy": "Our probability for this side is 39.7%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetMGM implies 31.3%, so the edge is 8.4 points. Its bar is 6.5 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 2.0 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability is 39.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.6 for the home side). BetMGM offers +220, which implies only 31.3%. Its bar is 6.5 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 2.0. Not graded against other books' prices; for reference the market makes it 30.8%.",
+        "support": [
+          "Colorado Avalanche trending: last five -0.8 vs +1.1 on the season.",
+          "New York Islanders are rested (5 days).",
+          "Colorado Avalanche without Nathan MacKinnon (C), Josh Manson (D), Mackenzie Blackwood (G) (-0.4)."
+        ],
+        "risks": [
+          "Colorado Avalanche rate +0.6 a game over 33 (20-13), New York Islanders 0 over 32 (14-18); last season +1.2 and -0.1 a game.",
+          "New York Islanders trending: last five -0.6 vs 0 on the season.",
+          "Home edge +0.2 for Colorado Avalanche.",
+          "New York Islanders without Ryan Pulock (D), Anthony Duclair (LW), Kyle Palmieri (C) (+0.3).",
+          "Projected margin -0.6 for New York Islanders."
+        ],
+        "notes": [
+          "Where the market sits: the de-vigged consensus of 6 books makes this side 30.8% (-0.4 points against the best price). For reference only.",
+          "Market: DraftKings opened +195, now +215, moving against this side since the open.",
+          "Market: The market (5 books) opened +202, now +218, the consensus moving against this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Probable pitchers: Avalanche Scott Wedgewood · Islanders Semyon Varlamov.",
+          "Records: New York Islanders 14-11-7 · Colorado Avalanche 20-9-4 · Ball Arena, Denver."
+        ],
+        "verdict": "More working against this one than for it; size down."
+      },
+      "context": {
+        "espnEventId": "401892943",
+        "venue": "Ball Arena, Denver",
+        "indoor": true,
+        "records": {
+          "Colorado Avalanche": {
+            "overall": "20-9-4",
+            "home": "10-2-3",
+            "away": "10-7-1"
+          },
+          "New York Islanders": {
+            "overall": "14-11-7",
+            "home": "6-8-3",
+            "away": "8-3-4"
+          }
+        },
+        "probables": {
+          "Colorado Avalanche": "Scott Wedgewood",
+          "New York Islanders": "Semyon Varlamov"
+        },
+        "injuries": {
+          "Colorado Avalanche": [
+            {
+              "name": "Nathan MacKinnon",
+              "pos": "C",
+              "athleteId": "3041969",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3041969.png",
+              "status": "Injured Reserve",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2026-12-31",
+              "date": "2026-12-12T18:52Z",
+              "note": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturda"
+            },
+            {
+              "name": "Josh Manson",
+              "pos": "D",
+              "athleteId": "2590829",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2590829.png",
+              "status": "Injured Reserve",
+              "type": "Ankle",
+              "detail": "",
+              "returnDate": "2026-12-27",
+              "date": "2026-12-09T01:59Z",
+              "note": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports."
+            },
+            {
+              "name": "Mackenzie Blackwood",
+              "pos": "G",
+              "athleteId": "3904177",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3904177.png",
+              "status": "Out",
+              "type": "Ankle",
+              "detail": "",
+              "returnDate": "2026-12-18",
+              "date": "2026-12-05T22:05Z",
+              "note": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday."
+            }
+          ],
+          "New York Islanders": [
+            {
+              "name": "Ryan Pulock",
+              "pos": "D",
+              "athleteId": "3042019",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042019.png",
+              "status": "Out",
+              "type": "Shoulder",
+              "detail": "",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-13T17:45Z",
+              "note": "Pulock (shoulder) will not travel with the Islanders during the team's upcoming three-game road trip, per Andrew Gross of Newsday."
+            },
+            {
+              "name": "Anthony Duclair",
+              "pos": "LW",
+              "athleteId": "3042086",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042086.png",
+              "status": "Injured Reserve",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2026-12-30",
+              "date": "2026-11-30T00:38Z",
+              "note": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks."
+            },
+            {
+              "name": "Kyle Palmieri",
+              "pos": "C",
+              "athleteId": "5517",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5517.png",
+              "status": "Injured Reserve",
+              "type": "Knee",
+              "detail": "",
+              "returnDate": "2027-09-15",
+              "date": "2026-11-27T15:49Z",
+              "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
+            },
+            {
+              "name": "Alexander Romanov",
+              "pos": "D",
+              "athleteId": "4587854",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4587854.png",
+              "status": "Injured Reserve",
+              "type": "Knee",
+              "detail": "Surgery",
+              "returnDate": "2027-04-08",
+              "date": "2026-10-19T13:56Z",
+              "note": "ir"
+            }
+          ]
+        },
+        "rest": {
+          "Colorado Avalanche": {
+            "restDays": 2,
+            "b2b": false,
+            "lastGame": "2026-12-15",
+            "gamesLast7": 2
+          },
+          "New York Islanders": {
+            "restDays": 5,
+            "b2b": false,
+            "lastGame": "2026-12-12",
+            "gamesLast7": 2
+          }
+        },
+        "weather": null,
+        "broadcast": "ESPN+",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 102,
+              "away": -122
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -102,
+              "under": -118
+            },
+            "ml": {
+              "home": -265,
+              "away": 215
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": -108,
+              "away": -112
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -108,
+              "under": -112
+            },
+            "ml": {
+              "home": -238,
+              "away": 195
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": null,
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": null,
+          "odds": 195,
+          "fair": 0.3249687530045188
+        },
+        "now": {
+          "line": null,
+          "odds": 215,
+          "fair": 0.30423004792665137
+        },
+        "moved": "away",
+        "label": "DraftKings opened +195, now +215"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-12-15T20:30:52.211Z",
+          "line": null,
+          "odds": 210,
+          "fair": 0.3092
+        },
+        {
+          "at": "2026-12-16T07:19:31.208Z",
+          "line": null,
+          "odds": 215,
+          "fair": 0.3042
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 5,
+        "open": {
+          "line": null,
+          "odds": 202
+        },
+        "now": {
+          "line": null,
+          "odds": 218
+        },
+        "moved": "away",
+        "label": "The market (5 books) opened +202, now +218"
+      },
+      "sgo": {
+        "at": "2026-12-15T20:30:52.211Z",
+        "n": 5,
+        "best": {
+          "book": "BetMGM",
+          "odds": 220
+        },
+        "fair": 0.3107,
+        "vendorFair": 0.3145,
+        "open": {
+          "line": null,
+          "odds": 202
+        },
+        "now": {
+          "line": null,
+          "odds": 218
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-12-15T20:30:52.211Z",
+          "fair": 0.3107,
+          "vendorFair": 0.3145,
+          "line": null,
+          "odds": 218,
+          "best": 220,
+          "n": 5
+        }
+      ],
+      "status": "pending",
+      "started": false,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-12-15T20:30:52.211Z",
+      "valueTo": 202,
+      "bar": 0.0646,
+      "past": 0.0196,
+      "barParts": {
+        "error": 0.0646,
+        "units": 0.4,
+        "unit": "goals",
+        "gp": 32,
+        "floor": 0.03
+      },
+      "now": null,
+      "standing": null,
+      "availability": null
+    },
+    {
+      "id": "a49a0cb4d2-totals-Under",
+      "sport": "NHL",
+      "league": "NHL",
+      "sportKey": "icehockey_nhl",
+      "event": "Vancouver Canucks @ Anaheim Ducks",
+      "home": "Anaheim Ducks",
+      "away": "Vancouver Canucks",
+      "marketKey": "totals",
+      "outcome": {
+        "name": "Under",
+        "point": 6.5
+      },
+      "commence": "2026-12-17T02:10:00Z",
+      "start": "Today 9:10 PM ET",
+      "market": "Total",
+      "pick": "Under 6.5",
+      "odds": 134,
+      "book": "FanDuel",
+      "prices": {
+        "DraftKings": 124,
+        "FanDuel": 134,
+        "BetRivers": 120,
+        "theScore Bet": 125,
+        "Unibet": -105,
+        "ESPN BET": 125
+      },
+      "pricesAt": "2026-12-15T20:30:52.211Z",
+      "books": 4,
+      "anchor": null,
+      "modelProb": 0.4754,
+      "ev": 0.1124,
+      "confidence": "Lean",
+      "basis": "game",
+      "model": {
+        "margin": 1.3,
+        "total": 6.6,
+        "sd": 2.4,
+        "sdTotal": 2.3,
+        "gp": 35,
+        "gpHome": 35,
+        "gpAway": 36,
+        "thin": false,
+        "parts": {
+          "ratingHome": -0.1,
+          "ratingAway": -1,
+          "lastHome": -0.2,
+          "lastAway": -1.2,
+          "homeEdge": 0.24,
+          "rest": 0.1,
+          "injuriesHome": -0.2,
+          "injuriesAway": 0.3,
+          "scoringOut": 0,
+          "pace": 7.2
+        },
+        "reasons": {
+          "for": [
+            "Combined scoring 7.5 a game in Anaheim Ducks's games, 7 in Vancouver Canucks's (league average 6.4)"
+          ],
+          "against": [
+            "Projected total 6.6 against 6.5"
+          ]
+        }
+      },
+      "marketFair": 0.4226,
+      "marketEdge": -0.0048,
+      "rationale": "Our probability at 6.5 is 47.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.6). FanDuel offers +134, which implies only 42.7%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.8. Not graded against other books' prices; for reference the market makes it 42.3%.",
+      "factors": [
+        "Best price +134 at FanDuel",
+        "Probability 47.5% from game data, not other books",
+        "Edge 4.8 points over the price, 1.8 past its bar of 3.0",
+        "Market reference 42.3%"
+      ],
+      "breakdown": {
+        "tier": "Lean",
+        "tierWhy": "Our probability for this side is 47.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 42.7%, so the edge is 4.8 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 1.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability at 6.5 is 47.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.6). FanDuel offers +134, which implies only 42.7%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.8. Not graded against other books' prices; for reference the market makes it 42.3%.",
+        "support": [
+          "Combined scoring 7.5 a game in Anaheim Ducks's games, 7 in Vancouver Canucks's (league average 6.4).",
+          "Scorers out: Troy Terry (RW), lower body; Tim Washe (C), hamstring; Jake DeBrusk (LW), upper body and 5 more. Fewer healthy scorers leans under."
+        ],
+        "risks": [
+          "Projected total 6.6 against 6.5."
+        ],
+        "notes": [
+          "Where the market sits: the de-vigged consensus of 4 books makes this side 42.3% (-0.5 points against the best price). For reference only.",
+          "Market: DraftKings opened 6.5 (+114), now 6.5 (+124), moving against this side since the open.",
+          "Market: The market (4 books) opened 7 (-111), now 7 (-110), the consensus moving against this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Probable pitchers: Ducks Lukas Dostal · Canucks Leevi Merilainen.",
+          "Records: Vancouver Canucks 7-27-2 · Anaheim Ducks 16-16-3 · Honda Center, Anaheim."
+        ],
+        "verdict": "The game data lines up behind this side at this price."
+      },
+      "context": {
+        "espnEventId": "401892944",
+        "venue": "Honda Center, Anaheim",
+        "indoor": true,
+        "records": {
+          "Anaheim Ducks": {
+            "overall": "16-16-3",
+            "home": "7-7-2",
+            "away": "9-9-1"
+          },
+          "Vancouver Canucks": {
+            "overall": "7-27-2",
+            "home": "2-14-0",
+            "away": "5-13-2"
+          }
+        },
+        "probables": {
+          "Anaheim Ducks": "Lukas Dostal",
+          "Vancouver Canucks": "Leevi Merilainen"
+        },
+        "injuries": {
+          "Anaheim Ducks": [
+            {
+              "name": "Troy Terry",
+              "pos": "RW",
+              "athleteId": "3942905",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942905.png",
+              "status": "Out",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2026-12-27",
+              "date": "2026-12-10T19:18Z",
+              "note": "out"
+            },
+            {
+              "name": "Tim Washe",
+              "pos": "C",
+              "athleteId": "4996085",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4996085.png",
+              "status": "Injured Reserve",
+              "type": "Hamstring",
+              "detail": "",
+              "returnDate": "2026-12-27",
+              "date": "2026-12-09T21:09Z",
+              "note": "ir"
+            }
+          ],
+          "Vancouver Canucks": [
+            {
+              "name": "Jake DeBrusk",
+              "pos": "LW",
+              "athleteId": "3900240",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3900240.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2026-12-19",
+              "date": "2026-12-12T20:38Z",
+              "note": "DeBrusk (upper body) was moved to injured reserve Saturday, per Ben Kuzma of Postmedia."
+            },
+            {
+              "name": "Zeev Buium",
+              "pos": "D",
+              "athleteId": "5206642",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5206642.png",
+              "status": "Injured Reserve",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2027-01-02",
+              "date": "2026-12-07T18:39Z",
+              "note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's"
+            },
+            {
+              "name": "Filip Chytil",
+              "pos": "C",
+              "athleteId": "4233643",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233643.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2026-12-26",
+              "date": "2026-12-03T18:32Z",
+              "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday."
+            },
+            {
+              "name": "Guillaume Brisebois",
+              "pos": "D",
+              "athleteId": "3942866",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942866.png",
+              "status": "Injured Reserve",
+              "type": "Undisclosed",
+              "detail": "",
+              "returnDate": "2026-12-26",
+              "date": "2026-11-13T22:59Z",
+              "note": "ir"
+            },
+            {
+              "name": "Mackenzie MacEachern",
+              "pos": "LW",
+              "athleteId": "3069342",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3069342.png",
+              "status": "Injured Reserve",
+              "type": "Undisclosed",
+              "detail": "",
+              "returnDate": "2026-12-30",
+              "date": "2026-09-29T17:03Z",
+              "note": "ir-nr"
+            },
+            {
+              "name": "Thatcher Demko",
+              "pos": "G",
+              "athleteId": "3096217",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3096217.png",
+              "status": "Injured Reserve",
+              "type": "Hip",
+              "detail": "Surgery",
+              "returnDate": "2026-12-21",
+              "date": "2026-09-28T17:58Z",
+              "note": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
+            }
+          ]
+        },
+        "rest": {
+          "Anaheim Ducks": {
+            "restDays": 3,
+            "b2b": false,
+            "lastGame": "2026-12-14",
+            "gamesLast7": 3
+          },
+          "Vancouver Canucks": {
+            "restDays": 2,
+            "b2b": false,
+            "lastGame": "2026-12-15",
+            "gamesLast7": 3
+          }
+        },
+        "weather": null,
+        "broadcast": "ESPN+",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": -115,
+              "away": -105
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -148,
+              "under": 124
+            },
+            "ml": {
+              "home": -265,
+              "away": 215
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": -118,
+              "away": -102
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -135,
+              "under": 114
+            },
+            "ml": {
+              "home": -265,
+              "away": 215
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": null,
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": 6.5,
+          "odds": 114,
+          "fair": 0.448558885283451
+        },
+        "now": {
+          "line": 6.5,
+          "odds": 124,
+          "fair": 0.42794036443953615
+        },
+        "moved": "away",
+        "label": "DraftKings opened 6.5 (+114), now 6.5 (+124)"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-12-15T20:30:52.211Z",
+          "line": 6.5,
+          "odds": 124,
+          "fair": 0.4279
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 4,
+        "open": {
+          "line": 7,
+          "odds": -111
+        },
+        "now": {
+          "line": 7,
+          "odds": -110
+        },
+        "moved": "away",
+        "label": "The market (4 books) opened 7 (-111), now 7 (-110)"
+      },
+      "sgo": {
+        "at": "2026-12-15T20:30:52.211Z",
+        "n": 4,
+        "best": {
+          "book": "FanDuel",
+          "odds": 134
+        },
+        "fair": 0.436,
+        "vendorFair": 0.5238,
+        "open": {
+          "line": 7,
+          "odds": -111
+        },
+        "now": {
+          "line": 7,
+          "odds": -110
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-12-15T20:30:52.211Z",
+          "fair": 0.436,
+          "vendorFair": 0.5238,
+          "line": 7,
+          "odds": -110,
+          "best": 134,
+          "n": 4
+        }
+      ],
+      "status": "pending",
+      "started": false,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-12-15T20:30:52.211Z",
+      "valueTo": 125,
+      "bar": 0.03,
+      "past": 0.018,
+      "barParts": {
+        "error": 0.0255,
+        "units": 0.15,
+        "unit": "goals",
+        "gp": 35,
+        "floor": 0.03
+      },
+      "now": null,
+      "standing": null,
+      "availability": null
+    },
     {
       "id": "9374d22f89-h2h-Pittsburgh-Penguins",
       "sport": "NHL",
@@ -403,7 +771,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-16T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Pittsburgh Penguins ML",
       "odds": 115,
@@ -834,11 +1202,14 @@ window.PICKS_DATA = {
           "n": 7
         }
       ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
+      "status": "graded",
+      "started": true,
+      "result": "Win",
+      "units": 1.15,
+      "score": {
+        "home": 6,
+        "away": 2
+      },
       "loggedAt": "2026-12-14T20:30:47.661Z",
       "valueTo": 107,
       "bar": 0.0657,
@@ -862,364 +1233,6 @@ window.PICKS_DATA = {
       "availability": null
     },
     {
-      "id": "7271b99624-h2h-New-York-Islanders",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "New York Islanders @ Colorado Avalanche",
-      "home": "Colorado Avalanche",
-      "away": "New York Islanders",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "New York Islanders",
-        "point": null
-      },
-      "commence": "2026-12-17T02:10:00Z",
-      "start": "Tomorrow 9:10 PM ET",
-      "market": "Moneyline",
-      "pick": "New York Islanders ML",
-      "odds": 220,
-      "book": "BetMGM",
-      "prices": {
-        "DraftKings": 210,
-        "BetMGM": 220,
-        "FanDuel": 210,
-        "BetRivers": 205,
-        "theScore Bet": 210,
-        "BetOnline.ag": 216,
-        "Caesars": 190,
-        "ESPN BET": 210
-      },
-      "pricesAt": "2026-12-15T20:30:52.211Z",
-      "books": 6,
-      "anchor": null,
-      "modelProb": 0.3967,
-      "ev": 0.2694,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 0.6,
-        "total": 6.3,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 32,
-        "gpHome": 33,
-        "gpAway": 32,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0.6,
-          "ratingAway": 0,
-          "lastHome": 1.2,
-          "lastAway": -0.1,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": -0.4,
-          "injuriesAway": 0.3,
-          "scoringOut": 0,
-          "pace": 6.2
-        },
-        "reasons": {
-          "for": [
-            "Colorado Avalanche trending: last five -0.8 vs +1.1 on the season",
-            "New York Islanders are rested (5 days)",
-            "Colorado Avalanche without Nathan MacKinnon (C), Josh Manson (D), Mackenzie Blackwood (G) (-0.4)"
-          ],
-          "against": [
-            "Colorado Avalanche rate +0.6 a game over 33 (20-13), New York Islanders 0 over 32 (14-18); last season +1.2 and -0.1 a game",
-            "New York Islanders trending: last five -0.6 vs 0 on the season",
-            "Home edge +0.2 for Colorado Avalanche",
-            "New York Islanders without Ryan Pulock (D), Anthony Duclair (LW), Kyle Palmieri (C) (+0.3)",
-            "Projected margin -0.6 for New York Islanders"
-          ]
-        }
-      },
-      "marketFair": 0.3082,
-      "marketEdge": -0.0043,
-      "rationale": "Our probability is 39.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.6 for the home side). BetMGM offers +220, which implies only 31.3%. Its bar is 6.5 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 2.0. Not graded against other books' prices; for reference the market makes it 30.8%.",
-      "factors": [
-        "Best price +220 at BetMGM",
-        "Probability 39.7% from game data, not other books",
-        "Edge 8.4 points over the price, 2.0 past its bar of 6.5",
-        "Market reference 30.8%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 39.7%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetMGM implies 31.3%, so the edge is 8.4 points. Its bar is 6.5 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 2.0 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 39.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.6 for the home side). BetMGM offers +220, which implies only 31.3%. Its bar is 6.5 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 2.0. Not graded against other books' prices; for reference the market makes it 30.8%.",
-        "support": [
-          "Colorado Avalanche trending: last five -0.8 vs +1.1 on the season.",
-          "New York Islanders are rested (5 days).",
-          "Colorado Avalanche without Nathan MacKinnon (C), Josh Manson (D), Mackenzie Blackwood (G) (-0.4)."
-        ],
-        "risks": [
-          "Colorado Avalanche rate +0.6 a game over 33 (20-13), New York Islanders 0 over 32 (14-18); last season +1.2 and -0.1 a game.",
-          "New York Islanders trending: last five -0.6 vs 0 on the season.",
-          "Home edge +0.2 for Colorado Avalanche.",
-          "New York Islanders without Ryan Pulock (D), Anthony Duclair (LW), Kyle Palmieri (C) (+0.3).",
-          "Projected margin -0.6 for New York Islanders."
-        ],
-        "notes": [
-          "Where the market sits: the de-vigged consensus of 6 books makes this side 30.8% (-0.4 points against the best price). For reference only.",
-          "Market: DraftKings opened +195, now +210, moving against this side since the open.",
-          "Market: The market (5 books) opened +202, now +218, the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Avalanche Scott Wedgewood · Islanders Semyon Varlamov.",
-          "Records: New York Islanders 14-11-7 · Colorado Avalanche 20-9-4 · Ball Arena, Denver."
-        ],
-        "verdict": "More working against this one than for it; size down."
-      },
-      "context": {
-        "espnEventId": "401892943",
-        "venue": "Ball Arena, Denver",
-        "indoor": true,
-        "records": {
-          "Colorado Avalanche": {
-            "overall": "20-9-4",
-            "home": "10-2-3",
-            "away": "10-7-1"
-          },
-          "New York Islanders": {
-            "overall": "14-11-7",
-            "home": "6-8-3",
-            "away": "8-3-4"
-          }
-        },
-        "probables": {
-          "Colorado Avalanche": "Scott Wedgewood",
-          "New York Islanders": "Semyon Varlamov"
-        },
-        "injuries": {
-          "Colorado Avalanche": [
-            {
-              "name": "Nathan MacKinnon",
-              "pos": "C",
-              "athleteId": "3041969",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3041969.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-31",
-              "date": "2026-12-12T18:52Z",
-              "note": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturda"
-            },
-            {
-              "name": "Josh Manson",
-              "pos": "D",
-              "athleteId": "2590829",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2590829.png",
-              "status": "Injured Reserve",
-              "type": "Ankle",
-              "detail": "",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-09T01:59Z",
-              "note": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports."
-            },
-            {
-              "name": "Mackenzie Blackwood",
-              "pos": "G",
-              "athleteId": "3904177",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3904177.png",
-              "status": "Out",
-              "type": "Ankle",
-              "detail": "",
-              "returnDate": "2026-12-18",
-              "date": "2026-12-05T22:05Z",
-              "note": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday."
-            }
-          ],
-          "New York Islanders": [
-            {
-              "name": "Ryan Pulock",
-              "pos": "D",
-              "athleteId": "3042019",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042019.png",
-              "status": "Out",
-              "type": "Shoulder",
-              "detail": "",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-13T17:45Z",
-              "note": "Pulock (shoulder) will not travel with the Islanders during the team's upcoming three-game road trip, per Andrew Gross of Newsday."
-            },
-            {
-              "name": "Anthony Duclair",
-              "pos": "LW",
-              "athleteId": "3042086",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042086.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-30",
-              "date": "2026-11-30T00:38Z",
-              "note": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks."
-            },
-            {
-              "name": "Kyle Palmieri",
-              "pos": "C",
-              "athleteId": "5517",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5517.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "",
-              "returnDate": "2027-09-15",
-              "date": "2026-11-27T15:49Z",
-              "note": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
-            },
-            {
-              "name": "Alexander Romanov",
-              "pos": "D",
-              "athleteId": "4587854",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4587854.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Surgery",
-              "returnDate": "2027-04-08",
-              "date": "2026-10-19T13:56Z",
-              "note": "ir"
-            }
-          ]
-        },
-        "rest": {
-          "Colorado Avalanche": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-15",
-            "gamesLast7": 2
-          },
-          "New York Islanders": {
-            "restDays": 5,
-            "b2b": false,
-            "lastGame": "2026-12-12",
-            "gamesLast7": 2
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 102,
-              "away": -122
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -102,
-              "under": -118
-            },
-            "ml": {
-              "home": -258,
-              "away": 210
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": -108,
-              "away": -112
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -108,
-              "under": -112
-            },
-            "ml": {
-              "home": -238,
-              "away": 195
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": 195,
-          "fair": 0.3249687530045188
-        },
-        "now": {
-          "line": null,
-          "odds": 210,
-          "fair": 0.30920711694593195
-        },
-        "moved": "away",
-        "label": "DraftKings opened +195, now +210"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-15T20:30:52.211Z",
-          "line": null,
-          "odds": 210,
-          "fair": 0.3092
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 5,
-        "open": {
-          "line": null,
-          "odds": 202
-        },
-        "now": {
-          "line": null,
-          "odds": 218
-        },
-        "moved": "away",
-        "label": "The market (5 books) opened +202, now +218"
-      },
-      "sgo": {
-        "at": "2026-12-15T20:30:52.211Z",
-        "n": 5,
-        "best": {
-          "book": "BetMGM",
-          "odds": 220
-        },
-        "fair": 0.3107,
-        "vendorFair": 0.3145,
-        "open": {
-          "line": null,
-          "odds": 202
-        },
-        "now": {
-          "line": null,
-          "odds": 218
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-15T20:30:52.211Z",
-          "fair": 0.3107,
-          "vendorFair": 0.3145,
-          "line": null,
-          "odds": 218,
-          "best": 220,
-          "n": 5
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-12-15T20:30:52.211Z",
-      "valueTo": 202,
-      "bar": 0.0646,
-      "past": 0.0196,
-      "barParts": {
-        "error": 0.0646,
-        "units": 0.4,
-        "unit": "goals",
-        "gp": 32,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
       "id": "6a4e48c120-spreads-Los-Angeles-Kings",
       "sport": "NHL",
       "league": "NHL",
@@ -1233,7 +1246,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-16T00:40:00Z",
-      "start": "Today 7:40 PM ET",
+      "start": "Yesterday 7:40 PM ET",
       "market": "Puck line",
       "pick": "Los Angeles Kings +1.5",
       "odds": -250,
@@ -1514,11 +1527,14 @@ window.PICKS_DATA = {
           "n": 2
         }
       ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
+      "status": "graded",
+      "started": true,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 3,
+        "away": 0
+      },
       "loggedAt": "2026-12-15T20:30:52.211Z",
       "valueTo": -254,
       "bar": 0.0492,
@@ -1528,363 +1544,6 @@ window.PICKS_DATA = {
         "units": 0.4,
         "unit": "goals",
         "gp": 30,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
-      "id": "a49a0cb4d2-totals-Under",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "Vancouver Canucks @ Anaheim Ducks",
-      "home": "Anaheim Ducks",
-      "away": "Vancouver Canucks",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Under",
-        "point": 6.5
-      },
-      "commence": "2026-12-17T02:10:00Z",
-      "start": "Tomorrow 9:10 PM ET",
-      "market": "Total",
-      "pick": "Under 6.5",
-      "odds": 134,
-      "book": "FanDuel",
-      "prices": {
-        "DraftKings": 124,
-        "FanDuel": 134,
-        "BetRivers": 120,
-        "theScore Bet": 125,
-        "Unibet": -105,
-        "ESPN BET": 125
-      },
-      "pricesAt": "2026-12-15T20:30:52.211Z",
-      "books": 4,
-      "anchor": null,
-      "modelProb": 0.4754,
-      "ev": 0.1124,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 1.3,
-        "total": 6.6,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 35,
-        "gpHome": 35,
-        "gpAway": 36,
-        "thin": false,
-        "parts": {
-          "ratingHome": -0.1,
-          "ratingAway": -1,
-          "lastHome": -0.2,
-          "lastAway": -1.2,
-          "homeEdge": 0.24,
-          "rest": 0.1,
-          "injuriesHome": -0.2,
-          "injuriesAway": 0.3,
-          "scoringOut": 0,
-          "pace": 7.2
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 7.5 a game in Anaheim Ducks's games, 7 in Vancouver Canucks's (league average 6.4)"
-          ],
-          "against": [
-            "Projected total 6.6 against 6.5"
-          ]
-        }
-      },
-      "marketFair": 0.4226,
-      "marketEdge": -0.0048,
-      "rationale": "Our probability at 6.5 is 47.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.6). FanDuel offers +134, which implies only 42.7%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.8. Not graded against other books' prices; for reference the market makes it 42.3%.",
-      "factors": [
-        "Best price +134 at FanDuel",
-        "Probability 47.5% from game data, not other books",
-        "Edge 4.8 points over the price, 1.8 past its bar of 3.0",
-        "Market reference 42.3%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 47.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 42.7%, so the edge is 4.8 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 1.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 6.5 is 47.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.6). FanDuel offers +134, which implies only 42.7%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.8. Not graded against other books' prices; for reference the market makes it 42.3%.",
-        "support": [
-          "Combined scoring 7.5 a game in Anaheim Ducks's games, 7 in Vancouver Canucks's (league average 6.4).",
-          "Scorers out: Troy Terry (RW), lower body; Tim Washe (C), hamstring; Jake DeBrusk (LW), upper body and 5 more. Fewer healthy scorers leans under."
-        ],
-        "risks": [
-          "Projected total 6.6 against 6.5."
-        ],
-        "notes": [
-          "Where the market sits: the de-vigged consensus of 4 books makes this side 42.3% (-0.5 points against the best price). For reference only.",
-          "Market: DraftKings opened 6.5 (+114), now 6.5 (+124), moving against this side since the open.",
-          "Market: The market (4 books) opened 7 (-111), now 7 (-110), the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Ducks Lukas Dostal · Canucks Leevi Merilainen.",
-          "Records: Vancouver Canucks 7-27-2 · Anaheim Ducks 16-16-3 · Honda Center, Anaheim."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892944",
-        "venue": "Honda Center, Anaheim",
-        "indoor": true,
-        "records": {
-          "Anaheim Ducks": {
-            "overall": "16-16-3",
-            "home": "7-7-2",
-            "away": "9-9-1"
-          },
-          "Vancouver Canucks": {
-            "overall": "7-27-2",
-            "home": "2-14-0",
-            "away": "5-13-2"
-          }
-        },
-        "probables": {
-          "Anaheim Ducks": "Lukas Dostal",
-          "Vancouver Canucks": "Leevi Merilainen"
-        },
-        "injuries": {
-          "Anaheim Ducks": [
-            {
-              "name": "Troy Terry",
-              "pos": "RW",
-              "athleteId": "3942905",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942905.png",
-              "status": "Out",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-10T19:18Z",
-              "note": "out"
-            },
-            {
-              "name": "Tim Washe",
-              "pos": "C",
-              "athleteId": "4996085",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4996085.png",
-              "status": "Injured Reserve",
-              "type": "Hamstring",
-              "detail": "",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-09T21:09Z",
-              "note": "ir"
-            }
-          ],
-          "Vancouver Canucks": [
-            {
-              "name": "Jake DeBrusk",
-              "pos": "LW",
-              "athleteId": "3900240",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3900240.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-19",
-              "date": "2026-12-12T20:38Z",
-              "note": "DeBrusk (upper body) was moved to injured reserve Saturday, per Ben Kuzma of Postmedia."
-            },
-            {
-              "name": "Zeev Buium",
-              "pos": "D",
-              "athleteId": "5206642",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5206642.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2026-12-07T18:39Z",
-              "note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's"
-            },
-            {
-              "name": "Filip Chytil",
-              "pos": "C",
-              "athleteId": "4233643",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233643.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-12-03T18:32Z",
-              "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday."
-            },
-            {
-              "name": "Guillaume Brisebois",
-              "pos": "D",
-              "athleteId": "3942866",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942866.png",
-              "status": "Injured Reserve",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-11-13T22:59Z",
-              "note": "ir"
-            },
-            {
-              "name": "Mackenzie MacEachern",
-              "pos": "LW",
-              "athleteId": "3069342",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3069342.png",
-              "status": "Injured Reserve",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-30",
-              "date": "2026-09-29T17:03Z",
-              "note": "ir-nr"
-            },
-            {
-              "name": "Thatcher Demko",
-              "pos": "G",
-              "athleteId": "3096217",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3096217.png",
-              "status": "Injured Reserve",
-              "type": "Hip",
-              "detail": "Surgery",
-              "returnDate": "2026-12-21",
-              "date": "2026-09-28T17:58Z",
-              "note": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
-            }
-          ]
-        },
-        "rest": {
-          "Anaheim Ducks": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-14",
-            "gamesLast7": 3
-          },
-          "Vancouver Canucks": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-15",
-            "gamesLast7": 3
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": -118,
-              "away": -102
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -148,
-              "under": 124
-            },
-            "ml": {
-              "home": -265,
-              "away": 215
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": -118,
-              "away": -102
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -135,
-              "under": 114
-            },
-            "ml": {
-              "home": -265,
-              "away": 215
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 6.5,
-          "odds": 114,
-          "fair": 0.448558885283451
-        },
-        "now": {
-          "line": 6.5,
-          "odds": 124,
-          "fair": 0.42794036443953615
-        },
-        "moved": "away",
-        "label": "DraftKings opened 6.5 (+114), now 6.5 (+124)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-15T20:30:52.211Z",
-          "line": 6.5,
-          "odds": 124,
-          "fair": 0.4279
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 4,
-        "open": {
-          "line": 7,
-          "odds": -111
-        },
-        "now": {
-          "line": 7,
-          "odds": -110
-        },
-        "moved": "away",
-        "label": "The market (4 books) opened 7 (-111), now 7 (-110)"
-      },
-      "sgo": {
-        "at": "2026-12-15T20:30:52.211Z",
-        "n": 4,
-        "best": {
-          "book": "FanDuel",
-          "odds": 134
-        },
-        "fair": 0.436,
-        "vendorFair": 0.5238,
-        "open": {
-          "line": 7,
-          "odds": -111
-        },
-        "now": {
-          "line": 7,
-          "odds": -110
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-15T20:30:52.211Z",
-          "fair": 0.436,
-          "vendorFair": 0.5238,
-          "line": 7,
-          "odds": -110,
-          "best": 134,
-          "n": 4
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-12-15T20:30:52.211Z",
-      "valueTo": 125,
-      "bar": 0.03,
-      "past": 0.018,
-      "barParts": {
-        "error": 0.0255,
-        "units": 0.15,
-        "unit": "goals",
-        "gp": 35,
         "floor": 0.03
       },
       "now": null,
@@ -1905,7 +1564,7 @@ window.PICKS_DATA = {
         "point": 6
       },
       "commence": "2026-12-16T01:10:00Z",
-      "start": "Today 8:10 PM ET",
+      "start": "Yesterday 8:10 PM ET",
       "market": "Total",
       "pick": "Over 6",
       "odds": 101,
@@ -2237,11 +1896,14 @@ window.PICKS_DATA = {
           "n": 3
         }
       ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
+      "status": "graded",
+      "started": true,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 3,
+        "away": 2
+      },
       "loggedAt": "2026-12-15T20:30:52.211Z",
       "valueTo": 101,
       "bar": 0.03,
@@ -2251,380 +1913,6 @@ window.PICKS_DATA = {
         "units": 0.15,
         "unit": "goals",
         "gp": 34,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
-      "id": "7ba233f382-totals-Under",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "Vancouver Canucks @ San Jose Sharks",
-      "home": "San Jose Sharks",
-      "away": "Vancouver Canucks",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Under",
-        "point": 6.5
-      },
-      "commence": "2026-12-15T03:10:00Z",
-      "start": "Yesterday 10:10 PM ET",
-      "market": "Total",
-      "pick": "Under 6.5",
-      "odds": 128,
-      "book": "FanDuel",
-      "prices": {
-        "DraftKings": 124,
-        "FanDuel": 128,
-        "BetRivers": 114,
-        "theScore Bet": 125,
-        "Unibet": -112,
-        "ESPN BET": 125,
-        "PointsBet": 130
-      },
-      "pricesAt": "2026-12-14T20:30:47.661Z",
-      "books": 4,
-      "anchor": null,
-      "modelProb": 0.4951,
-      "ev": 0.1288,
-      "confidence": "Medium",
-      "basis": "game",
-      "model": {
-        "margin": 0.8,
-        "total": 6.5,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 35,
-        "gpHome": 36,
-        "gpAway": 35,
-        "thin": false,
-        "parts": {
-          "ratingHome": -0.5,
-          "ratingAway": -1,
-          "lastHome": -0.5,
-          "lastAway": -1.2,
-          "homeEdge": 0.24,
-          "rest": 0.1,
-          "injuriesHome": -0.2,
-          "injuriesAway": 0.3,
-          "scoringOut": 0,
-          "pace": 6.8
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 6.7 a game in San Jose Sharks's games, 7 in Vancouver Canucks's (league average 6.4)"
-          ],
-          "against": [
-            "Projected total 6.51 against 6.5"
-          ]
-        }
-      },
-      "marketFair": 0.4279,
-      "marketEdge": -0.0107,
-      "rationale": "Our probability at 6.5 is 49.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.5). FanDuel offers +128, which implies only 43.9%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 2.7. Not graded against other books' prices; for reference the market makes it 42.8%.",
-      "factors": [
-        "Best price +128 at FanDuel",
-        "Probability 49.5% from game data, not other books",
-        "Edge 5.7 points over the price, 2.7 past its bar of 3.0",
-        "Market reference 42.8%"
-      ],
-      "breakdown": {
-        "tier": "Medium",
-        "tierWhy": "Our probability for this side is 49.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 43.9%, so the edge is 5.7 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 2.6 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 6.5 is 49.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.5). FanDuel offers +128, which implies only 43.9%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 2.7. Not graded against other books' prices; for reference the market makes it 42.8%.",
-        "support": [
-          "Combined scoring 6.7 a game in San Jose Sharks's games, 7 in Vancouver Canucks's (league average 6.4).",
-          "A better price is available now: +130 at PointsBet.",
-          "Scorers out: Igor Chernyshov (LW), upper body; Tyler Toffoli (C), illness; Quentin Musty (LW), upper body and 6 more. Fewer healthy scorers leans under."
-        ],
-        "risks": [
-          "Projected total 6.51 against 6.5."
-        ],
-        "notes": [
-          "Where the market sits: the de-vigged consensus of 4 books makes this side 42.8% (-1.1 points against the best price). For reference only.",
-          "Market: DraftKings opened 6.5 (+100), now 6.5 (+124), moving against this side since the open.",
-          "Market: The market (5 books) opened 4.5 (+387), now 7 (-112), the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Sharks Yaroslav Askarov · Canucks Kevin Lankinen.",
-          "Records: Vancouver Canucks 7-26-2 · San Jose Sharks 15-18-3 · SAP Center at San Jose, San Jose."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892930",
-        "venue": "SAP Center at San Jose, San Jose",
-        "indoor": true,
-        "records": {
-          "San Jose Sharks": {
-            "overall": "15-18-3",
-            "home": "9-7-1",
-            "away": "6-11-2"
-          },
-          "Vancouver Canucks": {
-            "overall": "7-26-2",
-            "home": "2-14-0",
-            "away": "5-12-2"
-          }
-        },
-        "probables": {
-          "San Jose Sharks": "Yaroslav Askarov",
-          "Vancouver Canucks": "Kevin Lankinen"
-        },
-        "injuries": {
-          "San Jose Sharks": [
-            {
-              "name": "Igor Chernyshov",
-              "pos": "LW",
-              "athleteId": "5216907",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216907.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-19",
-              "date": "2026-12-14T19:55Z",
-              "note": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road tri"
-            },
-            {
-              "name": "Tyler Toffoli",
-              "pos": "C",
-              "athleteId": "5550",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5550.png",
-              "status": "Out",
-              "type": "Illness",
-              "detail": "",
-              "returnDate": "2026-12-16",
-              "date": "2026-12-14T19:30Z",
-              "note": "Toffoli (illness) won't play against Vancouver on Monday, Curtis Pashelka of The San Jose Mercury News reports."
-            },
-            {
-              "name": "Quentin Musty",
-              "pos": "LW",
-              "athleteId": "5149209",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5149209.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2027-01-01",
-              "date": "2026-11-15T23:51Z",
-              "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports."
-            }
-          ],
-          "Vancouver Canucks": [
-            {
-              "name": "Jake DeBrusk",
-              "pos": "LW",
-              "athleteId": "3900240",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3900240.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-19",
-              "date": "2026-12-12T20:38Z",
-              "note": "DeBrusk (upper body) was moved to injured reserve Saturday, per Ben Kuzma of Postmedia."
-            },
-            {
-              "name": "Zeev Buium",
-              "pos": "D",
-              "athleteId": "5206642",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5206642.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2026-12-07T18:39Z",
-              "note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's"
-            },
-            {
-              "name": "Filip Chytil",
-              "pos": "C",
-              "athleteId": "4233643",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233643.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-12-03T18:32Z",
-              "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday."
-            },
-            {
-              "name": "Guillaume Brisebois",
-              "pos": "D",
-              "athleteId": "3942866",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942866.png",
-              "status": "Injured Reserve",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-11-13T22:59Z",
-              "note": "ir"
-            },
-            {
-              "name": "Mackenzie MacEachern",
-              "pos": "LW",
-              "athleteId": "3069342",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3069342.png",
-              "status": "Injured Reserve",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-30",
-              "date": "2026-09-29T17:03Z",
-              "note": "ir-nr"
-            },
-            {
-              "name": "Thatcher Demko",
-              "pos": "G",
-              "athleteId": "3096217",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3096217.png",
-              "status": "Injured Reserve",
-              "type": "Hip",
-              "detail": "Surgery",
-              "returnDate": "2026-12-21",
-              "date": "2026-09-28T17:58Z",
-              "note": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
-            }
-          ]
-        },
-        "rest": {
-          "San Jose Sharks": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-12",
-            "gamesLast7": 3
-          },
-          "Vancouver Canucks": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-13",
-            "gamesLast7": 2
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 114,
-              "away": -135
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -148,
-              "under": 124
-            },
-            "ml": {
-              "home": -218,
-              "away": 180
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 114,
-              "away": -135
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -120,
-              "under": 100
-            },
-            "ml": {
-              "home": -205,
-              "away": 170
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 6.5,
-          "odds": 100,
-          "fair": 0.4782608695652174
-        },
-        "now": {
-          "line": 6.5,
-          "odds": 124,
-          "fair": 0.42794036443953615
-        },
-        "moved": "away",
-        "label": "DraftKings opened 6.5 (+100), now 6.5 (+124)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-14T20:30:47.661Z",
-          "line": 6.5,
-          "odds": 124,
-          "fair": 0.4279
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 5,
-        "open": {
-          "line": 4.5,
-          "odds": 387
-        },
-        "now": {
-          "line": 7,
-          "odds": -112
-        },
-        "moved": "away",
-        "label": "The market (5 books) opened 4.5 (+387), now 7 (-112)"
-      },
-      "sgo": {
-        "at": "2026-12-14T20:30:47.661Z",
-        "n": 5,
-        "best": {
-          "book": "PointsBet",
-          "odds": 130
-        },
-        "fair": 0.4381,
-        "vendorFair": 0.5283,
-        "open": {
-          "line": 4.5,
-          "odds": 387
-        },
-        "now": {
-          "line": 7,
-          "odds": -112
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-14T20:30:47.661Z",
-          "fair": 0.4381,
-          "vendorFair": 0.5283,
-          "line": 7,
-          "odds": -112,
-          "best": 130,
-          "n": 5
-        }
-      ],
-      "status": "graded",
-      "started": true,
-      "result": "Loss",
-      "units": -1,
-      "score": {
-        "home": 5,
-        "away": 2
-      },
-      "loggedAt": "2026-12-14T20:30:47.661Z",
-      "valueTo": 116,
-      "bar": 0.03,
-      "past": 0.0265,
-      "barParts": {
-        "error": 0.0258,
-        "units": 0.15,
-        "unit": "goals",
-        "gp": 35,
         "floor": 0.03
       },
       "now": null,

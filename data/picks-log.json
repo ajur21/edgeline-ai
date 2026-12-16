@@ -76669,8 +76669,8 @@
    "Edge 8.5 points over the price, 1.9 past its bar of 6.6",
    "Market reference 45.4%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.15,
   "loggedAt": "2026-12-14T20:30:47.661Z",
   "availability": null,
   "current": {
@@ -77080,7 +77080,30 @@
      "fair": 0.4321
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-6",
+  "finalScore": {
+   "home": 6,
+   "away": 2
+  },
+  "gradedAt": "2026-12-16T07:19:31.208Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892935",
+   "line": null,
+   "odds": 120,
+   "fair": 0.4365,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 114,
+    "fair": 0.4486
+   },
+   "samples": 3
+  },
+  "clv": -0.0286,
+  "lineMove": null
  },
  {
   "type": "day",
@@ -77347,8 +77370,8 @@
       "under": -118
      },
      "ml": {
-      "home": -258,
-      "away": 210
+      "home": -265,
+      "away": 215
      },
      "draw": null
     },
@@ -77377,6 +77400,12 @@
     "line": null,
     "odds": 210,
     "fair": 0.3092
+   },
+   {
+    "at": "2026-12-16T07:19:31.208Z",
+    "line": null,
+    "odds": 215,
+    "fair": 0.3042
    }
   ],
   "dk": {
@@ -77388,11 +77417,11 @@
    },
    "now": {
     "line": null,
-    "odds": 210,
-    "fair": 0.30920711694593195
+    "odds": 215,
+    "fair": 0.30423004792665137
    },
    "moved": "away",
-   "label": "DraftKings opened +195, now +210"
+   "label": "DraftKings opened +195, now +215"
   },
   "mkt": {
    "book": "Market consensus",
@@ -77426,7 +77455,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 30.8% (-0.4 points against the best price). For reference only.",
-    "Market: DraftKings opened +195, now +210, moving against this side since the open.",
+    "Market: DraftKings opened +195, now +215, moving against this side since the open.",
     "Market: The market (5 books) opened +202, now +218, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Avalanche Scott Wedgewood · Islanders Semyon Varlamov.",
@@ -77733,8 +77762,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -118,
-      "away": -102
+      "home": -115,
+      "away": -105
      },
      "total": 6.5,
      "totalOdds": {
@@ -77962,8 +77991,8 @@
    "Edge 5.3 points over the price, 0.4 past its bar of 4.9",
    "Market reference 70.3%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-15T20:30:52.211Z",
   "availability": null,
   "current": {
@@ -78217,7 +78246,30 @@
    }
   ],
   "potd": "2026-12-15",
-  "potdAt": "2026-12-15T20:33:50.647Z"
+  "potdAt": "2026-12-15T20:33:50.647Z",
+  "result": "Loss",
+  "score": "0-3",
+  "finalScore": {
+   "home": 3,
+   "away": 0
+  },
+  "gradedAt": "2026-12-16T07:19:31.208Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892933",
+   "line": 1.5,
+   "odds": -245,
+   "fair": 0.6806,
+   "moved": null,
+   "open": {
+    "line": -1.5,
+    "odds": 195,
+    "fair": 0.325
+   },
+   "samples": 1
+  },
+  "clv": -0.0337,
+  "lineMove": null
  },
  {
   "key": "130069486e99bdf2dc3c88b92df01ba3|totals|Over|6",
@@ -78303,8 +78355,8 @@
    "Edge 3.1 points over the price, 0.1 past its bar of 3.0",
    "Market reference 48.3%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-15T20:30:52.211Z",
   "availability": null,
   "current": {
@@ -78614,14 +78666,37 @@
     "best": 100,
     "n": 3
    }
-  ]
+  ],
+  "result": "Loss",
+  "score": "2-3",
+  "finalScore": {
+   "home": 3,
+   "away": 2
+  },
+  "gradedAt": "2026-12-16T07:19:31.208Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892939",
+   "line": 5.5,
+   "odds": -130,
+   "fair": null,
+   "moved": "away",
+   "open": {
+    "line": 6.5,
+    "odds": -102,
+    "fair": 0.4826
+   },
+   "samples": 1
+  },
+  "clv": null,
+  "lineMove": "away"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-15",
   "date": "2026-12-15",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-15T20:33:50.647Z",
   "book": "BetMGM",
   "legs": [
@@ -78635,6 +78710,8 @@
   "decimal": 3.08,
   "odds": 208,
   "fairProb": 0.422,
-  "ev": 0.2997
+  "ev": 0.2997,
+  "gradedAt": "2026-12-16T07:19:31.208Z",
+  "result": "Loss"
  }
 ]
