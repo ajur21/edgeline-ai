@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-15T20:30:52.211Z",
-  "trackedAt": "2026-12-16T11:25:24.633Z",
+  "generatedAt": "2026-12-16T14:07:00.902Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-16T14:09:27.636Z",
     "last": {
       "play": {
         "date": "2026-12-15",
@@ -56,16 +55,18 @@ window.PICKS_DATA = {
       "odds": 220,
       "book": "BetMGM",
       "prices": {
-        "DraftKings": 210,
+        "DraftKings": 215,
         "BetMGM": 220,
         "FanDuel": 210,
         "BetRivers": 205,
         "theScore Bet": 210,
         "BetOnline.ag": 216,
         "Caesars": 190,
-        "ESPN BET": 210
+        "ESPN BET": 210,
+        "Bovada": 215,
+        "PointsBet": 210
       },
-      "pricesAt": "2026-12-15T20:30:52.211Z",
+      "pricesAt": "2026-12-16T14:07:00.902Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.3967,
@@ -131,15 +132,16 @@ window.PICKS_DATA = {
           "New York Islanders trending: last five -0.6 vs 0 on the season.",
           "Home edge +0.2 for Colorado Avalanche.",
           "New York Islanders without Ryan Pulock (D), Anthony Duclair (LW), Kyle Palmieri (C) (+0.3).",
-          "Projected margin -0.6 for New York Islanders."
+          "Projected margin -0.6 for New York Islanders.",
+          "At current prices our edge is 3.9 points, under its bar of 6.3 points; the pick stays posted and is graded at the price it was posted at."
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 30.8% (-0.4 points against the best price). For reference only.",
           "Market: DraftKings opened +195, now +215, moving against this side since the open.",
-          "Market: The market (5 books) opened +202, now +218, the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened +202, now +228, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Avalanche Scott Wedgewood · Islanders Semyon Varlamov.",
-          "Records: New York Islanders 14-11-7 · Colorado Avalanche 20-9-4 · Ball Arena, Denver."
+          "Records: New York Islanders 15-11-7 · Colorado Avalanche 20-9-4 · Ball Arena, Denver."
         ],
         "verdict": "More working against this one than for it; size down."
       },
@@ -154,9 +156,9 @@ window.PICKS_DATA = {
             "away": "10-7-1"
           },
           "New York Islanders": {
-            "overall": "14-11-7",
+            "overall": "15-11-7",
             "home": "6-8-3",
-            "away": "8-3-4"
+            "away": "9-3-4"
           }
         },
         "probables": {
@@ -174,8 +176,8 @@ window.PICKS_DATA = {
               "type": "Lower Body",
               "detail": "",
               "returnDate": "2026-12-31",
-              "date": "2026-12-12T18:52Z",
-              "note": "MacKinnon (lower body) is ahead of schedule, but it remains unclear when he will be ready to return, per Jesse Montano Denver's Altitude Sports Radio on Saturda"
+              "date": "2026-12-15T20:25Z",
+              "note": "MacKinnon (lower body) practiced Tuesday and is stringing together good days of progress, Jesse Montano of Altitude Sports Radio reports."
             },
             {
               "name": "Josh Manson",
@@ -261,10 +263,10 @@ window.PICKS_DATA = {
             "gamesLast7": 2
           },
           "New York Islanders": {
-            "restDays": 5,
-            "b2b": false,
-            "lastGame": "2026-12-12",
-            "gamesLast7": 2
+            "restDays": 1,
+            "b2b": true,
+            "lastGame": "2026-12-16",
+            "gamesLast7": 3
           }
         },
         "weather": null,
@@ -307,7 +309,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 220,
+        "loggedFair": 0.3967,
+        "currentOdds": 220,
+        "currentBook": "BetMGM",
+        "currentFair": 0.3041,
+        "currentEdge": 0.0392,
+        "checkedAt": "2026-12-16T14:07:00.902Z",
+        "history": [
+          {
+            "at": "2026-12-15T20:30:52.211Z",
+            "odds": 220,
+            "fair": 0.3082
+          },
+          {
+            "at": "2026-12-16T14:07:00.902Z",
+            "odds": 220,
+            "fair": 0.3041
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -339,34 +361,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 5,
+        "n": 7,
         "open": {
           "line": null,
           "odds": 202
         },
         "now": {
           "line": null,
-          "odds": 218
+          "odds": 228
         },
         "moved": "away",
-        "label": "The market (5 books) opened +202, now +218"
+        "label": "The market (7 books) opened +202, now +228"
       },
       "sgo": {
-        "at": "2026-12-15T20:30:52.211Z",
-        "n": 5,
+        "at": "2026-12-16T14:07:00.902Z",
+        "n": 7,
         "best": {
           "book": "BetMGM",
           "odds": 220
         },
-        "fair": 0.3107,
-        "vendorFair": 0.3145,
+        "fair": 0.3093,
+        "vendorFair": 0.3049,
         "open": {
           "line": null,
           "odds": 202
         },
         "now": {
           "line": null,
-          "odds": 218
+          "odds": 228
         }
       },
       "sgoHistory": [
@@ -378,6 +400,15 @@ window.PICKS_DATA = {
           "odds": 218,
           "best": 220,
           "n": 5
+        },
+        {
+          "at": "2026-12-16T14:07:00.902Z",
+          "fair": 0.3093,
+          "vendorFair": 0.3049,
+          "line": null,
+          "odds": 228,
+          "best": 220,
+          "n": 7
         }
       ],
       "status": "pending",
@@ -396,8 +427,15 @@ window.PICKS_DATA = {
         "gp": 32,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-16T14:07:00.902Z",
+        "odds": 220,
+        "book": "BetMGM",
+        "modelProb": 0.3517,
+        "edge": 0.0392,
+        "bar": 0.0628
+      },
+      "standing": "below",
       "availability": null
     },
     {
@@ -421,13 +459,14 @@ window.PICKS_DATA = {
       "book": "FanDuel",
       "prices": {
         "DraftKings": 124,
-        "FanDuel": 134,
+        "FanDuel": 122,
         "BetRivers": 120,
         "theScore Bet": 125,
-        "Unibet": -105,
-        "ESPN BET": 125
+        "Unibet": 100,
+        "ESPN BET": 125,
+        "PointsBet": 125
       },
-      "pricesAt": "2026-12-15T20:30:52.211Z",
+      "pricesAt": "2026-12-16T14:07:00.902Z",
       "books": 4,
       "anchor": null,
       "modelProb": 0.4754,
@@ -487,7 +526,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 42.3% (-0.5 points against the best price). For reference only.",
           "Market: DraftKings opened 6.5 (+114), now 6.5 (+124), moving against this side since the open.",
-          "Market: The market (4 books) opened 7 (-111), now 7 (-110), the consensus moving against this side since the open.",
+          "Market: The market (5 books) opened 7 (-111), now 7 (-113), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Ducks Lukas Dostal · Canucks Leevi Merilainen.",
           "Records: Vancouver Canucks 7-27-2 · Anaheim Ducks 16-16-3 · Honda Center, Anaheim."
@@ -637,8 +676,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -115,
-              "away": -105
+              "home": -112,
+              "away": -108
             },
             "total": 6.5,
             "totalOdds": {
@@ -670,7 +709,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 134,
+        "loggedFair": 0.4754,
+        "currentOdds": 128,
+        "currentBook": "BetRivers",
+        "currentFair": 0.424,
+        "currentEdge": 0.0375,
+        "checkedAt": "2026-12-16T14:07:00.902Z",
+        "history": [
+          {
+            "at": "2026-12-15T20:30:52.211Z",
+            "odds": 134,
+            "fair": 0.4226
+          },
+          {
+            "at": "2026-12-16T14:07:00.902Z",
+            "odds": 128,
+            "fair": 0.424
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -696,34 +755,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 4,
+        "n": 5,
         "open": {
           "line": 7,
           "odds": -111
         },
         "now": {
           "line": 7,
-          "odds": -110
+          "odds": -113
         },
-        "moved": "away",
-        "label": "The market (4 books) opened 7 (-111), now 7 (-110)"
+        "moved": "toward",
+        "label": "The market (5 books) opened 7 (-111), now 7 (-113)"
       },
       "sgo": {
-        "at": "2026-12-15T20:30:52.211Z",
-        "n": 4,
+        "at": "2026-12-16T14:07:00.902Z",
+        "n": 5,
         "best": {
-          "book": "FanDuel",
-          "odds": 134
+          "book": "ESPN BET",
+          "odds": 125
         },
-        "fair": 0.436,
-        "vendorFair": 0.5238,
+        "fair": 0.4369,
+        "vendorFair": 0.5305,
         "open": {
           "line": 7,
           "odds": -111
         },
         "now": {
           "line": 7,
-          "odds": -110
+          "odds": -113
         }
       },
       "sgoHistory": [
@@ -735,6 +794,15 @@ window.PICKS_DATA = {
           "odds": -110,
           "best": 134,
           "n": 4
+        },
+        {
+          "at": "2026-12-16T14:07:00.902Z",
+          "fair": 0.4369,
+          "vendorFair": 0.5305,
+          "line": 7,
+          "odds": -113,
+          "best": 125,
+          "n": 5
         }
       ],
       "status": "pending",
@@ -753,8 +821,15 @@ window.PICKS_DATA = {
         "gp": 35,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-16T14:07:00.902Z",
+        "odds": 128,
+        "book": "BetRivers",
+        "modelProb": 0.4761,
+        "edge": 0.0375,
+        "bar": 0.03
+      },
+      "standing": "clears",
       "availability": null
     },
     {

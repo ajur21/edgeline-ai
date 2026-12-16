@@ -2479,7 +2479,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7271b99624-h2h-New-York-Islanders@edgeline
-DTSTAMP:20261215T203052Z
+DTSTAMP:20261216T140700Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
 SUMMARY:New York Islanders ML +220 at BetMGM · Low
@@ -2501,16 +2501,17 @@ DESCRIPTION:NHL · New York Islanders @ Colorado Avalanche · Wed Dec 16\,
  n- New York Islanders trending: last five -0.6 vs 0 on the season.\n- Home
   edge +0.2 for Colorado Avalanche.\n- New York Islanders without Ryan Pulo
  ck (D)\, Anthony Duclair (LW)\, Kyle Palmieri (C) (+0.3).\n- Projected mar
- gin -0.6 for New York Islanders.\nVerdict: More working against this one t
- han for it\; size down.\nPrices: BetMGM +220\, BetOnline.ag +216\, DraftKi
- ngs +210\, FanDuel +210\, theScore Bet +210 and 3 more.\nFull breakdown: h
- ttps://ajur21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York-Isl
- anders
+ gin -0.6 for New York Islanders.\n- At current prices our edge is 3.9 poin
+ ts\, under its bar of 6.3 points\; the pick stays posted and is graded at 
+ the price it was posted at.\nVerdict: More working against this one than f
+ or it\; size down.\nPrices: BetMGM +220\, BetOnline.ag +216\, DraftKings +
+ 215\, Bovada +215\, FanDuel +210 and 5 more.\nFull breakdown: https://ajur
+ 21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York-Islanders
 LOCATION:Ball Arena\, Denver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York
  -Islanders
 CATEGORIES:NHL
-LAST-MODIFIED:20261215T203052Z
+LAST-MODIFIED:20261216T140700Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2521,7 +2522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a49a0cb4d2-totals-Under@edgeline
-DTSTAMP:20261215T203052Z
+DTSTAMP:20261216T140700Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
 SUMMARY:Under 6.5 +134 at FanDuel · Low
@@ -2539,13 +2540,13 @@ DESCRIPTION:NHL · Vancouver Canucks @ Anaheim Ducks · Wed Dec 16\, 9:10 P
  she (C)\, hamstring\; Jake DeBrusk (LW)\, upper body and 5 more. Fewer hea
  lthy scorers leans under.\nWhat could go wrong:\n- Projected total 6.6 aga
  inst 6.5.\nVerdict: The game data lines up behind this side at this price.
- \nPrices: FanDuel +134\, theScore Bet +125\, ESPN BET +125\, DraftKings +1
- 24\, BetRivers +120 and 1 more.\nFull breakdown: https://ajur21.github.io/
+ \nPrices: theScore Bet +125\, ESPN BET +125\, PointsBet +125\, DraftKings 
+ +124\, FanDuel +122 and 2 more.\nFull breakdown: https://ajur21.github.io/
  edgeline-ai/picks.html#a49a0cb4d2-totals-Under
 LOCATION:Honda Center\, Anaheim
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a49a0cb4d2-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261215T203052Z
+LAST-MODIFIED:20261216T140700Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
