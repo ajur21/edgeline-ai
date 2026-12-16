@@ -2478,8 +2478,110 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:049474ab26-h2h-Boston-Celtics@edgeline
+DTSTAMP:20261216T203100Z
+DTSTART:20261217T001000Z
+DTEND:20261217T031000Z
+SUMMARY:Boston Celtics ML -530 at BetOnline.ag · Low
+DESCRIPTION:NBA · Washington Wizards @ Boston Celtics · Wed Dec 16\, 7:10
+  PM ET\nMoneyline: Boston Celtics ML at -530 (BetOnline.ag). Our probabili
+ ty 90.0% from game data\, the price implies 84.1%\, edge +5.9 pts\, EV +7.
+ 0% per unit. Confidence: Lean.\nOur probability is 90.0%\, from the game d
+ ata: this season's results and margins\, recent form\, rest\, the injury r
+ eport and home edge (projected margin +16.1 for the home side). BetOnline.
+ ag offers -530\, which implies only 84.1%. Its bar is 4.7 points: the mode
+ l's own margin of error on this side\, with 26 games behind the thinner te
+ am (±3.35 points on the margin). It clears it by 1.2. Not graded against 
+ other books' prices\; for reference the market makes it 81.2%.\nWhat suppo
+ rts it:\n- Boston Celtics rate +8.7 a game over 27 (19-8)\, Washington Wiz
+ ards -7 over 26 (9-17)\; last season +7.7 and -12 a game.\n- Boston Celtic
+ s trending: last five +15.8 vs +9.5 on the season.\n- Home edge +1.9 for B
+ oston Celtics.\n- Projected margin +16.1 for Boston Celtics.\nWhat could g
+ o wrong:\n- Boston Celtics without Derrick White (G) (-1.6)\, out per the 
+ 3:30 PM ET official report.\nVerdict: The game data lines up behind this s
+ ide at this price.\nPrices: BetOnline.ag -530\, DraftKings -543\, BetMGM -
+ 550\, Bovada -550\, Caesars -550 and 6 more.\nFull breakdown: https://ajur
+ 21.github.io/edgeline-ai/picks.html#049474ab26-h2h-Boston-Celtics
+LOCATION:TD Garden\, Boston
+URL:https://ajur21.github.io/edgeline-ai/picks.html#049474ab26-h2h-Boston-C
+ eltics
+CATEGORIES:NBA
+LAST-MODIFIED:20261216T203100Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Boston Celtics ML -530 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-16@edgeline
+DTSTAMP:20261216T203100Z
+DTSTART:20261217T001000Z
+DTEND:20261217T044000Z
+SUMMARY:Parlay lean of the day: 2 legs -319 at BetOnline.ag
+DESCRIPTION:All legs priced at BetOnline.ag. Fair 85.4%\, implied 76.1%\, E
+ V +12.2% per unit.\n- NBA: Houston Rockets ML -950 · Milwaukee Bucks @ Ho
+ uston Rockets\n- NBA: Boston Celtics ML -530 · Washington Wizards @ Bosto
+ n Celtics\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html
+ #parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261216T203100Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs -319 at BetOnline.ag
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e166451c3-h2h-Houston-Rockets@edgeline
+DTSTAMP:20261216T203100Z
+DTSTART:20261217T014000Z
+DTEND:20261217T044000Z
+SUMMARY:Lean of the day: Houston Rockets ML -920 at DraftKings · Low
+DESCRIPTION:NBA · Milwaukee Bucks @ Houston Rockets · Wed Dec 16\, 8:40 P
+ M ET\nMoneyline: Houston Rockets ML at -920 (DraftKings). Our probability 
+ 94.9% from game data\, the price implies 90.2%\, edge +4.7 pts\, EV +5.2% 
+ per unit. Confidence: Lean.\nOur probability is 94.9%\, from the game data
+ : this season's results and margins\, recent form\, rest\, the injury repo
+ rt and home edge (projected margin +20.7 for the home side). DraftKings of
+ fers -920\, which implies only 90.2%. Its bar is 3.0 points (the floor: th
+ e model's own margin of error here is smaller). It clears it by 1.7. Not g
+ raded against other books' prices\; for reference the market makes it 86.7
+ %.\nWhat supports it:\n- Houston Rockets rate +6.4 a game over 26 (19-7)\,
+  Milwaukee Bucks -9.1 over 27 (5-22)\; last season +5.2 and -6.2 a game.\n
+ - Milwaukee Bucks trending: last five -15 vs -10.6 on the season.\n- Home 
+ edge +1.9 for Houston Rockets.\n- Milwaukee Bucks without Nate Ament (F)\,
+  Kasparas Jakucionis (G)\, Jaime Jaquez Jr. (F) and 1 more (+4.3)\, out pe
+ r the 3:30 PM ET official report.\n- Milwaukee Bucks have Kyle Kuzma (F) q
+ uestionable per the 3:30 PM ET official report.\n- Projected margin +20.7 
+ for Houston Rockets.\nWhat could go wrong:\n- Houston Rockets trending: la
+ st five +3.2 vs +8.2 on the season.\n- Houston Rockets have Alperen Sengun
+  (C) questionable per the 3:30 PM ET official report.\nVerdict: The game d
+ ata lines up behind this side at this price.\nPrices: DraftKings -920\, Fa
+ nDuel -950\, Bovada -950\, BetOnline.ag -950\, Unibet -1000 and 6 more.\nF
+ ull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#7e166451c3-
+ h2h-Houston-Rockets
+LOCATION:Toyota Center (Houston)\, Houston
+URL:https://ajur21.github.io/edgeline-ai/picks.html#7e166451c3-h2h-Houston-
+ Rockets
+CATEGORIES:NBA
+LAST-MODIFIED:20261216T203100Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Houston Rockets ML -920 at DraftKings · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:7271b99624-h2h-New-York-Islanders@edgeline
-DTSTAMP:20261216T140700Z
+DTSTAMP:20261216T203100Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
 SUMMARY:New York Islanders ML +220 at BetMGM · Low
@@ -2495,23 +2597,24 @@ DESCRIPTION:NHL · New York Islanders @ Colorado Avalanche · Wed Dec 16\,
  books' prices\; for reference the market makes it 30.8%.\nWhat supports it
  :\n- Colorado Avalanche trending: last five -0.8 vs +1.1 on the season.\n-
   New York Islanders are rested (5 days).\n- Colorado Avalanche without Nat
- han MacKinnon (C)\, Josh Manson (D)\, Mackenzie Blackwood (G) (-0.4).\nWha
- t could go wrong:\n- Colorado Avalanche rate +0.6 a game over 33 (20-13)\,
-  New York Islanders 0 over 32 (14-18)\; last season +1.2 and -0.1 a game.\
- n- New York Islanders trending: last five -0.6 vs 0 on the season.\n- Home
-  edge +0.2 for Colorado Avalanche.\n- New York Islanders without Ryan Pulo
- ck (D)\, Anthony Duclair (LW)\, Kyle Palmieri (C) (+0.3).\n- Projected mar
- gin -0.6 for New York Islanders.\n- At current prices our edge is 3.9 poin
- ts\, under its bar of 6.3 points\; the pick stays posted and is graded at 
- the price it was posted at.\nVerdict: More working against this one than f
- or it\; size down.\nPrices: BetMGM +220\, BetOnline.ag +216\, DraftKings +
- 215\, Bovada +215\, FanDuel +210 and 5 more.\nFull breakdown: https://ajur
- 21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York-Islanders
+ han MacKinnon (C)\, Josh Manson (D)\, Mackenzie Blackwood (G) (-0.4).\n- A
+  better price is available now: +225 at BetMGM.\nWhat could go wrong:\n- C
+ olorado Avalanche rate +0.6 a game over 33 (20-13)\, New York Islanders 0 
+ over 32 (14-18)\; last season +1.2 and -0.1 a game.\n- New York Islanders 
+ trending: last five -0.6 vs 0 on the season.\n- Home edge +0.2 for Colorad
+ o Avalanche.\n- New York Islanders without Ryan Pulock (D)\, Anthony Ducla
+ ir (LW)\, Kyle Palmieri (C) (+0.3).\n- Projected margin -0.6 for New York 
+ Islanders.\n- At current prices our edge is 5.9 points\, under its bar of 
+ 6.3 points\; the pick stays posted and is graded at the price it was poste
+ d at.\nVerdict: More working against this one than for it\; size down.\nPr
+ ices: BetMGM +225\, BetOnline.ag +216\, DraftKings +215\, FanDuel +210\, t
+ heScore Bet +210 and 5 more.\nFull breakdown: https://ajur21.github.io/edg
+ eline-ai/picks.html#7271b99624-h2h-New-York-Islanders
 LOCATION:Ball Arena\, Denver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York
  -Islanders
 CATEGORIES:NHL
-LAST-MODIFIED:20261216T140700Z
+LAST-MODIFIED:20261216T203100Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2522,7 +2625,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a49a0cb4d2-totals-Under@edgeline
-DTSTAMP:20261216T140700Z
+DTSTAMP:20261216T203100Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
 SUMMARY:Under 6.5 +134 at FanDuel · Low
@@ -2537,7 +2640,7 @@ DESCRIPTION:NHL · Vancouver Canucks @ Anaheim Ducks · Wed Dec 16\, 9:10 P
  s\; for reference the market makes it 42.3%.\nWhat supports it:\n- Combine
  d scoring 7.5 a game in Anaheim Ducks's games\, 7 in Vancouver Canucks's (
  league average 6.4).\n- Scorers out: Troy Terry (RW)\, lower body\; Tim Wa
- she (C)\, hamstring\; Jake DeBrusk (LW)\, upper body and 5 more. Fewer hea
+ she (C)\, hamstring\; Jake DeBrusk (LW)\, upper body and 4 more. Fewer hea
  lthy scorers leans under.\nWhat could go wrong:\n- Projected total 6.6 aga
  inst 6.5.\nVerdict: The game data lines up behind this side at this price.
  \nPrices: theScore Bet +125\, ESPN BET +125\, PointsBet +125\, DraftKings 
@@ -2546,12 +2649,167 @@ DESCRIPTION:NHL · Vancouver Canucks @ Anaheim Ducks · Wed Dec 16\, 9:10 P
 LOCATION:Honda Center\, Anaheim
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a49a0cb4d2-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261216T140700Z
+LAST-MODIFIED:20261216T203100Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Under 6.5 +134 at FanDuel · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c681e403b-totals-Under@edgeline
+DTSTAMP:20261216T203100Z
+DTSTART:20261217T031000Z
+DTEND:20261217T061000Z
+SUMMARY:Under 6.5 +114 at DraftKings · Low
+DESCRIPTION:NHL · San Jose Sharks @ Vegas Golden Knights · Wed Dec 16\, 1
+ 0:10 PM ET\nTotal: Under 6.5 at +114 (DraftKings). Our probability 50.8% f
+ rom game data\, the price implies 46.7%\, edge +4.1 pts\, EV +8.7% per uni
+ t. Confidence: Lean.\nOur probability at 6.5 is 50.8%\, from the game data
+ : this season's results and margins\, recent form\, rest\, the injury repo
+ rt and home edge (projected total 6.4). DraftKings offers +114\, which imp
+ lies only 46.7%. Its bar is 3.0 points (the floor: the model's own margin 
+ of error here is smaller). It clears it by 1.1. Not graded against other b
+ ooks' prices\; for reference the market makes it 45.2%.\nWhat supports it:
+ \n- Combined scoring 6.5 a game in Vegas Golden Knights's games\, 6.7 in S
+ an Jose Sharks's (league average 6.4).\n- Projected total 6.4 against 6.5.
+ \n- A better price is available now: +115 at Caesars.\n- Scorers out: Bret
+ t Howden (C)\, arm\; Igor Chernyshov (LW)\, upper body\; Quentin Musty (LW
+ )\, upper body. Fewer healthy scorers leans under.\nVerdict: The game data
+  lines up behind this side at this price.\nPrices: Caesars +115\, DraftKin
+ gs +114\, BetOnline.ag +112\, BetMGM +110\, theScore Bet +110 and 6 more.\
+ nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8c681e403
+ b-totals-Under
+LOCATION:T-Mobile Arena\, Las Vegas
+URL:https://ajur21.github.io/edgeline-ai/picks.html#8c681e403b-totals-Under
+CATEGORIES:NHL
+LAST-MODIFIED:20261216T203100Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 6.5 +114 at DraftKings · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3b3e455113-spreads-Calgary-Flames@edgeline
+DTSTAMP:20261216T203100Z
+DTSTART:20261218T000000Z
+DTEND:20261218T030000Z
+SUMMARY:Calgary Flames +1.5 -130 at theScore Bet · Low
+DESCRIPTION:NHL · Calgary Flames @ Tampa Bay Lightning · Thu Dec 17\, 7:0
+ 0 PM ET\nPuck line: Calgary Flames +1.5 at -130 (theScore Bet). Our probab
+ ility 63.2% from game data\, the price implies 56.5%\, edge +6.6 pts\, EV 
+ +11.7% per unit. Confidence: Lean.\nOur probability at +1.5 is 63.2%\, fro
+ m the game data: this season's results and margins\, recent form\, rest\, 
+ the injury report and home edge (projected margin +0.5 for the home side).
+  theScore Bet offers -130\, which implies only 56.5%. Its bar is 5.8 point
+ s: the model's own margin of error on this side\, with 33 games behind the
+  thinner team (±0.39 goals on the margin). It clears it by 0.8. Not grade
+ d against other books' prices\; for reference the market makes it 55.1%.\n
+ What supports it:\n- Tampa Bay Lightning trending: last five -1 vs +0.1 on
+  the season.\n- Tampa Bay Lightning without Emil Lilleberg (D)\, Brandon H
+ agel (LW)\, Pontus Holmberg (RW) and 1 more (-0.5).\n- Tampa Bay Lightning
+  have Nikita Kucherov (RW)\, Andrei Vasilevskiy (G) listed day-to-day or q
+ uestionable.\nWhat could go wrong:\n- Tampa Bay Lightning rate +0.1 a game
+  over 33 (18-15)\, Calgary Flames -0.6 over 35 (14-21)\; last season +0.7 
+ and -0.6 a game.\n- Calgary Flames trending: last five -2 vs -1.1 on the s
+ eason.\n- Home edge +0.2 for Tampa Bay Lightning.\n- Calgary Flames withou
+ t Brennan Othmann (LW)\, Kevin Bahl (D) (+0.1).\n- Projected margin -0.5 f
+ or Calgary Flames against +1.5.\nVerdict: More working against this one th
+ an for it\; size down.\nPrices: theScore Bet -130\, ESPN BET -130\, Caesar
+ s -134\, DraftKings -135\, BetRivers -137 and 2 more.\nFull breakdown: htt
+ ps://ajur21.github.io/edgeline-ai/picks.html#3b3e455113-spreads-Calgary-Fl
+ ames
+LOCATION:Benchmark International Arena\, Tampa
+URL:https://ajur21.github.io/edgeline-ai/picks.html#3b3e455113-spreads-Calg
+ ary-Flames
+CATEGORIES:NHL
+LAST-MODIFIED:20261216T203100Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Calgary Flames +1.5 -130 at theScore Bet · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3c423eb328-totals-Over@edgeline
+DTSTAMP:20261216T203100Z
+DTSTART:20261218T011000Z
+DTEND:20261218T041000Z
+SUMMARY:Over 5.5 -104 at BetOnline.ag · Medium
+DESCRIPTION:NHL · Dallas Stars @ Edmonton Oilers · Thu Dec 17\, 8:10 PM E
+ T\nTotal: Over 5.5 at -104 (BetOnline.ag). Our probability 57.2% from game
+  data\, the price implies 51.0%\, edge +6.2 pts\, EV +12.2% per unit. Conf
+ idence: Medium.\nOur probability at 5.5 is 57.2%\, from the game data: thi
+ s season's results and margins\, recent form\, rest\, the injury report an
+ d home edge (projected total 6.3). BetOnline.ag offers -104\, which implie
+ s only 51.0%. Its bar is 3.0 points (the floor: the model's own margin of 
+ error here is smaller). It clears it by 3.2. Not graded against other book
+ s' prices\; for reference the market makes it 50.2%.\nWhat supports it:\n-
+  Combined scoring 6.4 a game in Edmonton Oilers's games\, 5.7 in Dallas St
+ ars's (league average 6.4).\n- Projected total 6.3 against 5.5.\nWhat coul
+ d go wrong:\n- Scorers out: Mattias Janmark (C)\, undisclosed\; Zach Hyman
+  (LW)\, impaired vision\; Filip Hallander (C)\, knee and 5 more. Fewer hea
+ lthy scorers leans under.\nVerdict: The game data lines up behind this sid
+ e at this price.\nPrices: BetOnline.ag -104\, FanDuel -105\, theScore Bet 
+ -105\, ESPN BET -105\, DraftKings -108 and 4 more.\nFull breakdown: https:
+ //ajur21.github.io/edgeline-ai/picks.html#3c423eb328-totals-Over
+LOCATION:Rogers Place\, Edmonton
+URL:https://ajur21.github.io/edgeline-ai/picks.html#3c423eb328-totals-Over
+CATEGORIES:NHL
+LAST-MODIFIED:20261216T203100Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 5.5 -104 at BetOnline.ag · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:790af23308-h2h-Los-Angeles-Chargers@edgeline
+DTSTAMP:20261216T203100Z
+DTSTART:20261218T011500Z
+DTEND:20261218T041500Z
+SUMMARY:Los Angeles Chargers ML +560 at FanDuel · Low
+DESCRIPTION:NFL · San Francisco 49ers @ Los Angeles Chargers · Thu Dec 17
+ \, 8:15 PM ET\nMoneyline: Los Angeles Chargers ML at +560 (FanDuel). Our p
+ robability 23.7% from game data\, the price implies 15.2%\, edge +8.5 pts\
+ , EV +56.2% per unit. Confidence: Lean.\nOur probability is 23.7%\, from t
+ he game data: this season's results and margins\, recent form\, rest\, the
+  injury report and home edge (projected margin -10.4 for the home side). F
+ anDuel offers +560\, which implies only 15.2%. Its bar is 8.0 points: the 
+ model's own margin of error on this side\, with 13 games behind the thinne
+ r team (±3.75 points on the margin). It clears it by 0.5. Not graded agai
+ nst other books' prices\; for reference the market makes it 15.7%.\nWhat s
+ upports it:\n- Home edge +2.1 for Los Angeles Chargers.\nWhat could go wro
+ ng:\n- Los Angeles Chargers rate -3.3 and San Francisco 49ers +5.7 points 
+ a game against their schedules (this season's results\, last season carrie
+ d over)\; EPA a play -0.1 and +0.16 net of defence (nflverse).\n- Brock Pu
+ rdy starts for San Francisco 49ers: +0.16 EPA a dropback against +0.12 beh
+ ind their numbers (+1.3 points).\n- Los Angeles Chargers without Rashawn S
+ later (OT)\, Derwin James Jr. (S)\, Kimani Vidal (RB) and 1 more (-1.8).\n
+ - Projected margin -10.4 for Los Angeles Chargers.\nVerdict: More working 
+ against this one than for it\; size down.\nPrices: FanDuel +560\, BetRiver
+ s +540\, Unibet +540\, BetMGM +525\, BetOnline.ag +505 and 6 more.\nFull b
+ reakdown: https://ajur21.github.io/edgeline-ai/picks.html#790af23308-h2h-L
+ os-Angeles-Chargers
+LOCATION:SoFi Stadium\, Inglewood
+URL:https://ajur21.github.io/edgeline-ai/picks.html#790af23308-h2h-Los-Ange
+ les-Chargers
+CATEGORIES:NFL
+LAST-MODIFIED:20261216T203100Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Los Angeles Chargers ML +560 at FanDuel · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
