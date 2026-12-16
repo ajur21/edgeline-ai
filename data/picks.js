@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-15T20:30:52.211Z",
-  "trackedAt": "2026-12-16T07:19:31.208Z",
+  "trackedAt": "2026-12-16T11:25:24.633Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -274,13 +274,13 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 102,
-              "away": -122
+              "home": -102,
+              "away": -118
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -102,
-              "under": -118
+              "over": 102,
+              "under": -122
             },
             "ml": {
               "home": -265,

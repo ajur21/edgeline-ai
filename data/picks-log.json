@@ -77361,13 +77361,13 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 102,
-      "away": -122
+      "home": -102,
+      "away": -118
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -102,
-      "under": -118
+      "over": 102,
+      "under": -122
      },
      "ml": {
       "home": -265,
