@@ -2532,7 +2532,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b3e455113-spreads-Calgary-Flames@edgeline
-DTSTAMP:20261217T203105Z
+DTSTAMP:20261217T232823Z
 DTSTART:20261218T000000Z
 DTEND:20261218T030000Z
 SUMMARY:Lean of the day: Calgary Flames +1.5 -130 at theScore Bet · Low
@@ -2551,21 +2551,21 @@ DESCRIPTION:NHL · Calgary Flames @ Tampa Bay Lightning · Thu Dec 17\, 7:0
  agel (LW)\, Pontus Holmberg (RW) and 1 more (-0.5).\n- Tampa Bay Lightning
   have Nikita Kucherov (RW)\, Andrei Vasilevskiy (G) listed day-to-day or q
  uestionable.\n- A better price is now available: -124 at FanDuel.\n- A bet
- ter price is available now: -124 at FanDuel.\nWhat could go wrong:\n- Tamp
- a Bay Lightning rate +0.1 a game over 33 (18-15)\, Calgary Flames -0.6 ove
- r 35 (14-21)\; last season +0.7 and -0.6 a game.\n- Calgary Flames trendin
- g: last five -2 vs -1.1 on the season.\n- Home edge +0.2 for Tampa Bay Lig
- htning.\n- Calgary Flames without Brennan Othmann (LW)\, Kevin Bahl (D) (+
- 0.1).\n- Projected margin -0.5 for Calgary Flames against +1.5.\nVerdict: 
- The game data lines up behind this side at this price.\nPrices: FanDuel -1
- 24\, BetMGM -125\, DraftKings -125\, Caesars -125\, ESPN BET -125 and 3 mo
- re.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#3b3e4
- 55113-spreads-Calgary-Flames
+ ter price is available now: -115 at Bovada.\nWhat could go wrong:\n- Tampa
+  Bay Lightning rate +0.1 a game over 33 (18-15)\, Calgary Flames -0.6 over
+  35 (14-21)\; last season +0.7 and -0.6 a game.\n- Calgary Flames trending
+ : last five -2 vs -1.1 on the season.\n- Home edge +0.2 for Tampa Bay Ligh
+ tning.\n- Calgary Flames without Brennan Othmann (LW)\, Kevin Bahl (D) (+0
+ .1).\n- Projected margin -0.5 for Calgary Flames against +1.5.\nVerdict: T
+ he game data lines up behind this side at this price.\nPrices: Bovada -115
+ \, FanDuel -120\, BetMGM -120\, DraftKings -120\, Caesars -120 and 3 more.
+ \nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#3b3e4551
+ 13-spreads-Calgary-Flames
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3b3e455113-spreads-Calg
  ary-Flames
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T203105Z
+LAST-MODIFIED:20261217T232823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2577,7 +2577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-17@edgeline
-DTSTAMP:20261217T203105Z
+DTSTAMP:20261217T232823Z
 DTSTART:20261218T000000Z
 DTEND:20261218T041500Z
 SUMMARY:Parlay lean of the day: 2 legs +209 at Caesars
@@ -2588,7 +2588,7 @@ DESCRIPTION:All legs priced at Caesars. Fair 37.2%\, implied 32.4%\, EV +14
  /edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261217T203105Z
+LAST-MODIFIED:20261217T232823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2599,7 +2599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bbac99a30d-h2h-Dallas-Mavericks@edgeline
-DTSTAMP:20261217T203105Z
+DTSTAMP:20261217T232823Z
 DTSTART:20261218T001000Z
 DTEND:20261218T031000Z
 SUMMARY:Dallas Mavericks ML +274 at BetOnline.ag · Low
@@ -2627,15 +2627,15 @@ DESCRIPTION:NBA · Dallas Mavericks @ Philadelphia 76ers · Thu Dec 17\, 7:
  ) (+3.5)\, out per the 3:30 PM ET official report.\n- Dallas Mavericks hav
  e Tobi Lawal (F) questionable per the 3:30 PM ET official report.\n- Proje
  cted margin -4.2 for Dallas Mavericks.\nVerdict: More working against this
-  one than for it\; size down.\nPrices: BetOnline.ag +274\, FanDuel +265\, 
- BetRivers +260\, DraftKings +260\, BetMGM +260 and 6 more.\nFull breakdown
- : https://ajur21.github.io/edgeline-ai/picks.html#bbac99a30d-h2h-Dallas-Ma
- vericks
+  one than for it\; size down.\nPrices: BetOnline.ag +274\, BetRivers +260\
+ , Unibet +260\, DraftKings +255\, Bovada +255 and 6 more.\nFull breakdown:
+  https://ajur21.github.io/edgeline-ai/picks.html#bbac99a30d-h2h-Dallas-Mav
+ ericks
 LOCATION:Xfinity Mobile Arena\, Philadelphia
 URL:https://ajur21.github.io/edgeline-ai/picks.html#bbac99a30d-h2h-Dallas-M
  avericks
 CATEGORIES:NBA
-LAST-MODIFIED:20261217T203105Z
+LAST-MODIFIED:20261217T232823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2646,7 +2646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f36d84cfb2-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261217T203105Z
+DTSTAMP:20261217T232823Z
 DTSTART:20261218T001000Z
 DTEND:20261218T031000Z
 SUMMARY:Seattle Kraken ML +155 at BetRivers · Low
@@ -2663,19 +2663,19 @@ DESCRIPTION:NHL · Seattle Kraken @ Columbus Blue Jackets · Thu Dec 17\, 7
  t:\n- Columbus Blue Jackets rate -0.3 a game over 32 (14-18)\, Seattle Kra
  ken -0.1 over 32 (15-17)\; last season 0 and -0.5 a game.\n- Seattle Krake
  n trending: last five +0.6 vs -0.2 on the season.\n- A better price is now
-  available: +168 at BetOnline.ag.\n- A better price is available now: +165
-  at BetMGM.\nWhat could go wrong:\n- Home edge +0.2 for Columbus Blue Jack
- ets.\n- Seattle Kraken without Mackie Samoskevich (RW)\, Berkly Catton (C)
-  (+0.2).\n- Projected margin -0.2 for Seattle Kraken.\nVerdict: The game d
- ata lines up behind this side at this price.\nPrices: BetMGM +165\, DraftK
- ings +160\, FanDuel +160\, PointsBet +160\, Bovada +158 and 5 more.\nFull 
- breakdown: https://ajur21.github.io/edgeline-ai/picks.html#f36d84cfb2-h2h-
- Seattle-Kraken
+  available: +168 at BetOnline.ag.\n- A better price is available now: +160
+  at DraftKings.\nWhat could go wrong:\n- Home edge +0.2 for Columbus Blue 
+ Jackets.\n- Seattle Kraken without Mackie Samoskevich (RW)\, Berkly Catton
+  (C) (+0.2).\n- Projected margin -0.2 for Seattle Kraken.\nVerdict: The ga
+ me data lines up behind this side at this price.\nPrices: DraftKings +160\
+ , FanDuel +160\, Bovada +160\, PointsBet +160\, BetRivers +155 and 5 more.
+ \nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#f36d84cf
+ b2-h2h-Seattle-Kraken
 LOCATION:Nationwide Arena\, Columbus
 URL:https://ajur21.github.io/edgeline-ai/picks.html#f36d84cfb2-h2h-Seattle-
  Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T203105Z
+LAST-MODIFIED:20261217T232823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2686,7 +2686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c423eb328-totals-Over@edgeline
-DTSTAMP:20261217T203105Z
+DTSTAMP:20261217T232823Z
 DTSTART:20261218T011000Z
 DTEND:20261218T041000Z
 SUMMARY:Over 5.5 -104 at BetOnline.ag · Medium
@@ -2704,13 +2704,13 @@ DESCRIPTION:NHL · Dallas Stars @ Edmonton Oilers · Thu Dec 17\, 8:10 PM E
  d go wrong:\n- Scorers out: Trent Frederic (C)\, undisclosed\; Frederik An
  dersen (G)\, knee\; Mattias Janmark (C)\, undisclosed and 6 more. Fewer he
  althy scorers leans under.\nVerdict: The game data lines up behind this si
- de at this price.\nPrices: BetOnline.ag -104\, theScore Bet -105\, BetRive
- rs -117\, FanDuel -118\, Unibet -119 and 6 more.\nFull breakdown: https://
- ajur21.github.io/edgeline-ai/picks.html#3c423eb328-totals-Over
+ de at this price.\nPrices: BetOnline.ag -104\, theScore Bet -105\, Unibet 
+ -116\, BetRivers -117\, BetMGM -120 and 6 more.\nFull breakdown: https://a
+ jur21.github.io/edgeline-ai/picks.html#3c423eb328-totals-Over
 LOCATION:Rogers Place\, Edmonton
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3c423eb328-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T203105Z
+LAST-MODIFIED:20261217T232823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2721,7 +2721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:790af23308-h2h-Los-Angeles-Chargers@edgeline
-DTSTAMP:20261217T203105Z
+DTSTAMP:20261217T232823Z
 DTSTART:20261218T011500Z
 DTEND:20261218T041500Z
 SUMMARY:Los Angeles Chargers ML +560 at FanDuel · Low
@@ -2746,14 +2746,14 @@ DESCRIPTION:NFL · San Francisco 49ers @ Los Angeles Chargers · Thu Dec 17
  r edge is 4.7 points\, under its bar of 7.8 points\; the pick stays posted
   and is graded at the price it was posted at.\nVerdict: More working again
  st this one than for it\; size down.\nPrices: BetRivers +540\, BetOnline.a
- g +505\, theScore Bet +475\, Unibet +460\, DraftKings +435 and 6 more.\nFu
- ll breakdown: https://ajur21.github.io/edgeline-ai/picks.html#790af23308-h
- 2h-Los-Angeles-Chargers
+ g +505\, theScore Bet +475\, Unibet +460\, FanDuel +440 and 6 more.\nFull 
+ breakdown: https://ajur21.github.io/edgeline-ai/picks.html#790af23308-h2h-
+ Los-Angeles-Chargers
 LOCATION:SoFi Stadium\, Inglewood
 URL:https://ajur21.github.io/edgeline-ai/picks.html#790af23308-h2h-Los-Ange
  les-Chargers
 CATEGORIES:NFL
-LAST-MODIFIED:20261217T203105Z
+LAST-MODIFIED:20261217T232823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
