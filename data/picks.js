@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-17T14:06:44.612Z",
+  "trackedAt": "2026-12-17T19:37:29.718Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -55,19 +56,19 @@ window.PICKS_DATA = {
       "odds": 560,
       "book": "FanDuel",
       "prices": {
-        "DraftKings": 458,
-        "FanDuel": 530,
+        "DraftKings": 420,
+        "FanDuel": 430,
         "BetOnline.ag": 505,
         "BetRivers": 540,
-        "BetMGM": 475,
+        "BetMGM": 400,
         "theScore Bet": 475,
-        "Bovada": 460,
-        "Caesars": 475,
-        "PointsBet": 475,
-        "Unibet": 540,
-        "ESPN BET": 450
+        "Bovada": 390,
+        "Caesars": 400,
+        "PointsBet": 400,
+        "Unibet": 480,
+        "ESPN BET": 400
       },
-      "pricesAt": "2026-12-17T14:06:44.612Z",
+      "pricesAt": "2026-12-17T19:37:29.718Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.2367,
@@ -139,8 +140,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 15.7% (+0.6 points against the best price). For reference only.",
-          "Market: DraftKings opened -142, now +459, moving against this side since the open.",
-          "Market: The market (8 books) opened -138, now +501, the consensus moving against this side since the open.",
+          "Market: DraftKings opened -142, now +422, moving against this side since the open.",
+          "Market: The market (8 books) opened -138, now +424, the consensus moving against this side since the open.",
           "Weather at kickoff: Clear, 64°F, wind 3 mph, 0% rain.",
           "Records: San Francisco 49ers 12-1 · Los Angeles Chargers 2-11 · SoFi Stadium, Inglewood."
         ],
@@ -351,10 +352,10 @@ window.PICKS_DATA = {
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": 10.5,
+            "spread": 10,
             "spreadOdds": {
-              "home": -114,
-              "away": -106
+              "home": -112,
+              "away": -107
             },
             "total": 50.5,
             "totalOdds": {
@@ -362,8 +363,8 @@ window.PICKS_DATA = {
               "under": -106
             },
             "ml": {
-              "home": 459,
-              "away": -620
+              "home": 422,
+              "away": -560
             },
             "draw": null
           },
@@ -396,11 +397,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 459,
-          "fair": 0.172010129485403
+          "odds": 422,
+          "fair": 0.18419290020093773
         },
         "moved": "away",
-        "label": "DraftKings opened -142, now +459"
+        "label": "DraftKings opened -142, now +422"
       },
       "dkHistory": [
         {
@@ -438,6 +439,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 459,
           "fair": 0.172
+        },
+        {
+          "at": "2026-12-17T19:37:29.718Z",
+          "line": null,
+          "odds": 422,
+          "fair": 0.1842
         }
       ],
       "mkt": {
@@ -449,27 +456,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 501
+          "odds": 424
         },
         "moved": "away",
-        "label": "The market (8 books) opened -138, now +501"
+        "label": "The market (8 books) opened -138, now +424"
       },
       "sgo": {
-        "at": "2026-12-17T14:06:44.612Z",
+        "at": "2026-12-17T19:37:29.718Z",
         "n": 8,
         "best": {
           "book": "Unibet",
-          "odds": 540
+          "odds": 480
         },
-        "fair": 0.1646,
-        "vendorFair": 0.1664,
+        "fair": 0.1861,
+        "vendorFair": 0.1908,
         "open": {
           "line": null,
           "odds": -138
         },
         "now": {
           "line": null,
-          "odds": 501
+          "odds": 424
         }
       },
       "sgoHistory": [
@@ -489,6 +496,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 501,
           "best": 540,
+          "n": 8
+        },
+        {
+          "at": "2026-12-17T19:37:29.718Z",
+          "fair": 0.1861,
+          "vendorFair": 0.1908,
+          "line": null,
+          "odds": 424,
+          "best": 480,
           "n": 8
         }
       ],
@@ -532,18 +548,18 @@ window.PICKS_DATA = {
       "odds": 155,
       "book": "BetRivers",
       "prices": {
-        "DraftKings": 150,
+        "DraftKings": 160,
         "BetOnline.ag": 152,
         "BetRivers": 155,
-        "FanDuel": 142,
-        "BetMGM": 145,
+        "FanDuel": 164,
+        "BetMGM": 155,
         "theScore Bet": 150,
-        "Bovada": 155,
-        "Caesars": 138,
-        "ESPN BET": 150,
-        "PointsBet": 150
+        "Bovada": 160,
+        "Caesars": 150,
+        "ESPN BET": 155,
+        "PointsBet": 160
       },
-      "pricesAt": "2026-12-17T14:06:44.612Z",
+      "pricesAt": "2026-12-17T19:37:29.718Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.4618,
@@ -598,7 +614,8 @@ window.PICKS_DATA = {
         "price": "Our probability is 46.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.2 for the home side). BetRivers offers +155, which implies only 39.2%. Its bar is 6.6 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 37.9%.",
         "support": [
           "Columbus Blue Jackets rate -0.3 a game over 32 (14-18), Seattle Kraken -0.1 over 32 (15-17); last season 0 and -0.5 a game.",
-          "Seattle Kraken trending: last five +0.6 vs -0.2 on the season."
+          "Seattle Kraken trending: last five +0.6 vs -0.2 on the season.",
+          "A better price is available now: +164 at FanDuel."
         ],
         "risks": [
           "Home edge +0.2 for Columbus Blue Jackets.",
@@ -607,12 +624,13 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 37.9% (-1.3 points against the best price). For reference only.",
-          "Market: DraftKings opened +142, now +150, moving against this side since the open.",
+          "Market: DraftKings opened +142, now +160, moving against this side since the open.",
+          "Market: The market (7 books) opened +159, now +170, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Jackets Cam Talbot · Kraken Philipp Grubauer.",
           "Records: Seattle Kraken 15-13-4 · Columbus Blue Jackets 14-17-1 · Nationwide Arena, Columbus."
         ],
-        "verdict": "More working against this one than for it; size down."
+        "verdict": "The game data lines up behind this side at this price."
       },
       "context": {
         "espnEventId": "401892951",
@@ -684,17 +702,17 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 142,
-              "away": -170
+              "home": 130,
+              "away": -155
             },
             "total": 6.5,
             "totalOdds": {
-              "over": 100,
-              "under": -120
+              "over": -102,
+              "under": -118
             },
             "ml": {
-              "home": -180,
-              "away": 150
+              "home": -192,
+              "away": 160
             },
             "draw": null
           },
@@ -727,11 +745,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 150,
-          "fair": 0.3835616438356164
+          "odds": 160,
+          "fair": 0.3690596562184025
         },
         "moved": "away",
-        "label": "DraftKings opened +142, now +150"
+        "label": "DraftKings opened +142, now +160"
       },
       "dkHistory": [
         {
@@ -739,6 +757,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 150,
           "fair": 0.3836
+        },
+        {
+          "at": "2026-12-17T19:37:29.718Z",
+          "line": null,
+          "odds": 160,
+          "fair": 0.3691
         }
       ],
       "mkt": {
@@ -750,27 +774,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 159
+          "odds": 170
         },
-        "moved": null,
-        "label": "The market (7 books) opened +159, now +159"
+        "moved": "away",
+        "label": "The market (7 books) opened +159, now +170"
       },
       "sgo": {
-        "at": "2026-12-17T14:06:44.612Z",
+        "at": "2026-12-17T19:37:29.718Z",
         "n": 7,
         "best": {
-          "book": "Bovada",
-          "odds": 155
+          "book": "FanDuel",
+          "odds": 164
         },
-        "fair": 0.388,
-        "vendorFair": 0.3861,
+        "fair": 0.3721,
+        "vendorFair": 0.3704,
         "open": {
           "line": null,
           "odds": 159
         },
         "now": {
           "line": null,
-          "odds": 159
+          "odds": 170
         }
       },
       "sgoHistory": [
@@ -781,6 +805,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 159,
           "best": 155,
+          "n": 7
+        },
+        {
+          "at": "2026-12-17T19:37:29.718Z",
+          "fair": 0.3721,
+          "vendorFair": 0.3704,
+          "line": null,
+          "odds": 170,
+          "best": 164,
           "n": 7
         }
       ],
@@ -825,15 +858,15 @@ window.PICKS_DATA = {
       "book": "theScore Bet",
       "prices": {
         "BetRivers": -137,
-        "FanDuel": -132,
+        "FanDuel": -124,
         "BetMGM": -125,
-        "DraftKings": -130,
+        "DraftKings": -125,
         "theScore Bet": -130,
-        "Caesars": -129,
+        "Caesars": -125,
         "ESPN BET": -125,
         "Bovada": -125
       },
-      "pricesAt": "2026-12-17T14:06:44.612Z",
+      "pricesAt": "2026-12-17T19:37:29.718Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.6316,
@@ -894,7 +927,7 @@ window.PICKS_DATA = {
           "Tampa Bay Lightning without Emil Lilleberg (D), Brandon Hagel (LW), Pontus Holmberg (RW) and 1 more (-0.5).",
           "Tampa Bay Lightning have Nikita Kucherov (RW), Andrei Vasilevskiy (G) listed day-to-day or questionable.",
           "A better price is now available: -125 at BetMGM.",
-          "A better price is available now: -125 at BetMGM."
+          "A better price is available now: -124 at FanDuel."
         ],
         "risks": [
           "Tampa Bay Lightning rate +0.1 a game over 33 (18-15), Calgary Flames -0.6 over 35 (14-21); last season +0.7 and -0.6 a game.",
@@ -906,8 +939,8 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 55.1% (-1.4 points against the best price). For reference only.",
           "Market: the sharp line has moved away since it was logged (55.1% → 53.5%).",
-          "Market: DraftKings opened +1.5 (-135), now +1.5 (-130), moving against this side since the open.",
-          "Market: The market (6 books) opened 0 (+221), now +1.5 (-117), the consensus moving against this side since the open.",
+          "Market: DraftKings opened +1.5 (-135), now +1.5 (-125), moving against this side since the open.",
+          "Market: The market (6 books) opened 0 (+221), now +1.5 (-114), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Lightning Andrei Vasilevskiy · Flames Dustin Wolf.",
           "Records: Calgary Flames 14-18-3 · Tampa Bay Lightning 18-11-4 · Benchmark International Arena, Tampa."
@@ -1069,13 +1102,13 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 110,
-              "away": -130
+              "home": 105,
+              "away": -125
             },
             "total": 6.5,
             "totalOdds": {
-              "over": 110,
-              "under": -130
+              "over": -110,
+              "under": -110
             },
             "ml": {
               "home": -238,
@@ -1132,11 +1165,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -130,
-          "fair": 0.5427435387673957
+          "odds": -125,
+          "fair": 0.5324675324675325
         },
         "moved": "away",
-        "label": "DraftKings opened +1.5 (-135), now +1.5 (-130)"
+        "label": "DraftKings opened +1.5 (-135), now +1.5 (-125)"
       },
       "dkHistory": [
         {
@@ -1150,6 +1183,12 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": -130,
           "fair": 0.5427
+        },
+        {
+          "at": "2026-12-17T19:37:29.718Z",
+          "line": 1.5,
+          "odds": -125,
+          "fair": 0.5325
         }
       ],
       "mkt": {
@@ -1161,27 +1200,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -117
+          "odds": -114
         },
         "moved": "away",
-        "label": "The market (6 books) opened 0 (+221), now +1.5 (-117)"
+        "label": "The market (6 books) opened 0 (+221), now +1.5 (-114)"
       },
       "sgo": {
-        "at": "2026-12-17T14:06:44.612Z",
+        "at": "2026-12-17T19:37:29.718Z",
         "n": 6,
         "best": {
-          "book": "BetMGM",
-          "odds": -125
+          "book": "FanDuel",
+          "odds": -124
         },
-        "fair": 0.5371,
-        "vendorFair": 0.5392,
+        "fair": 0.5311,
+        "vendorFair": 0.5327,
         "open": {
           "line": 0,
           "odds": 221
         },
         "now": {
           "line": 1.5,
-          "odds": -117
+          "odds": -114
         }
       },
       "sgoHistory": [
@@ -1210,6 +1249,15 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": -117,
           "best": -125,
+          "n": 6
+        },
+        {
+          "at": "2026-12-17T19:37:29.718Z",
+          "fair": 0.5311,
+          "vendorFair": 0.5327,
+          "line": 1.5,
+          "odds": -114,
+          "best": -124,
           "n": 6
         }
       ],
@@ -1260,19 +1308,19 @@ window.PICKS_DATA = {
       "odds": -104,
       "book": "BetOnline.ag",
       "prices": {
-        "DraftKings": -112,
+        "DraftKings": -122,
         "BetOnline.ag": -104,
         "BetRivers": -117,
-        "FanDuel": -110,
-        "BetMGM": -110,
+        "FanDuel": -118,
+        "BetMGM": -120,
         "theScore Bet": -105,
-        "Unibet": -115,
-        "Caesars": -110,
-        "ESPN BET": -115,
-        "Bovada": -110,
-        "PointsBet": -115
+        "Unibet": -119,
+        "Caesars": -121,
+        "ESPN BET": -120,
+        "Bovada": -120,
+        "PointsBet": -120
       },
-      "pricesAt": "2026-12-17T14:06:44.612Z",
+      "pricesAt": "2026-12-17T19:37:29.718Z",
       "books": 7,
       "anchor": "Pinnacle",
       "modelProb": 0.5722,
@@ -1330,8 +1378,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 50.2% (-0.8 points against the best price). For reference only.",
-          "Market: DraftKings opened 6.5 (-105), now 5.5 (-112), moving against this side since the open.",
-          "Market: The market (8 books) opened 30.5 (+100), now 6 (+122), the consensus moving against this side since the open.",
+          "Market: DraftKings opened 6.5 (-105), now 5.5 (-122), moving against this side since the open.",
+          "Market: The market (8 books) opened 30.5 (+100), now 6 (+118), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Oilers Devon Levi · Stars Jake Oettinger.",
           "Records: Dallas Stars 20-10-2 · Edmonton Oilers 24-8-4 · Rogers Place, Edmonton."
@@ -1493,17 +1541,17 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 235,
-              "away": -290
+              "home": 225,
+              "away": -278
             },
             "total": 5.5,
             "totalOdds": {
-              "over": -112,
-              "under": -108
+              "over": -122,
+              "under": 102
             },
             "ml": {
-              "home": -110,
-              "away": -110
+              "home": -118,
+              "away": -102
             },
             "draw": null
           },
@@ -1556,11 +1604,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 5.5,
-          "odds": -112,
-          "fair": 0.5043297540699688
+          "odds": -122,
+          "fair": 0.5260865852617197
         },
         "moved": "away",
-        "label": "DraftKings opened 6.5 (-105), now 5.5 (-112)"
+        "label": "DraftKings opened 6.5 (-105), now 5.5 (-122)"
       },
       "dkHistory": [
         {
@@ -1574,6 +1622,12 @@ window.PICKS_DATA = {
           "line": 5.5,
           "odds": -112,
           "fair": 0.5043
+        },
+        {
+          "at": "2026-12-17T19:37:29.718Z",
+          "line": 5.5,
+          "odds": -122,
+          "fair": 0.5261
         }
       ],
       "mkt": {
@@ -1585,27 +1639,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 6,
-          "odds": 122
+          "odds": 118
         },
         "moved": "away",
-        "label": "The market (8 books) opened 30.5 (+100), now 6 (+122)"
+        "label": "The market (8 books) opened 30.5 (+100), now 6 (+118)"
       },
       "sgo": {
-        "at": "2026-12-17T14:06:44.612Z",
+        "at": "2026-12-17T19:37:29.718Z",
         "n": 8,
         "best": {
-          "book": "Caesars",
-          "odds": -110
+          "book": "FanDuel",
+          "odds": -118
         },
-        "fair": 0.5049,
-        "vendorFair": 0.4505,
+        "fair": 0.5211,
+        "vendorFair": 0.4587,
         "open": {
           "line": 30.5,
           "odds": 100
         },
         "now": {
           "line": 6,
-          "odds": 122
+          "odds": 118
         }
       },
       "sgoHistory": [
@@ -1625,6 +1679,15 @@ window.PICKS_DATA = {
           "line": 6,
           "odds": 122,
           "best": -110,
+          "n": 8
+        },
+        {
+          "at": "2026-12-17T19:37:29.718Z",
+          "fair": 0.5211,
+          "vendorFair": 0.4587,
+          "line": 6,
+          "odds": 118,
+          "best": -118,
           "n": 8
         }
       ],
@@ -1654,392 +1717,6 @@ window.PICKS_DATA = {
       },
       "standing": "clears",
       "availability": null
-    },
-    {
-      "id": "049474ab26-h2h-Boston-Celtics",
-      "sport": "NBA",
-      "league": "NBA",
-      "sportKey": "basketball_nba",
-      "event": "Washington Wizards @ Boston Celtics",
-      "home": "Boston Celtics",
-      "away": "Washington Wizards",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Boston Celtics",
-        "point": null
-      },
-      "commence": "2026-12-17T00:10:00Z",
-      "start": "Yesterday 7:10 PM ET",
-      "market": "Moneyline",
-      "pick": "Boston Celtics ML",
-      "odds": -530,
-      "book": "BetOnline.ag",
-      "prices": {
-        "FanDuel": -560,
-        "DraftKings": -543,
-        "BetMGM": -550,
-        "BetOnline.ag": -530,
-        "BetRivers": -625,
-        "theScore Bet": -600,
-        "Bovada": -550,
-        "Unibet": -588,
-        "Caesars": -550,
-        "PointsBet": -556,
-        "ESPN BET": -600
-      },
-      "pricesAt": "2026-12-16T22:32:56.137Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.8998,
-      "ev": 0.0696,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 16.1,
-        "total": 219.2,
-        "sd": 14.3,
-        "sdTotal": 19,
-        "gp": 26,
-        "gpHome": 27,
-        "gpAway": 26,
-        "thin": false,
-        "parts": {
-          "ratingHome": 8.7,
-          "ratingAway": -7,
-          "lastHome": 7.7,
-          "lastAway": -12,
-          "homeEdge": 1.9,
-          "rest": 0,
-          "injuriesHome": -1.6,
-          "injuriesAway": 0.1,
-          "scoringOut": 0,
-          "pace": 219.2
-        },
-        "reasons": {
-          "for": [
-            "Boston Celtics rate +8.7 a game over 27 (19-8), Washington Wizards -7 over 26 (9-17); last season +7.7 and -12 a game",
-            "Boston Celtics trending: last five +15.8 vs +9.5 on the season",
-            "Home edge +1.9 for Boston Celtics",
-            "Projected margin +16.1 for Boston Celtics"
-          ],
-          "against": [
-            "Boston Celtics without Derrick White (G) (-1.6), out per the 3:30 PM ET official report"
-          ]
-        }
-      },
-      "marketFair": 0.8124,
-      "marketEdge": -0.0288,
-      "rationale": "Our probability is 90.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +16.1 for the home side). BetOnline.ag offers -530, which implies only 84.1%. Its bar is 4.7 points: the model's own margin of error on this side, with 26 games behind the thinner team (±3.35 points on the margin). It clears it by 1.2. Not graded against other books' prices; for reference the market makes it 81.2%.",
-      "factors": [
-        "Best price -530 at BetOnline.ag",
-        "Probability 90.0% from game data, not other books",
-        "Edge 5.9 points over the price, 1.2 past its bar of 4.7",
-        "Market reference 81.2%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 90.0%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 84.1%, so the edge is 5.9 points. Its bar is 4.7 points: the model's own margin of error on this side, with 26 games behind the thinner team (±3.35 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 1.2 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 90.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +16.1 for the home side). BetOnline.ag offers -530, which implies only 84.1%. Its bar is 4.7 points: the model's own margin of error on this side, with 26 games behind the thinner team (±3.35 points on the margin). It clears it by 1.2. Not graded against other books' prices; for reference the market makes it 81.2%.",
-        "support": [
-          "Boston Celtics rate +8.7 a game over 27 (19-8), Washington Wizards -7 over 26 (9-17); last season +7.7 and -12 a game.",
-          "Boston Celtics trending: last five +15.8 vs +9.5 on the season.",
-          "Home edge +1.9 for Boston Celtics.",
-          "Projected margin +16.1 for Boston Celtics."
-        ],
-        "risks": [
-          "Boston Celtics without Derrick White (G) (-1.6), out per the 3:30 PM ET official report."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 81.2% (-2.9 points against the best price). For reference only.",
-          "Market: DraftKings opened -559, now -543, moving against this side since the open.",
-          "Market: The market (8 books) opened -314, now -428, the consensus moving toward this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Records: Washington Wizards 9-17 · Boston Celtics 18-8 · TD Garden, Boston."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401910117",
-        "venue": "TD Garden, Boston",
-        "indoor": true,
-        "records": {
-          "Boston Celtics": {
-            "overall": "18-8",
-            "home": "8-2",
-            "away": "10-6"
-          },
-          "Washington Wizards": {
-            "overall": "9-17",
-            "home": "4-8",
-            "away": "5-9"
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Boston Celtics": [
-            {
-              "name": "Derrick White",
-              "pos": "G",
-              "athleteId": "3078576",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3078576.png",
-              "status": "Out",
-              "type": "Rest",
-              "detail": "",
-              "returnDate": "2026-12-18",
-              "date": "2026-12-16T17:52Z",
-              "note": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports."
-            }
-          ],
-          "Washington Wizards": [
-            {
-              "name": "Tristan Vukcevic",
-              "pos": "F",
-              "athleteId": "4997537",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997537.png",
-              "status": "Out",
-              "type": "Hip",
-              "detail": "Pinched Nerve",
-              "returnDate": "2026-12-26",
-              "date": "2026-12-02T20:48Z",
-              "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
-            },
-            {
-              "name": "Justin Champagnie",
-              "pos": "F",
-              "athleteId": "4432907",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432907.png",
-              "status": "Out",
-              "type": "Foot",
-              "detail": "Not Specified",
-              "returnDate": "2027-02-25",
-              "date": "2026-10-28T18:38Z",
-              "note": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
-            },
-            {
-              "name": "Jamir Watkins",
-              "pos": "G",
-              "athleteId": "4606840",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4606840.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "Surgery",
-              "returnDate": "2027-04-02",
-              "date": "2026-07-30T20:11Z",
-              "note": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
-            }
-          ]
-        },
-        "rest": {
-          "Boston Celtics": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-15",
-            "gamesLast7": 3
-          },
-          "Washington Wizards": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-15",
-            "gamesLast7": 3
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -11.5,
-            "spreadOdds": {
-              "home": -111,
-              "away": -108
-            },
-            "total": 218.5,
-            "totalOdds": {
-              "over": -106,
-              "under": -114
-            },
-            "ml": {
-              "home": -543,
-              "away": 409
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -11.5,
-            "spreadOdds": {
-              "home": -110,
-              "away": -110
-            },
-            "total": 215.5,
-            "totalOdds": {
-              "over": -110,
-              "under": -110
-            },
-            "ml": {
-              "home": -559,
-              "away": 419
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": -559,
-          "fair": 0.8148985593546448
-        },
-        "now": {
-          "line": null,
-          "odds": -543,
-          "fair": 0.8112637112657659
-        },
-        "moved": "away",
-        "label": "DraftKings opened -559, now -543"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-16T20:31:00.278Z",
-          "line": null,
-          "odds": -543,
-          "fair": 0.8113
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 8,
-        "open": {
-          "line": null,
-          "odds": -314
-        },
-        "now": {
-          "line": null,
-          "odds": -428
-        },
-        "moved": "toward",
-        "label": "The market (8 books) opened -314, now -428"
-      },
-      "sgo": {
-        "at": "2026-12-16T22:32:56.137Z",
-        "n": 8,
-        "best": {
-          "book": "DraftKings",
-          "odds": -543
-        },
-        "fair": 0.8116,
-        "vendorFair": 0.8106,
-        "open": {
-          "line": null,
-          "odds": -314
-        },
-        "now": {
-          "line": null,
-          "odds": -428
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-16T20:31:00.278Z",
-          "fair": 0.8117,
-          "vendorFair": 0.812,
-          "line": null,
-          "odds": -432,
-          "best": -543,
-          "n": 8
-        },
-        {
-          "at": "2026-12-16T22:32:56.137Z",
-          "fair": 0.8116,
-          "vendorFair": 0.8106,
-          "line": null,
-          "odds": -428,
-          "best": -543,
-          "n": 8
-        }
-      ],
-      "status": "graded",
-      "started": true,
-      "result": "Win",
-      "units": 0.19,
-      "score": {
-        "home": 119,
-        "away": 114
-      },
-      "loggedAt": "2026-12-16T20:31:00.278Z",
-      "valueTo": -581,
-      "bar": 0.0466,
-      "past": 0.0119,
-      "barParts": {
-        "error": 0.0466,
-        "units": 3.35,
-        "unit": "points",
-        "gp": 26,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": {
-        "changed": false,
-        "note": null,
-        "swing": null,
-        "changes": [],
-        "checkedAt": "2026-12-16T22:32:56.137Z",
-        "posted": {
-          "read": "2026-12-16T20:31:00.278Z",
-          "report": {
-            "source": "NBA official injury report",
-            "label": "3:30 PM ET",
-            "at": "2026-12-16T20:30:00.000Z",
-            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_03_30PM.pdf"
-          },
-          "players": [
-            {
-              "side": "home",
-              "name": "Dillon Mitchell",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-16T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Derrick White",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-16T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Amari Williams",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-16T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Justin Champagnie",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-16T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Tristan Vukcevic",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-16T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Jamir Watkins",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-16T20:30:00.000Z"
-            }
-          ]
-        }
-      }
     },
     {
       "id": "7e166451c3-h2h-Houston-Rockets",
