@@ -2532,10 +2532,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b3e455113-spreads-Calgary-Flames@edgeline
-DTSTAMP:20261217T193729Z
+DTSTAMP:20261217T203105Z
 DTSTART:20261218T000000Z
 DTEND:20261218T030000Z
-SUMMARY:Calgary Flames +1.5 -130 at theScore Bet · Low
+SUMMARY:Lean of the day: Calgary Flames +1.5 -130 at theScore Bet · Low
 DESCRIPTION:NHL · Calgary Flames @ Tampa Bay Lightning · Thu Dec 17\, 7:0
  0 PM ET\nPuck line: Calgary Flames +1.5 at -130 (theScore Bet). Our probab
  ility 63.2% from game data\, the price implies 56.5%\, edge +6.6 pts\, EV 
@@ -2550,33 +2550,103 @@ DESCRIPTION:NHL · Calgary Flames @ Tampa Bay Lightning · Thu Dec 17\, 7:0
   the season.\n- Tampa Bay Lightning without Emil Lilleberg (D)\, Brandon H
  agel (LW)\, Pontus Holmberg (RW) and 1 more (-0.5).\n- Tampa Bay Lightning
   have Nikita Kucherov (RW)\, Andrei Vasilevskiy (G) listed day-to-day or q
- uestionable.\n- A better price is now available: -125 at BetMGM.\n- A bett
- er price is available now: -124 at FanDuel.\nWhat could go wrong:\n- Tampa
-  Bay Lightning rate +0.1 a game over 33 (18-15)\, Calgary Flames -0.6 over
-  35 (14-21)\; last season +0.7 and -0.6 a game.\n- Calgary Flames trending
- : last five -2 vs -1.1 on the season.\n- Home edge +0.2 for Tampa Bay Ligh
- tning.\n- Calgary Flames without Brennan Othmann (LW)\, Kevin Bahl (D) (+0
- .1).\n- Projected margin -0.5 for Calgary Flames against +1.5.\nVerdict: T
- he game data lines up behind this side at this price.\nPrices: FanDuel -12
- 4\, BetMGM -125\, DraftKings -125\, Caesars -125\, ESPN BET -125 and 3 mor
- e.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#3b3e45
- 5113-spreads-Calgary-Flames
+ uestionable.\n- A better price is now available: -124 at FanDuel.\n- A bet
+ ter price is available now: -124 at FanDuel.\nWhat could go wrong:\n- Tamp
+ a Bay Lightning rate +0.1 a game over 33 (18-15)\, Calgary Flames -0.6 ove
+ r 35 (14-21)\; last season +0.7 and -0.6 a game.\n- Calgary Flames trendin
+ g: last five -2 vs -1.1 on the season.\n- Home edge +0.2 for Tampa Bay Lig
+ htning.\n- Calgary Flames without Brennan Othmann (LW)\, Kevin Bahl (D) (+
+ 0.1).\n- Projected margin -0.5 for Calgary Flames against +1.5.\nVerdict: 
+ The game data lines up behind this side at this price.\nPrices: FanDuel -1
+ 24\, BetMGM -125\, DraftKings -125\, Caesars -125\, ESPN BET -125 and 3 mo
+ re.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#3b3e4
+ 55113-spreads-Calgary-Flames
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3b3e455113-spreads-Calg
  ary-Flames
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T193729Z
+LAST-MODIFIED:20261217T203105Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Calgary Flames +1.5 -130 at theScore Bet · Low
+DESCRIPTION:Lean of the day: Calgary Flames +1.5 -130 at theScore Bet · Lo
+ w
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-17@edgeline
+DTSTAMP:20261217T203105Z
+DTSTART:20261218T000000Z
+DTEND:20261218T041500Z
+SUMMARY:Parlay lean of the day: 2 legs +209 at Caesars
+DESCRIPTION:All legs priced at Caesars. Fair 37.2%\, implied 32.4%\, EV +14
+ .8% per unit.\n- NHL: Calgary Flames +1.5 -125 · Calgary Flames @ Tampa B
+ ay Lightning\n- NFL: Ladd McConkey under 5.5 receptions -140 · San Franci
+ sco 49ers @ Los Angeles Chargers\n\nEvery parlay: https://ajur21.github.io
+ /edgeline-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261217T203105Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +209 at Caesars
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbac99a30d-h2h-Dallas-Mavericks@edgeline
+DTSTAMP:20261217T203105Z
+DTSTART:20261218T001000Z
+DTEND:20261218T031000Z
+SUMMARY:Dallas Mavericks ML +274 at BetOnline.ag · Low
+DESCRIPTION:NBA · Dallas Mavericks @ Philadelphia 76ers · Thu Dec 17\, 7:
+ 10 PM ET\nMoneyline: Dallas Mavericks ML at +274 (BetOnline.ag). Our proba
+ bility 37.2% from game data\, the price implies 26.7%\, edge +10.4 pts\, E
+ V +39.1% per unit. Confidence: Lean.\nOur probability is 37.2%\, from the 
+ game data: this season's results and margins\, recent form\, rest\, the in
+ jury report and home edge (projected margin +4.2 for the home side). BetOn
+ line.ag offers +274\, which implies only 26.7%. Its bar is 10.3 points: th
+ e model's own margin of error on this side\, with 25 games behind the thin
+ ner team (±3.37 points on the margin). It clears it by 0.2. Not graded ag
+ ainst other books' prices\; for reference the market makes it 26.7%.\nWhat
+  supports it:\n- Philadelphia 76ers rate -1.6 a game over 27 (18-9)\, Dall
+ as Mavericks +0.6 over 25 (15-10)\; last season -0.2 and -5.5 a game.\n- P
+ hiladelphia 76ers trending: last five -12 vs -1 on the season.\n- Dallas M
+ avericks trending: last five +8 vs +1.5 on the season.\n- Philadelphia 76e
+ rs have Jaylen Brown (G) questionable\, Dean Wade (F) questionable\, Jabar
+ i Walker (F) questionable per the 3:30 PM ET official report.\nWhat could 
+ go wrong:\n- Home edge +1.9 for Philadelphia 76ers.\n- Philadelphia 76ers 
+ are rested (3 days).\n- Dallas Mavericks are on the second night of a back
+ -to-back.\n- Philadelphia 76ers have Labaron Philon Jr. (G) probable per t
+ he 3:30 PM ET official report (ESPN still lists him day-to-day).\n- Dallas
+  Mavericks without Jett Howard (G)\, Kyrie Irving (G)\, P.J. Washington (F
+ ) (+3.5)\, out per the 3:30 PM ET official report.\n- Dallas Mavericks hav
+ e Tobi Lawal (F) questionable per the 3:30 PM ET official report.\n- Proje
+ cted margin -4.2 for Dallas Mavericks.\nVerdict: More working against this
+  one than for it\; size down.\nPrices: BetOnline.ag +274\, FanDuel +265\, 
+ BetRivers +260\, DraftKings +260\, BetMGM +260 and 6 more.\nFull breakdown
+ : https://ajur21.github.io/edgeline-ai/picks.html#bbac99a30d-h2h-Dallas-Ma
+ vericks
+LOCATION:Xfinity Mobile Arena\, Philadelphia
+URL:https://ajur21.github.io/edgeline-ai/picks.html#bbac99a30d-h2h-Dallas-M
+ avericks
+CATEGORIES:NBA
+LAST-MODIFIED:20261217T203105Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dallas Mavericks ML +274 at BetOnline.ag · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f36d84cfb2-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261217T193729Z
+DTSTAMP:20261217T203105Z
 DTSTART:20261218T001000Z
 DTEND:20261218T031000Z
 SUMMARY:Seattle Kraken ML +155 at BetRivers · Low
@@ -2592,19 +2662,20 @@ DESCRIPTION:NHL · Seattle Kraken @ Columbus Blue Jackets · Thu Dec 17\, 7
   books' prices\; for reference the market makes it 37.9%.\nWhat supports i
  t:\n- Columbus Blue Jackets rate -0.3 a game over 32 (14-18)\, Seattle Kra
  ken -0.1 over 32 (15-17)\; last season 0 and -0.5 a game.\n- Seattle Krake
- n trending: last five +0.6 vs -0.2 on the season.\n- A better price is ava
- ilable now: +164 at FanDuel.\nWhat could go wrong:\n- Home edge +0.2 for C
- olumbus Blue Jackets.\n- Seattle Kraken without Mackie Samoskevich (RW)\, 
- Berkly Catton (C) (+0.2).\n- Projected margin -0.2 for Seattle Kraken.\nVe
- rdict: The game data lines up behind this side at this price.\nPrices: Fan
- Duel +164\, DraftKings +160\, Bovada +160\, PointsBet +160\, BetRivers +15
- 5 and 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.
- html#f36d84cfb2-h2h-Seattle-Kraken
+ n trending: last five +0.6 vs -0.2 on the season.\n- A better price is now
+  available: +168 at BetOnline.ag.\n- A better price is available now: +165
+  at BetMGM.\nWhat could go wrong:\n- Home edge +0.2 for Columbus Blue Jack
+ ets.\n- Seattle Kraken without Mackie Samoskevich (RW)\, Berkly Catton (C)
+  (+0.2).\n- Projected margin -0.2 for Seattle Kraken.\nVerdict: The game d
+ ata lines up behind this side at this price.\nPrices: BetMGM +165\, DraftK
+ ings +160\, FanDuel +160\, PointsBet +160\, Bovada +158 and 5 more.\nFull 
+ breakdown: https://ajur21.github.io/edgeline-ai/picks.html#f36d84cfb2-h2h-
+ Seattle-Kraken
 LOCATION:Nationwide Arena\, Columbus
 URL:https://ajur21.github.io/edgeline-ai/picks.html#f36d84cfb2-h2h-Seattle-
  Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T193729Z
+LAST-MODIFIED:20261217T203105Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2615,7 +2686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c423eb328-totals-Over@edgeline
-DTSTAMP:20261217T193729Z
+DTSTAMP:20261217T203105Z
 DTSTART:20261218T011000Z
 DTEND:20261218T041000Z
 SUMMARY:Over 5.5 -104 at BetOnline.ag · Medium
@@ -2630,16 +2701,16 @@ DESCRIPTION:NHL · Dallas Stars @ Edmonton Oilers · Thu Dec 17\, 8:10 PM E
  s' prices\; for reference the market makes it 50.2%.\nWhat supports it:\n-
   Combined scoring 6.4 a game in Edmonton Oilers's games\, 5.7 in Dallas St
  ars's (league average 6.4).\n- Projected total 6.3 against 5.5.\nWhat coul
- d go wrong:\n- Scorers out: Frederik Andersen (G)\, knee\; Mattias Janmark
-  (C)\, undisclosed\; Zach Hyman (LW)\, impaired vision and 5 more. Fewer h
- ealthy scorers leans under.\nVerdict: The game data lines up behind this s
- ide at this price.\nPrices: BetOnline.ag -104\, theScore Bet -105\, BetRiv
- ers -117\, FanDuel -118\, Unibet -119 and 6 more.\nFull breakdown: https:/
- /ajur21.github.io/edgeline-ai/picks.html#3c423eb328-totals-Over
+ d go wrong:\n- Scorers out: Trent Frederic (C)\, undisclosed\; Frederik An
+ dersen (G)\, knee\; Mattias Janmark (C)\, undisclosed and 6 more. Fewer he
+ althy scorers leans under.\nVerdict: The game data lines up behind this si
+ de at this price.\nPrices: BetOnline.ag -104\, theScore Bet -105\, BetRive
+ rs -117\, FanDuel -118\, Unibet -119 and 6 more.\nFull breakdown: https://
+ ajur21.github.io/edgeline-ai/picks.html#3c423eb328-totals-Over
 LOCATION:Rogers Place\, Edmonton
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3c423eb328-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T193729Z
+LAST-MODIFIED:20261217T203105Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2650,7 +2721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:790af23308-h2h-Los-Angeles-Chargers@edgeline
-DTSTAMP:20261217T193729Z
+DTSTAMP:20261217T203105Z
 DTSTART:20261218T011500Z
 DTEND:20261218T041500Z
 SUMMARY:Los Angeles Chargers ML +560 at FanDuel · Low
@@ -2671,21 +2742,141 @@ DESCRIPTION:NFL · San Francisco 49ers @ Los Angeles Chargers · Thu Dec 17
  rdy starts for San Francisco 49ers: +0.16 EPA a dropback against +0.12 beh
  ind their numbers (+1.3 points).\n- Los Angeles Chargers without Rashawn S
  later (OT)\, Derwin James Jr. (S)\, Kimani Vidal (RB) and 1 more (-1.8).\n
- - Projected margin -10.4 for Los Angeles Chargers.\nVerdict: More working 
- against this one than for it\; size down.\nPrices: BetRivers +540\, BetOnl
- ine.ag +505\, Unibet +480\, theScore Bet +475\, FanDuel +430 and 6 more.\n
- Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#790af23308
- -h2h-Los-Angeles-Chargers
+ - Projected margin -10.4 for Los Angeles Chargers.\n- At current prices ou
+ r edge is 4.7 points\, under its bar of 7.8 points\; the pick stays posted
+  and is graded at the price it was posted at.\nVerdict: More working again
+ st this one than for it\; size down.\nPrices: BetRivers +540\, BetOnline.a
+ g +505\, theScore Bet +475\, Unibet +460\, DraftKings +435 and 6 more.\nFu
+ ll breakdown: https://ajur21.github.io/edgeline-ai/picks.html#790af23308-h
+ 2h-Los-Angeles-Chargers
 LOCATION:SoFi Stadium\, Inglewood
 URL:https://ajur21.github.io/edgeline-ai/picks.html#790af23308-h2h-Los-Ange
  les-Chargers
 CATEGORIES:NFL
-LAST-MODIFIED:20261217T193729Z
+LAST-MODIFIED:20261217T203105Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Los Angeles Chargers ML +560 at FanDuel · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:13b9f369bd-totals-Over@edgeline
+DTSTAMP:20261217T203105Z
+DTSTART:20261218T181000Z
+DTEND:20261218T211000Z
+SUMMARY:Over 5.5 -115 at DraftKings · Low
+DESCRIPTION:NHL · Chicago Blackhawks @ Ottawa Senators · Fri Dec 18\, 1:1
+ 0 PM ET\nTotal: Over 5.5 at -115 (DraftKings). Our probability 57.5% from 
+ game data\, the price implies 53.5%\, edge +4.0 pts\, EV +7.5% per unit. C
+ onfidence: Lean.\nOur probability at 5.5 is 57.5%\, from the game data: th
+ is season's results and margins\, recent form\, rest\, the injury report a
+ nd home edge (projected total 6.3). DraftKings offers -115\, which implies
+  only 53.5%. Its bar is 3.0 points (the floor: the model's own margin of e
+ rror here is smaller). It clears it by 1.0. Not graded against other books
+ ' prices\; for reference the market makes it 50.7%.\nWhat supports it:\n- 
+ Combined scoring 5.9 a game in Ottawa Senators's games\, 6.3 in Chicago Bl
+ ackhawks's (league average 6.4).\n- Projected total 6.3 against 5.5.\nWhat
+  could go wrong:\n- Scorers out: Warren Foegele (LW)\, jaw\; William Eklun
+ d (LW)\, ankle\; Patrick Kane (RW)\, lower body and 2 more. Fewer healthy 
+ scorers leans under.\nVerdict: The game data lines up behind this side at 
+ this price.\nPrices: DraftKings -115\, BetOnline.ag -115\, theScore Bet -1
+ 15\, ESPN BET -115\, Bovada -117 and 5 more.\nFull breakdown: https://ajur
+ 21.github.io/edgeline-ai/picks.html#13b9f369bd-totals-Over
+LOCATION:PSD Bank Dome\, Düsseldorf
+URL:https://ajur21.github.io/edgeline-ai/picks.html#13b9f369bd-totals-Over
+CATEGORIES:NHL
+LAST-MODIFIED:20261217T203105Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 5.5 -115 at DraftKings · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2e9eff2d6c-spreads-Seattle-Kraken@edgeline
+DTSTAMP:20261217T203105Z
+DTSTART:20261219T001000Z
+DTEND:20261219T031000Z
+SUMMARY:Seattle Kraken +1.5 -154 at FanDuel · Low
+DESCRIPTION:NHL · Seattle Kraken @ Pittsburgh Penguins · Fri Dec 18\, 7:1
+ 0 PM ET\nPuck line: Seattle Kraken +1.5 at -154 (FanDuel). Our probability
+  67.2% from game data\, the price implies 60.6%\, edge +6.6 pts\, EV +10.8
+ % per unit. Confidence: Lean.\nOur probability at +1.5 is 67.2%\, from the
+  game data: this season's results and margins\, recent form\, rest\, the i
+ njury report and home edge (projected margin +0.2 for the home side). FanD
+ uel offers -154\, which implies only 60.6%. Its bar is 5.6 points: the mod
+ el's own margin of error on this side\, with 32 games behind the thinner t
+ eam (±0.4 goals on the margin). It clears it by 1.0. Not graded against o
+ ther books' prices\; for reference the market makes it 58.6%.\nWhat suppor
+ ts it:\n- Seattle Kraken trending: last five +0.6 vs -0.2 on the season.\n
+ - Seattle Kraken are rested (3 days).\n- Pittsburgh Penguins without Blake
+  Lizotte (C)\, Egor Chinakhov (RW)\, Trevor van Riemsdyk (D) (-0.3).\nWhat
+  could go wrong:\n- Pittsburgh Penguins rate 0 a game over 34 (14-20)\, Se
+ attle Kraken -0.1 over 32 (15-17)\; last season +0.3 and -0.5 a game.\n- P
+ ittsburgh Penguins trending: last five +1.2 vs -0.3 on the season.\n- Home
+  edge +0.2 for Pittsburgh Penguins.\n- Pittsburgh Penguins are rested (3 d
+ ays).\n- Seattle Kraken without Mackie Samoskevich (RW)\, Berkly Catton (C
+ ) (+0.2).\n- Projected margin -0.2 for Seattle Kraken against +1.5.\nVerdi
+ ct: More working against this one than for it\; size down.\nPrices: FanDue
+ l -154\, DraftKings -155\, BetMGM -155\, theScore Bet -155\, Bovada -155 a
+ nd 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
+ l#2e9eff2d6c-spreads-Seattle-Kraken
+LOCATION:PPG Paints Arena\, Pittsburgh
+URL:https://ajur21.github.io/edgeline-ai/picks.html#2e9eff2d6c-spreads-Seat
+ tle-Kraken
+CATEGORIES:NHL
+LAST-MODIFIED:20261217T203105Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seattle Kraken +1.5 -154 at FanDuel · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2f98258521-h2h-Carolina-Hurricanes@edgeline
+DTSTAMP:20261217T203105Z
+DTSTART:20261219T021000Z
+DTEND:20261219T051000Z
+SUMMARY:Carolina Hurricanes ML -120 at BetRivers · Medium
+DESCRIPTION:NHL · Carolina Hurricanes @ Colorado Avalanche · Fri Dec 18\,
+  9:10 PM ET\nMoneyline: Carolina Hurricanes ML at -120 (BetRivers). Our pr
+ obability 63.3% from game data\, the price implies 54.5%\, edge +8.8 pts\,
+  EV +16.1% per unit. Confidence: Medium.\nOur probability is 63.3%\, from 
+ the game data: this season's results and margins\, recent form\, rest\, th
+ e injury report and home edge (projected margin -0.8 for the home side). B
+ etRivers offers -120\, which implies only 54.5%. Its bar is 6.3 points: th
+ e model's own margin of error on this side\, with 33 games behind the thin
+ ner team (±0.4 goals on the margin). It clears it by 2.4. Not graded agai
+ nst other books' prices\; for reference the market makes it 53.2%.\nWhat s
+ upports it:\n- Colorado Avalanche rate +0.6 a game over 34 (21-13)\, Carol
+ ina Hurricanes +1.1 over 33 (26-7)\; last season +1.2 and +0.7 a game.\n- 
+ Colorado Avalanche trending: last five -0.6 vs +1.1 on the season.\n- Caro
+ lina Hurricanes trending: last five +3.4 vs +2.1 on the season.\n- Carolin
+ a Hurricanes are rested (3 days).\n- Colorado Avalanche without Mackenzie 
+ Blackwood (G)\, Logan O'Connor (RW)\, Nathan MacKinnon (C) and 1 more (-0.
+ 5).\n- Projected margin +0.8 for Carolina Hurricanes.\nWhat could go wrong
+ :\n- Home edge +0.2 for Colorado Avalanche.\nVerdict: The game data lines 
+ up behind this side at this price.\nPrices: BetRivers -120\, Caesars -121\
+ , BetOnline.ag -122\, DraftKings -125\, BetMGM -125 and 4 more.\nFull brea
+ kdown: https://ajur21.github.io/edgeline-ai/picks.html#2f98258521-h2h-Caro
+ lina-Hurricanes
+LOCATION:Ball Arena\, Denver
+URL:https://ajur21.github.io/edgeline-ai/picks.html#2f98258521-h2h-Carolina
+ -Hurricanes
+CATEGORIES:NHL
+LAST-MODIFIED:20261217T203105Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carolina Hurricanes ML -120 at BetRivers · Medium
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
