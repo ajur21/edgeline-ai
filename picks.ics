@@ -13,42 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:77094bf6e4-h2h-Golden-State-Warriors@edgeline
-DTSTAMP:20261117T071555Z
-DTSTART:20261117T011000Z
-DTEND:20261117T041000Z
-SUMMARY:Golden State Warriors ML -160 at BetOnline.ag · Lost -1.00u
-DESCRIPTION:NBA · Golden State Warriors @ New Orleans Pelicans · Mon Nov 
- 16\, 8:10 PM ET\nMoneyline: Golden State Warriors ML at -160 (BetOnline.ag
- ). Lost -1.00u.\nFinal: 94-115\nClosing line value: -1.2 pts (closed -170\
- , DraftKings close (ESPN)).\nRecord and every graded lean: https://ajur21.
- github.io/edgeline-ai/performance.html
-LOCATION:Smoothie King Center\, New Orleans
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NBA
-LAST-MODIFIED:20261117T071555Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f597347519-spreads-Vancouver-Canucks@edgeline
-DTSTAMP:20261117T071555Z
-DTSTART:20261117T023000Z
-DTEND:20261117T053000Z
-SUMMARY:Vancouver Canucks +1.5 +116 at FanDuel · Won +1.16u
-DESCRIPTION:NHL · Vancouver Canucks @ Utah Mammoth · Mon Nov 16\, 9:30 PM
-  ET\nPuck line: Vancouver Canucks +1.5 at +116 (FanDuel). Won +1.16u.\nFin
- al: 3-2\nClosing line value: -0.6 pts (closed +110\, DraftKings close (ESP
- N)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/p
- erformance.html
-LOCATION:Delta Center\, Salt Lake City
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261117T071555Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:03ad7eb1b1-totals-Over@edgeline
 DTSTAMP:20261118T040551Z
 DTSTART:20261118T001000Z
@@ -2478,46 +2442,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:049474ab26-h2h-Boston-Celtics@edgeline
-DTSTAMP:20261216T223256Z
-DTSTART:20261217T001000Z
-DTEND:20261217T031000Z
-SUMMARY:Boston Celtics ML -530 at BetOnline.ag · Low
-DESCRIPTION:NBA · Washington Wizards @ Boston Celtics · Wed Dec 16\, 7:10
-  PM ET\nMoneyline: Boston Celtics ML at -530 (BetOnline.ag). Our probabili
- ty 90.0% from game data\, the price implies 84.1%\, edge +5.9 pts\, EV +7.
- 0% per unit. Confidence: Lean.\nOur probability is 90.0%\, from the game d
- ata: this season's results and margins\, recent form\, rest\, the injury r
- eport and home edge (projected margin +16.1 for the home side). BetOnline.
- ag offers -530\, which implies only 84.1%. Its bar is 4.7 points: the mode
- l's own margin of error on this side\, with 26 games behind the thinner te
- am (±3.35 points on the margin). It clears it by 1.2. Not graded against 
- other books' prices\; for reference the market makes it 81.2%.\nWhat suppo
- rts it:\n- Boston Celtics rate +8.7 a game over 27 (19-8)\, Washington Wiz
- ards -7 over 26 (9-17)\; last season +7.7 and -12 a game.\n- Boston Celtic
- s trending: last five +15.8 vs +9.5 on the season.\n- Home edge +1.9 for B
- oston Celtics.\n- Projected margin +16.1 for Boston Celtics.\nWhat could g
- o wrong:\n- Boston Celtics without Derrick White (G) (-1.6)\, out per the 
- 3:30 PM ET official report.\nVerdict: The game data lines up behind this s
- ide at this price.\nPrices: BetOnline.ag -530\, DraftKings -543\, BetMGM -
- 550\, Bovada -550\, Caesars -550 and 6 more.\nFull breakdown: https://ajur
- 21.github.io/edgeline-ai/picks.html#049474ab26-h2h-Boston-Celtics
-LOCATION:TD Garden\, Boston
-URL:https://ajur21.github.io/edgeline-ai/picks.html#049474ab26-h2h-Boston-C
- eltics
-CATEGORIES:NBA
-LAST-MODIFIED:20261216T223256Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Boston Celtics ML -530 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:parlay-2026-12-16@edgeline
-DTSTAMP:20261216T223256Z
+DTSTAMP:20261217T030731Z
 DTSTART:20261217T001000Z
 DTEND:20261217T044000Z
 SUMMARY:Parlay lean of the day: 2 legs -319 at BetOnline.ag
@@ -2528,7 +2454,7 @@ DESCRIPTION:All legs priced at BetOnline.ag. Fair 85.4%\, implied 76.1%\, E
  #parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261216T223256Z
+LAST-MODIFIED:20261217T030731Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2538,11 +2464,29 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:049474ab26-h2h-Boston-Celtics@edgeline
+DTSTAMP:20261217T030731Z
+DTSTART:20261217T001000Z
+DTEND:20261217T031000Z
+SUMMARY:Boston Celtics ML -530 at BetOnline.ag · Won +0.19u
+DESCRIPTION:NBA · Washington Wizards @ Boston Celtics · Wed Dec 16\, 7:10
+  PM ET\nMoneyline: Boston Celtics ML at -530 (BetOnline.ag). Won +0.19u.\n
+ Final: 114-119\nClosing line value: -8.3 pts (closed -374\, DraftKings clo
+ se (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeli
+ ne-ai/performance.html
+LOCATION:TD Garden\, Boston
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:NBA
+LAST-MODIFIED:20261217T030731Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:7e166451c3-h2h-Houston-Rockets@edgeline
 DTSTAMP:20261216T223256Z
 DTSTART:20261217T014000Z
 DTEND:20261217T044000Z
-SUMMARY:Lean of the day: Houston Rockets ML -920 at DraftKings · Low
+SUMMARY:Houston Rockets ML -920 at DraftKings · in play
 DESCRIPTION:NBA · Milwaukee Bucks @ Houston Rockets · Wed Dec 16\, 8:40 P
  M ET\nMoneyline: Houston Rockets ML at -920 (DraftKings). Our probability 
  94.9% from game data\, the price implies 90.2%\, edge +4.7 pts\, EV +5.2% 
@@ -2573,18 +2517,13 @@ CATEGORIES:NBA
 LAST-MODIFIED:20261216T223256Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Houston Rockets ML -920 at DraftKings · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7271b99624-h2h-New-York-Islanders@edgeline
 DTSTAMP:20261216T223256Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
-SUMMARY:New York Islanders ML +220 at BetMGM · Low
+SUMMARY:New York Islanders ML +220 at BetMGM · in play
 DESCRIPTION:NHL · New York Islanders @ Colorado Avalanche · Wed Dec 16\, 
  9:10 PM ET\nMoneyline: New York Islanders ML at +220 (BetMGM). Our probabi
  lity 39.7% from game data\, the price implies 31.3%\, edge +8.4 pts\, EV +
@@ -2616,18 +2555,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261216T223256Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:New York Islanders ML +220 at BetMGM · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a49a0cb4d2-totals-Under@edgeline
 DTSTAMP:20261216T223256Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
-SUMMARY:Under 6.5 +134 at FanDuel · Low
+SUMMARY:Under 6.5 +134 at FanDuel · in play
 DESCRIPTION:NHL · Vancouver Canucks @ Anaheim Ducks · Wed Dec 16\, 9:10 P
  M ET\nTotal: Under 6.5 at +134 (FanDuel). Our probability 47.5% from game 
  data\, the price implies 42.7%\, edge +4.8 pts\, EV +11.2% per unit. Confi
@@ -2651,15 +2585,10 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261216T223256Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 6.5 +134 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8c681e403b-totals-Under@edgeline
-DTSTAMP:20261216T223256Z
+DTSTAMP:20261217T030731Z
 DTSTART:20261217T031000Z
 DTEND:20261217T061000Z
 SUMMARY:Under 6.5 +114 at DraftKings · Low
@@ -2674,17 +2603,17 @@ DESCRIPTION:NHL · San Jose Sharks @ Vegas Golden Knights · Wed Dec 16\, 1
  ooks' prices\; for reference the market makes it 45.2%.\nWhat supports it:
  \n- Combined scoring 6.5 a game in Vegas Golden Knights's games\, 6.7 in S
  an Jose Sharks's (league average 6.4).\n- Projected total 6.4 against 6.5.
- \n- A better price is available now: +115 at Caesars.\n- Scorers out: Bret
- t Howden (C)\, arm\; Igor Chernyshov (LW)\, upper body\; Quentin Musty (LW
- )\, upper body. Fewer healthy scorers leans under.\nVerdict: The game data
-  lines up behind this side at this price.\nPrices: Caesars +115\, DraftKin
- gs +114\, BetOnline.ag +112\, Bovada +112\, BetMGM +110 and 6 more.\nFull 
- breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8c681e403b-tota
- ls-Under
+ \n- A better price is available now: +115 at PointsBet.\n- Scorers out: Br
+ ett Howden (C)\, arm\; Igor Chernyshov (LW)\, upper body\; Quentin Musty (
+ LW)\, upper body. Fewer healthy scorers leans under.\nVerdict: The game da
+ ta lines up behind this side at this price.\nPrices: PointsBet +115\, Draf
+ tKings +114\, BetOnline.ag +112\, Caesars +111\, theScore Bet +110 and 6 m
+ ore.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8c68
+ 1e403b-totals-Under
 LOCATION:T-Mobile Arena\, Las Vegas
 URL:https://ajur21.github.io/edgeline-ai/picks.html#8c681e403b-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261216T223256Z
+LAST-MODIFIED:20261217T030731Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
