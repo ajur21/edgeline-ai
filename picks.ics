@@ -2442,28 +2442,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-12-16@edgeline
-DTSTAMP:20261217T030731Z
-DTSTART:20261217T001000Z
-DTEND:20261217T044000Z
-SUMMARY:Parlay lean of the day: 2 legs -319 at BetOnline.ag
-DESCRIPTION:All legs priced at BetOnline.ag. Fair 85.4%\, implied 76.1%\, E
- V +12.2% per unit.\n- NBA: Houston Rockets ML -950 · Milwaukee Bucks @ Ho
- uston Rockets\n- NBA: Boston Celtics ML -530 · Washington Wizards @ Bosto
- n Celtics\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html
- #parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261217T030731Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs -319 at BetOnline.ag
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:049474ab26-h2h-Boston-Celtics@edgeline
 DTSTAMP:20261217T030731Z
 DTSTART:20261217T001000Z
@@ -2483,106 +2461,54 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7e166451c3-h2h-Houston-Rockets@edgeline
-DTSTAMP:20261216T223256Z
+DTSTAMP:20261217T051311Z
 DTSTART:20261217T014000Z
 DTEND:20261217T044000Z
-SUMMARY:Houston Rockets ML -920 at DraftKings · in play
+SUMMARY:Houston Rockets ML -920 at DraftKings · Won +0.11u
 DESCRIPTION:NBA · Milwaukee Bucks @ Houston Rockets · Wed Dec 16\, 8:40 P
- M ET\nMoneyline: Houston Rockets ML at -920 (DraftKings). Our probability 
- 94.9% from game data\, the price implies 90.2%\, edge +4.7 pts\, EV +5.2% 
- per unit. Confidence: Lean.\nOur probability is 94.9%\, from the game data
- : this season's results and margins\, recent form\, rest\, the injury repo
- rt and home edge (projected margin +20.7 for the home side). DraftKings of
- fers -920\, which implies only 90.2%. Its bar is 3.0 points (the floor: th
- e model's own margin of error here is smaller). It clears it by 1.7. Not g
- raded against other books' prices\; for reference the market makes it 86.7
- %.\nWhat supports it:\n- Houston Rockets rate +6.4 a game over 26 (19-7)\,
-  Milwaukee Bucks -9.1 over 27 (5-22)\; last season +5.2 and -6.2 a game.\n
- - Milwaukee Bucks trending: last five -15 vs -10.6 on the season.\n- Home 
- edge +1.9 for Houston Rockets.\n- Milwaukee Bucks without Nate Ament (F)\,
-  Kasparas Jakucionis (G)\, Jaime Jaquez Jr. (F) and 1 more (+4.3)\, out pe
- r the 3:30 PM ET official report.\n- Milwaukee Bucks have Kyle Kuzma (F) q
- uestionable per the 3:30 PM ET official report.\n- Projected margin +20.7 
- for Houston Rockets.\n- A better price is available now: -900 at FanDuel.\
- nWhat could go wrong:\n- Houston Rockets trending: last five +3.2 vs +8.2 
- on the season.\n- Houston Rockets have Alperen Sengun (C) questionable per
-  the 3:30 PM ET official report.\nVerdict: The game data lines up behind t
- his side at this price.\nPrices: FanDuel -900\, DraftKings -920\, Bovada -
- 950\, BetOnline.ag -950\, BetMGM -1000 and 6 more.\nFull breakdown: https:
- //ajur21.github.io/edgeline-ai/picks.html#7e166451c3-h2h-Houston-Rockets
+ M ET\nMoneyline: Houston Rockets ML at -920 (DraftKings). Won +0.11u.\nFin
+ al: 111-122\nClosing line value: -2.8 pts (closed -1020\, DraftKings close
+  (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline
+ -ai/performance.html
 LOCATION:Toyota Center (Houston)\, Houston
-URL:https://ajur21.github.io/edgeline-ai/picks.html#7e166451c3-h2h-Houston-
- Rockets
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NBA
-LAST-MODIFIED:20261216T223256Z
+LAST-MODIFIED:20261217T051311Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7271b99624-h2h-New-York-Islanders@edgeline
-DTSTAMP:20261216T223256Z
+DTSTAMP:20261217T051311Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
-SUMMARY:New York Islanders ML +220 at BetMGM · in play
+SUMMARY:New York Islanders ML +220 at BetMGM · Lost -1.00u
 DESCRIPTION:NHL · New York Islanders @ Colorado Avalanche · Wed Dec 16\, 
- 9:10 PM ET\nMoneyline: New York Islanders ML at +220 (BetMGM). Our probabi
- lity 39.7% from game data\, the price implies 31.3%\, edge +8.4 pts\, EV +
- 26.9% per unit. Confidence: Lean.\nOur probability is 39.7%\, from the gam
- e data: this season's results and margins\, recent form\, rest\, the injur
- y report and home edge (projected margin +0.6 for the home side). BetMGM o
- ffers +220\, which implies only 31.3%. Its bar is 6.5 points: the model's 
- own margin of error on this side\, with 32 games behind the thinner team (
- ±0.4 goals on the margin). It clears it by 2.0. Not graded against other 
- books' prices\; for reference the market makes it 30.8%.\nWhat supports it
- :\n- Colorado Avalanche trending: last five -0.8 vs +1.1 on the season.\n-
-  New York Islanders are rested (5 days).\n- Colorado Avalanche without Nat
- han MacKinnon (C)\, Josh Manson (D)\, Mackenzie Blackwood (G) (-0.4).\nWha
- t could go wrong:\n- Colorado Avalanche rate +0.6 a game over 33 (20-13)\,
-  New York Islanders 0 over 32 (14-18)\; last season +1.2 and -0.1 a game.\
- n- New York Islanders trending: last five -0.6 vs 0 on the season.\n- Home
-  edge +0.2 for Colorado Avalanche.\n- New York Islanders without Ryan Pulo
- ck (D)\, Anthony Duclair (LW)\, Kyle Palmieri (C) (+0.3).\n- Projected mar
- gin -0.6 for New York Islanders.\n- At current prices our edge is 5.9 poin
- ts\, under its bar of 6.3 points\; the pick stays posted and is graded at 
- the price it was posted at.\nVerdict: More working against this one than f
- or it\; size down.\nPrices: BetMGM +220\, BetOnline.ag +216\, DraftKings +
- 215\, Bovada +215\, FanDuel +210 and 5 more.\nFull breakdown: https://ajur
- 21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York-Islanders
+ 9:10 PM ET\nMoneyline: New York Islanders ML at +220 (BetMGM). Lost -1.00u
+ .\nFinal: 3-5\nClosing line value: -1.8 pts (closed +225\, DraftKings clos
+ e (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgelin
+ e-ai/performance.html
 LOCATION:Ball Arena\, Denver
-URL:https://ajur21.github.io/edgeline-ai/picks.html#7271b99624-h2h-New-York
- -Islanders
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261216T223256Z
+LAST-MODIFIED:20261217T051311Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a49a0cb4d2-totals-Under@edgeline
-DTSTAMP:20261216T223256Z
+DTSTAMP:20261217T051311Z
 DTSTART:20261217T021000Z
 DTEND:20261217T051000Z
-SUMMARY:Under 6.5 +134 at FanDuel · in play
+SUMMARY:Under 6.5 +134 at FanDuel · Won +1.34u
 DESCRIPTION:NHL · Vancouver Canucks @ Anaheim Ducks · Wed Dec 16\, 9:10 P
- M ET\nTotal: Under 6.5 at +134 (FanDuel). Our probability 47.5% from game 
- data\, the price implies 42.7%\, edge +4.8 pts\, EV +11.2% per unit. Confi
- dence: Lean.\nOur probability at 6.5 is 47.5%\, from the game data: this s
- eason's results and margins\, recent form\, rest\, the injury report and h
- ome edge (projected total 6.6). FanDuel offers +134\, which implies only 4
- 2.7%. Its bar is 3.0 points (the floor: the model's own margin of error he
- re is smaller). It clears it by 1.8. Not graded against other books' price
- s\; for reference the market makes it 42.3%.\nWhat supports it:\n- Combine
- d scoring 7.5 a game in Anaheim Ducks's games\, 7 in Vancouver Canucks's (
- league average 6.4).\n- Scorers out: Troy Terry (RW)\, lower body\; Tim Wa
- she (C)\, hamstring\; Jake DeBrusk (LW)\, upper body and 4 more. Fewer hea
- lthy scorers leans under.\nWhat could go wrong:\n- Projected total 6.6 aga
- inst 6.5.\nVerdict: The game data lines up behind this side at this price.
- \nPrices: FanDuel +128\, theScore Bet +125\, ESPN BET +125\, PointsBet +12
- 5\, DraftKings +124 and 2 more.\nFull breakdown: https://ajur21.github.io/
- edgeline-ai/picks.html#a49a0cb4d2-totals-Under
+ M ET\nTotal: Under 6.5 at +134 (FanDuel). Won +1.34u.\nFinal: 2-4\nClosing
+  line value: +0.1 pts (closed +124\, DraftKings close (ESPN)).\nRecord and
+  every graded lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Honda Center\, Anaheim
-URL:https://ajur21.github.io/edgeline-ai/picks.html#a49a0cb4d2-totals-Under
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261216T223256Z
+LAST-MODIFIED:20261217T051311Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2591,7 +2517,7 @@ UID:8c681e403b-totals-Under@edgeline
 DTSTAMP:20261217T030731Z
 DTSTART:20261217T031000Z
 DTEND:20261217T061000Z
-SUMMARY:Under 6.5 +114 at DraftKings · Low
+SUMMARY:Under 6.5 +114 at DraftKings · in play
 DESCRIPTION:NHL · San Jose Sharks @ Vegas Golden Knights · Wed Dec 16\, 1
  0:10 PM ET\nTotal: Under 6.5 at +114 (DraftKings). Our probability 50.8% f
  rom game data\, the price implies 46.7%\, edge +4.1 pts\, EV +8.7% per uni
@@ -2616,11 +2542,6 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261217T030731Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 6.5 +114 at DraftKings · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b3e455113-spreads-Calgary-Flames@edgeline

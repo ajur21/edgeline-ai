@@ -3,516 +3,35 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-16T20:31:00.278Z",
-  "trackedAt": "2026-12-17T03:07:31.304Z",
-  "playOfDay": {
-    "id": "7e166451c3-h2h-Houston-Rockets",
-    "sport": "NBA",
-    "league": "NBA",
-    "sportKey": "basketball_nba",
-    "event": "Milwaukee Bucks @ Houston Rockets",
-    "home": "Houston Rockets",
-    "away": "Milwaukee Bucks",
-    "marketKey": "h2h",
-    "outcome": {
-      "name": "Houston Rockets",
-      "point": null
-    },
-    "commence": "2026-12-17T01:40:00Z",
-    "start": "Today 8:40 PM ET",
-    "market": "Moneyline",
-    "pick": "Houston Rockets ML",
-    "odds": -920,
-    "book": "DraftKings",
-    "prices": {
-      "FanDuel": -900,
-      "theScore Bet": -1200,
-      "DraftKings": -920,
-      "Bovada": -950,
-      "BetOnline.ag": -950,
-      "BetRivers": -1115,
-      "BetMGM": -1000,
-      "Unibet": -1000,
-      "Caesars": -1000,
-      "PointsBet": -1000,
-      "ESPN BET": -1200
-    },
-    "pricesAt": "2026-12-16T22:32:56.137Z",
-    "books": 8,
-    "anchor": "Pinnacle",
-    "modelProb": 0.9491,
-    "ev": 0.0523,
-    "confidence": "Lean",
-    "basis": "game",
-    "model": {
-      "margin": 20.7,
-      "total": 229.1,
-      "sd": 14.3,
-      "sdTotal": 19,
-      "gp": 26,
-      "gpHome": 26,
-      "gpAway": 27,
-      "thin": false,
-      "parts": {
-        "ratingHome": 6.4,
-        "ratingAway": -9.1,
-        "lastHome": 5.2,
-        "lastAway": -6.2,
-        "homeEdge": 1.9,
-        "rest": 0,
-        "injuriesHome": -1,
-        "injuriesAway": 4.3,
-        "scoringOut": 0,
-        "pace": 229.1
-      },
-      "reasons": {
-        "for": [
-          "Houston Rockets rate +6.4 a game over 26 (19-7), Milwaukee Bucks -9.1 over 27 (5-22); last season +5.2 and -6.2 a game",
-          "Milwaukee Bucks trending: last five -15 vs -10.6 on the season",
-          "Home edge +1.9 for Houston Rockets",
-          "Milwaukee Bucks without Nate Ament (F), Kasparas Jakucionis (G), Jaime Jaquez Jr. (F) and 1 more (+4.3), out per the 3:30 PM ET official report",
-          "Milwaukee Bucks have Kyle Kuzma (F) questionable per the 3:30 PM ET official report",
-          "Projected margin +20.7 for Houston Rockets"
-        ],
-        "against": [
-          "Houston Rockets trending: last five +3.2 vs +8.2 on the season",
-          "Houston Rockets have Alperen Sengun (C) questionable per the 3:30 PM ET official report"
-        ]
-      }
-    },
-    "marketFair": 0.8673,
-    "marketEdge": -0.0346,
-    "rationale": "Our probability is 94.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +20.7 for the home side). DraftKings offers -920, which implies only 90.2%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.7. Not graded against other books' prices; for reference the market makes it 86.7%.",
-    "factors": [
-      "Best price -920 at DraftKings",
-      "Probability 94.9% from game data, not other books",
-      "Edge 4.7 points over the price, 1.7 past its bar of 3.0",
-      "Market reference 86.7%"
-    ],
-    "breakdown": {
-      "tier": "Lean",
-      "tierWhy": "Our probability for this side is 94.9%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at DraftKings implies 90.2%, so the edge is 4.7 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 1.7 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-      "price": "Our probability is 94.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +20.7 for the home side). DraftKings offers -920, which implies only 90.2%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.7. Not graded against other books' prices; for reference the market makes it 86.7%.",
-      "support": [
-        "Houston Rockets rate +6.4 a game over 26 (19-7), Milwaukee Bucks -9.1 over 27 (5-22); last season +5.2 and -6.2 a game.",
-        "Milwaukee Bucks trending: last five -15 vs -10.6 on the season.",
-        "Home edge +1.9 for Houston Rockets.",
-        "Milwaukee Bucks without Nate Ament (F), Kasparas Jakucionis (G), Jaime Jaquez Jr. (F) and 1 more (+4.3), out per the 3:30 PM ET official report.",
-        "Milwaukee Bucks have Kyle Kuzma (F) questionable per the 3:30 PM ET official report.",
-        "Projected margin +20.7 for Houston Rockets.",
-        "A better price is available now: -900 at FanDuel."
-      ],
-      "risks": [
-        "Houston Rockets trending: last five +3.2 vs +8.2 on the season.",
-        "Houston Rockets have Alperen Sengun (C) questionable per the 3:30 PM ET official report."
-      ],
-      "notes": [
-        "Where the market sits: Pinnacle's de-vigged price makes this side 86.7% (-3.5 points against the best price). For reference only.",
-        "Market: DraftKings opened -970, now -920, moving against this side since the open.",
-        "Market: The market (8 books) opened -387, now -677, the consensus moving toward this side since the open.",
-        "Indoor venue; weather is not a factor.",
-        "Records: Milwaukee Bucks 5-22 · Houston Rockets 19-7 · Toyota Center (Houston), Houston."
-      ],
-      "verdict": "The game data lines up behind this side at this price."
-    },
-    "context": {
-      "espnEventId": "401910128",
-      "venue": "Toyota Center (Houston), Houston",
-      "indoor": true,
-      "records": {
-        "Houston Rockets": {
-          "overall": "19-7",
-          "home": "13-2",
-          "away": "6-5"
-        },
-        "Milwaukee Bucks": {
-          "overall": "5-22",
-          "home": "4-10",
-          "away": "1-12"
-        }
-      },
-      "probables": {},
-      "injuries": {
-        "Houston Rockets": [
-          {
-            "name": "Alperen Sengun",
-            "pos": "C",
-            "athleteId": "4871144",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
-            "status": "Day-To-Day",
-            "type": "Illness",
-            "detail": "",
-            "returnDate": "2026-12-16",
-            "date": "2026-12-15T23:21Z",
-            "note": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks."
-          }
-        ],
-        "Milwaukee Bucks": [
-          {
-            "name": "Nate Ament",
-            "pos": "F",
-            "athleteId": "5164559",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5164559.png",
-            "status": "Out",
-            "type": "Back",
-            "detail": "Spasms",
-            "returnDate": "2026-12-18",
-            "date": "2026-12-16T18:26Z",
-            "note": "Ament (back) is listed as out for Wednesday's game against the Rockets."
-          },
-          {
-            "name": "Kyle Kuzma",
-            "pos": "F",
-            "athleteId": "3134907",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134907.png",
-            "status": "Day-To-Day",
-            "type": "Groin",
-            "detail": "Soreness",
-            "returnDate": "2026-12-16",
-            "date": "2026-12-16T18:22Z",
-            "note": "Kuzma (injury management) is listed as questionable for Wednesday's game against the Rockets."
-          },
-          {
-            "name": "Kasparas Jakucionis",
-            "pos": "G",
-            "athleteId": "5214640",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png",
-            "status": "Out",
-            "type": "Not Injury Related",
-            "detail": "",
-            "returnDate": "2026-12-18",
-            "date": "2026-12-16T15:17Z",
-            "note": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday."
-          },
-          {
-            "name": "Jaime Jaquez Jr.",
-            "pos": "F",
-            "athleteId": "4432848",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432848.png",
-            "status": "Out",
-            "type": "Ankle",
-            "detail": "Inflammation",
-            "returnDate": "2026-12-18",
-            "date": "2026-12-15T22:10Z",
-            "note": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets."
-          },
-          {
-            "name": "Myles Turner",
-            "pos": "C",
-            "athleteId": "3133628",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133628.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "Sprain",
-            "returnDate": "2027-01-12",
-            "date": "2026-11-30T19:18Z",
-            "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma"
-          }
-        ]
-      },
-      "rest": {
-        "Houston Rockets": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-15",
-          "gamesLast7": 3
-        },
-        "Milwaukee Bucks": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-15",
-          "gamesLast7": 3
-        }
-      },
-      "weather": null,
-      "broadcast": "MyMi, Bucks App",
-      "odds": {
-        "provider": "DraftKings",
-        "now": {
-          "spread": -15.5,
-          "spreadOdds": {
-            "home": -109,
-            "away": -111
-          },
-          "total": 230.5,
-          "totalOdds": {
-            "over": -110,
-            "under": -110
-          },
-          "ml": {
-            "home": -920,
-            "away": 620
-          },
-          "draw": null
-        },
-        "open": {
-          "spread": -15.5,
-          "spreadOdds": {
-            "home": -105,
-            "away": -115
-          },
-          "total": 229.5,
-          "totalOdds": {
-            "over": -106,
-            "under": -114
-          },
-          "ml": {
-            "home": -970,
-            "away": 640
-          },
-          "draw": null
-        }
-      }
-    },
-    "movement": null,
-    "dk": {
-      "book": "DraftKings",
-      "open": {
-        "line": null,
-        "odds": -970,
-        "fair": 0.8702715809893308
-      },
-      "now": {
-        "line": null,
-        "odds": -920,
-        "fair": 0.8665620094191522
-      },
-      "moved": "away",
-      "label": "DraftKings opened -970, now -920"
-    },
-    "dkHistory": [
-      {
-        "at": "2026-12-16T20:31:00.278Z",
-        "line": null,
-        "odds": -920,
-        "fair": 0.8666
-      }
-    ],
-    "mkt": {
-      "book": "Market consensus",
-      "n": 8,
-      "open": {
-        "line": null,
-        "odds": -387
-      },
-      "now": {
-        "line": null,
-        "odds": -677
-      },
-      "moved": "toward",
-      "label": "The market (8 books) opened -387, now -677"
-    },
-    "sgo": {
-      "at": "2026-12-16T22:32:56.137Z",
-      "n": 8,
-      "best": {
-        "book": "FanDuel",
-        "odds": -900
-      },
-      "fair": 0.87,
-      "vendorFair": 0.8713,
-      "open": {
-        "line": null,
-        "odds": -387
-      },
-      "now": {
-        "line": null,
-        "odds": -677
-      }
-    },
-    "sgoHistory": [
-      {
-        "at": "2026-12-16T20:31:00.278Z",
-        "fair": 0.8723,
-        "vendorFair": 0.8721,
-        "line": null,
-        "odds": -682,
-        "best": -920,
-        "n": 8
-      },
-      {
-        "at": "2026-12-16T22:32:56.137Z",
-        "fair": 0.87,
-        "vendorFair": 0.8713,
-        "line": null,
-        "odds": -677,
-        "best": -900,
-        "n": 8
-      }
-    ],
-    "status": "pending",
-    "started": true,
-    "result": null,
-    "units": null,
-    "score": null,
-    "loggedAt": "2026-12-16T20:31:00.278Z",
-    "valueTo": -1136,
-    "bar": 0.03,
-    "past": 0.0171,
-    "barParts": {
-      "error": 0.0277,
-      "units": 3.35,
-      "unit": "points",
-      "gp": 26,
-      "floor": 0.03
-    },
-    "now": null,
-    "standing": null,
-    "availability": {
-      "changed": false,
-      "note": null,
-      "swing": null,
-      "changes": [],
-      "checkedAt": "2026-12-16T22:32:56.137Z",
-      "posted": {
-        "read": "2026-12-16T20:31:00.278Z",
-        "report": {
-          "source": "NBA official injury report",
-          "label": "3:30 PM ET",
-          "at": "2026-12-16T20:30:00.000Z",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_03_30PM.pdf"
-        },
-        "players": [
-          {
-            "side": "home",
-            "name": "Quadir Copeland",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Julian Phillips",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Alperen Sengun",
-            "status": "Questionable",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Nate Ament",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Kasparas Jakucionis",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Jaime Jaquez Jr.",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Kam Jones",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Kyle Kuzma",
-            "status": "Questionable",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Bogoljub Markovic",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Myles Turner",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-16T20:30:00.000Z"
-          }
-        ]
-      }
-    },
-    "kind": "lean",
-    "lockedAt": "2026-12-16T20:34:57.024Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-16",
-    "date": "2026-12-16",
-    "book": "BetOnline.ag",
-    "odds": -319,
-    "decimal": 1.3138,
-    "fairProb": 0.854,
-    "ev": 0.122,
-    "status": "pending",
-    "result": null,
-    "units": null,
-    "lockedAt": "2026-12-16T20:34:57.024Z",
-    "legs": [
-      {
-        "id": "7e166451c3-h2h-Houston-Rockets",
-        "kind": "lean",
-        "pick": "Houston Rockets ML",
-        "event": "Milwaukee Bucks @ Houston Rockets",
-        "sport": "NBA",
-        "price": -950,
-        "commence": "2026-12-17T01:40:00Z",
-        "started": true,
-        "result": null,
-        "void": false
-      },
-      {
-        "id": "049474ab26-h2h-Boston-Celtics",
-        "kind": "lean",
-        "pick": "Boston Celtics ML",
-        "event": "Washington Wizards @ Boston Celtics",
-        "sport": "NBA",
-        "price": -530,
-        "commence": "2026-12-17T00:10:00Z",
-        "started": true,
-        "result": "Win",
-        "void": false
-      }
-    ]
-  },
+  "trackedAt": "2026-12-17T05:13:11.401Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-16",
-    "lockAt": "2026-12-16T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-16T20:34:57.024Z",
+    "date": "2026-12-17",
+    "lockAt": "2026-12-17T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "kind": "lean",
-        "sport": "NHL",
-        "event": "Los Angeles Kings @ Detroit Red Wings",
-        "pick": "Los Angeles Kings +1.5",
-        "odds": -250,
+        "sport": "NBA",
+        "event": "Milwaukee Bucks @ Houston Rockets",
+        "pick": "Houston Rockets ML",
+        "odds": -920,
         "status": "graded",
-        "result": "Loss",
-        "units": -1
+        "result": "Win",
+        "units": 0.11
       },
       "parlay": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "legs": 2,
-        "odds": 208,
+        "odds": -319,
         "status": "graded",
-        "result": "Loss",
-        "units": -1
+        "result": "Win",
+        "units": 0.31
       }
     }
   },
@@ -531,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-18T01:15:00Z",
-      "start": "Tomorrow 8:15 PM ET",
+      "start": "Today 8:15 PM ET",
       "market": "Moneyline",
       "pick": "Los Angeles Chargers ML",
       "odds": 560,
@@ -621,7 +140,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 15.7% (+0.6 points against the best price). For reference only.",
-          "Market: DraftKings opened -142, now +475, moving against this side since the open.",
+          "Market: DraftKings opened -142, now +471, moving against this side since the open.",
           "Market: The market (8 books) opened -138, now +526, the consensus moving against this side since the open.",
           "Weather at kickoff: Clear, 64°F, wind 5 mph, 0% rain.",
           "Records: San Francisco 49ers 12-1 · Los Angeles Chargers 2-11 · SoFi Stadium, Inglewood."
@@ -928,8 +447,8 @@ window.PICKS_DATA = {
               "under": -106
             },
             "ml": {
-              "home": 475,
-              "away": -650
+              "home": 471,
+              "away": -640
             },
             "draw": null
           },
@@ -962,11 +481,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 475,
-          "fair": 0.1671309192200557
+          "odds": 471,
+          "fair": 0.16839614054250865
         },
         "moved": "away",
-        "label": "DraftKings opened -142, now +475"
+        "label": "DraftKings opened -142, now +471"
       },
       "dkHistory": [
         {
@@ -986,6 +505,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 475,
           "fair": 0.1671
+        },
+        {
+          "at": "2026-12-17T05:13:11.401Z",
+          "line": null,
+          "odds": 471,
+          "fair": 0.1684
         }
       ],
       "mkt": {
@@ -1065,7 +590,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-18T00:00:00Z",
-      "start": "Tomorrow 7:00 PM ET",
+      "start": "Today 7:00 PM ET",
       "market": "Puck line",
       "pick": "Calgary Flames +1.5",
       "odds": -130,
@@ -1149,6 +674,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 55.1% (-1.4 points against the best price). For reference only.",
+          "Market: DraftKings opened +1.5 (-135), now +1.5 (-130), moving against this side since the open.",
           "Market: The market (5 books) opened 0 (+221), now +1.5 (-123), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Lightning Andrei Vasilevskiy · Flames Dustin Wolf.",
@@ -1311,8 +837,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 114,
-              "away": -135
+              "home": 110,
+              "away": -130
             },
             "total": 6.5,
             "totalOdds": {
@@ -1320,8 +846,8 @@ window.PICKS_DATA = {
               "under": -130
             },
             "ml": {
-              "home": -225,
-              "away": 185
+              "home": -238,
+              "away": 195
             },
             "draw": null
           },
@@ -1354,11 +880,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -135,
-          "fair": 0.551441114716549
+          "odds": -130,
+          "fair": 0.5427435387673957
         },
-        "moved": null,
-        "label": "DraftKings opened +1.5 (-135), now +1.5 (-135)"
+        "moved": "away",
+        "label": "DraftKings opened +1.5 (-135), now +1.5 (-130)"
       },
       "dkHistory": [
         {
@@ -1366,6 +892,12 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": -135,
           "fair": 0.5514
+        },
+        {
+          "at": "2026-12-17T05:13:11.401Z",
+          "line": 1.5,
+          "odds": -130,
+          "fair": 0.5427
         }
       ],
       "mkt": {
@@ -1445,7 +977,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2026-12-18T01:10:00Z",
-      "start": "Tomorrow 8:10 PM ET",
+      "start": "Today 8:10 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -104,
@@ -1680,10 +1212,10 @@ window.PICKS_DATA = {
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": 1.5,
+            "spread": -1.5,
             "spreadOdds": {
-              "home": -278,
-              "away": 225
+              "home": 235,
+              "away": -290
             },
             "total": 5.5,
             "totalOdds": {
@@ -1691,8 +1223,8 @@ window.PICKS_DATA = {
               "under": -112
             },
             "ml": {
-              "home": -115,
-              "away": -105
+              "home": -110,
+              "away": -110
             },
             "draw": null
           },
@@ -1803,337 +1335,6 @@ window.PICKS_DATA = {
       "availability": null
     },
     {
-      "id": "8c681e403b-totals-Under",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "San Jose Sharks @ Vegas Golden Knights",
-      "home": "Vegas Golden Knights",
-      "away": "San Jose Sharks",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Under",
-        "point": 6.5
-      },
-      "commence": "2026-12-17T03:10:00Z",
-      "start": "Today 10:10 PM ET",
-      "market": "Total",
-      "pick": "Under 6.5",
-      "odds": 114,
-      "book": "DraftKings",
-      "prices": {
-        "DraftKings": 114,
-        "BetOnline.ag": 112,
-        "FanDuel": 106,
-        "BetMGM": 105,
-        "BetRivers": 102,
-        "theScore Bet": 110,
-        "Bovada": 110,
-        "Caesars": 111,
-        "Unibet": -102,
-        "ESPN BET": 110,
-        "PointsBet": 115
-      },
-      "pricesAt": "2026-12-17T03:07:31.304Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.5079,
-      "ev": 0.0869,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 1,
-        "total": 6.4,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 34,
-        "gpHome": 34,
-        "gpAway": 37,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0.3,
-          "ratingAway": -0.5,
-          "lastHome": 0.2,
-          "lastAway": -0.5,
-          "homeEdge": 0.24,
-          "rest": 0.1,
-          "injuriesHome": -0.2,
-          "injuriesAway": 0.1,
-          "scoringOut": 0,
-          "pace": 6.6
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 6.5 a game in Vegas Golden Knights's games, 6.7 in San Jose Sharks's (league average 6.4)",
-            "Projected total 6.4 against 6.5"
-          ],
-          "against": []
-        }
-      },
-      "marketFair": 0.4523,
-      "marketEdge": -0.015,
-      "rationale": "Our probability at 6.5 is 50.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.4). DraftKings offers +114, which implies only 46.7%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.1. Not graded against other books' prices; for reference the market makes it 45.2%.",
-      "factors": [
-        "Best price +114 at DraftKings",
-        "Probability 50.8% from game data, not other books",
-        "Edge 4.1 points over the price, 1.1 past its bar of 3.0",
-        "Market reference 45.2%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 50.8%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at DraftKings implies 46.7%, so the edge is 4.1 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 1.1 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 6.5 is 50.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.4). DraftKings offers +114, which implies only 46.7%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.1. Not graded against other books' prices; for reference the market makes it 45.2%.",
-        "support": [
-          "Combined scoring 6.5 a game in Vegas Golden Knights's games, 6.7 in San Jose Sharks's (league average 6.4).",
-          "Projected total 6.4 against 6.5.",
-          "A better price is available now: +115 at PointsBet.",
-          "Scorers out: Brett Howden (C), arm; Igor Chernyshov (LW), upper body; Quentin Musty (LW), upper body. Fewer healthy scorers leans under."
-        ],
-        "risks": [],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 45.2% (-1.5 points against the best price). For reference only.",
-          "Market: DraftKings opened 6.5 (-102), now 6.5 (+114), moving against this side since the open.",
-          "Market: The market (8 books) opened 6.5 (+111), now 6.5 (+118), the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Knights Adin Hill · Sharks Yaroslav Askarov.",
-          "Records: San Jose Sharks 16-18-3 · Vegas Golden Knights 19-8-7 · T-Mobile Arena, Las Vegas."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892945",
-        "venue": "T-Mobile Arena, Las Vegas",
-        "indoor": true,
-        "records": {
-          "Vegas Golden Knights": {
-            "overall": "19-8-7",
-            "home": "10-4-3",
-            "away": "9-4-4"
-          },
-          "San Jose Sharks": {
-            "overall": "16-18-3",
-            "home": "10-7-1",
-            "away": "6-11-2"
-          }
-        },
-        "probables": {
-          "Vegas Golden Knights": "Adin Hill",
-          "San Jose Sharks": "Yaroslav Askarov"
-        },
-        "injuries": {
-          "Vegas Golden Knights": [
-            {
-              "name": "Victor Olofsson",
-              "pos": "LW",
-              "athleteId": "3151096",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3151096.png",
-              "status": "Day-To-Day",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-16",
-              "date": "2026-12-15T20:22Z",
-              "note": "day-to-day"
-            },
-            {
-              "name": "Brett Howden",
-              "pos": "C",
-              "athleteId": "4024989",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4024989.png",
-              "status": "Injured Reserve",
-              "type": "Arm",
-              "detail": "",
-              "returnDate": "2027-01-07",
-              "date": "2026-12-15T19:06Z",
-              "note": "ir"
-            }
-          ],
-          "San Jose Sharks": [
-            {
-              "name": "Igor Chernyshov",
-              "pos": "LW",
-              "athleteId": "5216907",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216907.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-19",
-              "date": "2026-12-14T19:55Z",
-              "note": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road tri"
-            },
-            {
-              "name": "Quentin Musty",
-              "pos": "LW",
-              "athleteId": "5149209",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5149209.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2027-01-01",
-              "date": "2026-11-15T23:51Z",
-              "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports."
-            }
-          ]
-        },
-        "rest": {
-          "Vegas Golden Knights": {
-            "restDays": 4,
-            "b2b": false,
-            "lastGame": "2026-12-13",
-            "gamesLast7": 2
-          },
-          "San Jose Sharks": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-15",
-            "gamesLast7": 2
-          }
-        },
-        "weather": null,
-        "broadcast": "TNT, truTV",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 102,
-              "away": -122
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -135,
-              "under": 114
-            },
-            "ml": {
-              "home": -250,
-              "away": 205
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 102,
-              "away": -122
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -118,
-              "under": -102
-            },
-            "ml": {
-              "home": -245,
-              "away": 200
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 6.5,
-          "odds": -102,
-          "fair": 0.4826358742837298
-        },
-        "now": {
-          "line": 6.5,
-          "odds": 114,
-          "fair": 0.448558885283451
-        },
-        "moved": "away",
-        "label": "DraftKings opened 6.5 (-102), now 6.5 (+114)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-16T20:31:00.278Z",
-          "line": 6.5,
-          "odds": 114,
-          "fair": 0.4486
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 8,
-        "open": {
-          "line": 6.5,
-          "odds": 111
-        },
-        "now": {
-          "line": 6.5,
-          "odds": 118
-        },
-        "moved": "away",
-        "label": "The market (8 books) opened 6.5 (+111), now 6.5 (+118)"
-      },
-      "sgo": {
-        "at": "2026-12-17T03:07:31.304Z",
-        "n": 8,
-        "best": {
-          "book": "PointsBet",
-          "odds": 115
-        },
-        "fair": 0.4581,
-        "vendorFair": 0.4587,
-        "open": {
-          "line": 6.5,
-          "odds": 111
-        },
-        "now": {
-          "line": 6.5,
-          "odds": 118
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-16T20:31:00.278Z",
-          "fair": 0.463,
-          "vendorFair": 0.4566,
-          "line": 6.5,
-          "odds": 119,
-          "best": 115,
-          "n": 8
-        },
-        {
-          "at": "2026-12-16T22:32:56.137Z",
-          "fair": 0.4624,
-          "vendorFair": 0.4566,
-          "line": 6.5,
-          "odds": 119,
-          "best": 115,
-          "n": 8
-        },
-        {
-          "at": "2026-12-17T03:07:31.304Z",
-          "fair": 0.4581,
-          "vendorFair": 0.4587,
-          "line": 6.5,
-          "odds": 118,
-          "best": 115,
-          "n": 8
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-12-16T20:31:00.278Z",
-      "valueTo": 110,
-      "bar": 0.03,
-      "past": 0.0106,
-      "barParts": {
-        "error": 0.026,
-        "units": 0.15,
-        "unit": "goals",
-        "gp": 34,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
       "id": "049474ab26-h2h-Boston-Celtics",
       "sport": "NBA",
       "league": "NBA",
@@ -2147,7 +1348,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-17T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Boston Celtics ML",
       "odds": -530,
@@ -2533,7 +1734,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-17T01:40:00Z",
-      "start": "Today 8:40 PM ET",
+      "start": "Yesterday 8:40 PM ET",
       "market": "Moneyline",
       "pick": "Houston Rockets ML",
       "odds": -920,
@@ -2854,11 +2055,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.11,
+      "score": {
+        "home": 122,
+        "away": 111
+      },
       "loggedAt": "2026-12-16T20:31:00.278Z",
       "valueTo": -1136,
       "bar": 0.03,
@@ -2975,7 +2179,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-17T02:10:00Z",
-      "start": "Today 9:10 PM ET",
+      "start": "Yesterday 9:10 PM ET",
       "market": "Moneyline",
       "pick": "New York Islanders ML",
       "odds": 220,
@@ -3360,11 +2564,14 @@ window.PICKS_DATA = {
           "n": 7
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 5,
+        "away": 3
+      },
       "loggedAt": "2026-12-15T20:30:52.211Z",
       "valueTo": 202,
       "bar": 0.0646,
@@ -3401,7 +2608,7 @@ window.PICKS_DATA = {
         "point": 6.5
       },
       "commence": "2026-12-17T02:10:00Z",
-      "start": "Today 9:10 PM ET",
+      "start": "Yesterday 9:10 PM ET",
       "market": "Total",
       "pick": "Under 6.5",
       "odds": 134,
@@ -3765,11 +2972,14 @@ window.PICKS_DATA = {
           "n": 5
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 1.34,
+      "score": {
+        "home": 4,
+        "away": 2
+      },
       "loggedAt": "2026-12-15T20:30:52.211Z",
       "valueTo": 125,
       "bar": 0.03,
@@ -3790,6 +3000,337 @@ window.PICKS_DATA = {
         "bar": 0.03
       },
       "standing": "clears",
+      "availability": null
+    },
+    {
+      "id": "8c681e403b-totals-Under",
+      "sport": "NHL",
+      "league": "NHL",
+      "sportKey": "icehockey_nhl",
+      "event": "San Jose Sharks @ Vegas Golden Knights",
+      "home": "Vegas Golden Knights",
+      "away": "San Jose Sharks",
+      "marketKey": "totals",
+      "outcome": {
+        "name": "Under",
+        "point": 6.5
+      },
+      "commence": "2026-12-17T03:10:00Z",
+      "start": "Yesterday 10:10 PM ET",
+      "market": "Total",
+      "pick": "Under 6.5",
+      "odds": 114,
+      "book": "DraftKings",
+      "prices": {
+        "DraftKings": 114,
+        "BetOnline.ag": 112,
+        "FanDuel": 106,
+        "BetMGM": 105,
+        "BetRivers": 102,
+        "theScore Bet": 110,
+        "Bovada": 110,
+        "Caesars": 111,
+        "Unibet": -102,
+        "ESPN BET": 110,
+        "PointsBet": 115
+      },
+      "pricesAt": "2026-12-17T03:07:31.304Z",
+      "books": 8,
+      "anchor": "Pinnacle",
+      "modelProb": 0.5079,
+      "ev": 0.0869,
+      "confidence": "Lean",
+      "basis": "game",
+      "model": {
+        "margin": 1,
+        "total": 6.4,
+        "sd": 2.4,
+        "sdTotal": 2.3,
+        "gp": 34,
+        "gpHome": 34,
+        "gpAway": 37,
+        "thin": false,
+        "parts": {
+          "ratingHome": 0.3,
+          "ratingAway": -0.5,
+          "lastHome": 0.2,
+          "lastAway": -0.5,
+          "homeEdge": 0.24,
+          "rest": 0.1,
+          "injuriesHome": -0.2,
+          "injuriesAway": 0.1,
+          "scoringOut": 0,
+          "pace": 6.6
+        },
+        "reasons": {
+          "for": [
+            "Combined scoring 6.5 a game in Vegas Golden Knights's games, 6.7 in San Jose Sharks's (league average 6.4)",
+            "Projected total 6.4 against 6.5"
+          ],
+          "against": []
+        }
+      },
+      "marketFair": 0.4523,
+      "marketEdge": -0.015,
+      "rationale": "Our probability at 6.5 is 50.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.4). DraftKings offers +114, which implies only 46.7%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.1. Not graded against other books' prices; for reference the market makes it 45.2%.",
+      "factors": [
+        "Best price +114 at DraftKings",
+        "Probability 50.8% from game data, not other books",
+        "Edge 4.1 points over the price, 1.1 past its bar of 3.0",
+        "Market reference 45.2%"
+      ],
+      "breakdown": {
+        "tier": "Lean",
+        "tierWhy": "Our probability for this side is 50.8%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at DraftKings implies 46.7%, so the edge is 4.1 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 1.1 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability at 6.5 is 50.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.4). DraftKings offers +114, which implies only 46.7%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.1. Not graded against other books' prices; for reference the market makes it 45.2%.",
+        "support": [
+          "Combined scoring 6.5 a game in Vegas Golden Knights's games, 6.7 in San Jose Sharks's (league average 6.4).",
+          "Projected total 6.4 against 6.5.",
+          "A better price is available now: +115 at PointsBet.",
+          "Scorers out: Brett Howden (C), arm; Igor Chernyshov (LW), upper body; Quentin Musty (LW), upper body. Fewer healthy scorers leans under."
+        ],
+        "risks": [],
+        "notes": [
+          "Where the market sits: Pinnacle's de-vigged price makes this side 45.2% (-1.5 points against the best price). For reference only.",
+          "Market: DraftKings opened 6.5 (-102), now 6.5 (+114), moving against this side since the open.",
+          "Market: The market (8 books) opened 6.5 (+111), now 6.5 (+118), the consensus moving against this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Probable pitchers: Knights Adin Hill · Sharks Yaroslav Askarov.",
+          "Records: San Jose Sharks 16-18-3 · Vegas Golden Knights 19-8-7 · T-Mobile Arena, Las Vegas."
+        ],
+        "verdict": "The game data lines up behind this side at this price."
+      },
+      "context": {
+        "espnEventId": "401892945",
+        "venue": "T-Mobile Arena, Las Vegas",
+        "indoor": true,
+        "records": {
+          "Vegas Golden Knights": {
+            "overall": "19-8-7",
+            "home": "10-4-3",
+            "away": "9-4-4"
+          },
+          "San Jose Sharks": {
+            "overall": "16-18-3",
+            "home": "10-7-1",
+            "away": "6-11-2"
+          }
+        },
+        "probables": {
+          "Vegas Golden Knights": "Adin Hill",
+          "San Jose Sharks": "Yaroslav Askarov"
+        },
+        "injuries": {
+          "Vegas Golden Knights": [
+            {
+              "name": "Victor Olofsson",
+              "pos": "LW",
+              "athleteId": "3151096",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3151096.png",
+              "status": "Day-To-Day",
+              "type": "Undisclosed",
+              "detail": "",
+              "returnDate": "2026-12-16",
+              "date": "2026-12-15T20:22Z",
+              "note": "day-to-day"
+            },
+            {
+              "name": "Brett Howden",
+              "pos": "C",
+              "athleteId": "4024989",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4024989.png",
+              "status": "Injured Reserve",
+              "type": "Arm",
+              "detail": "",
+              "returnDate": "2027-01-07",
+              "date": "2026-12-15T19:06Z",
+              "note": "ir"
+            }
+          ],
+          "San Jose Sharks": [
+            {
+              "name": "Igor Chernyshov",
+              "pos": "LW",
+              "athleteId": "5216907",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216907.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2026-12-19",
+              "date": "2026-12-14T19:55Z",
+              "note": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road tri"
+            },
+            {
+              "name": "Quentin Musty",
+              "pos": "LW",
+              "athleteId": "5149209",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5149209.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2027-01-01",
+              "date": "2026-11-15T23:51Z",
+              "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports."
+            }
+          ]
+        },
+        "rest": {
+          "Vegas Golden Knights": {
+            "restDays": 4,
+            "b2b": false,
+            "lastGame": "2026-12-13",
+            "gamesLast7": 2
+          },
+          "San Jose Sharks": {
+            "restDays": 2,
+            "b2b": false,
+            "lastGame": "2026-12-15",
+            "gamesLast7": 2
+          }
+        },
+        "weather": null,
+        "broadcast": "TNT, truTV",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 102,
+              "away": -122
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -135,
+              "under": 114
+            },
+            "ml": {
+              "home": -250,
+              "away": 205
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 102,
+              "away": -122
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -118,
+              "under": -102
+            },
+            "ml": {
+              "home": -245,
+              "away": 200
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": null,
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": 6.5,
+          "odds": -102,
+          "fair": 0.4826358742837298
+        },
+        "now": {
+          "line": 6.5,
+          "odds": 114,
+          "fair": 0.448558885283451
+        },
+        "moved": "away",
+        "label": "DraftKings opened 6.5 (-102), now 6.5 (+114)"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-12-16T20:31:00.278Z",
+          "line": 6.5,
+          "odds": 114,
+          "fair": 0.4486
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 8,
+        "open": {
+          "line": 6.5,
+          "odds": 111
+        },
+        "now": {
+          "line": 6.5,
+          "odds": 118
+        },
+        "moved": "away",
+        "label": "The market (8 books) opened 6.5 (+111), now 6.5 (+118)"
+      },
+      "sgo": {
+        "at": "2026-12-17T03:07:31.304Z",
+        "n": 8,
+        "best": {
+          "book": "PointsBet",
+          "odds": 115
+        },
+        "fair": 0.4581,
+        "vendorFair": 0.4587,
+        "open": {
+          "line": 6.5,
+          "odds": 111
+        },
+        "now": {
+          "line": 6.5,
+          "odds": 118
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-12-16T20:31:00.278Z",
+          "fair": 0.463,
+          "vendorFair": 0.4566,
+          "line": 6.5,
+          "odds": 119,
+          "best": 115,
+          "n": 8
+        },
+        {
+          "at": "2026-12-16T22:32:56.137Z",
+          "fair": 0.4624,
+          "vendorFair": 0.4566,
+          "line": 6.5,
+          "odds": 119,
+          "best": 115,
+          "n": 8
+        },
+        {
+          "at": "2026-12-17T03:07:31.304Z",
+          "fair": 0.4581,
+          "vendorFair": 0.4587,
+          "line": 6.5,
+          "odds": 118,
+          "best": 115,
+          "n": 8
+        }
+      ],
+      "status": "pending",
+      "started": true,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-12-16T20:31:00.278Z",
+      "valueTo": 110,
+      "bar": 0.03,
+      "past": 0.0106,
+      "barParts": {
+        "error": 0.026,
+        "units": 0.15,
+        "unit": "goals",
+        "gp": 34,
+        "floor": 0.03
+      },
+      "now": null,
+      "standing": null,
       "availability": null
     }
   ]

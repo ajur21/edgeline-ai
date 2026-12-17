@@ -77212,8 +77212,8 @@
    "Edge 8.4 points over the price, 2.0 past its bar of 6.5",
    "Market reference 30.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-15T20:30:52.211Z",
   "availability": null,
   "current": {
@@ -77578,7 +77578,30 @@
      "fair": 0.3089
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "3-5",
+  "finalScore": {
+   "home": 5,
+   "away": 3
+  },
+  "gradedAt": "2026-12-17T05:13:11.401Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892943",
+   "line": null,
+   "odds": 225,
+   "fair": 0.295,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 195,
+    "fair": 0.325
+   },
+   "samples": 3
+  },
+  "clv": -0.0175,
+  "lineMove": null
  },
  {
   "key": "a49a0cb4d2d6fcae0b51bc1552a1bd5b|totals|Under|6.5",
@@ -77668,8 +77691,8 @@
    "Edge 4.8 points over the price, 1.8 past its bar of 3.0",
    "Market reference 42.3%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.34,
   "loggedAt": "2026-12-15T20:30:52.211Z",
   "availability": null,
   "current": {
@@ -78020,7 +78043,30 @@
      "fair": 0.424
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-4",
+  "finalScore": {
+   "home": 4,
+   "away": 2
+  },
+  "gradedAt": "2026-12-17T05:13:11.401Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892944",
+   "line": 6.5,
+   "odds": 124,
+   "fair": 0.4279,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": 114,
+    "fair": 0.4486
+   },
+   "samples": 3
+  },
+  "clv": 0.0005,
+  "lineMove": null
  },
  {
   "key": "6a4e48c120817203a59cedb74fbf37ff|spreads|Los Angeles Kings|1.5",
@@ -79107,10 +79153,10 @@
    "odds": {
     "provider": "DraftKings",
     "now": {
-     "spread": 1.5,
+     "spread": -1.5,
      "spreadOdds": {
-      "home": -278,
-      "away": 225
+      "home": 235,
+      "away": -290
      },
      "total": 5.5,
      "totalOdds": {
@@ -79118,8 +79164,8 @@
       "under": -112
      },
      "ml": {
-      "home": -115,
-      "away": -105
+      "home": -110,
+      "away": -110
      },
      "draw": null
     },
@@ -79348,8 +79394,8 @@
    "Edge 4.7 points over the price, 1.7 past its bar of 3.0",
    "Market reference 86.7%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.11,
   "loggedAt": "2026-12-16T20:31:00.278Z",
   "availability": {
    "posted": {
@@ -79811,7 +79857,30 @@
    }
   ],
   "potd": "2026-12-16",
-  "potdAt": "2026-12-16T20:34:57.024Z"
+  "potdAt": "2026-12-16T20:34:57.024Z",
+  "result": "Win",
+  "score": "111-122",
+  "finalScore": {
+   "home": 122,
+   "away": 111
+  },
+  "gradedAt": "2026-12-17T05:13:11.401Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401910128",
+   "line": null,
+   "odds": -1020,
+   "fair": 0.8738,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -970,
+    "fair": 0.8703
+   },
+   "samples": 1
+  },
+  "clv": -0.0282,
+  "lineMove": null
  },
  {
   "key": "049474ab261099ef149b8dd94d7668fa|h2h|Boston Celtics|null",
@@ -80974,8 +81043,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 114,
-      "away": -135
+      "home": 110,
+      "away": -130
      },
      "total": 6.5,
      "totalOdds": {
@@ -80983,8 +81052,8 @@
       "under": -130
      },
      "ml": {
-      "home": -225,
-      "away": 185
+      "home": -238,
+      "away": 195
      },
      "draw": null
     },
@@ -81013,6 +81082,12 @@
     "line": 1.5,
     "odds": -135,
     "fair": 0.5514
+   },
+   {
+    "at": "2026-12-17T05:13:11.401Z",
+    "line": 1.5,
+    "odds": -130,
+    "fair": 0.5427
    }
   ],
   "dk": {
@@ -81024,11 +81099,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": -135,
-    "fair": 0.551441114716549
+    "odds": -130,
+    "fair": 0.5427435387673957
    },
-   "moved": null,
-   "label": "DraftKings opened +1.5 (-135), now +1.5 (-135)"
+   "moved": "away",
+   "label": "DraftKings opened +1.5 (-135), now +1.5 (-130)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -81062,6 +81137,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 55.1% (-1.4 points against the best price). For reference only.",
+    "Market: DraftKings opened +1.5 (-135), now +1.5 (-130), moving against this side since the open.",
     "Market: The market (5 books) opened 0 (+221), now +1.5 (-123), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Lightning Andrei Vasilevskiy · Flames Dustin Wolf.",
@@ -81541,8 +81617,8 @@
       "under": -106
      },
      "ml": {
-      "home": 475,
-      "away": -650
+      "home": 471,
+      "away": -640
      },
      "draw": null
     },
@@ -81583,6 +81659,12 @@
     "line": null,
     "odds": 475,
     "fair": 0.1671
+   },
+   {
+    "at": "2026-12-17T05:13:11.401Z",
+    "line": null,
+    "odds": 471,
+    "fair": 0.1684
    }
   ],
   "dk": {
@@ -81594,11 +81676,11 @@
    },
    "now": {
     "line": null,
-    "odds": 475,
-    "fair": 0.1671309192200557
+    "odds": 471,
+    "fair": 0.16839614054250865
    },
    "moved": "away",
-   "label": "DraftKings opened -142, now +475"
+   "label": "DraftKings opened -142, now +471"
   },
   "mkt": {
    "book": "Market consensus",
@@ -81629,7 +81711,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 15.7% (+0.6 points against the best price). For reference only.",
-    "Market: DraftKings opened -142, now +475, moving against this side since the open.",
+    "Market: DraftKings opened -142, now +471, moving against this side since the open.",
     "Market: The market (8 books) opened -138, now +526, the consensus moving against this side since the open.",
     "Weather at kickoff: Clear, 64°F, wind 5 mph, 0% rain.",
     "Records: San Francisco 49ers 12-1 · Los Angeles Chargers 2-11 · SoFi Stadium, Inglewood."
@@ -81692,8 +81774,8 @@
   "type": "parlay",
   "id": "parlay-2026-12-16",
   "date": "2026-12-16",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.31,
   "loggedAt": "2026-12-16T20:34:57.024Z",
   "book": "BetOnline.ag",
   "legs": [
@@ -81707,6 +81789,8 @@
   "decimal": 1.3138,
   "odds": -319,
   "fairProb": 0.854,
-  "ev": 0.122
+  "ev": 0.122,
+  "gradedAt": "2026-12-17T05:13:11.401Z",
+  "result": "Win"
  }
 ]
