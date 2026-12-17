@@ -2514,38 +2514,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8c681e403b-totals-Under@edgeline
-DTSTAMP:20261217T030731Z
+DTSTAMP:20261217T123943Z
 DTSTART:20261217T031000Z
 DTEND:20261217T061000Z
-SUMMARY:Under 6.5 +114 at DraftKings · in play
+SUMMARY:Under 6.5 +114 at DraftKings · Lost -1.00u
 DESCRIPTION:NHL · San Jose Sharks @ Vegas Golden Knights · Wed Dec 16\, 1
- 0:10 PM ET\nTotal: Under 6.5 at +114 (DraftKings). Our probability 50.8% f
- rom game data\, the price implies 46.7%\, edge +4.1 pts\, EV +8.7% per uni
- t. Confidence: Lean.\nOur probability at 6.5 is 50.8%\, from the game data
- : this season's results and margins\, recent form\, rest\, the injury repo
- rt and home edge (projected total 6.4). DraftKings offers +114\, which imp
- lies only 46.7%. Its bar is 3.0 points (the floor: the model's own margin 
- of error here is smaller). It clears it by 1.1. Not graded against other b
- ooks' prices\; for reference the market makes it 45.2%.\nWhat supports it:
- \n- Combined scoring 6.5 a game in Vegas Golden Knights's games\, 6.7 in S
- an Jose Sharks's (league average 6.4).\n- Projected total 6.4 against 6.5.
- \n- A better price is available now: +115 at PointsBet.\n- Scorers out: Br
- ett Howden (C)\, arm\; Igor Chernyshov (LW)\, upper body\; Quentin Musty (
- LW)\, upper body. Fewer healthy scorers leans under.\nVerdict: The game da
- ta lines up behind this side at this price.\nPrices: PointsBet +115\, Draf
- tKings +114\, BetOnline.ag +112\, Caesars +111\, theScore Bet +110 and 6 m
- ore.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8c68
- 1e403b-totals-Under
+ 0:10 PM ET\nTotal: Under 6.5 at +114 (DraftKings). Lost -1.00u.\nFinal: 4-
+ 3\nClosing line value: -1.9 pts (closed +114\, DraftKings close (ESPN)).\n
+ Record and every graded lean: https://ajur21.github.io/edgeline-ai/perform
+ ance.html
 LOCATION:T-Mobile Arena\, Las Vegas
-URL:https://ajur21.github.io/edgeline-ai/picks.html#8c681e403b-totals-Under
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T030731Z
+LAST-MODIFIED:20261217T123943Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b3e455113-spreads-Calgary-Flames@edgeline
-DTSTAMP:20261216T203100Z
+DTSTAMP:20261217T123943Z
 DTSTART:20261218T000000Z
 DTEND:20261218T030000Z
 SUMMARY:Calgary Flames +1.5 -130 at theScore Bet · Low
@@ -2563,21 +2550,21 @@ DESCRIPTION:NHL · Calgary Flames @ Tampa Bay Lightning · Thu Dec 17\, 7:0
   the season.\n- Tampa Bay Lightning without Emil Lilleberg (D)\, Brandon H
  agel (LW)\, Pontus Holmberg (RW) and 1 more (-0.5).\n- Tampa Bay Lightning
   have Nikita Kucherov (RW)\, Andrei Vasilevskiy (G) listed day-to-day or q
- uestionable.\nWhat could go wrong:\n- Tampa Bay Lightning rate +0.1 a game
-  over 33 (18-15)\, Calgary Flames -0.6 over 35 (14-21)\; last season +0.7 
- and -0.6 a game.\n- Calgary Flames trending: last five -2 vs -1.1 on the s
- eason.\n- Home edge +0.2 for Tampa Bay Lightning.\n- Calgary Flames withou
- t Brennan Othmann (LW)\, Kevin Bahl (D) (+0.1).\n- Projected margin -0.5 f
- or Calgary Flames against +1.5.\nVerdict: More working against this one th
- an for it\; size down.\nPrices: theScore Bet -130\, ESPN BET -130\, Caesar
- s -134\, DraftKings -135\, BetRivers -137 and 2 more.\nFull breakdown: htt
- ps://ajur21.github.io/edgeline-ai/picks.html#3b3e455113-spreads-Calgary-Fl
- ames
+ uestionable.\n- A better price is available now: -125 at ESPN BET.\nWhat c
+ ould go wrong:\n- Tampa Bay Lightning rate +0.1 a game over 33 (18-15)\, C
+ algary Flames -0.6 over 35 (14-21)\; last season +0.7 and -0.6 a game.\n- 
+ Calgary Flames trending: last five -2 vs -1.1 on the season.\n- Home edge 
+ +0.2 for Tampa Bay Lightning.\n- Calgary Flames without Brennan Othmann (L
+ W)\, Kevin Bahl (D) (+0.1).\n- Projected margin -0.5 for Calgary Flames ag
+ ainst +1.5.\nVerdict: More working against this one than for it\; size dow
+ n.\nPrices: ESPN BET -125\, Caesars -129\, DraftKings -130\, theScore Bet 
+ -130\, Bovada -130 and 3 more.\nFull breakdown: https://ajur21.github.io/e
+ dgeline-ai/picks.html#3b3e455113-spreads-Calgary-Flames
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3b3e455113-spreads-Calg
  ary-Flames
 CATEGORIES:NHL
-LAST-MODIFIED:20261216T203100Z
+LAST-MODIFIED:20261217T123943Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

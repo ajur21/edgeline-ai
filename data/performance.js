@@ -6,13 +6,13 @@ window.PERF_DATA = {
   "windowDays": 30,
   "record": {
     "wins": 68,
-    "losses": 58,
+    "losses": 59,
     "pushes": 1
   },
-  "units": 32.89,
-  "roi": 25.9,
+  "units": 31.89,
+  "roi": 24.9,
   "avgEdge": 8.1,
-  "graded": 127,
+  "graded": 128,
   "daily": [
     {
       "date": "2026-11-17",
@@ -128,14 +128,14 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-16",
-      "units": 32.89
+      "units": 31.89
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 8.73,
-      "record": "40-34"
+      "units": 7.73,
+      "record": "40-35"
     },
     {
       "sport": "Soccer",
@@ -154,6 +154,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-16",
+      "sport": "NHL",
+      "event": "San Jose Sharks @ Vegas Golden Knights",
+      "pick": "Under 6.5",
+      "odds": 114,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0187,
+      "closeOdds": 114,
+      "closeLine": 6.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-16",
       "sport": "NHL",
@@ -314,21 +329,6 @@ window.PERF_DATA = {
       "units": 3.6,
       "clv": -0.0185,
       "closeOdds": 380,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-13",
-      "sport": "NHL",
-      "event": "Tampa Bay Lightning @ St Louis Blues",
-      "pick": "St Louis Blues ML",
-      "odds": 115,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0165,
-      "closeOdds": 114,
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
@@ -611,9 +611,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-16",
-      "units": 0.64,
+      "units": -0.36,
       "wins": 3,
-      "losses": 1,
+      "losses": 2,
       "pushes": 0
     }
   ],
@@ -735,25 +735,25 @@ window.PERF_DATA = {
     "n": 26
   },
   "clv": {
-    "n": 112,
-    "avg": -0.98,
+    "n": 113,
+    "avg": -0.99,
     "beat": 39,
-    "beatPct": 34.8,
-    "graded": 127,
+    "beatPct": 34.5,
+    "graded": 128,
     "lineToward": 3,
     "lineAway": 12,
-    "espnCloses": 127,
+    "espnCloses": 128,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 68,
-      "losses": 58,
+      "losses": 59,
       "pushes": 1,
-      "units": 32.89,
-      "n": 127,
-      "roi": 25.9,
-      "pending": 4,
+      "units": 31.89,
+      "n": 128,
+      "roi": 24.9,
+      "pending": 3,
       "since": "2026-11-05"
     },
     "price": {

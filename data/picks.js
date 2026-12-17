@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-16T20:31:00.278Z",
-  "trackedAt": "2026-12-17T05:13:11.401Z",
+  "trackedAt": "2026-12-17T12:39:43.499Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -140,7 +140,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 15.7% (+0.6 points against the best price). For reference only.",
-          "Market: DraftKings opened -142, now +471, moving against this side since the open.",
+          "Market: DraftKings opened -142, now +452, moving against this side since the open.",
           "Market: The market (8 books) opened -138, now +526, the consensus moving against this side since the open.",
           "Weather at kickoff: Clear, 64°F, wind 5 mph, 0% rain.",
           "Records: San Francisco 49ers 12-1 · Los Angeles Chargers 2-11 · SoFi Stadium, Inglewood."
@@ -438,8 +438,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": 10.5,
             "spreadOdds": {
-              "home": -110,
-              "away": -109
+              "home": -114,
+              "away": -106
             },
             "total": 50.5,
             "totalOdds": {
@@ -447,8 +447,8 @@ window.PICKS_DATA = {
               "under": -106
             },
             "ml": {
-              "home": 471,
-              "away": -640
+              "home": 452,
+              "away": -610
             },
             "draw": null
           },
@@ -481,11 +481,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 471,
-          "fair": 0.16839614054250865
+          "odds": 452,
+          "fair": 0.17413911507897578
         },
         "moved": "away",
-        "label": "DraftKings opened -142, now +471"
+        "label": "DraftKings opened -142, now +452"
       },
       "dkHistory": [
         {
@@ -511,6 +511,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 471,
           "fair": 0.1684
+        },
+        {
+          "at": "2026-12-17T12:39:43.499Z",
+          "line": null,
+          "odds": 452,
+          "fair": 0.1741
         }
       ],
       "mkt": {
@@ -597,14 +603,15 @@ window.PICKS_DATA = {
       "book": "theScore Bet",
       "prices": {
         "BetRivers": -137,
-        "FanDuel": -140,
-        "BetMGM": -140,
-        "DraftKings": -135,
+        "FanDuel": -132,
+        "BetMGM": -135,
+        "DraftKings": -130,
         "theScore Bet": -130,
-        "Caesars": -134,
-        "ESPN BET": -130
+        "Caesars": -129,
+        "ESPN BET": -125,
+        "Bovada": -130
       },
-      "pricesAt": "2026-12-16T20:31:00.278Z",
+      "pricesAt": "2026-12-17T12:39:43.499Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.6316,
@@ -663,7 +670,8 @@ window.PICKS_DATA = {
         "support": [
           "Tampa Bay Lightning trending: last five -1 vs +0.1 on the season.",
           "Tampa Bay Lightning without Emil Lilleberg (D), Brandon Hagel (LW), Pontus Holmberg (RW) and 1 more (-0.5).",
-          "Tampa Bay Lightning have Nikita Kucherov (RW), Andrei Vasilevskiy (G) listed day-to-day or questionable."
+          "Tampa Bay Lightning have Nikita Kucherov (RW), Andrei Vasilevskiy (G) listed day-to-day or questionable.",
+          "A better price is available now: -125 at ESPN BET."
         ],
         "risks": [
           "Tampa Bay Lightning rate +0.1 a game over 33 (18-15), Calgary Flames -0.6 over 35 (14-21); last season +0.7 and -0.6 a game.",
@@ -675,7 +683,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 55.1% (-1.4 points against the best price). For reference only.",
           "Market: DraftKings opened +1.5 (-135), now +1.5 (-130), moving against this side since the open.",
-          "Market: The market (5 books) opened 0 (+221), now +1.5 (-123), the consensus moving against this side since the open.",
+          "Market: The market (6 books) opened 0 (+221), now +1.5 (-119), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Lightning Andrei Vasilevskiy · Flames Dustin Wolf.",
           "Records: Calgary Flames 14-18-3 · Tampa Bay Lightning 18-11-4 · Benchmark International Arena, Tampa."
@@ -902,34 +910,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 5,
+        "n": 6,
         "open": {
           "line": 0,
           "odds": 221
         },
         "now": {
           "line": 1.5,
-          "odds": -123
+          "odds": -119
         },
         "moved": "away",
-        "label": "The market (5 books) opened 0 (+221), now +1.5 (-123)"
+        "label": "The market (6 books) opened 0 (+221), now +1.5 (-119)"
       },
       "sgo": {
-        "at": "2026-12-16T20:31:00.278Z",
-        "n": 5,
+        "at": "2026-12-17T12:39:43.499Z",
+        "n": 6,
         "best": {
           "book": "ESPN BET",
-          "odds": -130
+          "odds": -125
         },
-        "fair": 0.5511,
-        "vendorFair": 0.5516,
+        "fair": 0.5412,
+        "vendorFair": 0.5434,
         "open": {
           "line": 0,
           "odds": 221
         },
         "now": {
           "line": 1.5,
-          "odds": -123
+          "odds": -119
         }
       },
       "sgoHistory": [
@@ -941,6 +949,15 @@ window.PICKS_DATA = {
           "odds": -123,
           "best": -130,
           "n": 5
+        },
+        {
+          "at": "2026-12-17T12:39:43.499Z",
+          "fair": 0.5412,
+          "vendorFair": 0.5434,
+          "line": 1.5,
+          "odds": -119,
+          "best": -125,
+          "n": 6
         }
       ],
       "status": "pending",
@@ -1051,7 +1068,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 50.2% (-0.8 points against the best price). For reference only.",
-          "Market: DraftKings opened 6.5 (-105), now 5.5 (-108), moving against this side since the open.",
+          "Market: DraftKings opened 6.5 (-105), now 5.5 (-112), moving against this side since the open.",
           "Market: The market (6 books) opened 30.5 (+100), now 6 (+130), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Oilers Devon Levi · Stars Jake Oettinger.",
@@ -1219,8 +1236,8 @@ window.PICKS_DATA = {
             },
             "total": 5.5,
             "totalOdds": {
-              "over": -108,
-              "under": -112
+              "over": -112,
+              "under": -108
             },
             "ml": {
               "home": -110,
@@ -1257,11 +1274,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 5.5,
-          "odds": -108,
-          "fair": 0.4956702459300312
+          "odds": -112,
+          "fair": 0.5043297540699688
         },
         "moved": "away",
-        "label": "DraftKings opened 6.5 (-105), now 5.5 (-108)"
+        "label": "DraftKings opened 6.5 (-105), now 5.5 (-112)"
       },
       "dkHistory": [
         {
@@ -1269,6 +1286,12 @@ window.PICKS_DATA = {
           "line": 5.5,
           "odds": -108,
           "fair": 0.4957
+        },
+        {
+          "at": "2026-12-17T12:39:43.499Z",
+          "line": 5.5,
+          "odds": -112,
+          "fair": 0.5043
         }
       ],
       "mkt": {
@@ -3313,11 +3336,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 3,
+        "away": 4
+      },
       "loggedAt": "2026-12-16T20:31:00.278Z",
       "valueTo": 110,
       "bar": 0.03,
