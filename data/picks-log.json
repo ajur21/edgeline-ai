@@ -82874,14 +82874,15 @@
   "prices": {
    "DraftKings": -115,
    "BetOnline.ag": -115,
-   "BetMGM": -118,
+   "BetMGM": -115,
    "BetRivers": -127,
-   "FanDuel": -122,
+   "FanDuel": -115,
    "theScore Bet": -115,
-   "Bovada": -117,
-   "Unibet": -127,
+   "Bovada": -112,
+   "Unibet": -128,
    "ESPN BET": -115,
-   "PointsBet": -120
+   "PointsBet": -120,
+   "Caesars": -115
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -83124,17 +83125,17 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 7,
+   "n": 8,
    "open": {
     "line": 3.5,
     "odds": 8174
    },
    "now": {
     "line": 6,
-    "odds": 125
+    "odds": 123
    },
    "moved": "toward",
-   "label": "The market (7 books) opened 3.5 (+8174), now 6 (+125)"
+   "label": "The market (8 books) opened 3.5 (+8174), now 6 (+123)"
   },
   "breakdown": {
    "tier": "Lean",
@@ -83142,7 +83143,8 @@
    "price": "Our probability at 5.5 is 57.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). DraftKings offers -115, which implies only 53.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.0. Not graded against other books' prices; for reference the market makes it 50.7%.",
    "support": [
     "Combined scoring 5.9 a game in Ottawa Senators's games, 6.3 in Chicago Blackhawks's (league average 6.4).",
-    "Projected total 6.3 against 5.5."
+    "Projected total 6.3 against 5.5.",
+    "A better price is available now: -112 at Bovada."
    ],
    "risks": [
     "Scorers out: Warren Foegele (LW), jaw; William Eklund (LW), ankle; Patrick Kane (RW), lower body and 2 more. Fewer healthy scorers leans under."
@@ -83150,7 +83152,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 50.7% (-2.8 points against the best price). For reference only.",
     "Market: DraftKings opened 5.5 (-125), now 5.5 (-115), moving against this side since the open.",
-    "Market: The market (7 books) opened 3.5 (+8174), now 6 (+125), the consensus moving toward this side since the open.",
+    "Market: The market (8 books) opened 3.5 (+8174), now 6 (+123), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Senators Linus Ullmark · Blackhawks Spencer Knight.",
     "Records: Chicago Blackhawks 12-20-2 · Ottawa Senators 22-9-5 · PSD Bank Dome, Düsseldorf."
@@ -83161,27 +83163,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "SXsjwYeeodLLtBhD9Uhh",
-   "at": "2026-12-17T20:31:05.683Z",
+   "at": "2026-12-18T10:59:56.786Z",
    "books": {
     "DraftKings": -115,
-    "BetMGM": -118,
-    "Unibet": -127,
-    "FanDuel": -122,
+    "BetMGM": -115,
+    "Unibet": -128,
+    "FanDuel": -115,
     "ESPN BET": -115,
     "PointsBet": -120,
-    "Bovada": -117
+    "Bovada": -112,
+    "Caesars": -115
    },
-   "n": 7,
+   "n": 8,
    "best": {
-    "book": "DraftKings",
-    "odds": -115
+    "book": "Bovada",
+    "odds": -112
    },
-   "fair": 0.5186,
-   "fairBooks": 7,
+   "fair": 0.5147,
+   "fairBooks": 8,
    "vendor": {
     "line": 6,
-    "odds": 125,
-    "fair": 0.4444,
+    "odds": 123,
+    "fair": 0.4484,
     "sameLine": false
    },
    "open": {
@@ -83190,12 +83193,12 @@
    },
    "now": {
     "line": 6,
-    "odds": 125
+    "odds": 123
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-17T20:31:05.683Z",
+  "pricesAt": "2026-12-18T10:59:56.786Z",
   "sgoHistory": [
    {
     "at": "2026-12-17T20:31:05.683Z",
@@ -83205,6 +83208,15 @@
     "odds": 125,
     "best": -115,
     "n": 7
+   },
+   {
+    "at": "2026-12-18T10:59:56.786Z",
+    "fair": 0.5147,
+    "vendorFair": 0.4484,
+    "line": 6,
+    "odds": 123,
+    "best": -112,
+    "n": 8
    }
   ]
  },

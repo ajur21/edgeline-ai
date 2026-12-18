@@ -5,7 +5,7 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 04:40:08 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:59:56 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -49,14 +49,6 @@
 <description>&lt;p&gt;NFL · San Francisco 49ers @ Los Angeles Chargers · Thu Dec 17, 8:15 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Los Angeles Chargers ML at +560 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 31-21&lt;/p&gt;&lt;p&gt;Closing line value: +3.5 pts (closed +416, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
-<title>Parlay lean of the day: 2 legs +209 at Caesars</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
-<guid isPermaLink="false">parlay-2026-12-17</guid>
-<pubDate>Thu, 17 Dec 2026 20:34:19 GMT</pubDate>
-<category>Parlay</category>
-<description>&lt;p&gt;All legs priced at Caesars. Fair 37.2%, implied 32.4%, EV +14.8% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Calgary Flames +1.5 -125 · Calgary Flames @ Tampa Bay Lightning&lt;/li&gt;&lt;li&gt;NFL: Ladd McConkey under 5.5 receptions -140 · San Francisco 49ers @ Los Angeles Chargers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Result: Won +2.09u&lt;/p&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
-</item>
-<item>
 <title>Thu Dec 17 slate: 8 leans tonight from 151 priced sides</title>
 <link>https://ajur21.github.io/edgeline-ai/digest.html</link>
 <guid isPermaLink="false">slate-2026-12-17T20:31:05.683Z</guid>
@@ -86,7 +78,7 @@
 <guid isPermaLink="false">13b9f369bd-totals-Over</guid>
 <pubDate>Thu, 17 Dec 2026 20:31:05 GMT</pubDate>
 <category>NHL</category>
-<description>&lt;p&gt;NHL · Chicago Blackhawks @ Ottawa Senators · Fri Dec 18, 1:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -115 (DraftKings). Our probability 57.5% from game data, the price implies 53.5%, edge +4.0 pts, EV +7.5% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 57.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). DraftKings offers -115, which implies only 53.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.0. Not graded against other books' prices; for reference the market makes it 50.7%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 5.9 a game in Ottawa Senators's games, 6.3 in Chicago Blackhawks's (league average 6.4).&lt;/li&gt;&lt;li&gt;Projected total 6.3 against 5.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Scorers out: Warren Foegele (LW), jaw; William Eklund (LW), ankle; Patrick Kane (RW), lower body and 2 more. Fewer healthy scorers leans under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: DraftKings -115, BetOnline.ag -115, theScore Bet -115, ESPN BET -115, Bovada -117 and 5 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#13b9f369bd-totals-Over&lt;/p&gt;</description>
+<description>&lt;p&gt;NHL · Chicago Blackhawks @ Ottawa Senators · Fri Dec 18, 1:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -115 (DraftKings). Our probability 57.5% from game data, the price implies 53.5%, edge +4.0 pts, EV +7.5% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 57.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). DraftKings offers -115, which implies only 53.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.0. Not graded against other books' prices; for reference the market makes it 50.7%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 5.9 a game in Ottawa Senators's games, 6.3 in Chicago Blackhawks's (league average 6.4).&lt;/li&gt;&lt;li&gt;Projected total 6.3 against 5.5.&lt;/li&gt;&lt;li&gt;A better price is available now: -112 at Bovada.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Scorers out: Warren Foegele (LW), jaw; William Eklund (LW), ankle; Patrick Kane (RW), lower body and 2 more. Fewer healthy scorers leans under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: Bovada -112, DraftKings -115, BetOnline.ag -115, BetMGM -115, FanDuel -115 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#13b9f369bd-totals-Over&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Under 6.5 +114 · Lost -1.00u</title>
@@ -647,6 +639,14 @@
 <pubDate>Thu, 03 Dec 2026 14:07:29 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Tampa Bay Lightning @ Montréal Canadiens · Wed Dec 2, 7:40 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 6 at +109 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 2-1&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Sunderland ML +900 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">9629fcc970-h2h-Sunderland#graded</guid>
+<pubDate>Thu, 03 Dec 2026 14:07:29 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Liverpool vs. Sunderland · Wed Dec 2, 2:30 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Sunderland ML at +900 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 1-2&lt;/p&gt;&lt;p&gt;Closing line value: 0.0 pts (closed +850, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

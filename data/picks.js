@@ -3,557 +3,35 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-17T20:31:05.683Z",
-  "trackedAt": "2026-12-18T04:40:08.549Z",
-  "playOfDay": {
-    "id": "3b3e455113-spreads-Calgary-Flames",
-    "sport": "NHL",
-    "league": "NHL",
-    "sportKey": "icehockey_nhl",
-    "event": "Calgary Flames @ Tampa Bay Lightning",
-    "home": "Tampa Bay Lightning",
-    "away": "Calgary Flames",
-    "marketKey": "spreads",
-    "outcome": {
-      "name": "Calgary Flames",
-      "point": 1.5
-    },
-    "commence": "2026-12-18T00:00:00Z",
-    "start": "Today 7:00 PM ET",
-    "market": "Puck line",
-    "pick": "Calgary Flames +1.5",
-    "odds": -130,
-    "book": "theScore Bet",
-    "prices": {
-      "BetRivers": -137,
-      "FanDuel": -120,
-      "BetMGM": -120,
-      "DraftKings": -120,
-      "theScore Bet": -130,
-      "Caesars": -120,
-      "ESPN BET": -120,
-      "Bovada": -115
-    },
-    "pricesAt": "2026-12-17T23:28:23.404Z",
-    "books": 5,
-    "anchor": null,
-    "modelProb": 0.6316,
-    "ev": 0.1174,
-    "confidence": "Lean",
-    "basis": "game",
-    "model": {
-      "margin": 0.5,
-      "total": 6.3,
-      "sd": 2.4,
-      "sdTotal": 2.3,
-      "gp": 33,
-      "gpHome": 33,
-      "gpAway": 35,
-      "thin": false,
-      "parts": {
-        "ratingHome": 0.1,
-        "ratingAway": -0.6,
-        "lastHome": 0.7,
-        "lastAway": -0.6,
-        "homeEdge": 0.24,
-        "rest": 0,
-        "injuriesHome": -0.5,
-        "injuriesAway": 0.1,
-        "scoringOut": 0,
-        "pace": 6.1
-      },
-      "reasons": {
-        "for": [
-          "Tampa Bay Lightning trending: last five -1 vs +0.1 on the season",
-          "Tampa Bay Lightning without Emil Lilleberg (D), Brandon Hagel (LW), Pontus Holmberg (RW) and 1 more (-0.5)",
-          "Tampa Bay Lightning have Nikita Kucherov (RW), Andrei Vasilevskiy (G) listed day-to-day or questionable"
-        ],
-        "against": [
-          "Tampa Bay Lightning rate +0.1 a game over 33 (18-15), Calgary Flames -0.6 over 35 (14-21); last season +0.7 and -0.6 a game",
-          "Calgary Flames trending: last five -2 vs -1.1 on the season",
-          "Home edge +0.2 for Tampa Bay Lightning",
-          "Calgary Flames without Brennan Othmann (LW), Kevin Bahl (D) (+0.1)",
-          "Projected margin -0.5 for Calgary Flames against +1.5"
-        ]
-      }
-    },
-    "marketFair": 0.5513,
-    "marketEdge": -0.0139,
-    "rationale": "Our probability at +1.5 is 63.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.5 for the home side). theScore Bet offers -130, which implies only 56.5%. Its bar is 5.8 points: the model's own margin of error on this side, with 33 games behind the thinner team (±0.39 goals on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 55.1%.",
-    "factors": [
-      "Best price -130 at theScore Bet",
-      "Probability 63.2% from game data, not other books",
-      "Edge 6.6 points over the price, 0.8 past its bar of 5.8",
-      "Market reference 55.1%"
-    ],
-    "breakdown": {
-      "tier": "Lean",
-      "tierWhy": "Our probability for this side is 63.2%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at theScore Bet implies 56.5%, so the edge is 6.6 points. Its bar is 5.8 points: the model's own margin of error on this side, with 33 games behind the thinner team (±0.39 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 0.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-      "price": "Our probability at +1.5 is 63.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.5 for the home side). theScore Bet offers -130, which implies only 56.5%. Its bar is 5.8 points: the model's own margin of error on this side, with 33 games behind the thinner team (±0.39 goals on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 55.1%.",
-      "support": [
-        "Tampa Bay Lightning trending: last five -1 vs +0.1 on the season.",
-        "Tampa Bay Lightning without Emil Lilleberg (D), Brandon Hagel (LW), Pontus Holmberg (RW) and 1 more (-0.5).",
-        "Tampa Bay Lightning have Nikita Kucherov (RW), Andrei Vasilevskiy (G) listed day-to-day or questionable.",
-        "A better price is now available: -124 at FanDuel.",
-        "A better price is available now: -115 at Bovada."
-      ],
-      "risks": [
-        "Tampa Bay Lightning rate +0.1 a game over 33 (18-15), Calgary Flames -0.6 over 35 (14-21); last season +0.7 and -0.6 a game.",
-        "Calgary Flames trending: last five -2 vs -1.1 on the season.",
-        "Home edge +0.2 for Tampa Bay Lightning.",
-        "Calgary Flames without Brennan Othmann (LW), Kevin Bahl (D) (+0.1).",
-        "Projected margin -0.5 for Calgary Flames against +1.5."
-      ],
-      "notes": [
-        "Where the market sits: the de-vigged consensus of 5 books makes this side 55.1% (-1.4 points against the best price). For reference only.",
-        "Market: the sharp line has moved away since it was logged (55.1% → 53.8%).",
-        "Market: DraftKings opened +1.5 (-135), now +1.5 (-120), moving against this side since the open.",
-        "Market: The market (6 books) opened 0 (+221), now +1.5 (-109), the consensus moving against this side since the open.",
-        "Indoor venue; weather is not a factor.",
-        "Probable pitchers: Lightning Dennis Hildeby · Flames Dustin Wolf.",
-        "Records: Calgary Flames 14-18-3 · Tampa Bay Lightning 18-11-4 · Benchmark International Arena, Tampa."
-      ],
-      "verdict": "The game data lines up behind this side at this price."
-    },
-    "context": {
-      "espnEventId": "401892947",
-      "venue": "Benchmark International Arena, Tampa",
-      "indoor": true,
-      "records": {
-        "Tampa Bay Lightning": {
-          "overall": "18-11-4",
-          "home": "10-5-2",
-          "away": "8-6-2"
-        },
-        "Calgary Flames": {
-          "overall": "14-18-3",
-          "home": "7-8-1",
-          "away": "7-10-2"
-        }
-      },
-      "probables": {
-        "Tampa Bay Lightning": "Dennis Hildeby",
-        "Calgary Flames": "Dustin Wolf"
-      },
-      "injuries": {
-        "Tampa Bay Lightning": [
-          {
-            "name": "Nikita Kucherov",
-            "pos": "RW",
-            "athleteId": "2563060",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2563060.png",
-            "status": "Day-To-Day",
-            "type": "Upper Body",
-            "detail": "",
-            "returnDate": "2026-12-17",
-            "date": "2026-12-17T16:10Z",
-            "note": "Kucherov (upper body) is considered a game-time decision for Thursday's game against Calgary, Erik Erlendsson of LightningInsider.com reports."
-          },
-          {
-            "name": "Andrei Vasilevskiy",
-            "pos": "G",
-            "athleteId": "2976847",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2976847.png",
-            "status": "Out",
-            "type": "Undisclosed",
-            "detail": "",
-            "returnDate": "2026-12-19",
-            "date": "2026-12-17T16:00Z",
-            "note": "out"
-          },
-          {
-            "name": "Emil Lilleberg",
-            "pos": "D",
-            "athleteId": "5146599",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5146599.png",
-            "status": "Injured Reserve",
-            "type": "Lower Body",
-            "detail": "",
-            "returnDate": "2027-01-26",
-            "date": "2026-12-07T15:54Z",
-            "note": "ir"
-          },
-          {
-            "name": "Brandon Hagel",
-            "pos": "LW",
-            "athleteId": "4065019",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4065019.png",
-            "status": "Injured Reserve",
-            "type": "Lower Body",
-            "detail": "",
-            "returnDate": "2026-12-20",
-            "date": "2026-12-05T16:12Z",
-            "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times."
-          },
-          {
-            "name": "Pontus Holmberg",
-            "pos": "RW",
-            "athleteId": "4588205",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4588205.png",
-            "status": "Injured Reserve",
-            "type": "Lower Body",
-            "detail": "",
-            "returnDate": "2026-12-26",
-            "date": "2026-11-27T19:34Z",
-            "note": "ir"
-          },
-          {
-            "name": "Conor Geekie",
-            "pos": "C",
-            "athleteId": "5080155",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080155.png",
-            "status": "Injured Reserve",
-            "type": "Shoulder",
-            "detail": "",
-            "returnDate": "2027-03-30",
-            "date": "2026-11-24T15:34Z",
-            "note": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months."
-          }
-        ],
-        "Calgary Flames": [
-          {
-            "name": "Brennan Othmann",
-            "pos": "LW",
-            "athleteId": "4874733",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4874733.png",
-            "status": "Injured Reserve",
-            "type": "Upper Body",
-            "detail": "",
-            "returnDate": "2026-12-26",
-            "date": "2026-12-07T19:33Z",
-            "note": "ir"
-          },
-          {
-            "name": "Kevin Bahl",
-            "pos": "D",
-            "athleteId": "4378686",
-            "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4378686.png",
-            "status": "Injured Reserve",
-            "type": "Achilles",
-            "detail": "Surgery",
-            "returnDate": "2027-09-15",
-            "date": "2026-11-08T16:17Z",
-            "note": "Bahl will undergo surgery for a ruptured Achilles tendon and won't play again in the 2026-27 season, the Flames announced Sunday."
-          }
-        ]
-      },
-      "rest": {
-        "Tampa Bay Lightning": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-16",
-          "gamesLast7": 4
-        },
-        "Calgary Flames": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-16",
-          "gamesLast7": 3
-        }
-      },
-      "weather": null,
-      "broadcast": "ESPN+",
-      "odds": {
-        "provider": "DraftKings",
-        "now": {
-          "spread": -1.5,
-          "spreadOdds": {
-            "home": 100,
-            "away": -120
-          },
-          "total": 6.5,
-          "totalOdds": {
-            "over": -102,
-            "under": -118
-          },
-          "ml": {
-            "home": -250,
-            "away": 205
-          },
-          "draw": null
-        },
-        "open": {
-          "spread": -1.5,
-          "spreadOdds": {
-            "home": 114,
-            "away": -135
-          },
-          "total": 6.5,
-          "totalOdds": {
-            "over": 114,
-            "under": -135
-          },
-          "ml": {
-            "home": -225,
-            "away": 185
-          },
-          "draw": null
-        }
-      }
-    },
-    "movement": {
-      "loggedOdds": -130,
-      "loggedFair": 0.6316,
-      "currentOdds": -124,
-      "currentBook": "FanDuel",
-      "currentFair": 0.5376,
-      "currentEdge": 0.1059,
-      "checkedAt": "2026-12-17T20:31:05.683Z",
-      "history": [
-        {
-          "at": "2026-12-16T20:31:00.278Z",
-          "odds": -130,
-          "fair": 0.5513
-        },
-        {
-          "at": "2026-12-17T14:06:44.612Z",
-          "odds": -125,
-          "fair": 0.5346
-        },
-        {
-          "at": "2026-12-17T20:31:05.683Z",
-          "odds": -124,
-          "fair": 0.5376
-        }
-      ]
-    },
-    "dk": {
-      "book": "DraftKings",
-      "open": {
-        "line": 1.5,
-        "odds": -135,
-        "fair": 0.551441114716549
-      },
-      "now": {
-        "line": 1.5,
-        "odds": -120,
-        "fair": 0.5217391304347826
-      },
-      "moved": "away",
-      "label": "DraftKings opened +1.5 (-135), now +1.5 (-120)"
-    },
-    "dkHistory": [
-      {
-        "at": "2026-12-16T20:31:00.278Z",
-        "line": 1.5,
-        "odds": -135,
-        "fair": 0.5514
-      },
-      {
-        "at": "2026-12-17T05:13:11.401Z",
-        "line": 1.5,
-        "odds": -130,
-        "fair": 0.5427
-      },
-      {
-        "at": "2026-12-17T19:37:29.718Z",
-        "line": 1.5,
-        "odds": -125,
-        "fair": 0.5325
-      },
-      {
-        "at": "2026-12-17T23:28:23.404Z",
-        "line": 1.5,
-        "odds": -120,
-        "fair": 0.5217
-      }
-    ],
-    "mkt": {
-      "book": "Market consensus",
-      "n": 6,
-      "open": {
-        "line": 0,
-        "odds": 221
-      },
-      "now": {
-        "line": 1.5,
-        "odds": -109
-      },
-      "moved": "away",
-      "label": "The market (6 books) opened 0 (+221), now +1.5 (-109)"
-    },
-    "sgo": {
-      "at": "2026-12-17T23:28:23.404Z",
-      "n": 6,
-      "best": {
-        "book": "Bovada",
-        "odds": -115
-      },
-      "fair": 0.5195,
-      "vendorFair": 0.5215,
-      "open": {
-        "line": 0,
-        "odds": 221
-      },
-      "now": {
-        "line": 1.5,
-        "odds": -109
-      }
-    },
-    "sgoHistory": [
-      {
-        "at": "2026-12-16T20:31:00.278Z",
-        "fair": 0.5511,
-        "vendorFair": 0.5516,
-        "line": 1.5,
-        "odds": -123,
-        "best": -130,
-        "n": 5
-      },
-      {
-        "at": "2026-12-17T12:39:43.499Z",
-        "fair": 0.5412,
-        "vendorFair": 0.5434,
-        "line": 1.5,
-        "odds": -119,
-        "best": -125,
-        "n": 6
-      },
-      {
-        "at": "2026-12-17T14:06:44.612Z",
-        "fair": 0.5371,
-        "vendorFair": 0.5392,
-        "line": 1.5,
-        "odds": -117,
-        "best": -125,
-        "n": 6
-      },
-      {
-        "at": "2026-12-17T19:37:29.718Z",
-        "fair": 0.5311,
-        "vendorFair": 0.5327,
-        "line": 1.5,
-        "odds": -114,
-        "best": -124,
-        "n": 6
-      },
-      {
-        "at": "2026-12-17T23:28:23.404Z",
-        "fair": 0.5195,
-        "vendorFair": 0.5215,
-        "line": 1.5,
-        "odds": -109,
-        "best": -115,
-        "n": 6
-      }
-    ],
-    "status": "graded",
-    "started": true,
-    "result": "Win",
-    "units": 0.77,
-    "score": {
-      "home": 4,
-      "away": 3
-    },
-    "loggedAt": "2026-12-16T20:31:00.278Z",
-    "valueTo": -134,
-    "bar": 0.0582,
-    "past": 0.0082,
-    "barParts": {
-      "error": 0.0582,
-      "units": 0.39,
-      "unit": "goals",
-      "gp": 33,
-      "floor": 0.03
-    },
-    "now": {
-      "at": "2026-12-17T20:31:05.683Z",
-      "odds": -124,
-      "book": "FanDuel",
-      "modelProb": 0.6595,
-      "edge": 0.1059,
-      "bar": 0.0565
-    },
-    "standing": "clears",
-    "availability": null,
-    "kind": "lean",
-    "lockedAt": "2026-12-17T20:34:19.136Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-17",
-    "date": "2026-12-17",
-    "book": "Caesars",
-    "odds": 209,
-    "decimal": 3.0857,
-    "fairProb": 0.372,
-    "ev": 0.1479,
-    "status": "graded",
-    "result": "Win",
-    "units": 2.09,
-    "lockedAt": "2026-12-17T20:34:19.136Z",
-    "legs": [
-      {
-        "id": "3b3e455113-spreads-Calgary-Flames",
-        "kind": "lean",
-        "pick": "Calgary Flames +1.5",
-        "event": "Calgary Flames @ Tampa Bay Lightning",
-        "sport": "NHL",
-        "price": -125,
-        "commence": "2026-12-18T00:00:00Z",
-        "started": true,
-        "result": "Win",
-        "void": false
-      },
-      {
-        "id": "prop-NFL-401873124-4612826-rec-under-5.5",
-        "kind": "prop",
-        "pick": "Ladd McConkey under 5.5 receptions",
-        "event": "San Francisco 49ers @ Los Angeles Chargers",
-        "sport": "NFL",
-        "price": -140,
-        "commence": "2026-12-18T01:15:00.000Z",
-        "started": true,
-        "result": "Win",
-        "void": false,
-        "league": "NFL",
-        "sportKey": "americanfootball_nfl",
-        "home": "Los Angeles Chargers",
-        "away": "San Francisco 49ers",
-        "gameId": "401873124",
-        "player": {
-          "id": "4612826",
-          "name": "Ladd McConkey",
-          "pos": "WR",
-          "teamId": "24",
-          "teamAbbr": "LAC",
-          "oppAbbr": "SF",
-          "home": true,
-          "headshot": null
-        },
-        "stat": "rec",
-        "statShort": "REC",
-        "side": "under",
-        "line": 5.5,
-        "modelProb": 0.589,
-        "actual": 3
-      }
-    ]
-  },
+  "trackedAt": "2026-12-18T10:59:56.786Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-17",
-    "lockAt": "2026-12-17T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-17T20:34:19.136Z",
+    "date": "2026-12-18",
+    "lockAt": "2026-12-18T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "kind": "lean",
-        "sport": "NBA",
-        "event": "Milwaukee Bucks @ Houston Rockets",
-        "pick": "Houston Rockets ML",
-        "odds": -920,
+        "sport": "NHL",
+        "event": "Calgary Flames @ Tampa Bay Lightning",
+        "pick": "Calgary Flames +1.5",
+        "odds": -130,
         "status": "graded",
         "result": "Win",
-        "units": 0.11
+        "units": 0.77
       },
       "parlay": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "legs": 2,
-        "odds": -319,
+        "odds": 209,
         "status": "graded",
         "result": "Win",
-        "units": 0.31
+        "units": 2.09
       }
     }
   },
@@ -572,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-19T02:10:00Z",
-      "start": "Tomorrow 9:10 PM ET",
+      "start": "Today 9:10 PM ET",
       "market": "Moneyline",
       "pick": "Carolina Hurricanes ML",
       "odds": -120,
@@ -904,7 +382,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-19T00:10:00Z",
-      "start": "Tomorrow 7:10 PM ET",
+      "start": "Today 7:10 PM ET",
       "market": "Puck line",
       "pick": "Seattle Kraken +1.5",
       "odds": -154,
@@ -1264,7 +742,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2026-12-18T18:10:00Z",
-      "start": "Tomorrow 1:10 PM ET",
+      "start": "Today 1:10 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -115,
@@ -1272,16 +750,17 @@ window.PICKS_DATA = {
       "prices": {
         "DraftKings": -115,
         "BetOnline.ag": -115,
-        "BetMGM": -118,
+        "BetMGM": -115,
         "BetRivers": -127,
-        "FanDuel": -122,
+        "FanDuel": -115,
         "theScore Bet": -115,
-        "Bovada": -117,
-        "Unibet": -127,
+        "Bovada": -112,
+        "Unibet": -128,
         "ESPN BET": -115,
-        "PointsBet": -120
+        "PointsBet": -120,
+        "Caesars": -115
       },
-      "pricesAt": "2026-12-17T20:31:05.683Z",
+      "pricesAt": "2026-12-18T10:59:56.786Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.5748,
@@ -1332,7 +811,8 @@ window.PICKS_DATA = {
         "price": "Our probability at 5.5 is 57.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.3). DraftKings offers -115, which implies only 53.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.0. Not graded against other books' prices; for reference the market makes it 50.7%.",
         "support": [
           "Combined scoring 5.9 a game in Ottawa Senators's games, 6.3 in Chicago Blackhawks's (league average 6.4).",
-          "Projected total 6.3 against 5.5."
+          "Projected total 6.3 against 5.5.",
+          "A better price is available now: -112 at Bovada."
         ],
         "risks": [
           "Scorers out: Warren Foegele (LW), jaw; William Eklund (LW), ankle; Patrick Kane (RW), lower body and 2 more. Fewer healthy scorers leans under."
@@ -1340,7 +820,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 50.7% (-2.8 points against the best price). For reference only.",
           "Market: DraftKings opened 5.5 (-125), now 5.5 (-115), moving against this side since the open.",
-          "Market: The market (7 books) opened 3.5 (+8174), now 6 (+125), the consensus moving toward this side since the open.",
+          "Market: The market (8 books) opened 3.5 (+8174), now 6 (+123), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Senators Linus Ullmark · Blackhawks Spencer Knight.",
           "Records: Chicago Blackhawks 12-20-2 · Ottawa Senators 22-9-5 · PSD Bank Dome, Düsseldorf."
@@ -1513,34 +993,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 7,
+        "n": 8,
         "open": {
           "line": 3.5,
           "odds": 8174
         },
         "now": {
           "line": 6,
-          "odds": 125
+          "odds": 123
         },
         "moved": "toward",
-        "label": "The market (7 books) opened 3.5 (+8174), now 6 (+125)"
+        "label": "The market (8 books) opened 3.5 (+8174), now 6 (+123)"
       },
       "sgo": {
-        "at": "2026-12-17T20:31:05.683Z",
-        "n": 7,
+        "at": "2026-12-18T10:59:56.786Z",
+        "n": 8,
         "best": {
-          "book": "DraftKings",
-          "odds": -115
+          "book": "Bovada",
+          "odds": -112
         },
-        "fair": 0.5186,
-        "vendorFair": 0.4444,
+        "fair": 0.5147,
+        "vendorFair": 0.4484,
         "open": {
           "line": 3.5,
           "odds": 8174
         },
         "now": {
           "line": 6,
-          "odds": 125
+          "odds": 123
         }
       },
       "sgoHistory": [
@@ -1552,6 +1032,15 @@ window.PICKS_DATA = {
           "odds": 125,
           "best": -115,
           "n": 7
+        },
+        {
+          "at": "2026-12-18T10:59:56.786Z",
+          "fair": 0.5147,
+          "vendorFair": 0.4484,
+          "line": 6,
+          "odds": 123,
+          "best": -112,
+          "n": 8
         }
       ],
       "status": "pending",
@@ -1588,7 +1077,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-18T00:00:00Z",
-      "start": "Today 7:00 PM ET",
+      "start": "Yesterday 7:00 PM ET",
       "market": "Puck line",
       "pick": "Calgary Flames +1.5",
       "odds": -130,
@@ -2050,7 +1539,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-18T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Dallas Mavericks ML",
       "odds": 274,
@@ -2585,7 +2074,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-18T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Seattle Kraken ML",
       "odds": 155,
@@ -2943,7 +2432,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2026-12-18T01:10:00Z",
-      "start": "Today 8:10 PM ET",
+      "start": "Yesterday 8:10 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -104,
@@ -3400,7 +2889,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-18T01:15:00Z",
-      "start": "Today 8:15 PM ET",
+      "start": "Yesterday 8:15 PM ET",
       "market": "Moneyline",
       "pick": "Los Angeles Chargers ML",
       "odds": 560,

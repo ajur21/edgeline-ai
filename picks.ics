@@ -2458,28 +2458,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-12-17@edgeline
-DTSTAMP:20261218T044008Z
-DTSTART:20261218T000000Z
-DTEND:20261218T041500Z
-SUMMARY:Parlay lean of the day: 2 legs +209 at Caesars · Won +2.09u
-DESCRIPTION:All legs priced at Caesars. Fair 37.2%\, implied 32.4%\, EV +14
- .8% per unit.\n- NHL: Calgary Flames +1.5 -125 · Calgary Flames @ Tampa B
- ay Lightning\n- NFL: Ladd McConkey under 5.5 receptions -140 · San Franci
- sco 49ers @ Los Angeles Chargers\nResult: Won +2.09u\nEvery parlay: https:
- //ajur21.github.io/edgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261218T044008Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +209 at Caesars · Won +2.09u
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:3b3e455113-spreads-Calgary-Flames@edgeline
 DTSTAMP:20261218T044008Z
 DTSTART:20261218T000000Z
@@ -2570,7 +2548,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:13b9f369bd-totals-Over@edgeline
-DTSTAMP:20261217T203105Z
+DTSTAMP:20261218T105956Z
 DTSTART:20261218T181000Z
 DTEND:20261218T211000Z
 SUMMARY:Over 5.5 -115 at DraftKings · Low
@@ -2584,17 +2562,18 @@ DESCRIPTION:NHL · Chicago Blackhawks @ Ottawa Senators · Fri Dec 18\, 1:1
  rror here is smaller). It clears it by 1.0. Not graded against other books
  ' prices\; for reference the market makes it 50.7%.\nWhat supports it:\n- 
  Combined scoring 5.9 a game in Ottawa Senators's games\, 6.3 in Chicago Bl
- ackhawks's (league average 6.4).\n- Projected total 6.3 against 5.5.\nWhat
-  could go wrong:\n- Scorers out: Warren Foegele (LW)\, jaw\; William Eklun
- d (LW)\, ankle\; Patrick Kane (RW)\, lower body and 2 more. Fewer healthy 
- scorers leans under.\nVerdict: The game data lines up behind this side at 
- this price.\nPrices: DraftKings -115\, BetOnline.ag -115\, theScore Bet -1
- 15\, ESPN BET -115\, Bovada -117 and 5 more.\nFull breakdown: https://ajur
- 21.github.io/edgeline-ai/picks.html#13b9f369bd-totals-Over
+ ackhawks's (league average 6.4).\n- Projected total 6.3 against 5.5.\n- A 
+ better price is available now: -112 at Bovada.\nWhat could go wrong:\n- Sc
+ orers out: Warren Foegele (LW)\, jaw\; William Eklund (LW)\, ankle\; Patri
+ ck Kane (RW)\, lower body and 2 more. Fewer healthy scorers leans under.\n
+ Verdict: The game data lines up behind this side at this price.\nPrices: B
+ ovada -112\, DraftKings -115\, BetOnline.ag -115\, BetMGM -115\, FanDuel -
+ 115 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pick
+ s.html#13b9f369bd-totals-Over
 LOCATION:PSD Bank Dome\, Düsseldorf
 URL:https://ajur21.github.io/edgeline-ai/picks.html#13b9f369bd-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T203105Z
+LAST-MODIFIED:20261218T105956Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
