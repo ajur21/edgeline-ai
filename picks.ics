@@ -2548,7 +2548,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:13b9f369bd-totals-Over@edgeline
-DTSTAMP:20261218T105956Z
+DTSTAMP:20261218T140646Z
 DTSTART:20261218T181000Z
 DTEND:20261218T211000Z
 SUMMARY:Over 5.5 -115 at DraftKings · Low
@@ -2562,18 +2562,17 @@ DESCRIPTION:NHL · Chicago Blackhawks @ Ottawa Senators · Fri Dec 18\, 1:1
  rror here is smaller). It clears it by 1.0. Not graded against other books
  ' prices\; for reference the market makes it 50.7%.\nWhat supports it:\n- 
  Combined scoring 5.9 a game in Ottawa Senators's games\, 6.3 in Chicago Bl
- ackhawks's (league average 6.4).\n- Projected total 6.3 against 5.5.\n- A 
- better price is available now: -112 at Bovada.\nWhat could go wrong:\n- Sc
- orers out: Warren Foegele (LW)\, jaw\; William Eklund (LW)\, ankle\; Patri
- ck Kane (RW)\, lower body and 2 more. Fewer healthy scorers leans under.\n
- Verdict: The game data lines up behind this side at this price.\nPrices: B
- ovada -112\, DraftKings -115\, BetOnline.ag -115\, BetMGM -115\, FanDuel -
- 115 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pick
- s.html#13b9f369bd-totals-Over
+ ackhawks's (league average 6.4).\n- Projected total 6.3 against 5.5.\nWhat
+  could go wrong:\n- Scorers out: Warren Foegele (LW)\, jaw\; William Eklun
+ d (LW)\, ankle\; Patrick Kane (RW)\, lower body and 2 more. Fewer healthy 
+ scorers leans under.\nVerdict: The game data lines up behind this side at 
+ this price.\nPrices: BetOnline.ag -115\, theScore Bet -115\, Caesars -115\
+ , Bovada -117\, BetMGM -118 and 6 more.\nFull breakdown: https://ajur21.gi
+ thub.io/edgeline-ai/picks.html#13b9f369bd-totals-Over
 LOCATION:PSD Bank Dome\, Düsseldorf
 URL:https://ajur21.github.io/edgeline-ai/picks.html#13b9f369bd-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261218T105956Z
+LAST-MODIFIED:20261218T140646Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2583,8 +2582,30 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:parlay-2026-12-18@edgeline
+DTSTAMP:20261218T140646Z
+DTSTART:20261218T181000Z
+DTEND:20261219T031000Z
+SUMMARY:Parlay lean of the day: 2 legs +208 at theScore Bet
+DESCRIPTION:All legs priced at theScore Bet. Fair 38.6%\, implied 32.5%\, E
+ V +18.8% per unit.\n- NHL: Seattle Kraken +1.5 -155 · Seattle Kraken @ Pi
+ ttsburgh Penguins\n- NHL: Over 5.5 -115 · Chicago Blackhawks @ Ottawa Sen
+ ators\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#par
+ lays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261218T140646Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +208 at theScore Bet
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:2e9eff2d6c-spreads-Seattle-Kraken@edgeline
-DTSTAMP:20261217T203105Z
+DTSTAMP:20261218T140646Z
 DTSTART:20261219T001000Z
 DTEND:20261219T031000Z
 SUMMARY:Seattle Kraken +1.5 -154 at FanDuel · Low
@@ -2607,15 +2628,15 @@ DESCRIPTION:NHL · Seattle Kraken @ Pittsburgh Penguins · Fri Dec 18\, 7:1
   edge +0.2 for Pittsburgh Penguins.\n- Pittsburgh Penguins are rested (3 d
  ays).\n- Seattle Kraken without Mackie Samoskevich (RW)\, Berkly Catton (C
  ) (+0.2).\n- Projected margin -0.2 for Seattle Kraken against +1.5.\nVerdi
- ct: More working against this one than for it\; size down.\nPrices: FanDue
- l -154\, DraftKings -155\, BetMGM -155\, theScore Bet -155\, Bovada -155 a
- nd 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
- l#2e9eff2d6c-spreads-Seattle-Kraken
+ ct: More working against this one than for it\; size down.\nPrices: DraftK
+ ings -155\, theScore Bet -155\, ESPN BET -155\, Caesars -157\, FanDuel -15
+ 8 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.
+ html#2e9eff2d6c-spreads-Seattle-Kraken
 LOCATION:PPG Paints Arena\, Pittsburgh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2e9eff2d6c-spreads-Seat
  tle-Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T203105Z
+LAST-MODIFIED:20261218T140646Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2626,7 +2647,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2f98258521-h2h-Carolina-Hurricanes@edgeline
-DTSTAMP:20261217T203105Z
+DTSTAMP:20261218T140646Z
 DTSTART:20261219T021000Z
 DTEND:20261219T051000Z
 SUMMARY:Carolina Hurricanes ML -120 at BetRivers · Medium
@@ -2646,17 +2667,19 @@ DESCRIPTION:NHL · Carolina Hurricanes @ Colorado Avalanche · Fri Dec 18\,
  lina Hurricanes trending: last five +3.4 vs +2.1 on the season.\n- Carolin
  a Hurricanes are rested (3 days).\n- Colorado Avalanche without Mackenzie 
  Blackwood (G)\, Logan O'Connor (RW)\, Nathan MacKinnon (C) and 1 more (-0.
- 5).\n- Projected margin +0.8 for Carolina Hurricanes.\nWhat could go wrong
- :\n- Home edge +0.2 for Colorado Avalanche.\nVerdict: The game data lines 
- up behind this side at this price.\nPrices: BetRivers -120\, Caesars -121\
- , BetOnline.ag -122\, DraftKings -125\, BetMGM -125 and 4 more.\nFull brea
- kdown: https://ajur21.github.io/edgeline-ai/picks.html#2f98258521-h2h-Caro
- lina-Hurricanes
+ 5).\n- Projected margin +0.8 for Carolina Hurricanes.\n- A better price is
+  available now: -118 at BetMGM.\nWhat could go wrong:\n- Home edge +0.2 fo
+ r Colorado Avalanche.\n- At current prices our edge is 4.3 points\, under 
+ its bar of 6.5 points\; the pick stays posted and is graded at the price i
+ t was posted at.\nVerdict: The game data lines up behind this side at this
+  price.\nPrices: BetMGM -118\, FanDuel -118\, DraftKings -120\, BetRivers 
+ -120\, Bovada -120 and 5 more.\nFull breakdown: https://ajur21.github.io/e
+ dgeline-ai/picks.html#2f98258521-h2h-Carolina-Hurricanes
 LOCATION:Ball Arena\, Denver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2f98258521-h2h-Carolina
  -Hurricanes
 CATEGORIES:NHL
-LAST-MODIFIED:20261217T203105Z
+LAST-MODIFIED:20261218T140646Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
