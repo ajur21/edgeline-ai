@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-18T20:31:28.009Z",
+  "trackedAt": "2026-12-18T23:27:57.839Z",
   "playOfDay": {
     "id": "f8d1f260b9-h2h-Boston-Celtics",
     "sport": "NBA",
@@ -27,15 +28,15 @@ window.PICKS_DATA = {
       "BetOnline.ag": -590,
       "BetRivers": -715,
       "theScore Bet": -700,
-      "DraftKings": -610,
-      "Bovada": -600,
-      "BetMGM": -600,
-      "PointsBet": -625,
-      "Unibet": -714,
-      "Caesars": -650,
-      "ESPN BET": -700
+      "DraftKings": -560,
+      "Bovada": -550,
+      "BetMGM": -550,
+      "PointsBet": -588,
+      "Unibet": -667,
+      "Caesars": -550,
+      "ESPN BET": -650
     },
-    "pricesAt": "2026-12-18T20:31:28.009Z",
+    "pricesAt": "2026-12-18T23:27:57.839Z",
     "books": 8,
     "anchor": "Pinnacle",
     "modelProb": 0.9162,
@@ -95,7 +96,8 @@ window.PICKS_DATA = {
         "Boston Celtics trending: last five +14 vs +9.4 on the season.",
         "Home edge +1.9 for Boston Celtics.",
         "Utah Jazz without Josh Green (G), Darryn Peterson (G) (+2.2), out per the 3:30 PM ET official report.",
-        "Projected margin +17.4 for Boston Celtics."
+        "Projected margin +17.4 for Boston Celtics.",
+        "A better price is available now: -550 at Caesars."
       ],
       "risks": [
         "Boston Celtics without Chris Cenac Jr. (F) (-1.1), out per the 3:30 PM ET official report.",
@@ -103,8 +105,8 @@ window.PICKS_DATA = {
       ],
       "notes": [
         "Where the market sits: Pinnacle's de-vigged price makes this side 82.4% (-3.1 points against the best price). For reference only.",
-        "Market: DraftKings opened -780, now -610, moving against this side since the open.",
-        "Market: The market (8 books) opened -263, now -477, the consensus moving toward this side since the open.",
+        "Market: DraftKings opened -780, now -560, moving against this side since the open.",
+        "Market: The market (8 books) opened -263, now -449, the consensus moving toward this side since the open.",
         "Indoor venue; weather is not a factor.",
         "Records: Utah Jazz 7-21 · Boston Celtics 19-8 · TD Garden, Boston."
       ],
@@ -200,19 +202,19 @@ window.PICKS_DATA = {
       "odds": {
         "provider": "DraftKings",
         "now": {
-          "spread": -12.5,
+          "spread": -11.5,
           "spreadOdds": {
-            "home": -108,
-            "away": -112
+            "home": -115,
+            "away": -106
           },
-          "total": 222.5,
+          "total": 224.5,
           "totalOdds": {
-            "over": -115,
-            "under": -105
+            "over": -110,
+            "under": -110
           },
           "ml": {
-            "home": -610,
-            "away": 449
+            "home": -560,
+            "away": 420
           },
           "draw": null
         },
@@ -245,11 +247,11 @@ window.PICKS_DATA = {
       },
       "now": {
         "line": null,
-        "odds": -610,
-        "fair": 0.8250757594422135
+        "odds": -560,
+        "fair": 0.8152295632698767
       },
       "moved": "away",
-      "label": "DraftKings opened -780, now -610"
+      "label": "DraftKings opened -780, now -560"
     },
     "dkHistory": [
       {
@@ -257,6 +259,12 @@ window.PICKS_DATA = {
         "line": null,
         "odds": -610,
         "fair": 0.8251
+      },
+      {
+        "at": "2026-12-18T23:27:57.839Z",
+        "line": null,
+        "odds": -560,
+        "fair": 0.8152
       }
     ],
     "mkt": {
@@ -268,27 +276,27 @@ window.PICKS_DATA = {
       },
       "now": {
         "line": null,
-        "odds": -477
+        "odds": -449
       },
       "moved": "toward",
-      "label": "The market (8 books) opened -263, now -477"
+      "label": "The market (8 books) opened -263, now -449"
     },
     "sgo": {
-      "at": "2026-12-18T20:31:28.009Z",
+      "at": "2026-12-18T23:27:57.839Z",
       "n": 8,
       "best": {
-        "book": "FanDuel",
-        "odds": -590
+        "book": "Caesars",
+        "odds": -550
       },
-      "fair": 0.8253,
-      "vendorFair": 0.8267,
+      "fair": 0.8162,
+      "vendorFair": 0.8179,
       "open": {
         "line": null,
         "odds": -263
       },
       "now": {
         "line": null,
-        "odds": -477
+        "odds": -449
       }
     },
     "sgoHistory": [
@@ -299,6 +307,15 @@ window.PICKS_DATA = {
         "line": null,
         "odds": -477,
         "best": -590,
+        "n": 8
+      },
+      {
+        "at": "2026-12-18T23:27:57.839Z",
+        "fair": 0.8162,
+        "vendorFair": 0.8179,
+        "line": null,
+        "odds": -449,
+        "best": -550,
         "n": 8
       }
     ],
@@ -325,7 +342,7 @@ window.PICKS_DATA = {
       "note": null,
       "swing": null,
       "changes": [],
-      "checkedAt": null,
+      "checkedAt": "2026-12-18T23:27:57.839Z",
       "posted": {
         "read": "2026-12-18T20:31:28.009Z",
         "report": {
@@ -452,7 +469,7 @@ window.PICKS_DATA = {
         "price": -115,
         "commence": "2026-12-18T18:10:00Z",
         "started": true,
-        "result": null,
+        "result": "Win",
         "void": false
       }
     ]
@@ -581,7 +598,6 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 8.8% (-0.3 points against the best price). For reference only.",
-          "Market: DraftKings opened +1000, now +950, moving toward this side since the open.",
           "Weather at kickoff: Partly cloudy, 47°F, wind 5 mph, 0% rain.",
           "Records: Hull City 6-6-3 · Manchester City 8-4-3 · Etihad Stadium, Manchester."
         ],
@@ -636,8 +652,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -160,
-              "away": 115
+              "home": -165,
+              "away": 120
             },
             "total": 3.5,
             "totalOdds": {
@@ -645,8 +661,8 @@ window.PICKS_DATA = {
               "under": -130
             },
             "ml": {
-              "home": -425,
-              "away": 950
+              "home": -450,
+              "away": 1000
             },
             "draw": 600
           },
@@ -679,11 +695,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 950,
-          "fair": 0.0909090909090909
+          "odds": 1000,
+          "fair": 0.08641975308641975
         },
-        "moved": "toward",
-        "label": "DraftKings opened +1000, now +950"
+        "moved": null,
+        "label": "DraftKings opened +1000, now +1000"
       },
       "dkHistory": [
         {
@@ -691,6 +707,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 950,
           "fair": 0.0909
+        },
+        {
+          "at": "2026-12-18T23:27:57.839Z",
+          "line": null,
+          "odds": 1000,
+          "fair": 0.0864
         }
       ],
       "mkt": null,
@@ -954,14 +976,14 @@ window.PICKS_DATA = {
         "BetOnline.ag": -122,
         "BetMGM": -120,
         "BetRivers": -120,
-        "FanDuel": -120,
+        "FanDuel": -118,
         "theScore Bet": -125,
-        "Bovada": -120,
-        "Caesars": -120,
+        "Bovada": -125,
+        "Caesars": -118,
         "ESPN BET": -120,
         "PointsBet": -120
       },
-      "pricesAt": "2026-12-18T20:31:28.009Z",
+      "pricesAt": "2026-12-18T23:27:57.839Z",
       "books": 7,
       "anchor": null,
       "modelProb": 0.633,
@@ -1022,7 +1044,8 @@ window.PICKS_DATA = {
           "Carolina Hurricanes trending: last five +3.4 vs +2.1 on the season.",
           "Carolina Hurricanes are rested (3 days).",
           "Colorado Avalanche without Mackenzie Blackwood (G), Logan O'Connor (RW), Nathan MacKinnon (C) and 1 more (-0.5).",
-          "Projected margin +0.8 for Carolina Hurricanes."
+          "Projected margin +0.8 for Carolina Hurricanes.",
+          "A better price is available now: -118 at Caesars."
         ],
         "risks": [
           "Home edge +0.2 for Colorado Avalanche.",
@@ -1144,8 +1167,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": 1.5,
             "spreadOdds": {
-              "home": -238,
-              "away": 195
+              "home": -250,
+              "away": 205
             },
             "total": 6.5,
             "totalOdds": {
@@ -1247,13 +1270,13 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened -108, now -109"
       },
       "sgo": {
-        "at": "2026-12-18T20:31:28.009Z",
+        "at": "2026-12-18T23:27:57.839Z",
         "n": 7,
         "best": {
-          "book": "DraftKings",
-          "odds": -120
+          "book": "Caesars",
+          "odds": -118
         },
-        "fair": 0.5217,
+        "fair": 0.522,
         "vendorFair": 0.5215,
         "open": {
           "line": null,
@@ -1290,6 +1313,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -109,
           "best": -120,
+          "n": 7
+        },
+        {
+          "at": "2026-12-18T23:27:57.839Z",
+          "fair": 0.522,
+          "vendorFair": 0.5215,
+          "line": null,
+          "odds": -109,
+          "best": -118,
           "n": 7
         }
       ],
@@ -1789,7 +1821,7 @@ window.PICKS_DATA = {
         "risks": [],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 50.2% (-1.7 points against the best price). For reference only.",
-          "Market: DraftKings opened 3.5 (-160), now 2.5 (+130), moving toward this side since the open.",
+          "Market: DraftKings opened 3.5 (-160), now 2.5 (+135), moving toward this side since the open.",
           "Records: Newcastle United 6-4-5 · Brentford 6-7-2 · Gtech Community Stadium, Brentford."
         ],
         "verdict": "The game data lines up behind this side at this price."
@@ -1848,8 +1880,8 @@ window.PICKS_DATA = {
             },
             "total": 2.5,
             "totalOdds": {
-              "over": -165,
-              "under": 130
+              "over": -170,
+              "under": 135
             },
             "ml": {
               "home": -105,
@@ -1886,11 +1918,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 2.5,
-          "odds": 130,
-          "fair": 0.4111714507370054
+          "odds": 135,
+          "fair": 0.4032860343539955
         },
         "moved": "toward",
-        "label": "DraftKings opened 3.5 (-160), now 2.5 (+130)"
+        "label": "DraftKings opened 3.5 (-160), now 2.5 (+135)"
       },
       "dkHistory": [
         {
@@ -1898,6 +1930,12 @@ window.PICKS_DATA = {
           "line": 2.5,
           "odds": 130,
           "fair": 0.4112
+        },
+        {
+          "at": "2026-12-18T23:27:57.839Z",
+          "line": 2.5,
+          "odds": 135,
+          "fair": 0.4033
         }
       ],
       "mkt": null,
@@ -1946,13 +1984,13 @@ window.PICKS_DATA = {
         "DraftKings": -148,
         "BetMGM": -150,
         "BetRivers": -180,
-        "FanDuel": -160,
+        "FanDuel": -150,
         "theScore Bet": -155,
         "Bovada": -150,
-        "Caesars": -150,
+        "Caesars": -145,
         "ESPN BET": -150
       },
-      "pricesAt": "2026-12-18T20:31:28.009Z",
+      "pricesAt": "2026-12-18T23:27:57.839Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.6721,
@@ -2014,7 +2052,7 @@ window.PICKS_DATA = {
           "Seattle Kraken are rested (3 days).",
           "Pittsburgh Penguins without Blake Lizotte (C), Egor Chinakhov (RW), Trevor van Riemsdyk (D) (-0.3).",
           "A better price is now available: -145 at BetOnline.ag.",
-          "A better price is available now: -148 at DraftKings."
+          "A better price is available now: -145 at Caesars."
         ],
         "risks": [
           "Pittsburgh Penguins rate 0 a game over 34 (14-20), Seattle Kraken -0.1 over 32 (15-17); last season +0.3 and -0.5 a game.",
@@ -2170,8 +2208,8 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -125,
-              "under": 105
+              "over": -130,
+              "under": 110
             },
             "ml": {
               "home": -192,
@@ -2268,13 +2306,13 @@ window.PICKS_DATA = {
         "label": "The market (6 books) opened 0 (+172), now +1 (+100)"
       },
       "sgo": {
-        "at": "2026-12-18T20:31:28.009Z",
+        "at": "2026-12-18T23:27:57.839Z",
         "n": 6,
         "best": {
-          "book": "DraftKings",
-          "odds": -148
+          "book": "Caesars",
+          "odds": -145
         },
-        "fair": 0.5772,
+        "fair": 0.5739,
         "vendorFair": 0.5,
         "open": {
           "line": 0,
@@ -2311,6 +2349,15 @@ window.PICKS_DATA = {
           "line": 1,
           "odds": 100,
           "best": -148,
+          "n": 6
+        },
+        {
+          "at": "2026-12-18T23:27:57.839Z",
+          "fair": 0.5739,
+          "vendorFair": 0.5,
+          "line": 1,
+          "odds": 100,
+          "best": -145,
           "n": 6
         }
       ],
@@ -2365,15 +2412,15 @@ window.PICKS_DATA = {
         "BetOnline.ag": -590,
         "BetRivers": -715,
         "theScore Bet": -700,
-        "DraftKings": -610,
-        "Bovada": -600,
-        "BetMGM": -600,
-        "PointsBet": -625,
-        "Unibet": -714,
-        "Caesars": -650,
-        "ESPN BET": -700
+        "DraftKings": -560,
+        "Bovada": -550,
+        "BetMGM": -550,
+        "PointsBet": -588,
+        "Unibet": -667,
+        "Caesars": -550,
+        "ESPN BET": -650
       },
-      "pricesAt": "2026-12-18T20:31:28.009Z",
+      "pricesAt": "2026-12-18T23:27:57.839Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.9162,
@@ -2433,7 +2480,8 @@ window.PICKS_DATA = {
           "Boston Celtics trending: last five +14 vs +9.4 on the season.",
           "Home edge +1.9 for Boston Celtics.",
           "Utah Jazz without Josh Green (G), Darryn Peterson (G) (+2.2), out per the 3:30 PM ET official report.",
-          "Projected margin +17.4 for Boston Celtics."
+          "Projected margin +17.4 for Boston Celtics.",
+          "A better price is available now: -550 at Caesars."
         ],
         "risks": [
           "Boston Celtics without Chris Cenac Jr. (F) (-1.1), out per the 3:30 PM ET official report.",
@@ -2441,8 +2489,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 82.4% (-3.1 points against the best price). For reference only.",
-          "Market: DraftKings opened -780, now -610, moving against this side since the open.",
-          "Market: The market (8 books) opened -263, now -477, the consensus moving toward this side since the open.",
+          "Market: DraftKings opened -780, now -560, moving against this side since the open.",
+          "Market: The market (8 books) opened -263, now -449, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: Utah Jazz 7-21 · Boston Celtics 19-8 · TD Garden, Boston."
         ],
@@ -2538,19 +2586,19 @@ window.PICKS_DATA = {
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": -12.5,
+            "spread": -11.5,
             "spreadOdds": {
-              "home": -108,
-              "away": -112
+              "home": -115,
+              "away": -106
             },
-            "total": 222.5,
+            "total": 224.5,
             "totalOdds": {
-              "over": -115,
-              "under": -105
+              "over": -110,
+              "under": -110
             },
             "ml": {
-              "home": -610,
-              "away": 449
+              "home": -560,
+              "away": 420
             },
             "draw": null
           },
@@ -2583,11 +2631,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -610,
-          "fair": 0.8250757594422135
+          "odds": -560,
+          "fair": 0.8152295632698767
         },
         "moved": "away",
-        "label": "DraftKings opened -780, now -610"
+        "label": "DraftKings opened -780, now -560"
       },
       "dkHistory": [
         {
@@ -2595,6 +2643,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -610,
           "fair": 0.8251
+        },
+        {
+          "at": "2026-12-18T23:27:57.839Z",
+          "line": null,
+          "odds": -560,
+          "fair": 0.8152
         }
       ],
       "mkt": {
@@ -2606,27 +2660,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -477
+          "odds": -449
         },
         "moved": "toward",
-        "label": "The market (8 books) opened -263, now -477"
+        "label": "The market (8 books) opened -263, now -449"
       },
       "sgo": {
-        "at": "2026-12-18T20:31:28.009Z",
+        "at": "2026-12-18T23:27:57.839Z",
         "n": 8,
         "best": {
-          "book": "FanDuel",
-          "odds": -590
+          "book": "Caesars",
+          "odds": -550
         },
-        "fair": 0.8253,
-        "vendorFair": 0.8267,
+        "fair": 0.8162,
+        "vendorFair": 0.8179,
         "open": {
           "line": null,
           "odds": -263
         },
         "now": {
           "line": null,
-          "odds": -477
+          "odds": -449
         }
       },
       "sgoHistory": [
@@ -2637,6 +2691,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -477,
           "best": -590,
+          "n": 8
+        },
+        {
+          "at": "2026-12-18T23:27:57.839Z",
+          "fair": 0.8162,
+          "vendorFair": 0.8179,
+          "line": null,
+          "odds": -449,
+          "best": -550,
           "n": 8
         }
       ],
@@ -2663,7 +2726,7 @@ window.PICKS_DATA = {
         "note": null,
         "swing": null,
         "changes": [],
-        "checkedAt": null,
+        "checkedAt": "2026-12-18T23:27:57.839Z",
         "posted": {
           "read": "2026-12-18T20:31:28.009Z",
           "report": {
@@ -3639,11 +3702,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.87,
+      "score": {
+        "home": 1,
+        "away": 5
+      },
       "loggedAt": "2026-12-17T20:31:05.683Z",
       "valueTo": -119,
       "bar": 0.03,

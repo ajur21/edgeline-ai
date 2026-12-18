@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-18",
   "windowDays": 30,
   "record": {
-    "wins": 68,
+    "wins": 69,
     "losses": 61,
     "pushes": 1
   },
-  "units": 29.35,
-  "roi": 22.6,
+  "units": 30.22,
+  "roi": 23.1,
   "avgEdge": 8.1,
-  "graded": 130,
+  "graded": 131,
   "daily": [
     {
       "date": "2026-11-18",
@@ -129,13 +129,17 @@ window.PERF_DATA = {
     {
       "date": "2026-12-17",
       "units": 29.35
+    },
+    {
+      "date": "2026-12-18",
+      "units": 30.22
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 7.19,
-      "record": "40-35"
+      "units": 8.06,
+      "record": "41-35"
     },
     {
       "sport": "Soccer",
@@ -154,6 +158,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-18",
+      "sport": "NHL",
+      "event": "Chicago Blackhawks @ Ottawa Senators",
+      "pick": "Over 5.5",
+      "odds": -115,
+      "result": "Win",
+      "units": 0.87,
+      "clv": -0.0132,
+      "closeOdds": -120,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-17",
       "sport": "NFL",
@@ -317,21 +336,6 @@ window.PERF_DATA = {
       "closeLine": 5.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-15",
-      "sport": "NHL",
-      "event": "Los Angeles Kings @ Detroit Red Wings",
-      "pick": "Los Angeles Kings +1.5",
-      "odds": -250,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0337,
-      "closeOdds": -245,
-      "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
       "basis": "game"
     }
   ],
@@ -622,6 +626,13 @@ window.PERF_DATA = {
       "wins": 2,
       "losses": 3,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-18",
+      "units": 0.87,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0
     }
   ],
   "potd": {
@@ -742,25 +753,25 @@ window.PERF_DATA = {
     "n": 26
   },
   "clv": {
-    "n": 115,
-    "avg": -1,
+    "n": 116,
+    "avg": -1.01,
     "beat": 40,
-    "beatPct": 34.8,
-    "graded": 130,
+    "beatPct": 34.5,
+    "graded": 131,
     "lineToward": 3,
     "lineAway": 12,
-    "espnCloses": 130,
+    "espnCloses": 131,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 68,
+      "wins": 69,
       "losses": 61,
       "pushes": 1,
-      "units": 29.35,
-      "n": 130,
-      "roi": 22.6,
-      "pending": 10,
+      "units": 30.22,
+      "n": 131,
+      "roi": 23.1,
+      "pending": 9,
       "since": "2026-11-05"
     },
     "price": {
