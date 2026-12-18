@@ -5,9 +5,73 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 19:36:07 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:31:28 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Fri Dec 18 slate: 9 leans tonight from 232 priced sides</title>
+<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
+<guid isPermaLink="false">slate-2026-12-18T20:31:28.009Z</guid>
+<pubDate>Fri, 18 Dec 2026 20:31:28 GMT</pubDate>
+<category>Slate</category>
+<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Soccer: Under 3.5 goals -130 at Bovada (+11.7 pts against a bar of +4.0 pts) · Manchester City vs. Hull City&lt;/li&gt;&lt;li&gt;Soccer: Draw +630 at BetOnline.ag (+8.8 pts against a bar of +3.0 pts) · Manchester City vs. Hull City&lt;/li&gt;&lt;li&gt;NHL: Seattle Kraken ML +166 at BetOnline.ag (+10.1 pts against a bar of +6.5 pts) · Seattle Kraken @ Pittsburgh Penguins&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
+</item>
+<item>
+<title>Soccer: Hull City ML +1000 at BetRivers (High, +16.9 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#071f9e0e91-h2h-Hull-City</link>
+<guid isPermaLink="false">071f9e0e91-h2h-Hull-City</guid>
+<pubDate>Fri, 18 Dec 2026 20:31:28 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Manchester City vs. Hull City · Sat Dec 19, 10:00 AM ET&lt;/p&gt;&lt;p&gt;Moneyline: Hull City ML at +1000 (BetRivers). Our probability 26.0% from game data, the price implies 9.1%, edge +16.9 pts, EV +186.3% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 26.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.6 for the home side). BetRivers offers +1000, which implies only 9.1%. Its bar is 8.4 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.47 goals on the margin). It clears it by 8.5. Not graded against other books' prices; for reference the market makes it 8.8%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hull City trending: last five +1.4 vs +0.5 on the season.&lt;/li&gt;&lt;li&gt;Hull City are rested (5 days).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Manchester City rate +0.7 a game over 15 (8-3), Hull City +0.4 over 15 (6-3); last season +1.1 and none a game.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Manchester City.&lt;/li&gt;&lt;li&gt;Manchester City are rested (7 days).&lt;/li&gt;&lt;li&gt;Projected margin -0.6 for Hull City.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: BetRivers +1000, BetOnline.ag +990, DraftKings +950, FanDuel +900, Bovada +900 and 2 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#071f9e0e91-h2h-Hull-City&lt;/p&gt;</description>
+</item>
+<item>
+<title>Soccer: Under 3 goals -110 at Bovada (High, +12.4 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#6a21bda9a4-totals-Under</link>
+<guid isPermaLink="false">6a21bda9a4-totals-Under</guid>
+<pubDate>Fri, 18 Dec 2026 20:31:28 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Liverpool vs. Tottenham Hotspur · Sat Dec 19, 12:30 PM ET&lt;/p&gt;&lt;p&gt;Total: Under 3 goals at -110 (Bovada). Our probability 64.8% from game data, the price implies 52.4%, edge +12.4 pts, EV +23.7% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability at 3 is 64.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.6). Bovada offers -110, which implies only 52.4%. Its bar is 5.3 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.17 goals on the total). It clears it by 7.2. Not graded against other books' prices; for reference the market makes it 50.6%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 2.4 a game in Liverpool's games, 2.1 in Tottenham Hotspur's (league average 2.8).&lt;/li&gt;&lt;li&gt;Projected total 2.6 against 3.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: Bovada -110, BetOnline.ag -110.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#6a21bda9a4-totals-Under&lt;/p&gt;</description>
+</item>
+<item>
+<title>NHL: Toronto Maple Leafs ML +118 at FanDuel (Low, +7.9 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#ba7995c240-h2h-Toronto-Maple-Leafs</link>
+<guid isPermaLink="false">ba7995c240-h2h-Toronto-Maple-Leafs</guid>
+<pubDate>Fri, 18 Dec 2026 20:31:28 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Tampa Bay Lightning @ Toronto Maple Leafs · Sat Dec 19, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Toronto Maple Leafs ML at +118 (FanDuel). Our probability 53.7% from game data, the price implies 45.9%, edge +7.9 pts, EV +17.2% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability is 53.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.2 for the home side). FanDuel offers +118, which implies only 45.9%. Its bar is 6.5 points: the model's own margin of error on this side, with 34 games behind the thinner team (±0.39 goals on the margin). It clears it by 1.4. Not graded against other books' prices; for reference the market makes it 44.2%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Tampa Bay Lightning trending: last five -0.6 vs +0.1 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Toronto Maple Leafs.&lt;/li&gt;&lt;li&gt;Tampa Bay Lightning without Emil Lilleberg (D), Brandon Hagel (LW), Pontus Holmberg (RW) and 1 more (+0.5).&lt;/li&gt;&lt;li&gt;Tampa Bay Lightning have Andrei Vasilevskiy (G) listed day-to-day or questionable.&lt;/li&gt;&lt;li&gt;Projected margin +0.2 for Toronto Maple Leafs.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Toronto Maple Leafs rate -0.3 a game over 36 (12-24), Tampa Bay Lightning +0.1 over 34 (19-15); last season -0.6 and +0.7 a game.&lt;/li&gt;&lt;li&gt;Toronto Maple Leafs without Chris Tanev (D) (-0.1).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: FanDuel +118, BetOnline.ag +116, BetMGM +115, DraftKings +114, BetRivers +112 and 1 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ba7995c240-h2h-Toronto-Maple-Leafs&lt;/p&gt;</description>
+</item>
+<item>
+<title>Soccer: Under 3 goals -108 at Bovada (Medium, +7.6 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#fc73f0c76c-totals-Under</link>
+<guid isPermaLink="false">fc73f0c76c-totals-Under</guid>
+<pubDate>Fri, 18 Dec 2026 20:31:28 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Brentford vs. Newcastle United · Sat Dec 19, 7:30 AM ET&lt;/p&gt;&lt;p&gt;Total: Under 3 goals at -108 (Bovada). Our probability 59.5% from game data, the price implies 51.9%, edge +7.6 pts, EV +14.6% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability at 3 is 59.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.8). Bovada offers -108, which implies only 51.9%. Its bar is 5.4 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.17 goals on the total). It clears it by 2.2. Not graded against other books' prices; for reference the market makes it 50.2%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 2.7 a game in Brentford's games, 2.7 in Newcastle United's (league average 2.8).&lt;/li&gt;&lt;li&gt;Projected total 2.8 against 3.&lt;/li&gt;&lt;li&gt;Weather at kickoff: Overcast, 32°F, wind 7 mph, 2% rain. Wind, rain or cold suppresses scoring.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: Bovada -108, BetOnline.ag -118.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#fc73f0c76c-totals-Under&lt;/p&gt;</description>
+</item>
+<item>
+<title>Lean of the day: Boston Celtics ML -590 at FanDuel (Medium, +6.1 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#f8d1f260b9-h2h-Boston-Celtics</link>
+<guid isPermaLink="false">f8d1f260b9-h2h-Boston-Celtics</guid>
+<pubDate>Fri, 18 Dec 2026 20:31:28 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Utah Jazz @ Boston Celtics · Fri Dec 18, 7:40 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Boston Celtics ML at -590 (FanDuel). Our probability 91.6% from game data, the price implies 85.5%, edge +6.1 pts, EV +7.1% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 91.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +17.4 for the home side). FanDuel offers -590, which implies only 85.5%. Its bar is 4.0 points: the model's own margin of error on this side, with 28 games behind the thinner team (±3.28 points on the margin). It clears it by 2.1. Not graded against other books' prices; for reference the market makes it 82.4%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Boston Celtics rate +8.5 a game over 28 (20-8), Utah Jazz -5.9 over 28 (7-21); last season +7.7 and -8.4 a game.&lt;/li&gt;&lt;li&gt;Boston Celtics trending: last five +14 vs +9.4 on the season.&lt;/li&gt;&lt;li&gt;Home edge +1.9 for Boston Celtics.&lt;/li&gt;&lt;li&gt;Utah Jazz without Josh Green (G), Darryn Peterson (G) (+2.2), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Projected margin +17.4 for Boston Celtics.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Boston Celtics without Chris Cenac Jr. (F) (-1.1), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Boston Celtics have Payton Pritchard (G) questionable, Baylor Scheierman (G) questionable per the 3:30 PM ET official report.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: FanDuel -590, BetOnline.ag -590, Bovada -600, BetMGM -600, DraftKings -610 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#f8d1f260b9-h2h-Boston-Celtics&lt;/p&gt;</description>
+</item>
+<item>
+<title>Soccer: Under 3 goals -102 at Bovada (Low, +5.8 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#f5e520d67f-totals-Under</link>
+<guid isPermaLink="false">f5e520d67f-totals-Under</guid>
+<pubDate>Fri, 18 Dec 2026 20:31:28 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Bournemouth vs. Coventry City · Sat Dec 19, 10:00 AM ET&lt;/p&gt;&lt;p&gt;Total: Under 3 goals at -102 (Bovada). Our probability 56.3% from game data, the price implies 50.5%, edge +5.8 pts, EV +11.5% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 3 is 56.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.9). Bovada offers -102, which implies only 50.5%. Its bar is 5.4 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.17 goals on the total). It clears it by 0.4. Not graded against other books' prices; for reference the market makes it 48.5%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 2.8 a game in Bournemouth's games, 3.3 in Coventry City's (league average 2.8).&lt;/li&gt;&lt;li&gt;Projected total 2.9 against 3.&lt;/li&gt;&lt;li&gt;Weather at kickoff: Drizzle, 50°F, wind 15 mph, 100% rain. Wind, rain or cold suppresses scoring.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: Bovada -102, BetOnline.ag -105.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#f5e520d67f-totals-Under&lt;/p&gt;</description>
+</item>
+<item>
+<title>NHL: Over 5.5 -111 at BetOnline.ag (Low, +4.1 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#2718c7abe4-totals-Over</link>
+<guid isPermaLink="false">2718c7abe4-totals-Over</guid>
+<pubDate>Fri, 18 Dec 2026 20:31:28 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Dallas Stars @ Winnipeg Jets · Sat Dec 19, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -111 (BetOnline.ag). Our probability 56.7% from game data, the price implies 52.6%, edge +4.1 pts, EV +7.8% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 56.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.2). BetOnline.ag offers -111, which implies only 52.6%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.1. Not graded against other books' prices; for reference the market makes it 50.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 6.3 a game in Winnipeg Jets's games, 5.7 in Dallas Stars's (league average 6.3).&lt;/li&gt;&lt;li&gt;Projected total 6.2 against 5.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Scorers out: Dylan DeMelo (D), lower body; Radek Faksa (C), lower body; Matt Duchene (C), abdomen and 1 more. Fewer healthy scorers leans under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag -111, DraftKings -112, Caesars -113, BetMGM -115, BetRivers -115 and 2 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#2718c7abe4-totals-Over&lt;/p&gt;</description>
+</item>
 <item>
 <title>Parlay lean of the day: 2 legs +208 at theScore Bet</title>
 <link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
@@ -15,14 +79,6 @@
 <pubDate>Fri, 18 Dec 2026 14:09:54 GMT</pubDate>
 <category>Parlay</category>
 <description>&lt;p&gt;All legs priced at theScore Bet. Fair 38.6%, implied 32.5%, EV +18.8% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Seattle Kraken +1.5 -155 · Seattle Kraken @ Pittsburgh Penguins&lt;/li&gt;&lt;li&gt;NHL: Over 5.5 -115 · Chicago Blackhawks @ Ottawa Senators&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
-</item>
-<item>
-<title>Fri Dec 18 slate: 3 leans tonight from 97 priced sides</title>
-<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
-<guid isPermaLink="false">slate-2026-12-18T14:06:46.829Z</guid>
-<pubDate>Fri, 18 Dec 2026 14:06:46 GMT</pubDate>
-<category>Slate</category>
-<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Seattle Kraken ML +163 at BetRivers (+8.0 pts against a bar of +6.5 pts) · Seattle Kraken @ Pittsburgh Penguins&lt;/li&gt;&lt;li&gt;NHL: Under 6.5 +100 at theScore Bet (+2.3 pts against a bar of +3.0 pts) · Carolina Hurricanes @ Colorado Avalanche&lt;/li&gt;&lt;li&gt;NHL: Buffalo Sabres ML +107 at BetOnline.ag (+5.0 pts against a bar of +6.5 pts) · Montréal Canadiens @ Buffalo Sabres&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Over 5.5 -104 · Won +0.96u</title>
@@ -70,7 +126,7 @@
 <guid isPermaLink="false">2f98258521-h2h-Carolina-Hurricanes</guid>
 <pubDate>Thu, 17 Dec 2026 20:31:05 GMT</pubDate>
 <category>NHL</category>
-<description>&lt;p&gt;NHL · Carolina Hurricanes @ Colorado Avalanche · Fri Dec 18, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Carolina Hurricanes ML at -120 (BetRivers). Our probability 63.3% from game data, the price implies 54.5%, edge +8.8 pts, EV +16.1% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 63.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.8 for the home side). BetRivers offers -120, which implies only 54.5%. Its bar is 6.3 points: the model's own margin of error on this side, with 33 games behind the thinner team (±0.4 goals on the margin). It clears it by 2.4. Not graded against other books' prices; for reference the market makes it 53.2%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Colorado Avalanche rate +0.6 a game over 34 (21-13), Carolina Hurricanes +1.1 over 33 (26-7); last season +1.2 and +0.7 a game.&lt;/li&gt;&lt;li&gt;Colorado Avalanche trending: last five -0.6 vs +1.1 on the season.&lt;/li&gt;&lt;li&gt;Carolina Hurricanes trending: last five +3.4 vs +2.1 on the season.&lt;/li&gt;&lt;li&gt;Carolina Hurricanes are rested (3 days).&lt;/li&gt;&lt;li&gt;Colorado Avalanche without Mackenzie Blackwood (G), Logan O'Connor (RW), Nathan MacKinnon (C) and 1 more (-0.5).&lt;/li&gt;&lt;li&gt;Projected margin +0.8 for Carolina Hurricanes.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +0.2 for Colorado Avalanche.&lt;/li&gt;&lt;li&gt;At current prices our edge is 4.3 points, under its bar of 6.5 points; the pick stays posted and is graded at the price it was posted at.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: DraftKings -120, BetMGM -120, BetRivers -120, FanDuel -120, Bovada -120 and 5 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#2f98258521-h2h-Carolina-Hurricanes&lt;/p&gt;</description>
+<description>&lt;p&gt;NHL · Carolina Hurricanes @ Colorado Avalanche · Fri Dec 18, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Carolina Hurricanes ML at -120 (BetRivers). Our probability 63.3% from game data, the price implies 54.5%, edge +8.8 pts, EV +16.1% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 63.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.8 for the home side). BetRivers offers -120, which implies only 54.5%. Its bar is 6.3 points: the model's own margin of error on this side, with 33 games behind the thinner team (±0.4 goals on the margin). It clears it by 2.4. Not graded against other books' prices; for reference the market makes it 53.2%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Colorado Avalanche rate +0.6 a game over 34 (21-13), Carolina Hurricanes +1.1 over 33 (26-7); last season +1.2 and +0.7 a game.&lt;/li&gt;&lt;li&gt;Colorado Avalanche trending: last five -0.6 vs +1.1 on the season.&lt;/li&gt;&lt;li&gt;Carolina Hurricanes trending: last five +3.4 vs +2.1 on the season.&lt;/li&gt;&lt;li&gt;Carolina Hurricanes are rested (3 days).&lt;/li&gt;&lt;li&gt;Colorado Avalanche without Mackenzie Blackwood (G), Logan O'Connor (RW), Nathan MacKinnon (C) and 1 more (-0.5).&lt;/li&gt;&lt;li&gt;Projected margin +0.8 for Carolina Hurricanes.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +0.2 for Colorado Avalanche.&lt;/li&gt;&lt;li&gt;At current prices our edge is 3.9 points, under its bar of 6.5 points; the pick stays posted and is graded at the price it was posted at.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: DraftKings -120, BetMGM -120, BetRivers -120, FanDuel -120, Bovada -120 and 5 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#2f98258521-h2h-Carolina-Hurricanes&lt;/p&gt;</description>
 </item>
 <item>
 <title>NHL: Seattle Kraken +1.5 -154 at FanDuel (Low, +6.6 pts)</title>
@@ -78,7 +134,7 @@
 <guid isPermaLink="false">2e9eff2d6c-spreads-Seattle-Kraken</guid>
 <pubDate>Thu, 17 Dec 2026 20:31:05 GMT</pubDate>
 <category>NHL</category>
-<description>&lt;p&gt;NHL · Seattle Kraken @ Pittsburgh Penguins · Fri Dec 18, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: Seattle Kraken +1.5 at -154 (FanDuel). Our probability 67.2% from game data, the price implies 60.6%, edge +6.6 pts, EV +10.8% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at +1.5 is 67.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.2 for the home side). FanDuel offers -154, which implies only 60.6%. Its bar is 5.6 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 1.0. Not graded against other books' prices; for reference the market makes it 58.6%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Seattle Kraken trending: last five +0.6 vs -0.2 on the season.&lt;/li&gt;&lt;li&gt;Seattle Kraken are rested (3 days).&lt;/li&gt;&lt;li&gt;Pittsburgh Penguins without Blake Lizotte (C), Egor Chinakhov (RW), Trevor van Riemsdyk (D) (-0.3).&lt;/li&gt;&lt;li&gt;A better price is available now: -148 at DraftKings.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Pittsburgh Penguins rate 0 a game over 34 (14-20), Seattle Kraken -0.1 over 32 (15-17); last season +0.3 and -0.5 a game.&lt;/li&gt;&lt;li&gt;Pittsburgh Penguins trending: last five +1.2 vs -0.3 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Pittsburgh Penguins.&lt;/li&gt;&lt;li&gt;Pittsburgh Penguins are rested (3 days).&lt;/li&gt;&lt;li&gt;Seattle Kraken without Mackie Samoskevich (RW), Berkly Catton (C) (+0.2).&lt;/li&gt;&lt;li&gt;Projected margin -0.2 for Seattle Kraken against +1.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: DraftKings -148, BetMGM -150, Bovada -150, Caesars -150, ESPN BET -150 and 3 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#2e9eff2d6c-spreads-Seattle-Kraken&lt;/p&gt;</description>
+<description>&lt;p&gt;NHL · Seattle Kraken @ Pittsburgh Penguins · Fri Dec 18, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: Seattle Kraken +1.5 at -154 (FanDuel). Our probability 67.2% from game data, the price implies 60.6%, edge +6.6 pts, EV +10.8% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at +1.5 is 67.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.2 for the home side). FanDuel offers -154, which implies only 60.6%. Its bar is 5.6 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 1.0. Not graded against other books' prices; for reference the market makes it 58.6%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Seattle Kraken trending: last five +0.6 vs -0.2 on the season.&lt;/li&gt;&lt;li&gt;Seattle Kraken are rested (3 days).&lt;/li&gt;&lt;li&gt;Pittsburgh Penguins without Blake Lizotte (C), Egor Chinakhov (RW), Trevor van Riemsdyk (D) (-0.3).&lt;/li&gt;&lt;li&gt;A better price is now available: -145 at BetOnline.ag.&lt;/li&gt;&lt;li&gt;A better price is available now: -148 at DraftKings.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Pittsburgh Penguins rate 0 a game over 34 (14-20), Seattle Kraken -0.1 over 32 (15-17); last season +0.3 and -0.5 a game.&lt;/li&gt;&lt;li&gt;Pittsburgh Penguins trending: last five +1.2 vs -0.3 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Pittsburgh Penguins.&lt;/li&gt;&lt;li&gt;Pittsburgh Penguins are rested (3 days).&lt;/li&gt;&lt;li&gt;Seattle Kraken without Mackie Samoskevich (RW), Berkly Catton (C) (+0.2).&lt;/li&gt;&lt;li&gt;Projected margin -0.2 for Seattle Kraken against +1.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: DraftKings -148, BetMGM -150, Bovada -150, Caesars -150, ESPN BET -150 and 3 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#2e9eff2d6c-spreads-Seattle-Kraken&lt;/p&gt;</description>
 </item>
 <item>
 <title>NHL: Over 5.5 -115 at DraftKings (Low, +4.0 pts) · in play</title>
@@ -591,62 +647,6 @@
 <pubDate>Fri, 04 Dec 2026 09:34:09 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Buffalo Sabres @ Calgary Flames · Thu Dec 3, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Calgary Flames ML at +130 (Bovada). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 4-0&lt;/p&gt;&lt;p&gt;Closing line value: -1.8 pts (closed +130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Toronto Maple Leafs ML +133 · Lost -1.00u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">235055b997-h2h-Toronto-Maple-Leafs#graded</guid>
-<pubDate>Fri, 04 Dec 2026 09:34:09 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Florida Panthers @ Toronto Maple Leafs · Thu Dec 3, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Toronto Maple Leafs ML at +133 (Bovada). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 2-1&lt;/p&gt;&lt;p&gt;Closing line value: -1.2 pts (closed +130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Edmonton Oilers ML -110 · Won +0.91u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">dd28115fbb-h2h-Edmonton-Oilers#graded</guid>
-<pubDate>Fri, 04 Dec 2026 09:34:09 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Washington Capitals @ Edmonton Oilers · Thu Dec 3, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Edmonton Oilers ML at -110 (BetOnline.ag). Won +0.91u.&lt;/p&gt;&lt;p&gt;Final: 2-4&lt;/p&gt;&lt;p&gt;Closing line value: -0.6 pts (closed -118, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Over 5.5 -114 · Won +0.88u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">0375b6f5d1-totals-Over#graded</guid>
-<pubDate>Fri, 04 Dec 2026 09:34:09 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · New Jersey Devils @ Ottawa Senators · Thu Dec 3, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -114 (FanDuel). Won +0.88u.&lt;/p&gt;&lt;p&gt;Final: 5-1&lt;/p&gt;&lt;p&gt;Closing line value: -2.2 pts (closed -115, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Hull City ML +300 · Lost -1.00u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">4bd9a6fe4a-h2h-Hull-City#graded</guid>
-<pubDate>Thu, 03 Dec 2026 14:07:29 GMT</pubDate>
-<category>Soccer</category>
-<description>&lt;p&gt;Soccer · Hull City vs. Nottingham Forest · Wed Dec 2, 2:30 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Hull City ML at +300 (BetRivers). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 1-1&lt;/p&gt;&lt;p&gt;Closing line value: -3.4 pts (closed +340, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Over 2.75 goals -110 · Won +0.91u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">4e26855561-totals-Over#graded</guid>
-<pubDate>Thu, 03 Dec 2026 14:07:29 GMT</pubDate>
-<category>Soccer</category>
-<description>&lt;p&gt;Soccer · New England Revolution vs. Philadelphia Union · Wed Dec 2, 7:00 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 2.75 goals at -110 (Bovada). Won +0.91u.&lt;/p&gt;&lt;p&gt;Final: 1-2&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Brentford ML +295 · Lost -1.00u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">5f5235df01-h2h-Brentford#graded</guid>
-<pubDate>Thu, 03 Dec 2026 14:07:29 GMT</pubDate>
-<category>Soccer</category>
-<description>&lt;p&gt;Soccer · Brentford vs. Arsenal · Wed Dec 2, 3:15 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Brentford ML at +295 (BetRivers). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 1-1&lt;/p&gt;&lt;p&gt;Closing line value: +0.7 pts (closed +265, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Over 6 +109 · Lost -1.00u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">81a0c36038-totals-Over#graded</guid>
-<pubDate>Thu, 03 Dec 2026 14:07:29 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Tampa Bay Lightning @ Montréal Canadiens · Wed Dec 2, 7:40 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 6 at +109 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 2-1&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
