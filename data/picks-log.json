@@ -82508,12 +82508,12 @@
   "prices": {
    "DraftKings": -120,
    "BetOnline.ag": -122,
-   "BetMGM": -118,
+   "BetMGM": -120,
    "BetRivers": -120,
-   "FanDuel": -118,
+   "FanDuel": -120,
    "theScore Bet": -125,
    "Bovada": -120,
-   "Caesars": -121,
+   "Caesars": -120,
    "ESPN BET": -120,
    "PointsBet": -120
   },
@@ -82715,8 +82715,8 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -118,
-      "under": -102
+      "over": -105,
+      "under": -115
      },
      "ml": {
       "home": 100,
@@ -82796,8 +82796,7 @@
     "Carolina Hurricanes trending: last five +3.4 vs +2.1 on the season.",
     "Carolina Hurricanes are rested (3 days).",
     "Colorado Avalanche without Mackenzie Blackwood (G), Logan O'Connor (RW), Nathan MacKinnon (C) and 1 more (-0.5).",
-    "Projected margin +0.8 for Carolina Hurricanes.",
-    "A better price is available now: -118 at BetMGM."
+    "Projected margin +0.8 for Carolina Hurricanes."
    ],
    "risks": [
     "Home edge +0.2 for Colorado Avalanche.",
@@ -82818,22 +82817,22 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "QFfSUL1PbTmzno8Ls7vE",
-   "at": "2026-12-18T14:06:46.829Z",
+   "at": "2026-12-18T19:36:07.232Z",
    "books": {
     "DraftKings": -120,
-    "Caesars": -121,
-    "BetMGM": -118,
-    "FanDuel": -118,
+    "Caesars": -120,
+    "BetMGM": -120,
+    "FanDuel": -120,
     "ESPN BET": -120,
     "Bovada": -120,
     "PointsBet": -120
    },
    "n": 7,
    "best": {
-    "book": "BetMGM",
-    "odds": -118
+    "book": "DraftKings",
+    "odds": -120
    },
-   "fair": 0.5212,
+   "fair": 0.5217,
    "fairBooks": 7,
    "vendor": {
     "line": null,
@@ -82852,7 +82851,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-18T14:06:46.829Z",
+  "pricesAt": "2026-12-18T19:36:07.232Z",
   "sgoHistory": [
    {
     "at": "2026-12-17T20:31:05.683Z",
@@ -82870,6 +82869,15 @@
     "line": null,
     "odds": -109,
     "best": -118,
+    "n": 7
+   },
+   {
+    "at": "2026-12-18T19:36:07.232Z",
+    "fair": 0.5217,
+    "vendorFair": 0.5215,
+    "line": null,
+    "odds": -109,
+    "best": -120,
     "n": 7
    }
   ],
@@ -83330,14 +83338,14 @@
   "odds": -154,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": -155,
-   "BetMGM": -160,
+   "DraftKings": -148,
+   "BetMGM": -150,
    "BetRivers": -180,
-   "FanDuel": -158,
+   "FanDuel": -160,
    "theScore Bet": -155,
-   "Bovada": -160,
-   "Caesars": -157,
-   "ESPN BET": -155
+   "Bovada": -150,
+   "Caesars": -150,
+   "ESPN BET": -150
   },
   "books": 6,
   "anchor": null,
@@ -83571,17 +83579,17 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 130,
-      "away": -155
+      "home": 124,
+      "away": -148
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -115,
-      "under": -105
+      "over": -125,
+      "under": 105
      },
      "ml": {
-      "home": -185,
-      "away": 154
+      "home": -192,
+      "away": 160
      },
      "draw": null
     },
@@ -83610,6 +83618,12 @@
     "line": 1.5,
     "odds": -155,
     "fair": 0.583
+   },
+   {
+    "at": "2026-12-18T19:36:07.232Z",
+    "line": 1.5,
+    "odds": -148,
+    "fair": 0.5721
    }
   ],
   "dk": {
@@ -83621,11 +83635,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": -155,
-    "fair": 0.5829926410466066
+    "odds": -148,
+    "fair": 0.5720596355604638
    },
    "moved": "away",
-   "label": "DraftKings opened +1.5 (-162), now +1.5 (-155)"
+   "label": "DraftKings opened +1.5 (-162), now +1.5 (-148)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -83648,7 +83662,8 @@
    "support": [
     "Seattle Kraken trending: last five +0.6 vs -0.2 on the season.",
     "Seattle Kraken are rested (3 days).",
-    "Pittsburgh Penguins without Blake Lizotte (C), Egor Chinakhov (RW), Trevor van Riemsdyk (D) (-0.3)."
+    "Pittsburgh Penguins without Blake Lizotte (C), Egor Chinakhov (RW), Trevor van Riemsdyk (D) (-0.3).",
+    "A better price is available now: -148 at DraftKings."
    ],
    "risks": [
     "Pittsburgh Penguins rate 0 a game over 34 (14-20), Seattle Kraken -0.1 over 32 (15-17); last season +0.3 and -0.5 a game.",
@@ -83660,7 +83675,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 58.6% (-2.0 points against the best price). For reference only.",
-    "Market: DraftKings opened +1.5 (-162), now +1.5 (-155), moving against this side since the open.",
+    "Market: DraftKings opened +1.5 (-162), now +1.5 (-148), moving against this side since the open.",
     "Market: The market (6 books) opened 0 (+172), now +1 (+100), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Penguins Arturs Silovs · Kraken Joey Daccord.",
@@ -83672,21 +83687,21 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "hJhDxrt5RDK5Lx0P8xUr",
-   "at": "2026-12-18T14:06:46.829Z",
+   "at": "2026-12-18T19:36:07.232Z",
    "books": {
-    "DraftKings": -155,
-    "BetMGM": -160,
-    "Caesars": -157,
-    "FanDuel": -158,
-    "ESPN BET": -155,
-    "Bovada": -160
+    "DraftKings": -148,
+    "BetMGM": -150,
+    "Caesars": -150,
+    "FanDuel": -160,
+    "ESPN BET": -150,
+    "Bovada": -150
    },
    "n": 6,
    "best": {
     "book": "DraftKings",
-    "odds": -155
+    "odds": -148
    },
-   "fair": 0.5862,
+   "fair": 0.5772,
    "fairBooks": 6,
    "vendor": {
     "line": 1,
@@ -83705,7 +83720,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-18T14:06:46.829Z",
+  "pricesAt": "2026-12-18T19:36:07.232Z",
   "sgoHistory": [
    {
     "at": "2026-12-17T20:31:05.683Z",
@@ -83723,6 +83738,15 @@
     "line": 1,
     "odds": 100,
     "best": -155,
+    "n": 6
+   },
+   {
+    "at": "2026-12-18T19:36:07.232Z",
+    "fair": 0.5772,
+    "vendorFair": 0.5,
+    "line": 1,
+    "odds": 100,
+    "best": -148,
     "n": 6
    }
   ],
