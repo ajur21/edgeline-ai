@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-17T20:32:26.984Z",
- "checkedAt": null,
+ "checkedAt": "2026-12-18T04:40:12.094Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -53,20 +53,20 @@ window.NFL_WEEK_DATA = {
   },
   "week": {
    "label": "Week 15",
-   "w": 0,
+   "w": 1,
    "l": 0,
    "p": 0,
-   "pending": 16,
-   "pct": null,
-   "avgProb": null
+   "pending": 15,
+   "pct": 1,
+   "avgProb": 0.7747
   },
   "season": {
-   "w": 47,
+   "w": 48,
    "l": 25,
    "p": 0,
-   "pending": 16,
-   "pct": 0.6528,
-   "avgProb": 0.6524
+   "pending": 15,
+   "pct": 0.6575,
+   "avgProb": 0.6541
   }
  },
  "games": [
@@ -75,10 +75,13 @@ window.NFL_WEEK_DATA = {
    "week": 15,
    "kickoff": "2026-12-18T01:15Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "12/17 - 8:15 PM EST",
-   "score": null,
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
+   "score": {
+    "home": 21,
+    "away": 31
+   },
    "home": {
     "id": "24",
     "abbr": "LAC",
@@ -105,7 +108,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-12-17T20:32:26.984Z",
-    "locked": false,
+    "locked": true,
     "margin": -10.9,
     "total": 46.9,
     "marginSd": 3.75,
@@ -235,30 +238,8 @@ window.NFL_WEEK_DATA = {
     }
    },
    "weather": null,
-   "leanFrom": {
-    "home": {
-     "prob": 0.2253,
-     "bar": 0.0778,
-     "price": 578
-    },
-    "away": {
-     "prob": 0.7747,
-     "bar": 0.0778,
-     "price": -229
-    }
-   },
-   "board": {
-    "eventId": "790af233087803c297861901ffa271d7",
-    "pricedAt": "2026-12-17T20:31:05.683Z",
-    "home": {
-     "odds": 460,
-     "book": "BetRivers"
-    },
-    "away": {
-     "odds": -525,
-     "book": "BetOnline.ag"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": {
     "id": "790af23308-h2h-Los-Angeles-Chargers",
     "pick": "Los Angeles Chargers ML",
@@ -266,10 +247,16 @@ window.NFL_WEEK_DATA = {
     "marketKey": "h2h",
     "odds": 560,
     "book": "FanDuel",
-    "status": "pending",
-    "result": null
+    "status": "graded",
+    "result": "Loss"
    },
-   "result": null
+   "result": {
+    "home": 21,
+    "away": 31,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-18T04:40:12.094Z"
+   }
   },
   {
    "id": "401873125",

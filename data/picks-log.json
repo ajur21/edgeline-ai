@@ -78982,8 +78982,8 @@
    "Edge 6.2 points over the price, 3.2 past its bar of 3.0",
    "Market reference 50.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.96,
   "loggedAt": "2026-12-16T20:31:00.278Z",
   "availability": null,
   "current": {
@@ -79381,7 +79381,30 @@
      "fair": 0.5216
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "1-5",
+  "finalScore": {
+   "home": 5,
+   "away": 1
+  },
+  "gradedAt": "2026-12-18T04:40:08.549Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892952",
+   "line": 5.5,
+   "odds": -125,
+   "fair": 0.5325,
+   "moved": null,
+   "open": {
+    "line": 6.5,
+    "odds": -105,
+    "fair": 0.4892
+   },
+   "samples": 3
+  },
+  "clv": 0.0227,
+  "lineMove": null
  },
  {
   "key": "7e166451c3b8a399a026860b1dd00ab6|h2h|Houston Rockets|null",
@@ -80979,8 +81002,8 @@
    "Edge 6.6 points over the price, 0.8 past its bar of 5.8",
    "Market reference 55.1%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.77,
   "loggedAt": "2026-12-16T20:31:00.278Z",
   "availability": null,
   "current": {
@@ -81381,7 +81404,30 @@
    ]
   },
   "potd": "2026-12-17",
-  "potdAt": "2026-12-17T20:34:19.136Z"
+  "potdAt": "2026-12-17T20:34:19.136Z",
+  "result": "Win",
+  "score": "3-4",
+  "finalScore": {
+   "home": 4,
+   "away": 3
+  },
+  "gradedAt": "2026-12-18T04:40:08.549Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892947",
+   "line": 1.5,
+   "odds": -115,
+   "fair": 0.5108,
+   "moved": null,
+   "open": {
+    "line": 1.5,
+    "odds": -135,
+    "fair": 0.5514
+   },
+   "samples": 3
+  },
+  "clv": -0.0544,
+  "lineMove": null
  },
  {
   "key": "790af233087803c297861901ffa271d7|h2h|Los Angeles Chargers|null",
@@ -81486,8 +81532,8 @@
    "Edge 8.5 points over the price, 0.5 past its bar of 8.0",
    "Market reference 15.7%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-16T20:31:00.278Z",
   "availability": null,
   "current": {
@@ -81967,7 +82013,30 @@
      "fair": 0.1935
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "31-21",
+  "finalScore": {
+   "home": 21,
+   "away": 31
+  },
+  "gradedAt": "2026-12-18T04:40:08.549Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401873124",
+   "line": null,
+   "odds": 416,
+   "fair": 0.1863,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -142,
+    "fair": 0.5635
+   },
+   "samples": 2
+  },
+  "clv": 0.0348,
+  "lineMove": null
  },
  {
   "type": "parlay",
@@ -82086,8 +82155,8 @@
    "Edge 7.0 points over the price, 0.4 past its bar of 6.6",
    "Market reference 37.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-17T14:06:44.612Z",
   "availability": null,
   "current": {
@@ -82379,7 +82448,30 @@
      "fair": 0.3703
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "3-4",
+  "finalScore": {
+   "home": 4,
+   "away": 3
+  },
+  "gradedAt": "2026-12-18T04:40:08.549Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892951",
+   "line": null,
+   "odds": 160,
+   "fair": 0.3691,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 142,
+    "fair": 0.3962
+   },
+   "samples": 2
+  },
+  "clv": -0.0231,
+  "lineMove": null
  },
  {
   "type": "day",
@@ -83368,8 +83460,8 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -110,
-      "under": -110
+      "over": -115,
+      "under": -105
      },
      "ml": {
       "home": -185,
@@ -83611,8 +83703,8 @@
    "Edge 10.4 points over the price, 0.2 past its bar of 10.3",
    "Market reference 26.7%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-17T20:31:05.683Z",
   "availability": {
    "posted": {
@@ -84194,7 +84286,30 @@
     "best": 260,
     "n": 8
    }
-  ]
+  ],
+  "result": "Loss",
+  "score": "108-111",
+  "finalScore": {
+   "home": 111,
+   "away": 108
+  },
+  "gradedAt": "2026-12-18T04:40:08.549Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401910131",
+   "line": null,
+   "odds": 250,
+   "fair": 0.2746,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 185,
+    "fair": 0.337
+   },
+   "samples": 1
+  },
+  "clv": 0.0072,
+  "lineMove": null
  },
  {
   "type": "prop",
@@ -84251,18 +84366,19 @@
   ],
   "proj": 3.7,
   "linesAt": "2026-12-17T20:33:50.344Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-12-17T20:34:19.136Z"
+  "status": "graded",
+  "actual": 3,
+  "result": "Win",
+  "units": 0.71,
+  "lockedAt": "2026-12-17T20:34:19.136Z",
+  "gradedAt": "2026-12-18T04:40:08.549Z"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-17",
   "date": "2026-12-17",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 2.09,
   "loggedAt": "2026-12-17T20:34:19.136Z",
   "book": "Caesars",
   "legs": [
@@ -84276,6 +84392,8 @@
   "decimal": 3.0857,
   "odds": 209,
   "fairProb": 0.372,
-  "ev": 0.1479
+  "ev": 0.1479,
+  "gradedAt": "2026-12-18T04:40:08.549Z",
+  "result": "Win"
  }
 ]

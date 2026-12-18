@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-17",
   "windowDays": 30,
   "record": {
-    "wins": 68,
-    "losses": 59,
+    "wins": 70,
+    "losses": 62,
     "pushes": 1
   },
-  "units": 31.89,
-  "roi": 24.9,
+  "units": 30.62,
+  "roi": 23,
   "avgEdge": 8.1,
-  "graded": 128,
+  "graded": 133,
   "daily": [
     {
       "date": "2026-11-17",
@@ -129,13 +129,17 @@ window.PERF_DATA = {
     {
       "date": "2026-12-16",
       "units": 31.89
+    },
+    {
+      "date": "2026-12-17",
+      "units": 30.62
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 7.73,
-      "record": "40-35"
+      "units": 8.46,
+      "record": "42-36"
     },
     {
       "sport": "Soccer",
@@ -144,16 +148,91 @@ window.PERF_DATA = {
     },
     {
       "sport": "NFL",
-      "units": -3.33,
-      "record": "3-8"
+      "units": -4.33,
+      "record": "3-9"
     },
     {
       "sport": "NBA",
-      "units": 1.25,
-      "record": "6-2"
+      "units": 0.25,
+      "record": "6-3"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-17",
+      "sport": "NFL",
+      "event": "San Francisco 49ers @ Los Angeles Chargers",
+      "pick": "Los Angeles Chargers ML",
+      "odds": 560,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0348,
+      "closeOdds": 416,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-17",
+      "sport": "NHL",
+      "event": "Dallas Stars @ Edmonton Oilers",
+      "pick": "Over 5.5",
+      "odds": -104,
+      "result": "Win",
+      "units": 0.96,
+      "clv": 0.0227,
+      "closeOdds": -125,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-17",
+      "sport": "NBA",
+      "event": "Dallas Mavericks @ Philadelphia 76ers",
+      "pick": "Dallas Mavericks ML",
+      "odds": 274,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0072,
+      "closeOdds": 250,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-17",
+      "sport": "NHL",
+      "event": "Seattle Kraken @ Columbus Blue Jackets",
+      "pick": "Seattle Kraken ML",
+      "odds": 155,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0231,
+      "closeOdds": 160,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-17",
+      "sport": "NHL",
+      "event": "Calgary Flames @ Tampa Bay Lightning",
+      "pick": "Calgary Flames +1.5",
+      "odds": -130,
+      "result": "Win",
+      "units": 0.77,
+      "clv": -0.0544,
+      "closeOdds": -115,
+      "closeLine": 1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-16",
       "sport": "NHL",
@@ -255,81 +334,6 @@ window.PERF_DATA = {
       "clv": -0.0337,
       "closeOdds": -245,
       "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-15",
-      "sport": "NHL",
-      "event": "Tampa Bay Lightning @ Pittsburgh Penguins",
-      "pick": "Pittsburgh Penguins ML",
-      "odds": 115,
-      "result": "Win",
-      "units": 1.15,
-      "clv": -0.0286,
-      "closeOdds": 120,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-14",
-      "sport": "NHL",
-      "event": "Vancouver Canucks @ San Jose Sharks",
-      "pick": "Under 6.5",
-      "odds": 128,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0107,
-      "closeOdds": 124,
-      "closeLine": 6.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-14",
-      "sport": "NBA",
-      "event": "Milwaukee Bucks @ Dallas Mavericks",
-      "pick": "Dallas Mavericks ML",
-      "odds": -270,
-      "result": "Win",
-      "units": 0.37,
-      "clv": -0.0065,
-      "closeOdds": -305,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-14",
-      "sport": "NHL",
-      "event": "Edmonton Oilers @ Montréal Canadiens",
-      "pick": "Edmonton Oilers ML",
-      "odds": 106,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0071,
-      "closeOdds": 100,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-14",
-      "sport": "Soccer",
-      "event": "Hull City vs. Tottenham Hotspur",
-      "pick": "Hull City ML",
-      "odds": 360,
-      "result": "Win",
-      "units": 3.6,
-      "clv": -0.0185,
-      "closeOdds": 380,
-      "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -615,16 +619,33 @@ window.PERF_DATA = {
       "wins": 3,
       "losses": 2,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-17",
+      "units": -1.27,
+      "wins": 2,
+      "losses": 3,
+      "pushes": 0
     }
   ],
   "potd": {
-    "wins": 15,
+    "wins": 16,
     "losses": 12,
     "pushes": 0,
-    "units": -0.36,
-    "n": 27,
+    "units": 0.41,
+    "n": 28,
     "props": 12,
     "recent": [
+      {
+        "date": "2026-12-17",
+        "kind": "lean",
+        "sport": "NHL",
+        "event": "Calgary Flames @ Tampa Bay Lightning",
+        "pick": "Calgary Flames +1.5",
+        "odds": -130,
+        "result": "Win",
+        "units": 0.77
+      },
       {
         "date": "2026-12-16",
         "kind": "lean",
@@ -714,46 +735,36 @@ window.PERF_DATA = {
         "odds": 104,
         "result": "Win",
         "units": 1.04
-      },
-      {
-        "date": "2026-12-07",
-        "kind": "prop",
-        "sport": "NFL",
-        "event": "Dallas Cowboys @ Seattle Seahawks",
-        "pick": "Emanuel Wilson over 5.5 carries",
-        "odds": -123,
-        "result": "Win",
-        "units": 0.81
       }
     ]
   },
   "parlays": {
-    "wins": 8,
+    "wins": 9,
     "losses": 18,
     "pushes": 0,
-    "units": 5.17,
-    "n": 26
+    "units": 7.26,
+    "n": 27
   },
   "clv": {
-    "n": 113,
-    "avg": -0.99,
-    "beat": 39,
-    "beatPct": 34.5,
-    "graded": 128,
+    "n": 118,
+    "avg": -0.96,
+    "beat": 42,
+    "beatPct": 35.6,
+    "graded": 133,
     "lineToward": 3,
     "lineAway": 12,
-    "espnCloses": 128,
+    "espnCloses": 133,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 68,
-      "losses": 59,
+      "wins": 70,
+      "losses": 62,
       "pushes": 1,
-      "units": 31.89,
-      "n": 128,
-      "roi": 24.9,
-      "pending": 8,
+      "units": 30.62,
+      "n": 133,
+      "roi": 23,
+      "pending": 3,
       "since": "2026-11-05"
     },
     "price": {
