@@ -2619,7 +2619,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-19@edgeline
-DTSTAMP:20261219T203057Z
+DTSTAMP:20261219T225233Z
 DTSTART:20261219T150000Z
 DTEND:20261219T203000Z
 SUMMARY:Parlay lean of the day: 2 legs +240 at BetOnline.ag · Won +0.78u
@@ -2630,7 +2630,7 @@ DESCRIPTION:All legs priced at BetOnline.ag. Fair 43.1%\, implied 29.4%\, E
  #parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261219T203057Z
+LAST-MODIFIED:20261219T225233Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2714,7 +2714,7 @@ UID:0610068b49-totals-Over@edgeline
 DTSTAMP:20261219T203057Z
 DTSTART:20261219T204000Z
 DTEND:20261219T234000Z
-SUMMARY:Over 6 -102 at BetOnline.ag · Low
+SUMMARY:Over 6 -102 at BetOnline.ag · in play
 DESCRIPTION:NHL · Utah Mammoth @ Edmonton Oilers · Sat Dec 19\, 3:40 PM E
  T\nTotal: Over 6 at -102 (BetOnline.ag). Our probability 54.2% from game d
  ata\, the price implies 50.5%\, edge +3.7 pts\, EV +7.4% per unit. Confide
@@ -2738,15 +2738,10 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261219T203057Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 6 -102 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ba7995c240-h2h-Toronto-Maple-Leafs@edgeline
-DTSTAMP:20261219T203057Z
+DTSTAMP:20261219T225233Z
 DTSTART:20261220T001000Z
 DTEND:20261220T031000Z
 SUMMARY:Toronto Maple Leafs ML +118 at FanDuel · Low
@@ -2769,15 +2764,15 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Toronto Maple Leafs · Sat Dec 19\
  wrong:\n- Toronto Maple Leafs rate -0.3 a game over 36 (12-24)\, Tampa Bay
   Lightning +0.1 over 34 (19-15)\; last season -0.6 and +0.7 a game.\n- Tor
  onto Maple Leafs without Chris Tanev (D) (-0.1).\nVerdict: The game data l
- ines up behind this side at this price.\nPrices: Bovada +117\, BetOnline.a
- g +116\, BetMGM +115\, ESPN BET +115\, PointsBet +115 and 4 more.\nFull br
- eakdown: https://ajur21.github.io/edgeline-ai/picks.html#ba7995c240-h2h-To
- ronto-Maple-Leafs
+ ines up behind this side at this price.\nPrices: BetOnline.ag +116\, BetMG
+ M +115\, Bovada +115\, PointsBet +115\, DraftKings +114 and 4 more.\nFull 
+ breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ba7995c240-h2h-
+ Toronto-Maple-Leafs
 LOCATION:Scotiabank Arena\, Toronto
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ba7995c240-h2h-Toronto-
  Maple-Leafs
 CATEGORIES:NHL
-LAST-MODIFIED:20261219T203057Z
+LAST-MODIFIED:20261219T225233Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2788,7 +2783,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8b5e0f0f03-spreads-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261219T203057Z
+DTSTAMP:20261219T225233Z
 DTSTART:20261220T001000Z
 DTEND:20261220T031000Z
 SUMMARY:Columbus Blue Jackets +1.5 -235 at BetMGM · Low
@@ -2808,15 +2803,15 @@ DESCRIPTION:NHL · Los Angeles Kings @ Columbus Blue Jackets · Sat Dec 19\
  ckets rate -0.3 a game over 33 (15-18)\, Los Angeles Kings -0.2 over 32 (1
  4-18)\; last season 0 and -0.3 a game.\n- Columbus Blue Jackets trending: 
  last five -1.2 vs -0.6 on the season.\nVerdict: The game data lines up beh
- ind this side at this price.\nPrices: BetMGM -235\, theScore Bet -260\, ES
- PN BET -260\, Bovada -270\, Caesars -270 and 2 more.\nFull breakdown: http
+ ind this side at this price.\nPrices: BetMGM -235\, theScore Bet -260\, Bo
+ vada -260\, ESPN BET -260\, Caesars -275 and 2 more.\nFull breakdown: http
  s://ajur21.github.io/edgeline-ai/picks.html#8b5e0f0f03-spreads-Columbus-Bl
  ue-Jackets
 LOCATION:Nationwide Arena\, Columbus
 URL:https://ajur21.github.io/edgeline-ai/picks.html#8b5e0f0f03-spreads-Colu
  mbus-Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261219T203057Z
+LAST-MODIFIED:20261219T225233Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2827,7 +2822,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2718c7abe4-totals-Over@edgeline
-DTSTAMP:20261219T203057Z
+DTSTAMP:20261219T225233Z
 DTSTART:20261220T001000Z
 DTEND:20261220T031000Z
 SUMMARY:Over 5.5 -111 at BetOnline.ag · Low
@@ -2853,7 +2848,7 @@ DESCRIPTION:NHL · Dallas Stars @ Winnipeg Jets · Sat Dec 19\, 7:10 PM ET\
 LOCATION:Canada Life Centre\, Winnipeg
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2718c7abe4-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261219T203057Z
+LAST-MODIFIED:20261219T225233Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2864,7 +2859,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8da3d43eea-h2h-Los-Angeles-Lakers@edgeline
-DTSTAMP:20261219T203057Z
+DTSTAMP:20261219T225233Z
 DTSTART:20261220T021000Z
 DTEND:20261220T051000Z
 SUMMARY:Los Angeles Lakers ML +220 at BetRivers · Low
@@ -2881,21 +2876,22 @@ DESCRIPTION:NBA · Los Angeles Lakers @ Denver Nuggets · Sat Dec 19\, 9:10
  rts it:\n- Denver Nuggets rate +0.5 a game over 25 (14-11)\, Los Angeles L
  akers +4.5 over 27 (21-6)\; last season +5.1 and +1.8 a game.\n- Denver Nu
  ggets without Trevon Brazile (F)\, DaRon Holmes II (F)\, Bryce Hopkins (F)
-  (-1)\, out per the 3:30 PM ET official report.\nWhat could go wrong:\n- H
- ome edge +1.9 for Denver Nuggets.\n- Los Angeles Lakers are on the second 
- night of a back-to-back.\n- Los Angeles Lakers without Luka Doncic (G)\, B
- ronny James (G) (+4.2)\, out per the 3:30 PM ET official report.\n- Los An
- geles Lakers have Adou Thiero (F) questionable\, Matisse Thybulle (G) ques
- tionable per the 3:30 PM ET official report.\n- Projected margin -2.5 for 
- Los Angeles Lakers.\nVerdict: More working against this one than for it\; 
- size down.\nPrices: BetRivers +220\, Unibet +220\, PointsBet +220\, DraftK
- ings +217\, FanDuel +215 and 6 more.\nFull breakdown: https://ajur21.githu
- b.io/edgeline-ai/picks.html#8da3d43eea-h2h-Los-Angeles-Lakers
+  (-1)\, out per the 3:30 PM ET official report.\n- A better price is avail
+ able now: +245 at Unibet.\nWhat could go wrong:\n- Home edge +1.9 for Denv
+ er Nuggets.\n- Los Angeles Lakers are on the second night of a back-to-bac
+ k.\n- Los Angeles Lakers without Luka Doncic (G)\, Bronny James (G) (+4.2)
+ \, out per the 3:30 PM ET official report.\n- Los Angeles Lakers have Adou
+  Thiero (F) questionable\, Matisse Thybulle (G) questionable per the 3:30 
+ PM ET official report.\n- Projected margin -2.5 for Los Angeles Lakers.\nV
+ erdict: More working against this one than for it\; size down.\nPrices: Un
+ ibet +245\, BetMGM +220\, BetRivers +220\, PointsBet +220\, DraftKings +21
+ 7 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.
+ html#8da3d43eea-h2h-Los-Angeles-Lakers
 LOCATION:Ball Arena\, Denver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#8da3d43eea-h2h-Los-Ange
  les-Lakers
 CATEGORIES:NBA
-LAST-MODIFIED:20261219T203057Z
+LAST-MODIFIED:20261219T225233Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2906,7 +2902,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f804559f7a-totals-Under@edgeline
-DTSTAMP:20261219T203057Z
+DTSTAMP:20261219T225233Z
 DTSTART:20261220T031000Z
 DTEND:20261220T061000Z
 SUMMARY:Under 6.5 +121 at BetOnline.ag · Low
@@ -2924,13 +2920,13 @@ DESCRIPTION:NHL · San Jose Sharks @ Vancouver Canucks · Sat Dec 19\, 10:1
  upper body\; Jake DeBrusk (LW)\, upper body\; Zeev Buium (D)\, lower body 
  and 6 more. Fewer healthy scorers leans under.\nWhat could go wrong:\n- Pr
  ojected total 6.5 against 6.5.\nVerdict: The game data lines up behind thi
- s side at this price.\nPrices: BetOnline.ag +121\, Caesars +118\, Bovada +
- 117\, theScore Bet +115\, ESPN BET +115 and 6 more.\nFull breakdown: https
+ s side at this price.\nPrices: BetOnline.ag +121\, Caesars +120\, theScore
+  Bet +115\, Bovada +115\, ESPN BET +115 and 6 more.\nFull breakdown: https
  ://ajur21.github.io/edgeline-ai/picks.html#f804559f7a-totals-Under
 LOCATION:Rogers Arena\, Vancouver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#f804559f7a-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261219T203057Z
+LAST-MODIFIED:20261219T225233Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
