@@ -84787,8 +84787,8 @@
    "Edge 16.9 points over the price, 8.5 past its bar of 8.4",
    "Market reference 8.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-18T20:31:28.009Z",
   "availability": null,
   "current": {
@@ -84973,7 +84973,30 @@
      "fair": 0.0809
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "1-2",
+  "finalScore": {
+   "home": 2,
+   "away": 1
+  },
+  "gradedAt": "2026-12-19T19:01:45.048Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401879199",
+   "line": null,
+   "odds": 1100,
+   "fair": 0.0794,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 1000,
+    "fair": 0.0854
+   },
+   "samples": 2
+  },
+  "clv": -0.0115,
+  "lineMove": null
  },
  {
   "key": "6a21bda9a4928a268d1cf1c325cc4c2e|totals|Under|3",
@@ -85323,8 +85346,8 @@
    "Edge 7.6 points over the price, 2.2 past its bar of 5.4",
    "Market reference 50.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-18T20:31:28.009Z",
   "availability": null,
   "current": {
@@ -85471,7 +85494,30 @@
     "Records: Newcastle United 6-4-5 · Brentford 6-7-2 · Gtech Community Stadium, Brentford."
    ],
    "verdict": "The game data lines up behind this side at this price."
-  }
+  },
+  "result": "Loss",
+  "score": "4-1",
+  "finalScore": {
+   "home": 1,
+   "away": 4
+  },
+  "gradedAt": "2026-12-19T19:01:45.048Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401879203",
+   "line": 2.5,
+   "odds": 130,
+   "fair": null,
+   "moved": "toward",
+   "open": {
+    "line": 3.5,
+    "odds": -160,
+    "fair": 0.5695
+   },
+   "samples": 1
+  },
+  "clv": null,
+  "lineMove": "toward"
  },
  {
   "key": "f8d1f260b9ff6b176b16106428da0105|h2h|Boston Celtics|null",
@@ -86076,15 +86122,15 @@
   "odds": 118,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 124,
+   "DraftKings": 114,
    "BetOnline.ag": 116,
-   "BetMGM": 125,
+   "BetMGM": 115,
    "BetRivers": 112,
-   "FanDuel": 118,
-   "Caesars": 120,
-   "ESPN BET": 125,
-   "Bovada": 130,
-   "PointsBet": 120
+   "FanDuel": 112,
+   "Caesars": 110,
+   "ESPN BET": 115,
+   "Bovada": 117,
+   "PointsBet": 115
   },
   "books": 6,
   "anchor": "Pinnacle",
@@ -86364,8 +86410,8 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -218,
-      "away": 180
+      "home": -225,
+      "away": 185
      },
      "total": 6.5,
      "totalOdds": {
@@ -86373,8 +86419,8 @@
       "under": -130
      },
      "ml": {
-      "home": 124,
-      "away": -148
+      "home": 114,
+      "away": -135
      },
      "draw": null
     },
@@ -86409,6 +86455,12 @@
     "line": null,
     "odds": 124,
     "fair": 0.4279
+   },
+   {
+    "at": "2026-12-19T19:01:45.048Z",
+    "line": null,
+    "odds": 114,
+    "fair": 0.4486
    }
   ],
   "dk": {
@@ -86420,11 +86472,11 @@
    },
    "now": {
     "line": null,
-    "odds": 124,
-    "fair": 0.42794036443953615
+    "odds": 114,
+    "fair": 0.448558885283451
    },
-   "moved": "away",
-   "label": "DraftKings opened +114, now +124"
+   "moved": null,
+   "label": "DraftKings opened +114, now +114"
   },
   "mkt": {
    "book": "Market consensus",
@@ -86435,10 +86487,10 @@
    },
    "now": {
     "line": null,
-    "odds": 134
+    "odds": 124
    },
-   "moved": "away",
-   "label": "The market (7 books) opened +130, now +134"
+   "moved": "toward",
+   "label": "The market (7 books) opened +130, now +124"
   },
   "breakdown": {
    "tier": "Lean",
@@ -86450,8 +86502,7 @@
     "Tampa Bay Lightning without Emil Lilleberg (D), Brandon Hagel (LW), Pontus Holmberg (RW) and 1 more (+0.5).",
     "Tampa Bay Lightning have Andrei Vasilevskiy (G) listed day-to-day or questionable.",
     "Projected margin +0.2 for Toronto Maple Leafs.",
-    "A better price is now available: +130 at BetRivers.",
-    "A better price is available now: +130 at Bovada."
+    "A better price is now available: +130 at BetRivers."
    ],
    "risks": [
     "Toronto Maple Leafs rate -0.3 a game over 36 (12-24), Tampa Bay Lightning +0.1 over 34 (19-15); last season -0.6 and +0.7 a game.",
@@ -86460,8 +86511,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 44.2% (-1.7 points against the best price). For reference only.",
     "Market: the sharp line has moved away since it was logged (44.2% → 42.0%).",
-    "Market: DraftKings opened +114, now +124, moving against this side since the open.",
-    "Market: The market (7 books) opened +130, now +134, the consensus moving against this side since the open.",
+    "Market: The market (7 books) opened +130, now +124, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Leafs Anthony Stolarz · Lightning Andrei Vasilevskiy.",
     "Records: Tampa Bay Lightning 19-11-4 · Toronto Maple Leafs 12-18-6 · Scotiabank Arena, Toronto."
@@ -86472,27 +86522,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "N7PxiGOvVFZ9I6ti8Lg4",
-   "at": "2026-12-19T14:06:32.884Z",
+   "at": "2026-12-19T19:01:45.048Z",
    "books": {
-    "DraftKings": 124,
-    "Caesars": 120,
-    "BetMGM": 125,
-    "FanDuel": 118,
-    "ESPN BET": 125,
-    "Bovada": 130,
-    "PointsBet": 120
+    "DraftKings": 114,
+    "Caesars": 110,
+    "BetMGM": 115,
+    "FanDuel": 112,
+    "ESPN BET": 115,
+    "Bovada": 117,
+    "PointsBet": 115
    },
    "n": 7,
    "best": {
     "book": "Bovada",
-    "odds": 130
+    "odds": 117
    },
-   "fair": 0.4299,
+   "fair": 0.4481,
    "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 134,
-    "fair": 0.4274,
+    "odds": 124,
+    "fair": 0.4464,
     "sameLine": true
    },
    "open": {
@@ -86501,12 +86551,12 @@
    },
    "now": {
     "line": null,
-    "odds": 134
+    "odds": 124
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-19T14:06:32.884Z",
+  "pricesAt": "2026-12-19T19:01:45.048Z",
   "sgoHistory": [
    {
     "at": "2026-12-18T20:31:28.009Z",
@@ -86524,6 +86574,15 @@
     "line": null,
     "odds": 134,
     "best": 130,
+    "n": 7
+   },
+   {
+    "at": "2026-12-19T19:01:45.048Z",
+    "fair": 0.4481,
+    "vendorFair": 0.4464,
+    "line": null,
+    "odds": 124,
+    "best": 117,
     "n": 7
    }
   ],
@@ -86572,16 +86631,16 @@
   "odds": -111,
   "book": "BetOnline.ag",
   "prices": {
-   "DraftKings": -118,
+   "DraftKings": -122,
    "BetOnline.ag": -111,
    "BetMGM": -120,
    "BetRivers": -115,
-   "FanDuel": -120,
-   "Caesars": -113,
-   "Unibet": -116,
-   "ESPN BET": -120,
-   "Bovada": -117,
-   "PointsBet": -120
+   "FanDuel": -124,
+   "Caesars": -122,
+   "Unibet": -123,
+   "ESPN BET": -125,
+   "Bovada": -122,
+   "PointsBet": -125
   },
   "books": 6,
   "anchor": "Pinnacle",
@@ -86788,12 +86847,12 @@
      },
      "total": 5.5,
      "totalOdds": {
-      "over": -118,
-      "under": -102
+      "over": -122,
+      "under": 102
      },
      "ml": {
-      "home": 120,
-      "away": -142
+      "home": 130,
+      "away": -155
      },
      "draw": null
     },
@@ -86828,6 +86887,12 @@
     "line": 5.5,
     "odds": -118,
     "fair": 0.5174
+   },
+   {
+    "at": "2026-12-19T19:01:45.048Z",
+    "line": 5.5,
+    "odds": -122,
+    "fair": 0.5261
    }
   ],
   "dk": {
@@ -86839,25 +86904,25 @@
    },
    "now": {
     "line": 5.5,
-    "odds": -118,
-    "fair": 0.5173641257162701
+    "odds": -122,
+    "fair": 0.5260865852617197
    },
    "moved": "toward",
-   "label": "DraftKings opened 5.5 (-115), now 5.5 (-118)"
+   "label": "DraftKings opened 5.5 (-115), now 5.5 (-122)"
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 8,
+   "n": 7,
    "open": {
     "line": 5.5,
     "odds": -106
    },
    "now": {
     "line": 6,
-    "odds": 116
+    "odds": 112
    },
    "moved": "toward",
-   "label": "The market (8 books) opened 5.5 (-106), now 6 (+116)"
+   "label": "The market (7 books) opened 5.5 (-106), now 6 (+112)"
   },
   "breakdown": {
    "tier": "Lean",
@@ -86873,8 +86938,8 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 50.9% (-1.7 points against the best price). For reference only.",
     "Market: the sharp line has moved toward this side since it was logged (50.9% → 52.6%).",
-    "Market: DraftKings opened 5.5 (-115), now 5.5 (-118), moving toward this side since the open.",
-    "Market: The market (8 books) opened 5.5 (-106), now 6 (+116), the consensus moving toward this side since the open.",
+    "Market: DraftKings opened 5.5 (-115), now 5.5 (-122), moving toward this side since the open.",
+    "Market: The market (7 books) opened 5.5 (-106), now 6 (+112), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Jets Stuart Skinner · Stars Jake Oettinger.",
     "Records: Dallas Stars 20-11-2 · Winnipeg Jets 17-14-5 · Canada Life Centre, Winnipeg."
@@ -86885,28 +86950,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "eM7NnyTy20xsdaxYgfWd",
-   "at": "2026-12-19T14:06:32.884Z",
+   "at": "2026-12-19T19:01:45.048Z",
    "books": {
-    "DraftKings": -118,
-    "Caesars": -113,
-    "BetMGM": -120,
-    "Unibet": -116,
-    "FanDuel": -120,
-    "ESPN BET": -120,
-    "Bovada": -117,
-    "PointsBet": -120
+    "DraftKings": -122,
+    "Caesars": -122,
+    "Unibet": -123,
+    "FanDuel": -124,
+    "ESPN BET": -125,
+    "Bovada": -122,
+    "PointsBet": -125
    },
-   "n": 8,
+   "n": 7,
    "best": {
-    "book": "Caesars",
-    "odds": -113
+    "book": "DraftKings",
+    "odds": -122
    },
-   "fair": 0.5171,
-   "fairBooks": 8,
+   "fair": 0.5283,
+   "fairBooks": 7,
    "vendor": {
     "line": 6,
-    "odds": 116,
-    "fair": 0.463,
+    "odds": 112,
+    "fair": 0.4717,
     "sameLine": false
    },
    "open": {
@@ -86915,12 +86979,12 @@
    },
    "now": {
     "line": 6,
-    "odds": 116
+    "odds": 112
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-19T14:06:32.884Z",
+  "pricesAt": "2026-12-19T19:01:45.048Z",
   "sgoHistory": [
    {
     "at": "2026-12-18T20:31:28.009Z",
@@ -86939,6 +87003,15 @@
     "odds": 116,
     "best": -113,
     "n": 8
+   },
+   {
+    "at": "2026-12-19T19:01:45.048Z",
+    "fair": 0.5283,
+    "vendorFair": 0.4717,
+    "line": 6,
+    "odds": 112,
+    "best": -122,
+    "n": 7
    }
   ],
   "movement": {
@@ -87045,8 +87118,8 @@
    "Edge 5.8 points over the price, 0.4 past its bar of 5.4",
    "Market reference 48.5%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.98,
   "loggedAt": "2026-12-18T20:31:28.009Z",
   "availability": null,
   "current": {
@@ -87222,7 +87295,30 @@
      "fair": 0.5
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "1-1",
+  "finalScore": {
+   "home": 1,
+   "away": 1
+  },
+  "gradedAt": "2026-12-19T19:01:45.048Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401878740",
+   "line": 3.5,
+   "odds": -160,
+   "fair": null,
+   "moved": "away",
+   "open": {
+    "line": 2.5,
+    "odds": 130,
+    "fair": 0.4035
+   },
+   "samples": 2
+  },
+  "clv": null,
+  "lineMove": "away"
  },
  {
   "key": "62a071dd8ec7c330800083b0cec9f74c|totals|Under|3.5",
@@ -87376,8 +87472,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -110,
-      "away": -130
+      "home": -105,
+      "away": -135
      },
      "total": 3.5,
      "totalOdds": {
@@ -87385,7 +87481,7 @@
       "under": -140
      },
      "ml": {
-      "home": -270,
+      "home": -260,
       "away": 600
      },
      "draw": 450
@@ -87533,8 +87629,8 @@
    "Edge 10.4 points over the price, 5.3 past its bar of 5.1",
    "Market reference 53.5%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.78,
   "loggedAt": "2026-12-19T14:06:32.884Z",
   "availability": null,
   "current": {
@@ -87677,7 +87773,30 @@
    "verdict": "The game data lines up behind this side at this price."
   },
   "potd": "2026-12-19",
-  "potdAt": "2026-12-19T14:08:43.446Z"
+  "potdAt": "2026-12-19T14:08:43.446Z",
+  "result": "Win",
+  "score": "0-3",
+  "finalScore": {
+   "home": 3,
+   "away": 0
+  },
+  "gradedAt": "2026-12-19T19:01:45.048Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401879201",
+   "line": 2.5,
+   "odds": 135,
+   "fair": null,
+   "moved": "toward",
+   "open": {
+    "line": 2.5,
+    "odds": -110,
+    "fair": 0.4853
+   },
+   "samples": 1
+  },
+  "clv": null,
+  "lineMove": "toward"
  },
  {
   "key": "d77966ec6ba0c8de6c15541c939b1485|totals|Over|2.5",
@@ -87832,8 +87951,8 @@
     "now": {
      "spread": -0.5,
      "spreadOdds": {
-      "home": 120,
-      "away": -170
+      "home": 125,
+      "away": -175
      },
      "total": 2.5,
      "totalOdds": {
@@ -87841,8 +87960,8 @@
       "under": -125
      },
      "ml": {
-      "home": 135,
-      "away": 210
+      "home": 140,
+      "away": 205
      },
      "draw": 235
     },
@@ -88159,15 +88278,15 @@
   "prices": {
    "DraftKings": 114,
    "BetOnline.ag": 121,
-   "BetMGM": 115,
+   "BetMGM": 110,
    "BetRivers": 110,
    "FanDuel": 110,
    "theScore Bet": 115,
    "Bovada": 115,
-   "Caesars": 111,
+   "Caesars": 118,
    "Unibet": -116,
    "ESPN BET": 115,
-   "PointsBet": 110
+   "PointsBet": 115
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -88478,10 +88597,10 @@
    },
    "now": {
     "line": 7,
-    "odds": -135
+    "odds": -129
    },
    "moved": "away",
-   "label": "The market (8 books) opened 6.5 (+100), now 7 (-135)"
+   "label": "The market (8 books) opened 6.5 (+100), now 7 (-129)"
   },
   "breakdown": {
    "tier": "Lean",
@@ -88497,7 +88616,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 45.1% (-0.1 points against the best price). For reference only.",
     "Market: DraftKings opened 6.5 (+110), now 6.5 (+114), moving against this side since the open.",
-    "Market: The market (8 books) opened 6.5 (+100), now 7 (-135), the consensus moving against this side since the open.",
+    "Market: The market (8 books) opened 6.5 (+100), now 7 (-129), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Canucks Leevi Merilainen · Sharks Yaroslav Askarov.",
     "Records: San Jose Sharks 17-18-3 · Vancouver Canucks 7-28-2 · Rogers Arena, Vancouver."
@@ -88508,28 +88627,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "qX8gpkP893U1tdKDXNoh",
-   "at": "2026-12-19T14:06:32.884Z",
+   "at": "2026-12-19T19:01:45.048Z",
    "books": {
     "DraftKings": 114,
-    "Caesars": 111,
-    "BetMGM": 115,
+    "Caesars": 118,
+    "BetMGM": 110,
     "Unibet": -116,
     "FanDuel": 110,
     "ESPN BET": 115,
     "Bovada": 115,
-    "PointsBet": 110
+    "PointsBet": 115
    },
    "n": 8,
    "best": {
-    "book": "BetMGM",
-    "odds": 115
+    "book": "Caesars",
+    "odds": 118
    },
-   "fair": 0.4581,
+   "fair": 0.4563,
    "fairBooks": 8,
    "vendor": {
     "line": 7,
-    "odds": -135,
-    "fair": 0.5745,
+    "odds": -129,
+    "fair": 0.5633,
     "sameLine": false
    },
    "open": {
@@ -88538,12 +88657,12 @@
    },
    "now": {
     "line": 7,
-    "odds": -135
+    "odds": -129
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-19T14:06:32.884Z",
+  "pricesAt": "2026-12-19T19:01:45.048Z",
   "sgoHistory": [
    {
     "at": "2026-12-19T14:06:32.884Z",
@@ -88552,6 +88671,15 @@
     "line": 7,
     "odds": -135,
     "best": 115,
+    "n": 8
+   },
+   {
+    "at": "2026-12-19T19:01:45.048Z",
+    "fair": 0.4563,
+    "vendorFair": 0.5633,
+    "line": 7,
+    "odds": -129,
+    "best": 118,
     "n": 8
    }
   ]

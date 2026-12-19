@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-19",
   "windowDays": 30,
   "record": {
-    "wins": 71,
-    "losses": 61,
+    "wins": 73,
+    "losses": 63,
     "pushes": 1
   },
-  "units": 31.43,
-  "roi": 23.6,
+  "units": 31.19,
+  "roi": 22.8,
   "avgEdge": 8.1,
-  "graded": 133,
+  "graded": 137,
   "daily": [
     {
       "date": "2026-11-19",
@@ -129,6 +129,10 @@ window.PERF_DATA = {
     {
       "date": "2026-12-18",
       "units": 31.43
+    },
+    {
+      "date": "2026-12-19",
+      "units": 31.19
     }
   ],
   "bySport": [
@@ -139,8 +143,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 26.24,
-      "record": "19-14"
+      "units": 26,
+      "record": "21-16"
     },
     {
       "sport": "NFL",
@@ -154,6 +158,66 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-19",
+      "sport": "Soccer",
+      "event": "Leeds United vs. Fulham",
+      "pick": "Over 2 goals",
+      "odds": -128,
+      "result": "Win",
+      "units": 0.78,
+      "clv": null,
+      "closeOdds": 135,
+      "closeLine": 2.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "toward",
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-19",
+      "sport": "Soccer",
+      "event": "Bournemouth vs. Coventry City",
+      "pick": "Under 3 goals",
+      "odds": -102,
+      "result": "Win",
+      "units": 0.98,
+      "clv": null,
+      "closeOdds": -160,
+      "closeLine": 3.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-19",
+      "sport": "Soccer",
+      "event": "Manchester City vs. Hull City",
+      "pick": "Hull City ML",
+      "odds": 1000,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0115,
+      "closeOdds": 1100,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-19",
+      "sport": "Soccer",
+      "event": "Brentford vs. Newcastle United",
+      "pick": "Under 3 goals",
+      "odds": -108,
+      "result": "Loss",
+      "units": -1,
+      "clv": null,
+      "closeOdds": 130,
+      "closeLine": 2.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "toward",
+      "basis": "game"
+    },
     {
       "date": "2026-12-18",
       "sport": "NHL",
@@ -269,66 +333,6 @@ window.PERF_DATA = {
       "units": -1,
       "clv": -0.0231,
       "closeOdds": 160,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-17",
-      "sport": "NHL",
-      "event": "Calgary Flames @ Tampa Bay Lightning",
-      "pick": "Calgary Flames +1.5",
-      "odds": -130,
-      "result": "Win",
-      "units": 0.77,
-      "clv": -0.0544,
-      "closeOdds": -115,
-      "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-16",
-      "sport": "NHL",
-      "event": "San Jose Sharks @ Vegas Golden Knights",
-      "pick": "Under 6.5",
-      "odds": 114,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0187,
-      "closeOdds": 114,
-      "closeLine": 6.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-16",
-      "sport": "NHL",
-      "event": "Vancouver Canucks @ Anaheim Ducks",
-      "pick": "Under 6.5",
-      "odds": 134,
-      "result": "Win",
-      "units": 1.34,
-      "clv": 0.0005,
-      "closeOdds": 124,
-      "closeLine": 6.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-16",
-      "sport": "NHL",
-      "event": "New York Islanders @ Colorado Avalanche",
-      "pick": "New York Islanders ML",
-      "odds": 220,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0175,
-      "closeOdds": 225,
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
@@ -629,16 +633,33 @@ window.PERF_DATA = {
       "wins": 4,
       "losses": 0,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-19",
+      "units": -0.24,
+      "wins": 2,
+      "losses": 2,
+      "pushes": 0
     }
   ],
   "potd": {
-    "wins": 17,
+    "wins": 18,
     "losses": 11,
     "pushes": 0,
-    "units": 1.58,
-    "n": 28,
+    "units": 2.36,
+    "n": 29,
     "props": 11,
     "recent": [
+      {
+        "date": "2026-12-19",
+        "kind": "lean",
+        "sport": "Soccer",
+        "event": "Leeds United vs. Fulham",
+        "pick": "Over 2 goals",
+        "odds": -128,
+        "result": "Win",
+        "units": 0.78
+      },
       {
         "date": "2026-12-18",
         "kind": "lean",
@@ -728,16 +749,6 @@ window.PERF_DATA = {
         "odds": -400,
         "result": "Loss",
         "units": -1
-      },
-      {
-        "date": "2026-12-09",
-        "kind": "lean",
-        "sport": "NHL",
-        "event": "Detroit Red Wings @ New Jersey Devils",
-        "pick": "Over 6",
-        "odds": 107,
-        "result": "Win",
-        "units": 1.07
       }
     ]
   },
@@ -749,25 +760,25 @@ window.PERF_DATA = {
     "n": 27
   },
   "clv": {
-    "n": 118,
-    "avg": -1.05,
+    "n": 119,
+    "avg": -1.06,
     "beat": 39,
-    "beatPct": 33.1,
-    "graded": 133,
-    "lineToward": 3,
-    "lineAway": 12,
-    "espnCloses": 133,
+    "beatPct": 32.8,
+    "graded": 137,
+    "lineToward": 5,
+    "lineAway": 13,
+    "espnCloses": 137,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 71,
-      "losses": 61,
+      "wins": 73,
+      "losses": 63,
       "pushes": 1,
-      "units": 31.43,
-      "n": 133,
-      "roi": 23.6,
-      "pending": 11,
+      "units": 31.19,
+      "n": 137,
+      "roi": 22.8,
+      "pending": 7,
       "since": "2026-11-05"
     },
     "price": {
