@@ -7,12 +7,12 @@ window.PERF_DATA = {
   "record": {
     "wins": 73,
     "losses": 63,
-    "pushes": 1
+    "pushes": 2
   },
   "units": 31.19,
-  "roi": 22.8,
-  "avgEdge": 8.1,
-  "graded": 137,
+  "roi": 22.6,
+  "avgEdge": 8.2,
+  "graded": 138,
   "daily": [
     {
       "date": "2026-11-19",
@@ -158,6 +158,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-19",
+      "sport": "Soccer",
+      "event": "Liverpool vs. Tottenham Hotspur",
+      "pick": "Under 3 goals",
+      "odds": -110,
+      "result": "Push",
+      "units": 0,
+      "clv": null,
+      "closeOdds": -130,
+      "closeLine": 3.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
     {
       "date": "2026-12-19",
       "sport": "Soccer",
@@ -318,21 +333,6 @@ window.PERF_DATA = {
       "units": -1,
       "clv": 0.0072,
       "closeOdds": 250,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-17",
-      "sport": "NHL",
-      "event": "Seattle Kraken @ Columbus Blue Jackets",
-      "pick": "Seattle Kraken ML",
-      "odds": 155,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0231,
-      "closeOdds": 160,
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
@@ -639,7 +639,7 @@ window.PERF_DATA = {
       "units": -0.24,
       "wins": 2,
       "losses": 2,
-      "pushes": 0
+      "pushes": 1
     }
   ],
   "potd": {
@@ -753,32 +753,32 @@ window.PERF_DATA = {
     ]
   },
   "parlays": {
-    "wins": 10,
+    "wins": 11,
     "losses": 17,
     "pushes": 0,
-    "units": 10.34,
-    "n": 27
+    "units": 11.12,
+    "n": 28
   },
   "clv": {
     "n": 119,
     "avg": -1.06,
     "beat": 39,
     "beatPct": 32.8,
-    "graded": 137,
+    "graded": 138,
     "lineToward": 5,
-    "lineAway": 13,
-    "espnCloses": 137,
+    "lineAway": 14,
+    "espnCloses": 138,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 73,
       "losses": 63,
-      "pushes": 1,
+      "pushes": 2,
       "units": 31.19,
-      "n": 137,
-      "roi": 22.8,
-      "pending": 7,
+      "n": 138,
+      "roi": 22.6,
+      "pending": 15,
       "since": "2026-11-05"
     },
     "price": {
