@@ -5,9 +5,17 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 04:31:44 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:31:11 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Graded: Carolina Hurricanes ML -120 · Won +0.83u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">2f98258521-h2h-Carolina-Hurricanes#graded</guid>
+<pubDate>Sat, 19 Dec 2026 10:31:11 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Carolina Hurricanes @ Colorado Avalanche · Fri Dec 18, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Carolina Hurricanes ML at -120 (BetRivers). Won +0.83u.&lt;/p&gt;&lt;p&gt;Final: 4-3&lt;/p&gt;&lt;p&gt;Closing line value: -1.3 pts (closed -125, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Seattle Kraken +1.5 -154 · Won +0.65u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -89,14 +97,6 @@
 <description>&lt;p&gt;NHL · Dallas Stars @ Winnipeg Jets · Sat Dec 19, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -111 (BetOnline.ag). Our probability 56.7% from game data, the price implies 52.6%, edge +4.1 pts, EV +7.8% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 56.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.2). BetOnline.ag offers -111, which implies only 52.6%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.1. Not graded against other books' prices; for reference the market makes it 50.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 6.3 a game in Winnipeg Jets's games, 5.7 in Dallas Stars's (league average 6.3).&lt;/li&gt;&lt;li&gt;Projected total 6.2 against 5.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Scorers out: Dylan DeMelo (D), lower body; Radek Faksa (C), lower body; Matt Duchene (C), abdomen and 1 more. Fewer healthy scorers leans under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag -111, DraftKings -112, Caesars -113, BetMGM -115, BetRivers -115 and 2 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#2718c7abe4-totals-Over&lt;/p&gt;</description>
 </item>
 <item>
-<title>Parlay lean of the day: 2 legs +208 at theScore Bet</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
-<guid isPermaLink="false">parlay-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 14:09:54 GMT</pubDate>
-<category>Parlay</category>
-<description>&lt;p&gt;All legs priced at theScore Bet. Fair 38.6%, implied 32.5%, EV +18.8% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Seattle Kraken +1.5 -155 · Seattle Kraken @ Pittsburgh Penguins&lt;/li&gt;&lt;li&gt;NHL: Over 5.5 -115 · Chicago Blackhawks @ Ottawa Senators&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Result: Won +2.08u&lt;/p&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
-</item>
-<item>
 <title>Graded: Over 5.5 -104 · Won +0.96u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
 <guid isPermaLink="false">3c423eb328-totals-Over#graded</guid>
@@ -135,14 +135,6 @@
 <pubDate>Fri, 18 Dec 2026 04:40:08 GMT</pubDate>
 <category>NBA</category>
 <description>&lt;p&gt;NBA · Dallas Mavericks @ Philadelphia 76ers · Thu Dec 17, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Dallas Mavericks ML at +274 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 108-111&lt;/p&gt;&lt;p&gt;Closing line value: +0.7 pts (closed +250, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>NHL: Carolina Hurricanes ML -120 at BetRivers (Medium, +8.8 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#2f98258521-h2h-Carolina-Hurricanes</link>
-<guid isPermaLink="false">2f98258521-h2h-Carolina-Hurricanes</guid>
-<pubDate>Thu, 17 Dec 2026 20:31:05 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Carolina Hurricanes @ Colorado Avalanche · Fri Dec 18, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Carolina Hurricanes ML at -120 (BetRivers). Our probability 63.3% from game data, the price implies 54.5%, edge +8.8 pts, EV +16.1% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 63.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.8 for the home side). BetRivers offers -120, which implies only 54.5%. Its bar is 6.3 points: the model's own margin of error on this side, with 33 games behind the thinner team (±0.4 goals on the margin). It clears it by 2.4. Not graded against other books' prices; for reference the market makes it 53.2%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Colorado Avalanche rate +0.6 a game over 34 (21-13), Carolina Hurricanes +1.1 over 33 (26-7); last season +1.2 and +0.7 a game.&lt;/li&gt;&lt;li&gt;Colorado Avalanche trending: last five -0.6 vs +1.1 on the season.&lt;/li&gt;&lt;li&gt;Carolina Hurricanes trending: last five +3.4 vs +2.1 on the season.&lt;/li&gt;&lt;li&gt;Carolina Hurricanes are rested (3 days).&lt;/li&gt;&lt;li&gt;Colorado Avalanche without Mackenzie Blackwood (G), Logan O'Connor (RW), Nathan MacKinnon (C) and 1 more (-0.5).&lt;/li&gt;&lt;li&gt;Projected margin +0.8 for Carolina Hurricanes.&lt;/li&gt;&lt;li&gt;A better price is available now: -118 at Caesars.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +0.2 for Colorado Avalanche.&lt;/li&gt;&lt;li&gt;At current prices our edge is 3.9 points, under its bar of 6.5 points; the pick stays posted and is graded at the price it was posted at.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: FanDuel -118, Caesars -118, DraftKings -120, BetMGM -120, BetRivers -120 and 5 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#2f98258521-h2h-Carolina-Hurricanes&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Under 6.5 +114 · Lost -1.00u</title>
@@ -647,6 +639,14 @@
 <pubDate>Fri, 04 Dec 2026 09:34:09 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Buffalo Sabres @ Calgary Flames · Thu Dec 3, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Calgary Flames ML at +130 (Bovada). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 4-0&lt;/p&gt;&lt;p&gt;Closing line value: -1.8 pts (closed +130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Toronto Maple Leafs ML +133 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">235055b997-h2h-Toronto-Maple-Leafs#graded</guid>
+<pubDate>Fri, 04 Dec 2026 09:34:09 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Florida Panthers @ Toronto Maple Leafs · Thu Dec 3, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Toronto Maple Leafs ML at +133 (Bovada). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 2-1&lt;/p&gt;&lt;p&gt;Closing line value: -1.2 pts (closed +130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

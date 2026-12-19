@@ -3,506 +3,35 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-18T20:31:28.009Z",
-  "trackedAt": "2026-12-19T04:31:44.627Z",
-  "playOfDay": {
-    "id": "f8d1f260b9-h2h-Boston-Celtics",
-    "sport": "NBA",
-    "league": "NBA",
-    "sportKey": "basketball_nba",
-    "event": "Utah Jazz @ Boston Celtics",
-    "home": "Boston Celtics",
-    "away": "Utah Jazz",
-    "marketKey": "h2h",
-    "outcome": {
-      "name": "Boston Celtics",
-      "point": null
-    },
-    "commence": "2026-12-19T00:40:00Z",
-    "start": "Today 7:40 PM ET",
-    "market": "Moneyline",
-    "pick": "Boston Celtics ML",
-    "odds": -590,
-    "book": "FanDuel",
-    "prices": {
-      "FanDuel": -590,
-      "BetOnline.ag": -590,
-      "BetRivers": -715,
-      "theScore Bet": -700,
-      "DraftKings": -560,
-      "Bovada": -550,
-      "BetMGM": -550,
-      "PointsBet": -588,
-      "Unibet": -667,
-      "Caesars": -550,
-      "ESPN BET": -650
-    },
-    "pricesAt": "2026-12-18T23:27:57.839Z",
-    "books": 8,
-    "anchor": "Pinnacle",
-    "modelProb": 0.9162,
-    "ev": 0.0715,
-    "confidence": "Medium",
-    "basis": "game",
-    "model": {
-      "margin": 17.4,
-      "total": 220.4,
-      "sd": 14.3,
-      "sdTotal": 19,
-      "gp": 28,
-      "gpHome": 28,
-      "gpAway": 28,
-      "thin": false,
-      "parts": {
-        "ratingHome": 8.5,
-        "ratingAway": -5.9,
-        "lastHome": 7.7,
-        "lastAway": -8.4,
-        "homeEdge": 1.9,
-        "rest": 0,
-        "injuriesHome": -1.1,
-        "injuriesAway": 2.2,
-        "scoringOut": 0,
-        "pace": 220.4
-      },
-      "reasons": {
-        "for": [
-          "Boston Celtics rate +8.5 a game over 28 (20-8), Utah Jazz -5.9 over 28 (7-21); last season +7.7 and -8.4 a game",
-          "Boston Celtics trending: last five +14 vs +9.4 on the season",
-          "Home edge +1.9 for Boston Celtics",
-          "Utah Jazz without Josh Green (G), Darryn Peterson (G) (+2.2), out per the 3:30 PM ET official report",
-          "Projected margin +17.4 for Boston Celtics"
-        ],
-        "against": [
-          "Boston Celtics without Chris Cenac Jr. (F) (-1.1), out per the 3:30 PM ET official report",
-          "Boston Celtics have Payton Pritchard (G) questionable, Baylor Scheierman (G) questionable per the 3:30 PM ET official report"
-        ]
-      }
-    },
-    "marketFair": 0.8238,
-    "marketEdge": -0.0313,
-    "rationale": "Our probability is 91.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +17.4 for the home side). FanDuel offers -590, which implies only 85.5%. Its bar is 4.0 points: the model's own margin of error on this side, with 28 games behind the thinner team (±3.28 points on the margin). It clears it by 2.1. Not graded against other books' prices; for reference the market makes it 82.4%.",
-    "factors": [
-      "Best price -590 at FanDuel",
-      "Probability 91.6% from game data, not other books",
-      "Edge 6.1 points over the price, 2.1 past its bar of 4.0",
-      "Market reference 82.4%"
-    ],
-    "breakdown": {
-      "tier": "Medium",
-      "tierWhy": "Our probability for this side is 91.6%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 85.5%, so the edge is 6.1 points. Its bar is 4.0 points: the model's own margin of error on this side, with 28 games behind the thinner team (±3.28 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 2.1 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-      "price": "Our probability is 91.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +17.4 for the home side). FanDuel offers -590, which implies only 85.5%. Its bar is 4.0 points: the model's own margin of error on this side, with 28 games behind the thinner team (±3.28 points on the margin). It clears it by 2.1. Not graded against other books' prices; for reference the market makes it 82.4%.",
-      "support": [
-        "Boston Celtics rate +8.5 a game over 28 (20-8), Utah Jazz -5.9 over 28 (7-21); last season +7.7 and -8.4 a game.",
-        "Boston Celtics trending: last five +14 vs +9.4 on the season.",
-        "Home edge +1.9 for Boston Celtics.",
-        "Utah Jazz without Josh Green (G), Darryn Peterson (G) (+2.2), out per the 3:30 PM ET official report.",
-        "Projected margin +17.4 for Boston Celtics.",
-        "A better price is available now: -550 at Caesars."
-      ],
-      "risks": [
-        "Boston Celtics without Chris Cenac Jr. (F) (-1.1), out per the 3:30 PM ET official report.",
-        "Boston Celtics have Payton Pritchard (G) questionable, Baylor Scheierman (G) questionable per the 3:30 PM ET official report."
-      ],
-      "notes": [
-        "Where the market sits: Pinnacle's de-vigged price makes this side 82.4% (-3.1 points against the best price). For reference only.",
-        "Market: DraftKings opened -780, now -560, moving against this side since the open.",
-        "Market: The market (8 books) opened -263, now -449, the consensus moving toward this side since the open.",
-        "Indoor venue; weather is not a factor.",
-        "Records: Utah Jazz 7-21 · Boston Celtics 19-8 · TD Garden, Boston."
-      ],
-      "verdict": "The game data lines up behind this side at this price."
-    },
-    "context": {
-      "espnEventId": "401910136",
-      "venue": "TD Garden, Boston",
-      "indoor": true,
-      "records": {
-        "Boston Celtics": {
-          "overall": "19-8",
-          "home": "9-2",
-          "away": "10-6"
-        },
-        "Utah Jazz": {
-          "overall": "7-21",
-          "home": "3-12",
-          "away": "4-9"
-        }
-      },
-      "probables": {},
-      "injuries": {
-        "Boston Celtics": [
-          {
-            "name": "Baylor Scheierman",
-            "pos": "G",
-            "athleteId": "4593841",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593841.png",
-            "status": "Day-To-Day",
-            "type": "Rest",
-            "detail": "",
-            "returnDate": "2026-12-18",
-            "date": "2026-12-17T22:17Z",
-            "note": "Scheierman (rest) is listed as questionable for Friday's game against the Jazz."
-          },
-          {
-            "name": "Payton Pritchard",
-            "pos": "G",
-            "athleteId": "4066354",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png",
-            "status": "Out",
-            "type": "Personal",
-            "detail": "",
-            "returnDate": "2026-12-18",
-            "date": "2026-12-17T22:14Z",
-            "note": "Pritchard (personal) is listed as questionable ahead of Friday's game against Utah."
-          }
-        ],
-        "Utah Jazz": [
-          {
-            "name": "Darryn Peterson",
-            "pos": "G",
-            "athleteId": "5041955",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041955.png",
-            "status": "Out",
-            "type": "Groin",
-            "detail": "Strain",
-            "returnDate": "2026-12-23",
-            "date": "2026-12-15T17:32Z",
-            "note": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
-          },
-          {
-            "name": "Josh Green",
-            "pos": "G",
-            "athleteId": "4432811",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png",
-            "status": "Out",
-            "type": "Ankle",
-            "detail": "Sprain",
-            "returnDate": "2026-12-23",
-            "date": "2026-12-05T21:34Z",
-            "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
-          }
-        ]
-      },
-      "rest": {
-        "Boston Celtics": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-17",
-          "gamesLast7": 4
-        },
-        "Utah Jazz": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-17",
-          "gamesLast7": 3
-        }
-      },
-      "weather": null,
-      "broadcast": "NBA League Pass, KJZZ-TV, Jazz+",
-      "odds": {
-        "provider": "DraftKings",
-        "now": {
-          "spread": -11.5,
-          "spreadOdds": {
-            "home": -115,
-            "away": -106
-          },
-          "total": 224.5,
-          "totalOdds": {
-            "over": -110,
-            "under": -110
-          },
-          "ml": {
-            "home": -560,
-            "away": 420
-          },
-          "draw": null
-        },
-        "open": {
-          "spread": -13.5,
-          "spreadOdds": {
-            "home": -106,
-            "away": -114
-          },
-          "total": 221.5,
-          "totalOdds": {
-            "over": -106,
-            "under": -114
-          },
-          "ml": {
-            "home": -780,
-            "away": 544
-          },
-          "draw": null
-        }
-      }
-    },
-    "movement": null,
-    "dk": {
-      "book": "DraftKings",
-      "open": {
-        "line": null,
-        "odds": -780,
-        "fair": 0.850928310069115
-      },
-      "now": {
-        "line": null,
-        "odds": -560,
-        "fair": 0.8152295632698767
-      },
-      "moved": "away",
-      "label": "DraftKings opened -780, now -560"
-    },
-    "dkHistory": [
-      {
-        "at": "2026-12-18T20:31:28.009Z",
-        "line": null,
-        "odds": -610,
-        "fair": 0.8251
-      },
-      {
-        "at": "2026-12-18T23:27:57.839Z",
-        "line": null,
-        "odds": -560,
-        "fair": 0.8152
-      }
-    ],
-    "mkt": {
-      "book": "Market consensus",
-      "n": 8,
-      "open": {
-        "line": null,
-        "odds": -263
-      },
-      "now": {
-        "line": null,
-        "odds": -449
-      },
-      "moved": "toward",
-      "label": "The market (8 books) opened -263, now -449"
-    },
-    "sgo": {
-      "at": "2026-12-18T23:27:57.839Z",
-      "n": 8,
-      "best": {
-        "book": "Caesars",
-        "odds": -550
-      },
-      "fair": 0.8162,
-      "vendorFair": 0.8179,
-      "open": {
-        "line": null,
-        "odds": -263
-      },
-      "now": {
-        "line": null,
-        "odds": -449
-      }
-    },
-    "sgoHistory": [
-      {
-        "at": "2026-12-18T20:31:28.009Z",
-        "fair": 0.8253,
-        "vendorFair": 0.8267,
-        "line": null,
-        "odds": -477,
-        "best": -590,
-        "n": 8
-      },
-      {
-        "at": "2026-12-18T23:27:57.839Z",
-        "fair": 0.8162,
-        "vendorFair": 0.8179,
-        "line": null,
-        "odds": -449,
-        "best": -550,
-        "n": 8
-      }
-    ],
-    "status": "graded",
-    "started": true,
-    "result": "Win",
-    "units": 0.17,
-    "score": {
-      "home": 144,
-      "away": 129
-    },
-    "loggedAt": "2026-12-18T20:31:28.009Z",
-    "valueTo": -708,
-    "bar": 0.0399,
-    "past": 0.0212,
-    "barParts": {
-      "error": 0.0399,
-      "units": 3.28,
-      "unit": "points",
-      "gp": 28,
-      "floor": 0.03
-    },
-    "now": null,
-    "standing": null,
-    "availability": {
-      "changed": false,
-      "note": null,
-      "swing": null,
-      "changes": [],
-      "checkedAt": "2026-12-18T23:27:57.839Z",
-      "posted": {
-        "read": "2026-12-18T20:31:28.009Z",
-        "report": {
-          "source": "NBA official injury report",
-          "label": "3:30 PM ET",
-          "at": "2026-12-18T20:30:00.000Z",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_03_30PM.pdf"
-        },
-        "players": [
-          {
-            "side": "home",
-            "name": "Devin Carter",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Chris Cenac Jr.",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Dillon Mitchell",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Payton Pritchard",
-            "status": "Questionable",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Baylor Scheierman",
-            "status": "Questionable",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Amari Williams",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Jonas Aidoo",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Kobe Bufkin",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Josh Green",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Harrison Ingram",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Darryn Peterson",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-18T20:30:00.000Z"
-          }
-        ]
-      }
-    },
-    "kind": "lean",
-    "lockedAt": "2026-12-18T20:35:25.469Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-18",
-    "date": "2026-12-18",
-    "book": "theScore Bet",
-    "odds": 208,
-    "decimal": 3.0757,
-    "fairProb": 0.3863,
-    "ev": 0.1882,
-    "status": "graded",
-    "result": "Win",
-    "units": 2.08,
-    "lockedAt": "2026-12-18T14:09:54.259Z",
-    "legs": [
-      {
-        "id": "2e9eff2d6c-spreads-Seattle-Kraken",
-        "kind": "lean",
-        "pick": "Seattle Kraken +1.5",
-        "event": "Seattle Kraken @ Pittsburgh Penguins",
-        "sport": "NHL",
-        "price": -155,
-        "commence": "2026-12-19T00:10:00Z",
-        "started": true,
-        "result": "Win",
-        "void": false
-      },
-      {
-        "id": "13b9f369bd-totals-Over",
-        "kind": "lean",
-        "pick": "Over 5.5",
-        "event": "Chicago Blackhawks @ Ottawa Senators",
-        "sport": "NHL",
-        "price": -115,
-        "commence": "2026-12-18T18:10:00Z",
-        "started": true,
-        "result": "Win",
-        "void": false
-      }
-    ]
-  },
+  "trackedAt": "2026-12-19T10:31:11.418Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-18",
-    "lockAt": "2026-12-18T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-18T20:35:25.469Z",
+    "date": "2026-12-19",
+    "lockAt": "2026-12-19T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "kind": "lean",
-        "sport": "NHL",
-        "event": "Calgary Flames @ Tampa Bay Lightning",
-        "pick": "Calgary Flames +1.5",
-        "odds": -130,
+        "sport": "NBA",
+        "event": "Utah Jazz @ Boston Celtics",
+        "pick": "Boston Celtics ML",
+        "odds": -590,
         "status": "graded",
         "result": "Win",
-        "units": 0.77
+        "units": 0.17
       },
       "parlay": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "legs": 2,
-        "odds": 209,
+        "odds": 208,
         "status": "graded",
         "result": "Win",
-        "units": 2.09
+        "units": 2.08
       }
     }
   },
@@ -521,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-19T15:00:00Z",
-      "start": "Tomorrow 10:00 AM ET",
+      "start": "Today 10:00 AM ET",
       "market": "Moneyline",
       "pick": "Hull City ML",
       "odds": 1000,
@@ -656,19 +185,19 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -165,
-              "away": 120
+              "home": -175,
+              "away": 125
             },
             "total": 3.5,
             "totalOdds": {
-              "over": 110,
+              "over": 105,
               "under": -135
             },
             "ml": {
-              "home": -450,
+              "home": -500,
               "away": 1100
             },
-            "draw": 600
+            "draw": 650
           },
           "open": {
             "spread": -1.5,
@@ -700,7 +229,7 @@ window.PICKS_DATA = {
         "now": {
           "line": null,
           "odds": 1100,
-          "fair": 0.07979274611398963
+          "fair": 0.07936507936507936
         },
         "moved": "away",
         "label": "DraftKings opened +1000, now +1100"
@@ -762,7 +291,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-12-19T17:30:00Z",
-      "start": "Tomorrow 12:30 PM ET",
+      "start": "Today 12:30 PM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": -110,
@@ -827,7 +356,7 @@ window.PICKS_DATA = {
         "risks": [],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 50.6% (-1.8 points against the best price). For reference only.",
-          "Market: DraftKings opened 2.5 (+125), now 3.5 (-170), moving against this side since the open.",
+          "Market: DraftKings opened 2.5 (+125), now 3.5 (-150), moving against this side since the open.",
           "Weather at kickoff: Overcast, 46°F, wind 6 mph, 2% rain.",
           "Records: Tottenham Hotspur 5-5-5 · Liverpool 7-5-3 · Anfield, Liverpool."
         ],
@@ -882,17 +411,17 @@ window.PICKS_DATA = {
           "now": {
             "spread": -0.5,
             "spreadOdds": {
-              "home": -125,
-              "away": -110
+              "home": -120,
+              "away": -115
             },
             "total": 3.5,
             "totalOdds": {
-              "over": 135,
-              "under": -170
+              "over": 120,
+              "under": -150
             },
             "ml": {
-              "home": -115,
-              "away": 295
+              "home": -110,
+              "away": 285
             },
             "draw": 285
           },
@@ -925,11 +454,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 3.5,
-          "odds": -170,
-          "fair": 0.5967139656460044
+          "odds": -150,
+          "fair": 0.5689655172413793
         },
         "moved": "away",
-        "label": "DraftKings opened 2.5 (+125), now 3.5 (-170)"
+        "label": "DraftKings opened 2.5 (+125), now 3.5 (-150)"
       },
       "dkHistory": [
         {
@@ -943,6 +472,12 @@ window.PICKS_DATA = {
           "line": 3.5,
           "odds": -170,
           "fair": 0.5967
+        },
+        {
+          "at": "2026-12-19T10:31:11.418Z",
+          "line": 3.5,
+          "odds": -150,
+          "fair": 0.569
         }
       ],
       "mkt": null,
@@ -982,7 +517,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-20T00:10:00Z",
-      "start": "Tomorrow 7:10 PM ET",
+      "start": "Today 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Toronto Maple Leafs ML",
       "odds": 118,
@@ -1371,7 +906,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-12-19T12:30:00Z",
-      "start": "Tomorrow 7:30 AM ET",
+      "start": "Today 7:30 AM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": -108,
@@ -1491,8 +1026,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -0.5,
             "spreadOdds": {
-              "home": -115,
-              "away": -125
+              "home": -105,
+              "away": -130
             },
             "total": 2.5,
             "totalOdds": {
@@ -1500,10 +1035,10 @@ window.PICKS_DATA = {
               "under": 135
             },
             "ml": {
-              "home": -105,
-              "away": 260
+              "home": 105,
+              "away": 245
             },
-            "draw": 285
+            "draw": 270
           },
           "open": {
             "spread": -0.5,
@@ -1591,7 +1126,7 @@ window.PICKS_DATA = {
         "point": 3
       },
       "commence": "2026-12-19T15:00:00Z",
-      "start": "Tomorrow 10:00 AM ET",
+      "start": "Today 10:00 AM ET",
       "market": "Total",
       "pick": "Under 3 goals",
       "odds": -102,
@@ -1720,10 +1255,10 @@ window.PICKS_DATA = {
               "under": -170
             },
             "ml": {
-              "home": -250,
+              "home": -245,
               "away": 650
             },
-            "draw": 400
+            "draw": 390
           },
           "open": {
             "spread": -1.5,
@@ -1805,7 +1340,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2026-12-20T00:10:00Z",
-      "start": "Tomorrow 7:10 PM ET",
+      "start": "Today 7:10 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -111,
@@ -2126,7 +1661,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2026-12-18T18:10:00Z",
-      "start": "Today 1:10 PM ET",
+      "start": "Yesterday 1:10 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -115,
@@ -2506,7 +2041,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-19T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Puck line",
       "pick": "Seattle Kraken +1.5",
       "odds": -154,
@@ -2936,7 +2471,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-19T00:40:00Z",
-      "start": "Today 7:40 PM ET",
+      "start": "Yesterday 7:40 PM ET",
       "market": "Moneyline",
       "pick": "Boston Celtics ML",
       "odds": -590,
@@ -3368,7 +2903,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-19T02:10:00Z",
-      "start": "Today 9:10 PM ET",
+      "start": "Yesterday 9:10 PM ET",
       "market": "Moneyline",
       "pick": "Carolina Hurricanes ML",
       "odds": -120,
@@ -3727,11 +3262,14 @@ window.PICKS_DATA = {
           "n": 7
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.83,
+      "score": {
+        "home": 3,
+        "away": 4
+      },
       "loggedAt": "2026-12-17T20:31:05.683Z",
       "valueTo": -132,
       "bar": 0.0632,

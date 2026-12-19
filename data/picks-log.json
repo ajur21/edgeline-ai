@@ -82579,8 +82579,8 @@
    "Edge 8.8 points over the price, 2.4 past its bar of 6.3",
    "Market reference 53.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.83,
   "loggedAt": "2026-12-17T20:31:05.683Z",
   "availability": null,
   "current": {
@@ -82920,7 +82920,30 @@
      "fair": 0.5218
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "4-3",
+  "finalScore": {
+   "home": 3,
+   "away": 4
+  },
+  "gradedAt": "2026-12-19T10:31:11.418Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892959",
+   "line": null,
+   "odds": -125,
+   "fair": 0.5325,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -122,
+    "fair": 0.5261
+   },
+   "samples": 3
+  },
+  "clv": -0.013,
+  "lineMove": null
  },
  {
   "key": "13b9f369bd9bb3474c7e82785b930ab7|totals|Over|5.5",
@@ -84833,19 +84856,19 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -165,
-      "away": 120
+      "home": -175,
+      "away": 125
      },
      "total": 3.5,
      "totalOdds": {
-      "over": 110,
+      "over": 105,
       "under": -135
      },
      "ml": {
-      "home": -450,
+      "home": -500,
       "away": 1100
      },
-     "draw": 600
+     "draw": 650
     },
     "open": {
      "spread": -1.5,
@@ -84896,7 +84919,7 @@
    "now": {
     "line": null,
     "odds": 1100,
-    "fair": 0.07979274611398963
+    "fair": 0.07936507936507936
    },
    "moved": "away",
    "label": "DraftKings opened +1000, now +1100"
@@ -85076,17 +85099,17 @@
     "now": {
      "spread": -0.5,
      "spreadOdds": {
-      "home": -125,
-      "away": -110
+      "home": -120,
+      "away": -115
      },
      "total": 3.5,
      "totalOdds": {
-      "over": 135,
-      "under": -170
+      "over": 120,
+      "under": -150
      },
      "ml": {
-      "home": -115,
-      "away": 295
+      "home": -110,
+      "away": 285
      },
      "draw": 285
     },
@@ -85121,6 +85144,12 @@
     "line": 3.5,
     "odds": -170,
     "fair": 0.5967
+   },
+   {
+    "at": "2026-12-19T10:31:11.418Z",
+    "line": 3.5,
+    "odds": -150,
+    "fair": 0.569
    }
   ],
   "dk": {
@@ -85132,11 +85161,11 @@
    },
    "now": {
     "line": 3.5,
-    "odds": -170,
-    "fair": 0.5967139656460044
+    "odds": -150,
+    "fair": 0.5689655172413793
    },
    "moved": "away",
-   "label": "DraftKings opened 2.5 (+125), now 3.5 (-170)"
+   "label": "DraftKings opened 2.5 (+125), now 3.5 (-150)"
   },
   "mkt": null,
   "breakdown": {
@@ -85150,7 +85179,7 @@
    "risks": [],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 50.6% (-1.8 points against the best price). For reference only.",
-    "Market: DraftKings opened 2.5 (+125), now 3.5 (-170), moving against this side since the open.",
+    "Market: DraftKings opened 2.5 (+125), now 3.5 (-150), moving against this side since the open.",
     "Weather at kickoff: Overcast, 46°F, wind 6 mph, 2% rain.",
     "Records: Tottenham Hotspur 5-5-5 · Liverpool 7-5-3 · Anfield, Liverpool."
    ],
@@ -85308,8 +85337,8 @@
     "now": {
      "spread": -0.5,
      "spreadOdds": {
-      "home": -115,
-      "away": -125
+      "home": -105,
+      "away": -130
      },
      "total": 2.5,
      "totalOdds": {
@@ -85317,10 +85346,10 @@
       "under": 135
      },
      "ml": {
-      "home": -105,
-      "away": 260
+      "home": 105,
+      "away": 245
      },
-     "draw": 285
+     "draw": 270
     },
     "open": {
      "spread": -0.5,
@@ -86904,10 +86933,10 @@
       "under": -170
      },
      "ml": {
-      "home": -250,
+      "home": -245,
       "away": 650
      },
-     "draw": 400
+     "draw": 390
     },
     "open": {
      "spread": -1.5,
