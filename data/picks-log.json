@@ -83453,8 +83453,8 @@
    "Edge 6.6 points over the price, 1.0 past its bar of 5.6",
    "Market reference 58.6%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.65,
   "loggedAt": "2026-12-17T20:31:05.683Z",
   "availability": null,
   "current": {
@@ -83820,7 +83820,30 @@
      "fair": 0.5813
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "4-5",
+  "finalScore": {
+   "home": 5,
+   "away": 4
+  },
+  "gradedAt": "2026-12-19T04:31:44.627Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892957",
+   "line": 1.5,
+   "odds": -162,
+   "fair": 0.5934,
+   "moved": null,
+   "open": {
+    "line": 1.5,
+    "odds": -162,
+    "fair": 0.5934
+   },
+   "samples": 3
+  },
+  "clv": -0.0129,
+  "lineMove": null
  },
  {
   "key": "bbac99a30df5c40cf51a325fe9bc2847|h2h|Dallas Mavericks|null",
@@ -84620,8 +84643,8 @@
   "type": "parlay",
   "id": "parlay-2026-12-18",
   "date": "2026-12-18",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 2.08,
   "loggedAt": "2026-12-18T14:09:54.259Z",
   "book": "theScore Bet",
   "legs": [
@@ -84635,7 +84658,9 @@
   "decimal": 3.0757,
   "odds": 208,
   "fairProb": 0.3863,
-  "ev": 0.1882
+  "ev": 0.1882,
+  "gradedAt": "2026-12-19T04:31:44.627Z",
+  "result": "Win"
  },
  {
   "type": "day",
@@ -84813,12 +84838,12 @@
      },
      "total": 3.5,
      "totalOdds": {
-      "over": 105,
-      "under": -130
+      "over": 110,
+      "under": -135
      },
      "ml": {
       "home": -450,
-      "away": 1000
+      "away": 1100
      },
      "draw": 600
     },
@@ -84853,6 +84878,12 @@
     "line": null,
     "odds": 1000,
     "fair": 0.0864
+   },
+   {
+    "at": "2026-12-19T04:31:44.627Z",
+    "line": null,
+    "odds": 1100,
+    "fair": 0.0798
    }
   ],
   "dk": {
@@ -84864,11 +84895,11 @@
    },
    "now": {
     "line": null,
-    "odds": 1000,
-    "fair": 0.08641975308641975
+    "odds": 1100,
+    "fair": 0.07979274611398963
    },
-   "moved": null,
-   "label": "DraftKings opened +1000, now +1000"
+   "moved": "away",
+   "label": "DraftKings opened +1000, now +1100"
   },
   "mkt": null,
   "breakdown": {
@@ -84887,6 +84918,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 8.8% (-0.3 points against the best price). For reference only.",
+    "Market: DraftKings opened +1000, now +1100, moving against this side since the open.",
     "Weather at kickoff: Partly cloudy, 47°F, wind 5 mph, 0% rain.",
     "Records: Hull City 6-6-3 · Manchester City 8-4-3 · Etihad Stadium, Manchester."
    ],
@@ -85047,10 +85079,10 @@
       "home": -125,
       "away": -110
      },
-     "total": 2.5,
+     "total": 3.5,
      "totalOdds": {
-      "over": -175,
-      "under": 140
+      "over": 135,
+      "under": -170
      },
      "ml": {
       "home": -115,
@@ -85083,6 +85115,12 @@
     "line": 2.5,
     "odds": 140,
     "fair": 0.3957
+   },
+   {
+    "at": "2026-12-19T04:31:44.627Z",
+    "line": 3.5,
+    "odds": -170,
+    "fair": 0.5967
    }
   ],
   "dk": {
@@ -85093,12 +85131,12 @@
     "fair": 0.41379310344827586
    },
    "now": {
-    "line": 2.5,
-    "odds": 140,
-    "fair": 0.3956834532374101
+    "line": 3.5,
+    "odds": -170,
+    "fair": 0.5967139656460044
    },
    "moved": "away",
-   "label": "DraftKings opened 2.5 (+125), now 2.5 (+140)"
+   "label": "DraftKings opened 2.5 (+125), now 3.5 (-170)"
   },
   "mkt": null,
   "breakdown": {
@@ -85112,7 +85150,7 @@
    "risks": [],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 50.6% (-1.8 points against the best price). For reference only.",
-    "Market: DraftKings opened 2.5 (+125), now 2.5 (+140), moving against this side since the open.",
+    "Market: DraftKings opened 2.5 (+125), now 3.5 (-170), moving against this side since the open.",
     "Weather at kickoff: Overcast, 46°F, wind 6 mph, 2% rain.",
     "Records: Tottenham Hotspur 5-5-5 · Liverpool 7-5-3 · Anfield, Liverpool."
    ],
@@ -85271,11 +85309,11 @@
      "spread": -0.5,
      "spreadOdds": {
       "home": -115,
-      "away": -120
+      "away": -125
      },
      "total": 2.5,
      "totalOdds": {
-      "over": -170,
+      "over": -165,
       "under": 135
      },
      "ml": {
@@ -85327,7 +85365,7 @@
    "now": {
     "line": 2.5,
     "odds": 135,
-    "fair": 0.4032860343539955
+    "fair": 0.4059747223286097
    },
    "moved": "toward",
    "label": "DraftKings opened 3.5 (-160), now 2.5 (+135)"
@@ -85448,8 +85486,8 @@
    "Edge 6.1 points over the price, 2.1 past its bar of 4.0",
    "Market reference 82.4%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.17,
   "loggedAt": "2026-12-18T20:31:28.009Z",
   "availability": {
    "posted": {
@@ -85906,7 +85944,30 @@
    }
   ],
   "potd": "2026-12-18",
-  "potdAt": "2026-12-18T20:35:25.469Z"
+  "potdAt": "2026-12-18T20:35:25.469Z",
+  "result": "Win",
+  "score": "129-144",
+  "finalScore": {
+   "home": 144,
+   "away": 129
+  },
+  "gradedAt": "2026-12-19T04:31:44.627Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401910136",
+   "line": null,
+   "odds": -585,
+   "fair": 0.8207,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -780,
+    "fair": 0.8509
+   },
+   "samples": 1
+  },
+  "clv": -0.0344,
+  "lineMove": null
  },
  {
   "key": "ba7995c240b676a7ac8ac4db60d3b397|h2h|Toronto Maple Leafs|null",
@@ -86834,8 +86895,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -105,
-      "away": -135
+      "home": 100,
+      "away": -140
      },
      "total": 3.5,
      "totalOdds": {
@@ -86843,8 +86904,8 @@
       "under": -170
      },
      "ml": {
-      "home": -255,
-      "away": 700
+      "home": -250,
+      "away": 650
      },
      "draw": 400
     },

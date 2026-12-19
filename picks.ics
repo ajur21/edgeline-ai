@@ -13,24 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:38779d99fd-spreads-Boston-Bruins@edgeline
-DTSTAMP:20261119T040209Z
-DTSTART:20261119T004000Z
-DTEND:20261119T034000Z
-SUMMARY:Boston Bruins +1.5 -225 at DraftKings · Won +0.44u
-DESCRIPTION:NHL · Boston Bruins @ Detroit Red Wings · Wed Nov 18\, 7:40 P
- M ET\nPuck line: Boston Bruins +1.5 at -225 (DraftKings). Won +0.44u.\nFin
- al: 4-1\nClosing line value: +1.7 pts (closed -285\, DraftKings close (ESP
- N)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/p
- erformance.html
-LOCATION:Little Caesars Arena\, Detroit
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261119T040209Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:3449054d3b-totals-Under@edgeline
 DTSTAMP:20261120T035450Z
 DTSTART:20261120T001000Z
@@ -2548,23 +2530,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-18@edgeline
-DTSTAMP:20261218T232757Z
+DTSTAMP:20261219T043144Z
 DTSTART:20261218T181000Z
 DTEND:20261219T031000Z
-SUMMARY:Parlay lean of the day: 2 legs +208 at theScore Bet
+SUMMARY:Parlay lean of the day: 2 legs +208 at theScore Bet · Won +2.08u
 DESCRIPTION:All legs priced at theScore Bet. Fair 38.6%\, implied 32.5%\, E
  V +18.8% per unit.\n- NHL: Seattle Kraken +1.5 -155 · Seattle Kraken @ Pi
  ttsburgh Penguins\n- NHL: Over 5.5 -115 · Chicago Blackhawks @ Ottawa Sen
- ators\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#par
- lays
+ ators\nResult: Won +2.08u\nEvery parlay: https://ajur21.github.io/edgeline
+ -ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261218T232757Z
+LAST-MODIFIED:20261219T043144Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +208 at theScore Bet
+DESCRIPTION:Parlay lean of the day: 2 legs +208 at theScore Bet · Won +2.0
+ 8u
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -2588,95 +2571,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2e9eff2d6c-spreads-Seattle-Kraken@edgeline
-DTSTAMP:20261218T232757Z
+DTSTAMP:20261219T043144Z
 DTSTART:20261219T001000Z
 DTEND:20261219T031000Z
-SUMMARY:Seattle Kraken +1.5 -154 at FanDuel · Low
+SUMMARY:Seattle Kraken +1.5 -154 at FanDuel · Won +0.65u
 DESCRIPTION:NHL · Seattle Kraken @ Pittsburgh Penguins · Fri Dec 18\, 7:1
- 0 PM ET\nPuck line: Seattle Kraken +1.5 at -154 (FanDuel). Our probability
-  67.2% from game data\, the price implies 60.6%\, edge +6.6 pts\, EV +10.8
- % per unit. Confidence: Lean.\nOur probability at +1.5 is 67.2%\, from the
-  game data: this season's results and margins\, recent form\, rest\, the i
- njury report and home edge (projected margin +0.2 for the home side). FanD
- uel offers -154\, which implies only 60.6%. Its bar is 5.6 points: the mod
- el's own margin of error on this side\, with 32 games behind the thinner t
- eam (±0.4 goals on the margin). It clears it by 1.0. Not graded against o
- ther books' prices\; for reference the market makes it 58.6%.\nWhat suppor
- ts it:\n- Seattle Kraken trending: last five +0.6 vs -0.2 on the season.\n
- - Seattle Kraken are rested (3 days).\n- Pittsburgh Penguins without Blake
-  Lizotte (C)\, Egor Chinakhov (RW)\, Trevor van Riemsdyk (D) (-0.3).\n- A 
- better price is now available: -145 at BetOnline.ag.\n- A better price is 
- available now: -145 at Caesars.\nWhat could go wrong:\n- Pittsburgh Pengui
- ns rate 0 a game over 34 (14-20)\, Seattle Kraken -0.1 over 32 (15-17)\; l
- ast season +0.3 and -0.5 a game.\n- Pittsburgh Penguins trending: last fiv
- e +1.2 vs -0.3 on the season.\n- Home edge +0.2 for Pittsburgh Penguins.\n
- - Pittsburgh Penguins are rested (3 days).\n- Seattle Kraken without Macki
- e Samoskevich (RW)\, Berkly Catton (C) (+0.2).\n- Projected margin -0.2 fo
- r Seattle Kraken against +1.5.\nVerdict: More working against this one tha
- n for it\; size down.\nPrices: Caesars -145\, DraftKings -148\, BetMGM -15
- 0\, FanDuel -150\, Bovada -150 and 3 more.\nFull breakdown: https://ajur21
- .github.io/edgeline-ai/picks.html#2e9eff2d6c-spreads-Seattle-Kraken
+ 0 PM ET\nPuck line: Seattle Kraken +1.5 at -154 (FanDuel). Won +0.65u.\nFi
+ nal: 4-5\nClosing line value: -1.3 pts (closed -162\, DraftKings close (ES
+ PN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/
+ performance.html
 LOCATION:PPG Paints Arena\, Pittsburgh
-URL:https://ajur21.github.io/edgeline-ai/picks.html#2e9eff2d6c-spreads-Seat
- tle-Kraken
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261218T232757Z
+LAST-MODIFIED:20261219T043144Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Seattle Kraken +1.5 -154 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f8d1f260b9-h2h-Boston-Celtics@edgeline
-DTSTAMP:20261218T232757Z
+DTSTAMP:20261219T043144Z
 DTSTART:20261219T004000Z
 DTEND:20261219T034000Z
-SUMMARY:Lean of the day: Boston Celtics ML -590 at FanDuel · Medium
+SUMMARY:Boston Celtics ML -590 at FanDuel · Won +0.17u
 DESCRIPTION:NBA · Utah Jazz @ Boston Celtics · Fri Dec 18\, 7:40 PM ET\nM
- oneyline: Boston Celtics ML at -590 (FanDuel). Our probability 91.6% from 
- game data\, the price implies 85.5%\, edge +6.1 pts\, EV +7.1% per unit. C
- onfidence: Medium.\nOur probability is 91.6%\, from the game data: this se
- ason's results and margins\, recent form\, rest\, the injury report and ho
- me edge (projected margin +17.4 for the home side). FanDuel offers -590\, 
- which implies only 85.5%. Its bar is 4.0 points: the model's own margin of
-  error on this side\, with 28 games behind the thinner team (±3.28 points
-  on the margin). It clears it by 2.1. Not graded against other books' pric
- es\; for reference the market makes it 82.4%.\nWhat supports it:\n- Boston
-  Celtics rate +8.5 a game over 28 (20-8)\, Utah Jazz -5.9 over 28 (7-21)\;
-  last season +7.7 and -8.4 a game.\n- Boston Celtics trending: last five +
- 14 vs +9.4 on the season.\n- Home edge +1.9 for Boston Celtics.\n- Utah Ja
- zz without Josh Green (G)\, Darryn Peterson (G) (+2.2)\, out per the 3:30 
- PM ET official report.\n- Projected margin +17.4 for Boston Celtics.\n- A 
- better price is available now: -550 at Caesars.\nWhat could go wrong:\n- B
- oston Celtics without Chris Cenac Jr. (F) (-1.1)\, out per the 3:30 PM ET 
- official report.\n- Boston Celtics have Payton Pritchard (G) questionable\
- , Baylor Scheierman (G) questionable per the 3:30 PM ET official report.\n
- Verdict: The game data lines up behind this side at this price.\nPrices: B
- ovada -550\, BetMGM -550\, Caesars -550\, DraftKings -560\, PointsBet -588
-  and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.h
- tml#f8d1f260b9-h2h-Boston-Celtics
+ oneyline: Boston Celtics ML at -590 (FanDuel). Won +0.17u.\nFinal: 129-144
+ \nClosing line value: -3.4 pts (closed -585\, DraftKings close (ESPN)).\nR
+ ecord and every graded lean: https://ajur21.github.io/edgeline-ai/performa
+ nce.html
 LOCATION:TD Garden\, Boston
-URL:https://ajur21.github.io/edgeline-ai/picks.html#f8d1f260b9-h2h-Boston-C
- eltics
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NBA
-LAST-MODIFIED:20261218T232757Z
+LAST-MODIFIED:20261219T043144Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Boston Celtics ML -590 at FanDuel · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2f98258521-h2h-Carolina-Hurricanes@edgeline
 DTSTAMP:20261218T232757Z
 DTSTART:20261219T021000Z
 DTEND:20261219T051000Z
-SUMMARY:Carolina Hurricanes ML -120 at BetRivers · Medium
+SUMMARY:Carolina Hurricanes ML -120 at BetRivers · in play
 DESCRIPTION:NHL · Carolina Hurricanes @ Colorado Avalanche · Fri Dec 18\,
   9:10 PM ET\nMoneyline: Carolina Hurricanes ML at -120 (BetRivers). Our pr
  obability 63.3% from game data\, the price implies 54.5%\, edge +8.8 pts\,
@@ -2708,11 +2642,6 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261218T232757Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Carolina Hurricanes ML -120 at BetRivers · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fc73f0c76c-totals-Under@edgeline

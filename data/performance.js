@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-18",
   "windowDays": 30,
   "record": {
-    "wins": 69,
+    "wins": 71,
     "losses": 61,
     "pushes": 1
   },
-  "units": 30.22,
-  "roi": 23.1,
+  "units": 31.04,
+  "roi": 23.3,
   "avgEdge": 8.1,
-  "graded": 131,
+  "graded": 133,
   "daily": [
     {
       "date": "2026-11-18",
@@ -132,14 +132,14 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-18",
-      "units": 30.22
+      "units": 31.04
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 8.06,
-      "record": "41-35"
+      "units": 8.71,
+      "record": "42-35"
     },
     {
       "sport": "Soccer",
@@ -153,11 +153,41 @@ window.PERF_DATA = {
     },
     {
       "sport": "NBA",
-      "units": 0.25,
-      "record": "6-3"
+      "units": 0.42,
+      "record": "7-3"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-18",
+      "sport": "NBA",
+      "event": "Utah Jazz @ Boston Celtics",
+      "pick": "Boston Celtics ML",
+      "odds": -590,
+      "result": "Win",
+      "units": 0.17,
+      "clv": -0.0344,
+      "closeOdds": -585,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-18",
+      "sport": "NHL",
+      "event": "Seattle Kraken @ Pittsburgh Penguins",
+      "pick": "Seattle Kraken +1.5",
+      "odds": -154,
+      "result": "Win",
+      "units": 0.65,
+      "clv": -0.0129,
+      "closeOdds": -162,
+      "closeLine": 1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-18",
       "sport": "NHL",
@@ -306,36 +336,6 @@ window.PERF_DATA = {
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-16",
-      "sport": "NBA",
-      "event": "Washington Wizards @ Boston Celtics",
-      "pick": "Boston Celtics ML",
-      "odds": -530,
-      "result": "Win",
-      "units": 0.19,
-      "clv": -0.0833,
-      "closeOdds": -374,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-15",
-      "sport": "NHL",
-      "event": "Toronto Maple Leafs @ Minnesota Wild",
-      "pick": "Over 6",
-      "odds": 101,
-      "result": "Loss",
-      "units": -1,
-      "clv": null,
-      "closeOdds": -130,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
       "basis": "game"
     }
   ],
@@ -629,20 +629,30 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-18",
-      "units": 0.87,
-      "wins": 1,
+      "units": 1.69,
+      "wins": 3,
       "losses": 0,
       "pushes": 0
     }
   ],
   "potd": {
-    "wins": 16,
+    "wins": 17,
     "losses": 11,
     "pushes": 0,
-    "units": 1.41,
-    "n": 27,
+    "units": 1.58,
+    "n": 28,
     "props": 11,
     "recent": [
+      {
+        "date": "2026-12-18",
+        "kind": "lean",
+        "sport": "NBA",
+        "event": "Utah Jazz @ Boston Celtics",
+        "pick": "Boston Celtics ML",
+        "odds": -590,
+        "result": "Win",
+        "units": 0.17
+      },
       {
         "date": "2026-12-17",
         "kind": "lean",
@@ -732,46 +742,36 @@ window.PERF_DATA = {
         "odds": 107,
         "result": "Win",
         "units": 1.07
-      },
-      {
-        "date": "2026-12-08",
-        "kind": "prop",
-        "sport": "NBA",
-        "event": "San Antonio Spurs @ Memphis Grizzlies",
-        "pick": "Stephon Castle over 16.5 points",
-        "odds": 104,
-        "result": "Win",
-        "units": 1.04
       }
     ]
   },
   "parlays": {
-    "wins": 9,
+    "wins": 10,
     "losses": 17,
     "pushes": 0,
-    "units": 8.26,
-    "n": 26
+    "units": 10.34,
+    "n": 27
   },
   "clv": {
-    "n": 116,
-    "avg": -1.01,
+    "n": 118,
+    "avg": -1.03,
     "beat": 40,
-    "beatPct": 34.5,
-    "graded": 131,
+    "beatPct": 33.9,
+    "graded": 133,
     "lineToward": 3,
     "lineAway": 12,
-    "espnCloses": 131,
+    "espnCloses": 133,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 69,
+      "wins": 71,
       "losses": 61,
       "pushes": 1,
-      "units": 30.22,
-      "n": 131,
-      "roi": 23.1,
-      "pending": 9,
+      "units": 31.04,
+      "n": 133,
+      "roi": 23.3,
+      "pending": 7,
       "since": "2026-11-05"
     },
     "price": {
