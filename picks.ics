@@ -2602,10 +2602,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fc73f0c76c-totals-Under@edgeline
-DTSTAMP:20261218T203128Z
+DTSTAMP:20261219T140632Z
 DTSTART:20261219T123000Z
 DTEND:20261219T153000Z
-SUMMARY:Under 3 goals -108 at Bovada · Medium
+SUMMARY:Under 3 goals -108 at Bovada · in play
 DESCRIPTION:Soccer · Brentford vs. Newcastle United · Sat Dec 19\, 7:30 A
  M ET\nTotal: Under 3 goals at -108 (Bovada). Our probability 59.5% from ga
  me data\, the price implies 51.9%\, edge +7.6 pts\, EV +14.6% per unit. Co
@@ -2625,14 +2625,9 @@ DESCRIPTION:Soccer · Brentford vs. Newcastle United · Sat Dec 19\, 7:30 A
 LOCATION:Gtech Community Stadium\, Brentford
 URL:https://ajur21.github.io/edgeline-ai/picks.html#fc73f0c76c-totals-Under
 CATEGORIES:Soccer
-LAST-MODIFIED:20261218T203128Z
+LAST-MODIFIED:20261219T140632Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 3 goals -108 at Bovada · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:071f9e0e91-h2h-Hull-City@edgeline
@@ -2651,14 +2646,14 @@ DESCRIPTION:Soccer · Manchester City vs. Hull City · Sat Dec 19\, 10:00 A
  goals on the margin). It clears it by 8.5. Not graded against other books'
   prices\; for reference the market makes it 8.8%.\nWhat supports it:\n- Hu
  ll City trending: last five +1.4 vs +0.5 on the season.\n- Hull City are r
- ested (5 days).\nWhat could go wrong:\n- Manchester City rate +0.7 a game 
- over 15 (8-3)\, Hull City +0.4 over 15 (6-3)\; last season +1.1 and none a
-  game.\n- Home edge +0.2 for Manchester City.\n- Manchester City are reste
- d (7 days).\n- Projected margin -0.6 for Hull City.\nVerdict: More working
-  against this one than for it\; size down.\nPrices: BetRivers +1000\, BetO
- nline.ag +990\, DraftKings +950\, FanDuel +900\, Bovada +900 and 2 more.\n
- Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#071f9e0e91
- -h2h-Hull-City
+ ested (5 days).\n- A better price is now available: +1200 at theScore Bet.
+ \nWhat could go wrong:\n- Manchester City rate +0.7 a game over 15 (8-3)\,
+  Hull City +0.4 over 15 (6-3)\; last season +1.1 and none a game.\n- Home 
+ edge +0.2 for Manchester City.\n- Manchester City are rested (7 days).\n- 
+ Projected margin -0.6 for Hull City.\nVerdict: More working against this o
+ ne than for it\; size down.\nPrices: BetRivers +1000\, BetOnline.ag +990\,
+  DraftKings +950\, FanDuel +900\, Bovada +900 and 2 more.\nFull breakdown:
+  https://ajur21.github.io/edgeline-ai/picks.html#071f9e0e91-h2h-Hull-City
 LOCATION:Etihad Stadium\, Manchester
 URL:https://ajur21.github.io/edgeline-ai/picks.html#071f9e0e91-h2h-Hull-Cit
  y
@@ -2669,6 +2664,39 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hull City ML +1000 at BetRivers · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:66284619d2-totals-Over@edgeline
+DTSTAMP:20261219T140632Z
+DTSTART:20261219T150000Z
+DTEND:20261219T180000Z
+SUMMARY:Lean of the day: Over 2 goals -128 at BetOnline.ag · High
+DESCRIPTION:Soccer · Leeds United vs. Fulham · Sat Dec 19\, 10:00 AM ET\n
+ Total: Over 2 goals at -128 (BetOnline.ag). Our probability 66.5% from gam
+ e data\, the price implies 56.1%\, edge +10.4 pts\, EV +18.5% per unit. Co
+ nfidence: High.\nOur probability at 2 is 66.5%\, from the game data: this 
+ season's results and margins\, recent form\, rest\, the injury report and 
+ home edge (projected total 2.6). BetOnline.ag offers -128\, which implies 
+ only 56.1%. Its bar is 5.1 points: the model's own margin of error on this
+  side\, with 15 games behind the thinner team (±0.17 goals on the total).
+  It clears it by 5.3. Not graded against other books' prices\; for referen
+ ce the market makes it 53.5%.\nWhat supports it:\n- Combined scoring 2.1 a
+  game in Leeds United's games\, 2.3 in Fulham's (league average 2.8).\n- P
+ rojected total 2.6 against 2.\nVerdict: The game data lines up behind this
+  side at this price.\nPrices: BetOnline.ag -128\, Bovada -148.\nFull break
+ down: https://ajur21.github.io/edgeline-ai/picks.html#66284619d2-totals-Ov
+ er
+LOCATION:Elland Road\, Leeds
+URL:https://ajur21.github.io/edgeline-ai/picks.html#66284619d2-totals-Over
+CATEGORIES:Soccer
+LAST-MODIFIED:20261219T140632Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Over 2 goals -128 at BetOnline.ag · High
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -2689,11 +2717,13 @@ DESCRIPTION:Soccer · Bournemouth vs. Coventry City · Sat Dec 19\, 10:00 A
  ears it by 0.4. Not graded against other books' prices\; for reference the
   market makes it 48.5%.\nWhat supports it:\n- Combined scoring 2.8 a game 
  in Bournemouth's games\, 3.3 in Coventry City's (league average 2.8).\n- P
- rojected total 2.9 against 3.\n- Weather at kickoff: Drizzle\, 50°F\, win
- d 15 mph\, 100% rain. Wind\, rain or cold suppresses scoring.\nVerdict: Th
- e game data lines up behind this side at this price.\nPrices: Bovada -102\
- , BetOnline.ag -105.\nFull breakdown: https://ajur21.github.io/edgeline-ai
- /picks.html#f5e520d67f-totals-Under
+ rojected total 2.9 against 3.\n- Weather at kickoff: Light rain\, 50°F\, 
+ wind 17 mph\, 100% rain. Wind\, rain or cold suppresses scoring.\nWhat cou
+ ld go wrong:\n- At current prices our edge is 5.1 points\, under its bar o
+ f 5.4 points\; the pick stays posted and is graded at the price it was pos
+ ted at.\nVerdict: The game data lines up behind this side at this price.\n
+ Prices: Bovada -102\, BetOnline.ag -105.\nFull breakdown: https://ajur21.g
+ ithub.io/edgeline-ai/picks.html#f5e520d67f-totals-Under
 LOCATION:Vitality Stadium\, Bournemouth
 URL:https://ajur21.github.io/edgeline-ai/picks.html#f5e520d67f-totals-Under
 CATEGORIES:Soccer
@@ -2703,6 +2733,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Under 3 goals -102 at Bovada · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-19@edgeline
+DTSTAMP:20261219T140632Z
+DTSTART:20261219T150000Z
+DTEND:20261219T203000Z
+SUMMARY:Parlay lean of the day: 2 legs +240 at BetOnline.ag
+DESCRIPTION:All legs priced at BetOnline.ag. Fair 43.1%\, implied 29.4%\, E
+ V +46.7% per unit.\n- Soccer: Over 2 goals -128 · Leeds United vs. Fulham
+ \n- Soccer: Under 3 goals -110 · Liverpool vs. Tottenham Hotspur\n\nEvery
+  parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261219T140632Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +240 at BetOnline.ag
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -2723,10 +2774,10 @@ DESCRIPTION:Soccer · Liverpool vs. Tottenham Hotspur · Sat Dec 19\, 12:30
   clears it by 7.2. Not graded against other books' prices\; for reference 
  the market makes it 50.6%.\nWhat supports it:\n- Combined scoring 2.4 a ga
  me in Liverpool's games\, 2.1 in Tottenham Hotspur's (league average 2.8).
- \n- Projected total 2.6 against 3.\nVerdict: The game data lines up behind
-  this side at this price.\nPrices: Bovada -110\, BetOnline.ag -110.\nFull 
- breakdown: https://ajur21.github.io/edgeline-ai/picks.html#6a21bda9a4-tota
- ls-Under
+ \n- Projected total 2.6 against 3.\n- A better price is now available: +10
+ 8 at BetOnline.ag.\nVerdict: The game data lines up behind this side at th
+ is price.\nPrices: Bovada -110\, BetOnline.ag -110.\nFull breakdown: https
+ ://ajur21.github.io/edgeline-ai/picks.html#6a21bda9a4-totals-Under
 LOCATION:Anfield\, Liverpool
 URL:https://ajur21.github.io/edgeline-ai/picks.html#6a21bda9a4-totals-Under
 CATEGORIES:Soccer
@@ -2741,7 +2792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ba7995c240-h2h-Toronto-Maple-Leafs@edgeline
-DTSTAMP:20261218T203128Z
+DTSTAMP:20261219T140632Z
 DTSTART:20261220T001000Z
 DTEND:20261220T031000Z
 SUMMARY:Toronto Maple Leafs ML +118 at FanDuel · Low
@@ -2760,18 +2811,19 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Toronto Maple Leafs · Sat Dec 19\
  hout Emil Lilleberg (D)\, Brandon Hagel (LW)\, Pontus Holmberg (RW) and 1 
  more (+0.5).\n- Tampa Bay Lightning have Andrei Vasilevskiy (G) listed day
  -to-day or questionable.\n- Projected margin +0.2 for Toronto Maple Leafs.
- \nWhat could go wrong:\n- Toronto Maple Leafs rate -0.3 a game over 36 (12
- -24)\, Tampa Bay Lightning +0.1 over 34 (19-15)\; last season -0.6 and +0.
- 7 a game.\n- Toronto Maple Leafs without Chris Tanev (D) (-0.1).\nVerdict:
-  The game data lines up behind this side at this price.\nPrices: FanDuel +
- 118\, BetOnline.ag +116\, BetMGM +115\, DraftKings +114\, BetRivers +112 a
- nd 1 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
- l#ba7995c240-h2h-Toronto-Maple-Leafs
+ \n- A better price is now available: +130 at BetRivers.\n- A better price 
+ is available now: +130 at Bovada.\nWhat could go wrong:\n- Toronto Maple L
+ eafs rate -0.3 a game over 36 (12-24)\, Tampa Bay Lightning +0.1 over 34 (
+ 19-15)\; last season -0.6 and +0.7 a game.\n- Toronto Maple Leafs without 
+ Chris Tanev (D) (-0.1).\nVerdict: The game data lines up behind this side 
+ at this price.\nPrices: Bovada +130\, BetMGM +125\, ESPN BET +125\, DraftK
+ ings +124\, Caesars +120 and 4 more.\nFull breakdown: https://ajur21.githu
+ b.io/edgeline-ai/picks.html#ba7995c240-h2h-Toronto-Maple-Leafs
 LOCATION:Scotiabank Arena\, Toronto
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ba7995c240-h2h-Toronto-
  Maple-Leafs
 CATEGORIES:NHL
-LAST-MODIFIED:20261218T203128Z
+LAST-MODIFIED:20261219T140632Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2782,7 +2834,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2718c7abe4-totals-Over@edgeline
-DTSTAMP:20261218T203128Z
+DTSTAMP:20261219T140632Z
 DTSTART:20261220T001000Z
 DTEND:20261220T031000Z
 SUMMARY:Over 5.5 -111 at BetOnline.ag · Low
@@ -2797,21 +2849,157 @@ DESCRIPTION:NHL · Dallas Stars @ Winnipeg Jets · Sat Dec 19\, 7:10 PM ET\
  ices\; for reference the market makes it 50.9%.\nWhat supports it:\n- Comb
  ined scoring 6.3 a game in Winnipeg Jets's games\, 5.7 in Dallas Stars's (
  league average 6.3).\n- Projected total 6.2 against 5.5.\nWhat could go wr
- ong:\n- Scorers out: Dylan DeMelo (D)\, lower body\; Radek Faksa (C)\, low
- er body\; Matt Duchene (C)\, abdomen and 1 more. Fewer healthy scorers lea
- ns under.\nVerdict: The game data lines up behind this side at this price.
- \nPrices: BetOnline.ag -111\, DraftKings -112\, Caesars -113\, BetMGM -115
- \, BetRivers -115 and 2 more.\nFull breakdown: https://ajur21.github.io/ed
- geline-ai/picks.html#2718c7abe4-totals-Over
+ ong:\n- Scorers out: Dylan DeMelo (D)\, lower body\; Nick Bjugstad (C)\, p
+ ectoral\; Radek Faksa (C)\, lower body and 2 more. Fewer healthy scorers l
+ eans under.\nVerdict: The game data lines up behind this side at this pric
+ e.\nPrices: BetOnline.ag -111\, Caesars -113\, BetRivers -115\, Unibet -11
+ 6\, Bovada -117 and 5 more.\nFull breakdown: https://ajur21.github.io/edge
+ line-ai/picks.html#2718c7abe4-totals-Over
 LOCATION:Canada Life Centre\, Winnipeg
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2718c7abe4-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261218T203128Z
+LAST-MODIFIED:20261219T140632Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Over 5.5 -111 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f804559f7a-totals-Under@edgeline
+DTSTAMP:20261219T140632Z
+DTSTART:20261220T031000Z
+DTEND:20261220T061000Z
+SUMMARY:Under 6.5 +121 at BetOnline.ag · Low
+DESCRIPTION:NHL · San Jose Sharks @ Vancouver Canucks · Sat Dec 19\, 10:1
+ 0 PM ET\nTotal: Under 6.5 at +121 (BetOnline.ag). Our probability 49.6% fr
+ om game data\, the price implies 45.2%\, edge +4.4 pts\, EV +9.7% per unit
+ . Confidence: Lean.\nOur probability at 6.5 is 49.6%\, from the game data:
+  this season's results and margins\, recent form\, rest\, the injury repor
+ t and home edge (projected total 6.5). BetOnline.ag offers +121\, which im
+ plies only 45.2%. Its bar is 3.0 points (the floor: the model's own margin
+  of error here is smaller). It clears it by 1.4. Not graded against other 
+ books' prices\; for reference the market makes it 45.1%.\nWhat supports it
+ :\n- Combined scoring 7 a game in Vancouver Canucks's games\, 6.7 in San J
+ ose Sharks's (league average 6.3).\n- Scorers out: Jake DeBrusk (LW)\, upp
+ er body\; Zeev Buium (D)\, lower body\; Filip Chytil (C)\, upper body and 
+ 5 more. Fewer healthy scorers leans under.\nWhat could go wrong:\n- Projec
+ ted total 6.5 against 6.5.\nVerdict: The game data lines up behind this si
+ de at this price.\nPrices: BetOnline.ag +121\, BetMGM +115\, theScore Bet 
+ +115\, Bovada +115\, ESPN BET +115 and 6 more.\nFull breakdown: https://aj
+ ur21.github.io/edgeline-ai/picks.html#f804559f7a-totals-Under
+LOCATION:Rogers Arena\, Vancouver
+URL:https://ajur21.github.io/edgeline-ai/picks.html#f804559f7a-totals-Under
+CATEGORIES:NHL
+LAST-MODIFIED:20261219T140632Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 6.5 +121 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d77966ec6b-totals-Over@edgeline
+DTSTAMP:20261219T140632Z
+DTSTART:20261220T140000Z
+DTEND:20261220T170000Z
+SUMMARY:Over 2.5 goals +100 at Bovada · Medium
+DESCRIPTION:Soccer · Sunderland vs. Crystal Palace · Sun Dec 20\, 9:00 AM
+  ET\nTotal: Over 2.5 goals at +100 (Bovada). Our probability 57.0% from ga
+ me data\, the price implies 50.0%\, edge +7.0 pts\, EV +14.1% per unit. Co
+ nfidence: Medium.\nOur probability at 2.5 is 57.0%\, from the game data: t
+ his season's results and margins\, recent form\, rest\, the injury report 
+ and home edge (projected total 2.9). Bovada offers +100\, which implies on
+ ly 50.0%. Its bar is 4.2 points: the model's own margin of error on this s
+ ide\, with 15 games behind the thinner team (±0.17 goals on the total). I
+ t clears it by 2.8. Not graded against other books' prices\; for reference
+  the market makes it 47.4%.\nWhat supports it:\n- Combined scoring 2.3 a g
+ ame in Sunderland's games\, 3.7 in Crystal Palace's (league average 2.8).\
+ n- Projected total 2.9 against 2.5.\nWhat could go wrong:\n- Weather at ki
+ ckoff: Drizzle\, 44°F\, wind 15 mph\, 75% rain. Wind\, rain or cold suppr
+ esses scoring.\nVerdict: The game data lines up behind this side at this p
+ rice.\nPrices: Bovada +100\, BetOnline.ag -102\, BetMGM -105\, BetRivers -
+ 106.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#d779
+ 66ec6b-totals-Over
+LOCATION:Stadium of Light\, Sunderland
+URL:https://ajur21.github.io/edgeline-ai/picks.html#d77966ec6b-totals-Over
+CATEGORIES:Soccer
+LAST-MODIFIED:20261219T140632Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 2.5 goals +100 at Bovada · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e659a79df5-totals-Under@edgeline
+DTSTAMP:20261219T140632Z
+DTSTART:20261220T140000Z
+DTEND:20261220T170000Z
+SUMMARY:Under 3 goals -102 at Bovada · Low
+DESCRIPTION:Soccer · Brighton and Hove Albion vs. Ipswich Town · Sun Dec 
+ 20\, 9:00 AM ET\nTotal: Under 3 goals at -102 (Bovada). Our probability 57
+ .4% from game data\, the price implies 50.5%\, edge +6.9 pts\, EV +13.7% p
+ er unit. Confidence: Lean.\nOur probability at 3 is 57.4%\, from the game 
+ data: this season's results and margins\, recent form\, rest\, the injury 
+ report and home edge (projected total 2.8). Bovada offers -102\, which imp
+ lies only 50.5%. Its bar is 5.4 points: the model's own margin of error on
+  this side\, with 15 games behind the thinner team (±0.17 goals on the to
+ tal). It clears it by 1.5. Not graded against other books' prices\; for re
+ ference the market makes it 48.2%.\nWhat supports it:\n- Combined scoring 
+ 2.6 a game in Brighton and Hove Albion's games\, 3.3 in Ipswich Town's (le
+ ague average 2.8).\n- Projected total 2.8 against 3.\nVerdict: The game da
+ ta lines up behind this side at this price.\nPrices: Bovada -102\, BetOnli
+ ne.ag -102.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.ht
+ ml#e659a79df5-totals-Under
+LOCATION:American Express Stadium\, Falmer
+URL:https://ajur21.github.io/edgeline-ai/picks.html#e659a79df5-totals-Under
+CATEGORIES:Soccer
+LAST-MODIFIED:20261219T140632Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 3 goals -102 at Bovada · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62a071dd8e-totals-Under@edgeline
+DTSTAMP:20261219T140632Z
+DTSTART:20261220T163000Z
+DTEND:20261220T193000Z
+SUMMARY:Under 3.5 goals -138 at Bovada · High
+DESCRIPTION:Soccer · Arsenal vs. Manchester United · Sun Dec 20\, 11:30 A
+ M ET\nTotal: Under 3.5 goals at -138 (Bovada). Our probability 67.5% from 
+ game data\, the price implies 58.0%\, edge +9.5 pts\, EV +16.3% per unit. 
+ Confidence: High.\nOur probability at 3.5 is 67.5%\, from the game data: t
+ his season's results and margins\, recent form\, rest\, the injury report 
+ and home edge (projected total 2.8). Bovada offers -138\, which implies on
+ ly 58.0%. Its bar is 4.0 points: the model's own margin of error on this s
+ ide\, with 15 games behind the thinner team (±0.17 goals on the total). I
+ t clears it by 5.5. Not graded against other books' prices\; for reference
+  the market makes it 55.6%.\nWhat supports it:\n- Combined scoring 2.5 a g
+ ame in Arsenal's games\, 3.4 in Manchester United's (league average 2.8).\
+ n- Projected total 2.8 against 3.5.\nVerdict: The game data lines up behin
+ d this side at this price.\nPrices: Bovada -138\, BetMGM -145\, BetRivers 
+ -150.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#62a
+ 071dd8e-totals-Under
+LOCATION:Emirates Stadium\, London
+URL:https://ajur21.github.io/edgeline-ai/picks.html#62a071dd8e-totals-Under
+CATEGORIES:Soccer
+LAST-MODIFIED:20261219T140632Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 3.5 goals -138 at Bovada · High
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
