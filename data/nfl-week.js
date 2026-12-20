@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-19T20:32:45.516Z",
- "checkedAt": "2026-12-20T04:18:26.414Z",
+ "checkedAt": "2026-12-20T10:39:32.498Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -53,20 +53,20 @@ window.NFL_WEEK_DATA = {
   },
   "week": {
    "label": "Week 15",
-   "w": 2,
+   "w": 3,
    "l": 0,
    "p": 0,
-   "pending": 14,
+   "pending": 13,
    "pct": 1,
-   "avgProb": 0.7855
+   "avgProb": 0.747
   },
   "season": {
-   "w": 49,
+   "w": 50,
    "l": 25,
    "p": 0,
-   "pending": 14,
-   "pct": 0.6622,
-   "avgProb": 0.656
+   "pending": 13,
+   "pct": 0.6667,
+   "avgProb": 0.6562
   }
  },
  "games": [
@@ -451,11 +451,11 @@ window.NFL_WEEK_DATA = {
    "week": 15,
    "kickoff": "2026-12-20T01:20Z",
    "timeValid": true,
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "2:42 - 4th",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "score": {
-    "home": 31,
+    "home": 34,
     "away": 28
    },
    "home": {
@@ -626,7 +626,13 @@ window.NFL_WEEK_DATA = {
    "leanFrom": null,
    "board": null,
    "posted": null,
-   "result": null
+   "result": {
+    "home": 34,
+    "away": 28,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-20T10:39:32.498Z"
+   }
   },
   {
    "id": "401873127",
