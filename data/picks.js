@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-20T14:07:09.511Z",
+  "trackedAt": "2026-12-20T19:10:18.875Z",
   "playOfDay": {
     "id": "62a071dd8e-totals-Under",
     "sport": "Soccer",
@@ -230,11 +231,14 @@ window.PICKS_DATA = {
     "mkt": null,
     "sgo": null,
     "sgoHistory": [],
-    "status": "pending",
-    "started": false,
-    "result": null,
-    "units": null,
-    "score": null,
+    "status": "graded",
+    "started": true,
+    "result": "Loss",
+    "units": -1,
+    "score": {
+      "home": 3,
+      "away": 2
+    },
     "loggedAt": "2026-12-19T14:06:32.884Z",
     "valueTo": -173,
     "bar": 0.0402,
@@ -280,8 +284,8 @@ window.PICKS_DATA = {
         "sport": "Soccer",
         "price": -138,
         "commence": "2026-12-20T16:30:00Z",
-        "started": false,
-        "result": null,
+        "started": true,
+        "result": "Loss",
         "void": false
       },
       {
@@ -292,7 +296,7 @@ window.PICKS_DATA = {
         "sport": "NFL",
         "price": -115,
         "commence": "2026-12-20T18:00:00.000Z",
-        "started": false,
+        "started": true,
         "result": null,
         "void": false,
         "league": "NFL",
@@ -350,500 +354,6 @@ window.PICKS_DATA = {
   },
   "picks": [
     {
-      "id": "29211b6e78-h2h-Jacksonville-Jaguars",
-      "sport": "NFL",
-      "league": "NFL",
-      "sportKey": "americanfootball_nfl",
-      "event": "Jacksonville Jaguars @ Houston Texans",
-      "home": "Houston Texans",
-      "away": "Jacksonville Jaguars",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Jacksonville Jaguars",
-        "point": null
-      },
-      "commence": "2026-12-20T18:00:00Z",
-      "start": "Today 1:00 PM ET",
-      "market": "Moneyline",
-      "pick": "Jacksonville Jaguars ML",
-      "odds": 177,
-      "book": "BetOnline.ag",
-      "prices": {
-        "DraftKings": 170,
-        "FanDuel": 168,
-        "BetOnline.ag": 177,
-        "BetRivers": 175,
-        "BetMGM": 165,
-        "theScore Bet": 165,
-        "Bovada": 172,
-        "Caesars": 167,
-        "Unibet": 170,
-        "PointsBet": 165,
-        "ESPN BET": 165
-      },
-      "pricesAt": "2026-12-20T14:07:09.511Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.5474,
-      "ev": 0.5163,
-      "confidence": "High",
-      "basis": "game",
-      "model": {
-        "margin": -1.7,
-        "total": 43.6,
-        "sd": 13.3,
-        "sdTotal": 13.4,
-        "gp": 13,
-        "gpHome": 13,
-        "gpAway": 13,
-        "thin": false,
-        "parts": {
-          "ratingHome": 2.2,
-          "ratingAway": 5.8,
-          "lastHome": 6.4,
-          "lastAway": 8.1,
-          "homeEdge": 2.146,
-          "rest": 0.2,
-          "injuriesHome": -2.2,
-          "injuriesAway": 0.6,
-          "scoringOut": 2,
-          "pace": 45.3,
-          "model": "nflverse",
-          "epaHome": 0.018,
-          "epaAway": 0.089,
-          "epaPoints": -0.8,
-          "qbPoints": 2,
-          "qbHome": "C.J. Stroud",
-          "qbAway": "Nick Mullens",
-          "marginSd": 3.67
-        },
-        "reasons": {
-          "for": [
-            "Houston Texans rate +2.2 and Jacksonville Jaguars +5.8 points a game against their schedules (this season's results, last season carried over); EPA a play +0.02 and +0.09 net of defence (nflverse)",
-            "Houston Texans without Ed Ingram (G), Marlin Klein (TE), Blake Fisher (OT) (-2.2)",
-            "Projected margin +1.7 for Jacksonville Jaguars"
-          ],
-          "against": [
-            "Nick Mullens starts for Jacksonville Jaguars (Trevor Lawrence is listed out): -0.03 EPA a dropback against +0.03 behind their numbers (-1.6 points)",
-            "Home edge +2.1 for Houston Texans",
-            "Jacksonville Jaguars without Jalen McLeod (LB) (+0.6)"
-          ]
-        }
-      },
-      "marketFair": 0.3538,
-      "marketEdge": -0.0072,
-      "rationale": "Our probability is 54.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -1.7 for the home side). BetOnline.ag offers +177, which implies only 36.1%. Its bar is 10.0 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.67 points on the margin). It clears it by 8.7. Not graded against other books' prices; for reference the market makes it 35.4%.",
-      "factors": [
-        "Best price +177 at BetOnline.ag",
-        "Probability 54.7% from game data, not other books",
-        "Edge 18.6 points over the price, 8.7 past its bar of 10.0",
-        "Market reference 35.4%"
-      ],
-      "breakdown": {
-        "tier": "High",
-        "tierWhy": "Our probability for this side is 54.7%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 36.1%, so the edge is 18.6 points. Its bar is 10.0 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.67 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 8.7 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 54.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -1.7 for the home side). BetOnline.ag offers +177, which implies only 36.1%. Its bar is 10.0 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.67 points on the margin). It clears it by 8.7. Not graded against other books' prices; for reference the market makes it 35.4%.",
-        "support": [
-          "Houston Texans rate +2.2 and Jacksonville Jaguars +5.8 points a game against their schedules (this season's results, last season carried over); EPA a play +0.02 and +0.09 net of defence (nflverse).",
-          "Houston Texans without Ed Ingram (G), Marlin Klein (TE), Blake Fisher (OT) (-2.2).",
-          "Projected margin +1.7 for Jacksonville Jaguars."
-        ],
-        "risks": [
-          "Nick Mullens starts for Jacksonville Jaguars (Trevor Lawrence is listed out): -0.03 EPA a dropback against +0.03 behind their numbers (-1.6 points).",
-          "Home edge +2.1 for Houston Texans.",
-          "Jacksonville Jaguars without Jalen McLeod (LB) (+0.6)."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 35.4% (-0.7 points against the best price). For reference only.",
-          "Market: DraftKings opened +130, now +168, moving against this side since the open.",
-          "Market: The market (8 books) opened +148, now +179, the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Records: Jacksonville Jaguars 9-4 · Houston Texans 5-8 · Reliant Stadium, Houston."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401873132",
-        "venue": "Reliant Stadium, Houston",
-        "indoor": true,
-        "records": {
-          "Houston Texans": {
-            "overall": "5-8",
-            "home": "2-4",
-            "away": "3-4"
-          },
-          "Jacksonville Jaguars": {
-            "overall": "9-4",
-            "home": "6-1",
-            "away": "3-3"
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Houston Texans": [
-            {
-              "name": "Henry To'oTo'o",
-              "pos": "LB",
-              "athleteId": "4426350",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426350.png",
-              "status": "Questionable",
-              "type": "Hand",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-20T00:15Z",
-              "note": "To'oTo'o (hand) is listed as questionable but expected to play against the Jaguars on Sunday, Aaron Wilson of KPRC 2 Houston reports."
-            },
-            {
-              "name": "Aireontae Ersery",
-              "pos": "OT",
-              "athleteId": "4429693",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429693.png",
-              "status": "Questionable",
-              "type": "Groin",
-              "detail": "Strain",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T02:34Z",
-              "note": "Ersery (groin) is questionable for Sunday's game against the Jaguars."
-            },
-            {
-              "name": "Trent Brown",
-              "pos": "OT",
-              "athleteId": "3043109",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3043109.png",
-              "status": "Questionable",
-              "type": "Finger",
-              "detail": "Surgery",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T02:33Z",
-              "note": "Brown (finger) is questionable for Sunday's game against the Jaguars."
-            },
-            {
-              "name": "Ed Ingram",
-              "pos": "G",
-              "athleteId": "4242227",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242227.png",
-              "status": "Out",
-              "type": "Ankle",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-19T02:32Z",
-              "note": "Ingram (ankle) has been ruled out for Sunday's game against the Jaguars."
-            },
-            {
-              "name": "Christian Barmore",
-              "pos": "DT",
-              "athleteId": "4372030",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372030.png",
-              "status": "Questionable",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T01:05Z",
-              "note": "Barmore (knee) is listed as questionable for Sunday's game against the Jaguars."
-            },
-            {
-              "name": "Jake Hansen",
-              "pos": "LB",
-              "athleteId": "4033812",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4033812.png",
-              "status": "Questionable",
-              "type": "Back",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T01:01Z",
-              "note": "Hansen (back) is officially listed as questionable for Sunday's game versus Jacksonville."
-            },
-            {
-              "name": "Marlin Klein",
-              "pos": "TE",
-              "athleteId": "4695705",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695705.png",
-              "status": "Out",
-              "type": "Concussion",
-              "detail": "Concussion",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-19T00:48Z",
-              "note": "Klein (concussion) is officially listed as out for Sunday's game versus Jacksonville."
-            },
-            {
-              "name": "Logan Hall",
-              "pos": "DE",
-              "athleteId": "4360189",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360189.png",
-              "status": "Questionable",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-16T23:10Z",
-              "note": "questionable"
-            },
-            {
-              "name": "Blake Fisher",
-              "pos": "OT",
-              "athleteId": "4432699",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432699.png",
-              "status": "Injured Reserve",
-              "type": "Hamstring",
-              "detail": "Strain",
-              "returnDate": "2027-01-17",
-              "date": "2026-12-16T01:54Z",
-              "note": "The Texans placed Fisher (hamstring) on injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports."
-            }
-          ],
-          "Jacksonville Jaguars": [
-            {
-              "name": "Trevor Lawrence",
-              "pos": "QB",
-              "athleteId": "4360310",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-              "status": "Out",
-              "type": "Concussion",
-              "detail": "Concussion",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-19T17:17Z",
-              "note": "The Jaguars are \"hopeful\" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the C"
-            },
-            {
-              "name": "Kaevon Merriweather",
-              "pos": "S",
-              "athleteId": "4360502",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360502.png",
-              "status": "Questionable",
-              "type": "Foot",
-              "detail": "",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-18T20:50Z",
-              "note": "questionable"
-            },
-            {
-              "name": "Jalen McLeod",
-              "pos": "LB",
-              "athleteId": "4576129",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4576129.png",
-              "status": "Out",
-              "type": "Concussion",
-              "detail": "Concussion",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-18T20:49Z",
-              "note": "out"
-            }
-          ]
-        },
-        "rest": {
-          "Houston Texans": {
-            "restDays": 7,
-            "b2b": false,
-            "lastGame": "2026-12-13",
-            "gamesLast7": 1
-          },
-          "Jacksonville Jaguars": {
-            "restDays": 6,
-            "b2b": false,
-            "lastGame": "2026-12-15",
-            "gamesLast7": 1
-          }
-        },
-        "weather": {
-          "summary": "Cloudy",
-          "tempF": 60,
-          "source": "ESPN"
-        },
-        "broadcast": "CBS",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -3.5,
-            "spreadOdds": {
-              "home": -117,
-              "away": -103
-            },
-            "total": 40.5,
-            "totalOdds": {
-              "over": -109,
-              "under": -110
-            },
-            "ml": {
-              "home": -201,
-              "away": 168
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -3,
-            "spreadOdds": {
-              "home": -110,
-              "away": -110
-            },
-            "total": 43.5,
-            "totalOdds": {
-              "over": -110,
-              "under": -110
-            },
-            "ml": {
-              "home": -155,
-              "away": 130
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": 177,
-        "loggedFair": 0.5474,
-        "currentOdds": 172,
-        "currentBook": "Bovada",
-        "currentFair": 0.3529,
-        "currentEdge": 0.1798,
-        "checkedAt": "2026-12-20T14:07:09.511Z",
-        "history": [
-          {
-            "at": "2026-12-19T20:30:57.331Z",
-            "odds": 177,
-            "fair": 0.3538
-          },
-          {
-            "at": "2026-12-20T14:07:09.511Z",
-            "odds": 172,
-            "fair": 0.3529
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": 130,
-          "fair": 0.4170073589533933
-        },
-        "now": {
-          "line": null,
-          "odds": 168,
-          "fair": 0.3584698932926829
-        },
-        "moved": "away",
-        "label": "DraftKings opened +130, now +168"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-19T20:30:57.331Z",
-          "line": null,
-          "odds": 171,
-          "fair": 0.3548
-        },
-        {
-          "at": "2026-12-19T22:52:33.806Z",
-          "line": null,
-          "odds": 176,
-          "fair": 0.3481
-        },
-        {
-          "at": "2026-12-20T04:18:23.928Z",
-          "line": null,
-          "odds": 175,
-          "fair": 0.3493
-        },
-        {
-          "at": "2026-12-20T10:39:12.574Z",
-          "line": null,
-          "odds": 177,
-          "fair": 0.3466
-        },
-        {
-          "at": "2026-12-20T14:07:09.511Z",
-          "line": null,
-          "odds": 168,
-          "fair": 0.3585
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 8,
-        "open": {
-          "line": null,
-          "odds": 148
-        },
-        "now": {
-          "line": null,
-          "odds": 179
-        },
-        "moved": "away",
-        "label": "The market (8 books) opened +148, now +179"
-      },
-      "sgo": {
-        "at": "2026-12-20T14:07:09.511Z",
-        "n": 8,
-        "best": {
-          "book": "Bovada",
-          "odds": 172
-        },
-        "fair": 0.3584,
-        "vendorFair": 0.3584,
-        "open": {
-          "line": null,
-          "odds": 148
-        },
-        "now": {
-          "line": null,
-          "odds": 179
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-19T20:30:57.331Z",
-          "fair": 0.3552,
-          "vendorFair": 0.3559,
-          "line": null,
-          "odds": 181,
-          "best": 175,
-          "n": 8
-        },
-        {
-          "at": "2026-12-20T10:39:12.574Z",
-          "fair": 0.3535,
-          "vendorFair": 0.3546,
-          "line": null,
-          "odds": 182,
-          "best": 177,
-          "n": 8
-        },
-        {
-          "at": "2026-12-20T14:07:09.511Z",
-          "fair": 0.3584,
-          "vendorFair": 0.3584,
-          "line": null,
-          "odds": 179,
-          "best": 172,
-          "n": 8
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-12-19T20:30:57.331Z",
-      "valueTo": 124,
-      "bar": 0.0996,
-      "past": 0.0868,
-      "barParts": {
-        "error": 0.0996,
-        "units": 3.67,
-        "unit": "points",
-        "gp": 13,
-        "floor": 0.03
-      },
-      "now": {
-        "at": "2026-12-20T14:07:09.511Z",
-        "odds": 172,
-        "book": "Bovada",
-        "modelProb": 0.5474,
-        "edge": 0.1798,
-        "bar": 0.0996
-      },
-      "standing": "clears",
-      "availability": null
-    },
-    {
       "id": "7aa1b5aba0-spreads-Seattle-Kraken",
       "sport": "NHL",
       "league": "NHL",
@@ -865,13 +375,13 @@ window.PICKS_DATA = {
       "prices": {
         "DraftKings": 110,
         "BetRivers": 100,
-        "FanDuel": 110,
-        "Caesars": 107,
-        "BetMGM": 110,
-        "ESPN BET": 105,
-        "Bovada": 102
+        "FanDuel": 114,
+        "Caesars": 110,
+        "BetMGM": 115,
+        "ESPN BET": 110,
+        "Bovada": 110
       },
-      "pricesAt": "2026-12-20T14:07:09.511Z",
+      "pricesAt": "2026-12-20T19:10:18.875Z",
       "books": 3,
       "anchor": null,
       "modelProb": 0.6116,
@@ -927,7 +437,8 @@ window.PICKS_DATA = {
         "price": "Our probability at +1.5 is 61.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.6 for the home side). FanDuel offers +110, which implies only 47.6%. Its bar is 5.9 points: the model's own margin of error on this side, with 34 games behind the thinner team (±0.39 goals on the margin). It clears it by 7.6. Not graded against other books' prices; for reference the market makes it 47.0%.",
         "support": [
           "Colorado Avalanche trending: last five -1 vs +1 on the season.",
-          "Colorado Avalanche without Mackenzie Blackwood (G), Logan O'Connor (RW), Nathan MacKinnon (C) and 1 more (-0.5)."
+          "Colorado Avalanche without Mackenzie Blackwood (G), Logan O'Connor (RW), Nathan MacKinnon (C) and 1 more (-0.5).",
+          "A better price is available now: +115 at BetMGM."
         ],
         "risks": [
           "Colorado Avalanche rate +0.5 a game over 35 (21-14), Seattle Kraken -0.1 over 34 (15-19); last season +1.2 and -0.5 a game.",
@@ -938,7 +449,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 3 books makes this side 47.0% (-0.6 points against the best price). For reference only.",
           "Market: DraftKings opened +1.5 (-102), now +1.5 (+110), moving against this side since the open.",
-          "Market: The market (6 books) opened 0 (+275), now +1.5 (+117), the consensus moving against this side since the open.",
+          "Market: The market (6 books) opened 0 (+275), now +1.5 (+119), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Avalanche Ilya Nabokov · Kraken Philipp Grubauer.",
           "Records: Seattle Kraken 15-13-6 · Colorado Avalanche 21-9-5 · Ball Arena, Denver."
@@ -1081,8 +592,8 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -125,
-              "under": 105
+              "over": -135,
+              "under": 114
             },
             "ml": {
               "home": -325,
@@ -1174,27 +685,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": 117
+          "odds": 119
         },
         "moved": "away",
-        "label": "The market (6 books) opened 0 (+275), now +1.5 (+117)"
+        "label": "The market (6 books) opened 0 (+275), now +1.5 (+119)"
       },
       "sgo": {
-        "at": "2026-12-20T14:07:09.511Z",
+        "at": "2026-12-20T19:10:18.875Z",
         "n": 6,
         "best": {
-          "book": "DraftKings",
-          "odds": 110
+          "book": "BetMGM",
+          "odds": 115
         },
-        "fair": 0.4618,
-        "vendorFair": 0.4608,
+        "fair": 0.4538,
+        "vendorFair": 0.4566,
         "open": {
           "line": 0,
           "odds": 275
         },
         "now": {
           "line": 1.5,
-          "odds": 117
+          "odds": 119
         }
       },
       "sgoHistory": [
@@ -1214,6 +725,15 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": 117,
           "best": 110,
+          "n": 6
+        },
+        {
+          "at": "2026-12-20T19:10:18.875Z",
+          "fair": 0.4538,
+          "vendorFair": 0.4566,
+          "line": 1.5,
+          "odds": 119,
+          "best": 115,
           "n": 6
         }
       ],
@@ -1264,19 +784,19 @@ window.PICKS_DATA = {
       "odds": 210,
       "book": "FanDuel",
       "prices": {
-        "DraftKings": 205,
-        "FanDuel": 198,
+        "DraftKings": 183,
+        "FanDuel": 188,
         "BetOnline.ag": 186,
         "BetRivers": 200,
-        "BetMGM": 190,
+        "BetMGM": 180,
         "theScore Bet": 200,
-        "Bovada": 180,
+        "Bovada": 175,
         "Caesars": 188,
-        "Unibet": 195,
-        "PointsBet": 185,
-        "ESPN BET": 190
+        "Unibet": 180,
+        "PointsBet": 175,
+        "ESPN BET": 175
       },
-      "pricesAt": "2026-12-20T14:07:09.511Z",
+      "pricesAt": "2026-12-20T19:10:18.875Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.4568,
@@ -1352,8 +872,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 33.9% (+1.6 points against the best price). For reference only.",
-          "Market: DraftKings opened +100, now +205, moving against this side since the open.",
-          "Market: The market (8 books) opened -108, now +202, the consensus moving against this side since the open.",
+          "Market: DraftKings opened +100, now +183, moving against this side since the open.",
+          "Market: The market (8 books) opened -108, now +194, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: New York Jets 4-9 · Arizona Cardinals 4-9 · State Farm Stadium, Glendale."
         ],
@@ -1503,17 +1023,17 @@ window.PICKS_DATA = {
           "now": {
             "spread": 4.5,
             "spreadOdds": {
-              "home": -106,
-              "away": -113
+              "home": -112,
+              "away": -107
             },
-            "total": 43.5,
+            "total": 42.5,
             "totalOdds": {
-              "over": -104,
-              "under": -116
+              "over": -118,
+              "under": -101
             },
             "ml": {
-              "home": 205,
-              "away": -248
+              "home": 183,
+              "away": -219
             },
             "draw": null
           },
@@ -1566,11 +1086,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 205,
-          "fair": 0.31510322346975733
+          "odds": 183,
+          "fair": 0.33980634234157464
         },
         "moved": "away",
-        "label": "DraftKings opened +100, now +205"
+        "label": "DraftKings opened +100, now +183"
       },
       "dkHistory": [
         {
@@ -1608,6 +1128,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 205,
           "fair": 0.3151
+        },
+        {
+          "at": "2026-12-20T19:10:18.875Z",
+          "line": null,
+          "odds": 183,
+          "fair": 0.3398
         }
       ],
       "mkt": {
@@ -1619,27 +1145,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 202
+          "odds": 194
         },
         "moved": "away",
-        "label": "The market (8 books) opened -108, now +202"
+        "label": "The market (8 books) opened -108, now +194"
       },
       "sgo": {
-        "at": "2026-12-20T14:07:09.511Z",
+        "at": "2026-12-20T19:10:18.875Z",
         "n": 8,
         "best": {
-          "book": "DraftKings",
-          "odds": 205
+          "book": "Caesars",
+          "odds": 188
         },
-        "fair": 0.3289,
-        "vendorFair": 0.3311,
+        "fair": 0.3421,
+        "vendorFair": 0.3401,
         "open": {
           "line": null,
           "odds": -108
         },
         "now": {
           "line": null,
-          "odds": 202
+          "odds": 194
         }
       },
       "sgoHistory": [
@@ -1668,6 +1194,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 202,
           "best": 205,
+          "n": 8
+        },
+        {
+          "at": "2026-12-20T19:10:18.875Z",
+          "fair": 0.3421,
+          "vendorFair": 0.3401,
+          "line": null,
+          "odds": 194,
+          "best": 188,
           "n": 8
         }
       ],
@@ -1718,16 +1253,16 @@ window.PICKS_DATA = {
       "odds": 116,
       "book": "BetRivers",
       "prices": {
-        "DraftKings": 102,
-        "BetMGM": 105,
+        "DraftKings": -108,
+        "BetMGM": -105,
         "BetRivers": 116,
-        "FanDuel": 102,
-        "Caesars": 100,
-        "ESPN BET": 105,
-        "Bovada": 102,
-        "PointsBet": 105
+        "FanDuel": -102,
+        "Caesars": -110,
+        "ESPN BET": -105,
+        "Bovada": -103,
+        "PointsBet": -105
       },
-      "pricesAt": "2026-12-20T14:07:09.511Z",
+      "pricesAt": "2026-12-20T19:10:18.875Z",
       "books": 4,
       "anchor": null,
       "modelProb": 0.5707,
@@ -1798,8 +1333,8 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 45.9% (-0.4 points against the best price). For reference only.",
           "Market: the sharp line has moved toward this side since it was logged (45.9% → 47.4%).",
-          "Market: DraftKings opened +114, now +102, moving toward this side since the open.",
-          "Market: The market (7 books) opened +120, now +113, the consensus moving toward this side since the open.",
+          "Market: DraftKings opened +114, now -108, moving toward this side since the open.",
+          "Market: The market (7 books) opened +120, now +104, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Wings John Gibson · Lightning Mads Sogaard.",
           "Records: Tampa Bay Lightning 20-11-4 · Detroit Red Wings 12-18-5 · Little Caesars Arena, Detroit."
@@ -1961,8 +1496,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": 1.5,
             "spreadOdds": {
-              "home": -238,
-              "away": 195
+              "home": -258,
+              "away": 210
             },
             "total": 6.5,
             "totalOdds": {
@@ -1970,8 +1505,8 @@ window.PICKS_DATA = {
               "under": -130
             },
             "ml": {
-              "home": 102,
-              "away": -122
+              "home": -108,
+              "away": -112
             },
             "draw": null
           },
@@ -2024,11 +1559,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 102,
-          "fair": 0.4739134147382802
+          "odds": -108,
+          "fair": 0.4956702459300312
         },
         "moved": "toward",
-        "label": "DraftKings opened +114, now +102"
+        "label": "DraftKings opened +114, now -108"
       },
       "dkHistory": [
         {
@@ -2042,6 +1577,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 102,
           "fair": 0.4739
+        },
+        {
+          "at": "2026-12-20T19:10:18.875Z",
+          "line": null,
+          "odds": -108,
+          "fair": 0.4957
         }
       ],
       "mkt": {
@@ -2053,27 +1594,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 113
+          "odds": 104
         },
         "moved": "toward",
-        "label": "The market (7 books) opened +120, now +113"
+        "label": "The market (7 books) opened +120, now +104"
       },
       "sgo": {
-        "at": "2026-12-20T14:07:09.511Z",
+        "at": "2026-12-20T19:10:18.875Z",
         "n": 7,
         "best": {
-          "book": "BetMGM",
-          "odds": 105
+          "book": "FanDuel",
+          "odds": -102
         },
-        "fair": 0.4705,
-        "vendorFair": 0.4695,
+        "fair": 0.4901,
+        "vendorFair": 0.4902,
         "open": {
           "line": null,
           "odds": 120
         },
         "now": {
           "line": null,
-          "odds": 113
+          "odds": 104
         }
       },
       "sgoHistory": [
@@ -2102,6 +1643,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 113,
           "best": 105,
+          "n": 7
+        },
+        {
+          "at": "2026-12-20T19:10:18.875Z",
+          "fair": 0.4901,
+          "vendorFair": 0.4902,
+          "line": null,
+          "odds": 104,
+          "best": -102,
           "n": 7
         }
       ],
@@ -2133,799 +1683,6 @@ window.PICKS_DATA = {
       "availability": null
     },
     {
-      "id": "62a071dd8e-totals-Under",
-      "sport": "Soccer",
-      "league": "Premier League",
-      "sportKey": "soccer_epl",
-      "event": "Arsenal vs. Manchester United",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Under",
-        "point": 3.5
-      },
-      "commence": "2026-12-20T16:30:00Z",
-      "start": "Today 11:30 AM ET",
-      "market": "Total",
-      "pick": "Under 3.5 goals",
-      "odds": -138,
-      "book": "Bovada",
-      "prices": {
-        "Bovada": -138,
-        "BetRivers": -150,
-        "BetMGM": -145
-      },
-      "pricesAt": "2026-12-19T14:06:32.884Z",
-      "books": 3,
-      "anchor": null,
-      "modelProb": 0.6746,
-      "ev": 0.1634,
-      "confidence": "High",
-      "basis": "game",
-      "model": {
-        "margin": 1.4,
-        "total": 2.8,
-        "sd": 1.7,
-        "sdTotal": 1.6,
-        "gp": 15,
-        "gpHome": 15,
-        "gpAway": 15,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0.9,
-          "ratingAway": -0.3,
-          "lastHome": 1.2,
-          "lastAway": 0.5,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0,
-          "scoringOut": 0,
-          "pace": 2.9
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 2.5 a game in Arsenal's games, 3.4 in Manchester United's (league average 2.8)",
-            "Projected total 2.8 against 3.5"
-          ],
-          "against": []
-        }
-      },
-      "marketFair": 0.5562,
-      "marketEdge": -0.0236,
-      "rationale": "Our probability at 3.5 is 67.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.8). Bovada offers -138, which implies only 58.0%. Its bar is 4.0 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.17 goals on the total). It clears it by 5.5. Not graded against other books' prices; for reference the market makes it 55.6%.",
-      "factors": [
-        "Best price -138 at Bovada",
-        "Probability 67.5% from game data, not other books",
-        "Edge 9.5 points over the price, 5.5 past its bar of 4.0",
-        "Market reference 55.6%"
-      ],
-      "breakdown": {
-        "tier": "High",
-        "tierWhy": "Our probability for this side is 67.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at Bovada implies 58.0%, so the edge is 9.5 points. Its bar is 4.0 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.17 goals on the total); it falls as the season fills in and never drops under 3.0 points. It clears it by 5.5 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 3.5 is 67.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.8). Bovada offers -138, which implies only 58.0%. Its bar is 4.0 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.17 goals on the total). It clears it by 5.5. Not graded against other books' prices; for reference the market makes it 55.6%.",
-        "support": [
-          "Combined scoring 2.5 a game in Arsenal's games, 3.4 in Manchester United's (league average 2.8).",
-          "Projected total 2.8 against 3.5."
-        ],
-        "risks": [],
-        "notes": [
-          "Where the market sits: the de-vigged consensus of 3 books makes this side 55.6% (-2.4 points against the best price). For reference only.",
-          "Market: the sharp line has moved toward this side since it was logged (55.6% → 56.7%).",
-          "Market: DraftKings opened 2.5 (+135), now 3.5 (-145), moving against this side since the open.",
-          "Weather at kickoff: Clear, 46°F, wind 10 mph, 27% rain.",
-          "Records: Manchester United 2-5-8 · Arsenal 10-4-1 · Emirates Stadium, London."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401879204",
-        "venue": "Emirates Stadium, London",
-        "indoor": false,
-        "records": {
-          "Arsenal": {
-            "overall": "10-4-1",
-            "home": null,
-            "away": null
-          },
-          "Manchester United": {
-            "overall": "2-5-8",
-            "home": null,
-            "away": null
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Arsenal": [],
-          "Manchester United": []
-        },
-        "rest": {
-          "Arsenal": {
-            "restDays": 7,
-            "b2b": false,
-            "lastGame": "2026-12-13",
-            "gamesLast7": 0
-          },
-          "Manchester United": {
-            "restDays": 7,
-            "b2b": false,
-            "lastGame": "2026-12-13",
-            "gamesLast7": 1
-          }
-        },
-        "weather": {
-          "city": "London, England",
-          "tempF": 46,
-          "windMph": 10,
-          "precipPct": 27,
-          "summary": "Clear",
-          "source": "Open-Meteo"
-        },
-        "broadcast": "NBC, Tele",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": -110,
-              "away": -125
-            },
-            "total": 3.5,
-            "totalOdds": {
-              "over": 115,
-              "under": -145
-            },
-            "ml": {
-              "home": -265,
-              "away": 650
-            },
-            "draw": 450
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 105,
-              "away": -160
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": -185,
-              "under": 135
-            },
-            "ml": {
-              "home": -225,
-              "away": 500
-            },
-            "draw": 360
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": -138,
-        "loggedFair": 0.6746,
-        "currentOdds": -150,
-        "currentBook": "BetMGM",
-        "currentFair": 0.5671,
-        "currentEdge": 0.0725,
-        "checkedAt": "2026-12-20T14:07:09.511Z",
-        "history": [
-          {
-            "at": "2026-12-19T14:06:32.884Z",
-            "odds": -138,
-            "fair": 0.5562
-          },
-          {
-            "at": "2026-12-19T20:30:57.331Z",
-            "odds": -138,
-            "fair": 0.5574
-          },
-          {
-            "at": "2026-12-20T14:07:09.511Z",
-            "odds": -150,
-            "fair": 0.5671
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 2.5,
-          "odds": 135,
-          "fair": 0.3959708232025009
-        },
-        "now": {
-          "line": 3.5,
-          "odds": -145,
-          "fair": 0.5599461158509206
-        },
-        "moved": "away",
-        "label": "DraftKings opened 2.5 (+135), now 3.5 (-145)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-19T14:06:32.884Z",
-          "line": 3.5,
-          "odds": -140,
-          "fair": 0.5564
-        },
-        {
-          "at": "2026-12-20T01:44:41.567Z",
-          "line": 3.5,
-          "odds": -145,
-          "fair": 0.5599
-        }
-      ],
-      "mkt": null,
-      "sgo": null,
-      "sgoHistory": [],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-12-19T14:06:32.884Z",
-      "valueTo": -173,
-      "bar": 0.0402,
-      "past": 0.0546,
-      "barParts": {
-        "error": 0.0402,
-        "units": 0.17,
-        "unit": "goals",
-        "gp": 15,
-        "floor": 0.03
-      },
-      "now": {
-        "at": "2026-12-20T14:07:09.511Z",
-        "odds": -150,
-        "book": "BetMGM",
-        "modelProb": 0.6725,
-        "edge": 0.0725,
-        "bar": 0.0402
-      },
-      "standing": "clears",
-      "availability": null
-    },
-    {
-      "id": "99719df35b-h2h-Miami-Dolphins",
-      "sport": "NFL",
-      "league": "NFL",
-      "sportKey": "americanfootball_nfl",
-      "event": "Miami Dolphins @ Green Bay Packers",
-      "home": "Green Bay Packers",
-      "away": "Miami Dolphins",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Miami Dolphins",
-        "point": null
-      },
-      "commence": "2026-12-20T18:00:00Z",
-      "start": "Today 1:00 PM ET",
-      "market": "Moneyline",
-      "pick": "Miami Dolphins ML",
-      "odds": 810,
-      "book": "FanDuel",
-      "prices": {
-        "DraftKings": 680,
-        "FanDuel": 810,
-        "BetOnline.ag": 613,
-        "BetRivers": 575,
-        "BetMGM": 700,
-        "theScore Bet": 700,
-        "Bovada": 600,
-        "Caesars": 625,
-        "Unibet": 525,
-        "PointsBet": 650,
-        "ESPN BET": 700
-      },
-      "pricesAt": "2026-12-20T14:07:09.511Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.1886,
-      "ev": 0.7163,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 12.7,
-        "total": 45.1,
-        "sd": 13.3,
-        "sdTotal": 13.4,
-        "gp": 13,
-        "gpHome": 13,
-        "gpAway": 13,
-        "thin": false,
-        "parts": {
-          "ratingHome": 1.2,
-          "ratingAway": -5.4,
-          "lastHome": 1.8,
-          "lastAway": -4.5,
-          "homeEdge": 2.146,
-          "rest": 0,
-          "injuriesHome": -2.3,
-          "injuriesAway": 1.6,
-          "scoringOut": 0,
-          "pace": 44.7,
-          "model": "nflverse",
-          "epaHome": 0.038,
-          "epaAway": -0.098,
-          "epaPoints": 1.6,
-          "qbPoints": 3.2,
-          "qbHome": "Jordan Love",
-          "qbAway": "Kyle McCord",
-          "marginSd": 3.75
-        },
-        "reasons": {
-          "for": [
-            "Green Bay Packers without Karl Brooks (DT), Tucker Kraft (TE), Brandon Cisse (CB) and 1 more (-2.3)"
-          ],
-          "against": [
-            "Green Bay Packers rate +1.2 and Miami Dolphins -5.4 points a game against their schedules (this season's results, last season carried over); EPA a play +0.04 and -0.1 net of defence (nflverse)",
-            "Kyle McCord starts for Miami Dolphins: -0.14 EPA a dropback against -0.04 behind their numbers (-2.9 points)",
-            "Home edge +2.1 for Green Bay Packers",
-            "Miami Dolphins without Dante Trader Jr. (S), Chukwuebuka Godrick (OT), Chris Johnson (CB) (+1.6)",
-            "Projected margin -12.7 for Miami Dolphins"
-          ]
-        }
-      },
-      "marketFair": 0.1321,
-      "marketEdge": 0.0223,
-      "rationale": "Our probability is 18.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +12.7 for the home side). FanDuel offers +810, which implies only 11.0%. Its bar is 7.1 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.75 points on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 13.2%.",
-      "factors": [
-        "Best price +810 at FanDuel",
-        "Probability 18.9% from game data, not other books",
-        "Edge 7.9 points over the price, 0.8 past its bar of 7.1",
-        "Market reference 13.2%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 18.9%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 11.0%, so the edge is 7.9 points. Its bar is 7.1 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.75 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 0.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 18.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +12.7 for the home side). FanDuel offers +810, which implies only 11.0%. Its bar is 7.1 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.75 points on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 13.2%.",
-        "support": [
-          "Green Bay Packers without Karl Brooks (DT), Tucker Kraft (TE), Brandon Cisse (CB) and 1 more (-2.3)."
-        ],
-        "risks": [
-          "Green Bay Packers rate +1.2 and Miami Dolphins -5.4 points a game against their schedules (this season's results, last season carried over); EPA a play +0.04 and -0.1 net of defence (nflverse).",
-          "Kyle McCord starts for Miami Dolphins: -0.14 EPA a dropback against -0.04 behind their numbers (-2.9 points).",
-          "Home edge +2.1 for Green Bay Packers.",
-          "Miami Dolphins without Dante Trader Jr. (S), Chukwuebuka Godrick (OT), Chris Johnson (CB) (+1.6).",
-          "Projected margin -12.7 for Miami Dolphins."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 13.2% (+2.2 points against the best price). For reference only.",
-          "Market: DraftKings opened +425, now +640, moving against this side since the open.",
-          "Market: The market (8 books) opened +429, now +682, the consensus moving against this side since the open.",
-          "Weather at kickoff: Overcast, 40°F, wind 12 mph, 28% rain.",
-          "Records: Miami Dolphins 1-12 · Green Bay Packers 7-6 · Lambeau Field, Green Bay."
-        ],
-        "verdict": "More working against this one than for it; size down."
-      },
-      "context": {
-        "espnEventId": "401873133",
-        "venue": "Lambeau Field, Green Bay",
-        "indoor": false,
-        "records": {
-          "Green Bay Packers": {
-            "overall": "7-6",
-            "home": "3-3",
-            "away": "4-3"
-          },
-          "Miami Dolphins": {
-            "overall": "1-12",
-            "home": "0-6",
-            "away": "1-6"
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Green Bay Packers": [
-            {
-              "name": "Karl Brooks",
-              "pos": "DT",
-              "athleteId": "4373423",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373423.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2027-01-16",
-              "date": "2026-12-20T00:50Z",
-              "note": "The Packers placed Brooks (knee) on injured reserve Saturday."
-            },
-            {
-              "name": "Aaron Banks",
-              "pos": "G",
-              "athleteId": "4242390",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242390.png",
-              "status": "Questionable",
-              "type": "Elbow",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T02:49Z",
-              "note": "Banks (elbow) is questionable for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports."
-            },
-            {
-              "name": "Collin Oliver",
-              "pos": "DE",
-              "athleteId": "4683059",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683059.png",
-              "status": "Injured Reserve",
-              "type": "Calf",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-25",
-              "date": "2026-12-19T02:48Z",
-              "note": "Oliver (calf) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports."
-            },
-            {
-              "name": "Warren Brinson",
-              "pos": "DT",
-              "athleteId": "4429136",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429136.png",
-              "status": "Injured Reserve",
-              "type": "Groin",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-25",
-              "date": "2026-12-19T02:45Z",
-              "note": "Brinson (groin) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports."
-            },
-            {
-              "name": "Skyy Moore",
-              "pos": "WR",
-              "athleteId": "4430191",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430191.png",
-              "status": "Questionable",
-              "type": "Ribs",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T01:31Z",
-              "note": "Moore (ribs) is questionable for Sunday's game against the Dolphins."
-            },
-            {
-              "name": "Kamal Hadden",
-              "pos": "CB",
-              "athleteId": "4427356",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427356.png",
-              "status": "Questionable",
-              "type": "Hamstring",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-18T22:02Z",
-              "note": "questionable"
-            },
-            {
-              "name": "Tucker Kraft",
-              "pos": "TE",
-              "athleteId": "4572680",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4572680.png",
-              "status": "Injured Reserve",
-              "type": "Knee - MCL",
-              "detail": "Surgery",
-              "returnDate": "2027-02-15",
-              "date": "2026-12-17T16:58Z",
-              "note": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be ful"
-            },
-            {
-              "name": "Brandon Cisse",
-              "pos": "CB",
-              "athleteId": "5076652",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5076652.png",
-              "status": "Out",
-              "type": "Ankle",
-              "detail": "Sprain",
-              "returnDate": "2026-12-25",
-              "date": "2026-12-15T19:55Z",
-              "note": "Defensive coordinator Jonathan Gannon said Tuesday that Cisse is out with a high-ankle sprain for Week 15, Ryan Wood of USA Today reports."
-            },
-            {
-              "name": "Josh Whyle",
-              "pos": "TE",
-              "athleteId": "4360086",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360086.png",
-              "status": "Injured Reserve",
-              "type": "Concussion",
-              "detail": "Concussion",
-              "returnDate": "2027-02-15",
-              "date": "2026-12-14T21:52Z",
-              "note": "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com re"
-            }
-          ],
-          "Miami Dolphins": [
-            {
-              "name": "Ollie Gordon II",
-              "pos": "RB",
-              "athleteId": "4711533",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4711533.png",
-              "status": "Questionable",
-              "type": "Ankle",
-              "detail": "Soreness",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-20T12:32Z",
-              "note": "Gordon (ankle) isn't expected to play Sunday against the Packers, Ian Rapoport of NFL Network reports."
-            },
-            {
-              "name": "Trey Moore",
-              "pos": "LB",
-              "athleteId": "4879212",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4879212.png",
-              "status": "Injured Reserve",
-              "type": "Ankle",
-              "detail": "Surgery",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-20T02:02Z",
-              "note": "The Dolphins did not activate Moore (ankle) from injured reserve Saturday, which means he has been ruled out for Sunday's game against the Packers."
-            },
-            {
-              "name": "Malik Willis",
-              "pos": "QB",
-              "athleteId": "4242512",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242512.png",
-              "status": "Questionable",
-              "type": "Groin",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T18:20Z",
-              "note": "The Dolphins activated Willis (groin) from injured reserve Saturday."
-            },
-            {
-              "name": "Dante Trader Jr.",
-              "pos": "S",
-              "athleteId": "4431664",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431664.png",
-              "status": "Doubtful",
-              "type": "Groin",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T01:08Z",
-              "note": "Trade (groin) is listed as doubtful for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports."
-            },
-            {
-              "name": "Zayne Anderson",
-              "pos": "S",
-              "athleteId": "3932335",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3932335.png",
-              "status": "Questionable",
-              "type": "Neck",
-              "detail": "",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-18T21:19Z",
-              "note": "questionable"
-            },
-            {
-              "name": "Chukwuebuka Godrick",
-              "pos": "OT",
-              "athleteId": "5144457",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5144457.png",
-              "status": "Injured Reserve",
-              "type": "Elbow",
-              "detail": "Surgery",
-              "returnDate": "2027-02-15",
-              "date": "2026-12-15T01:43Z",
-              "note": "The Dolphins placed Godrick (elbow) on injured reserve Monday."
-            },
-            {
-              "name": "Chris Johnson",
-              "pos": "CB",
-              "athleteId": "4869579",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869579.png",
-              "status": "Injured Reserve",
-              "type": "Shoulder",
-              "detail": "Surgery",
-              "returnDate": "2027-02-15",
-              "date": "2026-12-14T20:19Z",
-              "note": "Johnson underwent shoulder surgery Monday, Barry Jackson of the Miami Herald reports."
-            }
-          ]
-        },
-        "rest": {
-          "Green Bay Packers": {
-            "restDays": 7,
-            "b2b": false,
-            "lastGame": "2026-12-14",
-            "gamesLast7": 1
-          },
-          "Miami Dolphins": {
-            "restDays": 7,
-            "b2b": false,
-            "lastGame": "2026-12-13",
-            "gamesLast7": 1
-          }
-        },
-        "weather": {
-          "summary": "Overcast",
-          "tempF": 40,
-          "source": "Open-Meteo",
-          "city": "Green Bay, WI, USA",
-          "windMph": 12,
-          "precipPct": 28
-        },
-        "broadcast": "Fox",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -13.5,
-            "spreadOdds": {
-              "home": -116,
-              "away": -103
-            },
-            "total": 43.5,
-            "totalOdds": {
-              "over": -112,
-              "under": -107
-            },
-            "ml": {
-              "home": -970,
-              "away": 640
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -10.5,
-            "spreadOdds": {
-              "home": -110,
-              "away": -110
-            },
-            "total": 45.5,
-            "totalOdds": {
-              "over": -110,
-              "under": -110
-            },
-            "ml": {
-              "home": -575,
-              "away": 425
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": 810,
-        "loggedFair": 0.1886,
-        "currentOdds": 810,
-        "currentBook": "FanDuel",
-        "currentFair": 0.1285,
-        "currentEdge": 0.0787,
-        "checkedAt": "2026-12-20T14:07:09.511Z",
-        "history": [
-          {
-            "at": "2026-12-19T20:30:57.331Z",
-            "odds": 810,
-            "fair": 0.1321
-          },
-          {
-            "at": "2026-12-20T14:07:09.511Z",
-            "odds": 810,
-            "fair": 0.1285
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": 425,
-          "fair": 0.18274111675126903
-        },
-        "now": {
-          "line": null,
-          "odds": 640,
-          "fair": 0.12972841901066925
-        },
-        "moved": "away",
-        "label": "DraftKings opened +425, now +640"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-19T20:30:57.331Z",
-          "line": null,
-          "odds": 600,
-          "fair": 0.1371
-        },
-        {
-          "at": "2026-12-19T22:52:33.806Z",
-          "line": null,
-          "odds": 610,
-          "fair": 0.1353
-        },
-        {
-          "at": "2026-12-20T04:18:23.928Z",
-          "line": null,
-          "odds": 630,
-          "fair": 0.1317
-        },
-        {
-          "at": "2026-12-20T14:07:09.511Z",
-          "line": null,
-          "odds": 640,
-          "fair": 0.1297
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 8,
-        "open": {
-          "line": null,
-          "odds": 429
-        },
-        "now": {
-          "line": null,
-          "odds": 682
-        },
-        "moved": "away",
-        "label": "The market (8 books) opened +429, now +682"
-      },
-      "sgo": {
-        "at": "2026-12-20T14:07:09.511Z",
-        "n": 8,
-        "best": {
-          "book": "FanDuel",
-          "odds": 810
-        },
-        "fair": 0.1273,
-        "vendorFair": 0.1279,
-        "open": {
-          "line": null,
-          "odds": 429
-        },
-        "now": {
-          "line": null,
-          "odds": 682
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-19T20:30:57.331Z",
-          "fair": 0.1291,
-          "vendorFair": 0.1297,
-          "line": null,
-          "odds": 671,
-          "best": 810,
-          "n": 8
-        },
-        {
-          "at": "2026-12-20T10:39:12.574Z",
-          "fair": 0.1278,
-          "vendorFair": 0.1279,
-          "line": null,
-          "odds": 682,
-          "best": 810,
-          "n": 8
-        },
-        {
-          "at": "2026-12-20T14:07:09.511Z",
-          "fair": 0.1273,
-          "vendorFair": 0.1279,
-          "line": null,
-          "odds": 682,
-          "best": 810,
-          "n": 8
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-12-19T20:30:57.331Z",
-      "valueTo": 749,
-      "bar": 0.0707,
-      "past": 0.008,
-      "barParts": {
-        "error": 0.0707,
-        "units": 3.75,
-        "unit": "points",
-        "gp": 13,
-        "floor": 0.03
-      },
-      "now": {
-        "at": "2026-12-20T14:07:09.511Z",
-        "odds": 810,
-        "book": "FanDuel",
-        "modelProb": 0.1886,
-        "edge": 0.0787,
-        "bar": 0.0707
-      },
-      "standing": "clears",
-      "availability": null
-    },
-    {
       "id": "637f2797c6-totals-Over",
       "sport": "NHL",
       "league": "NHL",
@@ -2947,15 +1704,15 @@ window.PICKS_DATA = {
       "prices": {
         "DraftKings": -120,
         "BetMGM": -120,
-        "FanDuel": -124,
+        "FanDuel": -122,
         "BetOnline.ag": -113,
         "Caesars": -121,
         "ESPN BET": -120,
-        "Bovada": -120,
+        "Bovada": -122,
         "PointsBet": -120,
         "Unibet": -119
       },
-      "pricesAt": "2026-12-20T14:07:09.511Z",
+      "pricesAt": "2026-12-20T19:10:18.875Z",
       "books": 4,
       "anchor": null,
       "modelProb": 0.5673,
@@ -3189,8 +1946,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": 1.5,
             "spreadOdds": {
-              "home": -245,
-              "away": 200
+              "home": -258,
+              "away": 210
             },
             "total": 5.5,
             "totalOdds": {
@@ -3198,8 +1955,8 @@ window.PICKS_DATA = {
               "under": 100
             },
             "ml": {
-              "home": 105,
-              "away": -125
+              "home": 100,
+              "away": -120
             },
             "draw": null
           },
@@ -3293,7 +2050,7 @@ window.PICKS_DATA = {
         "label": "The market (8 books) opened 6.5 (+135), now 6 (+114)"
       },
       "sgo": {
-        "at": "2026-12-20T14:07:09.511Z",
+        "at": "2026-12-20T19:10:18.875Z",
         "n": 8,
         "best": {
           "book": "Unibet",
@@ -3361,1607 +2118,6 @@ window.PICKS_DATA = {
         "book": "BetOnline.ag",
         "modelProb": 0.5668,
         "edge": 0.0276,
-        "bar": 0.03
-      },
-      "standing": "below",
-      "availability": null
-    },
-    {
-      "id": "0610068b49-totals-Over",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "Utah Mammoth @ Edmonton Oilers",
-      "home": "Edmonton Oilers",
-      "away": "Utah Mammoth",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Over",
-        "point": 6
-      },
-      "commence": "2026-12-19T20:40:00Z",
-      "start": "Yesterday 3:40 PM ET",
-      "market": "Total",
-      "pick": "Over 6",
-      "odds": -102,
-      "book": "BetOnline.ag",
-      "prices": {
-        "BetOnline.ag": -102,
-        "BetMGM": -110,
-        "Bovada": -112,
-        "Caesars": -118
-      },
-      "pricesAt": "2026-12-19T20:30:57.331Z",
-      "books": 4,
-      "anchor": "Pinnacle",
-      "modelProb": 0.5421,
-      "ev": 0.0736,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 0.5,
-        "total": 6.4,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 37,
-        "gpHome": 37,
-        "gpAway": 37,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0.5,
-          "ratingAway": 0.1,
-          "lastHome": 0.2,
-          "lastAway": 0.3,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": -0.3,
-          "injuriesAway": 0.2,
-          "scoringOut": 0,
-          "pace": 6.5
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 6.4 a game in Edmonton Oilers's games, 6.6 in Utah Mammoth's (league average 6.3)",
-            "Projected total 6.4 against 6"
-          ],
-          "against": []
-        }
-      },
-      "marketFair": 0.5,
-      "marketEdge": -0.005,
-      "rationale": "Our probability at 6 is 54.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.4). BetOnline.ag offers -102, which implies only 50.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.7. Not graded against other books' prices; for reference the market makes it 50.0%.",
-      "factors": [
-        "Best price -102 at BetOnline.ag",
-        "Probability 54.2% from game data, not other books",
-        "Edge 3.7 points over the price, 0.7 past its bar of 3.0",
-        "Market reference 50.0%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 54.2%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 50.5%, so the edge is 3.7 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 0.7 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 6 is 54.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.4). BetOnline.ag offers -102, which implies only 50.5%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.7. Not graded against other books' prices; for reference the market makes it 50.0%.",
-        "support": [
-          "Combined scoring 6.4 a game in Edmonton Oilers's games, 6.6 in Utah Mammoth's (league average 6.3).",
-          "Projected total 6.4 against 6."
-        ],
-        "risks": [
-          "Scorers out: Shakir Mukhamadullin (D), undisclosed; Trent Frederic (C), undisclosed; Mattias Janmark (C), undisclosed and 6 more. Fewer healthy scorers leans under."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 50.0% (-0.5 points against the best price). For reference only.",
-          "Market: DraftKings opened 6.5 (-102), now 5.5 (-135), moving against this side since the open.",
-          "Market: The market (3 books) opened 6.5 (+100), now 6 (+103), the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Oilers Tristan Jarry · Mammoth Karel Vejmelka.",
-          "Records: Utah Mammoth 20-13-4 · Edmonton Oilers 25-8-4 · Rogers Place, Edmonton."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892963",
-        "venue": "Rogers Place, Edmonton",
-        "indoor": true,
-        "records": {
-          "Edmonton Oilers": {
-            "overall": "25-8-4",
-            "home": "10-5-2",
-            "away": "15-3-2"
-          },
-          "Utah Mammoth": {
-            "overall": "20-13-4",
-            "home": "10-3-3",
-            "away": "10-10-1"
-          }
-        },
-        "probables": {
-          "Edmonton Oilers": "Tristan Jarry",
-          "Utah Mammoth": "Karel Vejmelka"
-        },
-        "injuries": {
-          "Edmonton Oilers": [
-            {
-              "name": "Shakir Mukhamadullin",
-              "pos": "D",
-              "athleteId": "4697403",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4697403.png",
-              "status": "Out",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T20:12Z",
-              "note": "Mukhamadullin (undisclosed) won't play against Utah on Saturday, per Janson Duench of The Athletic."
-            },
-            {
-              "name": "Trent Frederic",
-              "pos": "C",
-              "athleteId": "4024997",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4024997.png",
-              "status": "Injured Reserve",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-17T20:50Z",
-              "note": "Frederic (undisclosed) was put on injured reserve Thursday."
-            },
-            {
-              "name": "Mattias Janmark",
-              "pos": "C",
-              "athleteId": "3042085",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042085.png",
-              "status": "Injured Reserve",
-              "type": "Undisclosed",
-              "detail": "Surgery",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-17T20:47Z",
-              "note": "Janmark (undisclosed) was recalled from his conditioning loan Thursday but will remain on long-term injured reserve."
-            },
-            {
-              "name": "Frederik Andersen",
-              "pos": "G",
-              "athleteId": "2517899",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2517899.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "",
-              "returnDate": "2027-01-30",
-              "date": "2026-12-16T23:07Z",
-              "note": "Andersen (knee) has begun working on the ice and taking shots from straight-on angles, Janson Duench of The Athletic reports Wednesday."
-            },
-            {
-              "name": "Zach Hyman",
-              "pos": "LW",
-              "athleteId": "5509",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5509.png",
-              "status": "Injured Reserve",
-              "type": "Impaired Vision",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2026-12-05T16:23Z",
-              "note": "ir"
-            },
-            {
-              "name": "Filip Hallander",
-              "pos": "C",
-              "athleteId": "4588331",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4588331.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Sprain",
-              "returnDate": "2026-12-28",
-              "date": "2026-11-28T22:36Z",
-              "note": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site."
-            }
-          ],
-          "Utah Mammoth": [
-            {
-              "name": "Logan Cooley",
-              "pos": "C",
-              "athleteId": "5080143",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080143.png",
-              "status": "Out",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-21",
-              "date": "2026-12-19T20:21Z",
-              "note": "Cooley (lower body) won't play against Edmonton on Saturday."
-            },
-            {
-              "name": "Michael Carcone",
-              "pos": "LW",
-              "athleteId": "4031645",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4031645.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "Surgery",
-              "returnDate": "2027-03-21",
-              "date": "2026-11-25T22:58Z",
-              "note": "ir"
-            },
-            {
-              "name": "Maveric Lamoureux",
-              "pos": "D",
-              "athleteId": "5080177",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080177.png",
-              "status": "Injured Reserve",
-              "type": "Shoulder",
-              "detail": "",
-              "returnDate": "2027-02-12",
-              "date": "2026-09-28T21:02Z",
-              "note": "ir"
-            }
-          ]
-        },
-        "rest": {
-          "Edmonton Oilers": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-18",
-            "gamesLast7": 3
-          },
-          "Utah Mammoth": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-18",
-            "gamesLast7": 4
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 200,
-              "away": -245
-            },
-            "total": 5.5,
-            "totalOdds": {
-              "over": -135,
-              "under": 114
-            },
-            "ml": {
-              "home": -130,
-              "away": 110
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 170,
-              "away": -205
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -102,
-              "under": -118
-            },
-            "ml": {
-              "home": -135,
-              "away": 114
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 6.5,
-          "odds": -102,
-          "fair": 0.4826358742837298
-        },
-        "now": {
-          "line": 5.5,
-          "odds": -135,
-          "fair": 0.551441114716549
-        },
-        "moved": "away",
-        "label": "DraftKings opened 6.5 (-102), now 5.5 (-135)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-19T20:30:57.331Z",
-          "line": 5.5,
-          "odds": -135,
-          "fair": 0.5514
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 3,
-        "open": {
-          "line": 6.5,
-          "odds": 100
-        },
-        "now": {
-          "line": 6,
-          "odds": 103
-        },
-        "moved": "away",
-        "label": "The market (3 books) opened 6.5 (+100), now 6 (+103)"
-      },
-      "sgo": {
-        "at": "2026-12-19T20:30:57.331Z",
-        "n": 3,
-        "best": {
-          "book": "BetMGM",
-          "odds": -110
-        },
-        "fair": 0.5049,
-        "vendorFair": 0.4926,
-        "open": {
-          "line": 6.5,
-          "odds": 100
-        },
-        "now": {
-          "line": 6,
-          "odds": 103
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-19T20:30:57.331Z",
-          "fair": 0.5049,
-          "vendorFair": 0.4926,
-          "line": 6,
-          "odds": 103,
-          "best": -110,
-          "n": 3
-        }
-      ],
-      "status": "graded",
-      "started": true,
-      "result": "Loss",
-      "units": -1,
-      "score": {
-        "home": 3,
-        "away": 2
-      },
-      "loggedAt": "2026-12-19T20:30:57.331Z",
-      "valueTo": -104,
-      "bar": 0.03,
-      "past": 0.0071,
-      "barParts": {
-        "error": 0.0284,
-        "units": 0.15,
-        "unit": "goals",
-        "gp": 37,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
-      "id": "ba7995c240-h2h-Toronto-Maple-Leafs",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "Tampa Bay Lightning @ Toronto Maple Leafs",
-      "home": "Toronto Maple Leafs",
-      "away": "Tampa Bay Lightning",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Toronto Maple Leafs",
-        "point": null
-      },
-      "commence": "2026-12-20T00:10:00Z",
-      "start": "Yesterday 7:10 PM ET",
-      "market": "Moneyline",
-      "pick": "Toronto Maple Leafs ML",
-      "odds": 118,
-      "book": "FanDuel",
-      "prices": {
-        "DraftKings": 114,
-        "BetOnline.ag": 116,
-        "BetMGM": 115,
-        "BetRivers": 112,
-        "FanDuel": 112,
-        "Caesars": 110,
-        "ESPN BET": 110,
-        "Bovada": 115,
-        "PointsBet": 115
-      },
-      "pricesAt": "2026-12-19T22:52:33.806Z",
-      "books": 6,
-      "anchor": "Pinnacle",
-      "modelProb": 0.5374,
-      "ev": 0.1715,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 0.2,
-        "total": 6.3,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 34,
-        "gpHome": 36,
-        "gpAway": 34,
-        "thin": false,
-        "parts": {
-          "ratingHome": -0.3,
-          "ratingAway": 0.1,
-          "lastHome": -0.6,
-          "lastAway": 0.7,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": -0.1,
-          "injuriesAway": 0.5,
-          "scoringOut": 0,
-          "pace": 6.2
-        },
-        "reasons": {
-          "for": [
-            "Tampa Bay Lightning trending: last five -0.6 vs +0.1 on the season",
-            "Home edge +0.2 for Toronto Maple Leafs",
-            "Tampa Bay Lightning without Emil Lilleberg (D), Brandon Hagel (LW), Pontus Holmberg (RW) and 1 more (+0.5)",
-            "Tampa Bay Lightning have Andrei Vasilevskiy (G) listed day-to-day or questionable",
-            "Projected margin +0.2 for Toronto Maple Leafs"
-          ],
-          "against": [
-            "Toronto Maple Leafs rate -0.3 a game over 36 (12-24), Tampa Bay Lightning +0.1 over 34 (19-15); last season -0.6 and +0.7 a game",
-            "Toronto Maple Leafs without Chris Tanev (D) (-0.1)"
-          ]
-        }
-      },
-      "marketFair": 0.4422,
-      "marketEdge": -0.0165,
-      "rationale": "Our probability is 53.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.2 for the home side). FanDuel offers +118, which implies only 45.9%. Its bar is 6.5 points: the model's own margin of error on this side, with 34 games behind the thinner team (±0.39 goals on the margin). It clears it by 1.4. Not graded against other books' prices; for reference the market makes it 44.2%.",
-      "factors": [
-        "Best price +118 at FanDuel",
-        "Probability 53.7% from game data, not other books",
-        "Edge 7.9 points over the price, 1.4 past its bar of 6.5",
-        "Market reference 44.2%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 53.7%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 45.9%, so the edge is 7.9 points. Its bar is 6.5 points: the model's own margin of error on this side, with 34 games behind the thinner team (±0.39 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 1.4 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 53.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.2 for the home side). FanDuel offers +118, which implies only 45.9%. Its bar is 6.5 points: the model's own margin of error on this side, with 34 games behind the thinner team (±0.39 goals on the margin). It clears it by 1.4. Not graded against other books' prices; for reference the market makes it 44.2%.",
-        "support": [
-          "Tampa Bay Lightning trending: last five -0.6 vs +0.1 on the season.",
-          "Home edge +0.2 for Toronto Maple Leafs.",
-          "Tampa Bay Lightning without Emil Lilleberg (D), Brandon Hagel (LW), Pontus Holmberg (RW) and 1 more (+0.5).",
-          "Tampa Bay Lightning have Andrei Vasilevskiy (G) listed day-to-day or questionable.",
-          "Projected margin +0.2 for Toronto Maple Leafs.",
-          "A better price is now available: +120 at BetOnline.ag."
-        ],
-        "risks": [
-          "Toronto Maple Leafs rate -0.3 a game over 36 (12-24), Tampa Bay Lightning +0.1 over 34 (19-15); last season -0.6 and +0.7 a game.",
-          "Toronto Maple Leafs without Chris Tanev (D) (-0.1)."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 44.2% (-1.7 points against the best price). For reference only.",
-          "Market: The market (7 books) opened +130, now +123, the consensus moving toward this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Leafs Anthony Stolarz · Lightning Dennis Hildeby.",
-          "Records: Tampa Bay Lightning 19-11-4 · Toronto Maple Leafs 12-18-6 · Scotiabank Arena, Toronto."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892964",
-        "venue": "Scotiabank Arena, Toronto",
-        "indoor": true,
-        "records": {
-          "Toronto Maple Leafs": {
-            "overall": "12-18-6",
-            "home": "6-12-2",
-            "away": "6-6-4"
-          },
-          "Tampa Bay Lightning": {
-            "overall": "19-11-4",
-            "home": "11-5-2",
-            "away": "8-6-2"
-          }
-        },
-        "probables": {
-          "Toronto Maple Leafs": "Anthony Stolarz",
-          "Tampa Bay Lightning": "Dennis Hildeby"
-        },
-        "injuries": {
-          "Toronto Maple Leafs": [
-            {
-              "name": "Chris Tanev",
-              "pos": "D",
-              "athleteId": "5592",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5592.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-12-19T15:17Z",
-              "note": "Tanev (lower body) is day-to-day, according to Mark Masters of TSN on Saturday."
-            },
-            {
-              "name": "Miles Wood",
-              "pos": "LW",
-              "athleteId": "3042110",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042110.png",
-              "status": "Injured Reserve",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-30",
-              "date": "2026-10-29T00:11Z",
-              "note": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
-            },
-            {
-              "name": "Marshall Rifai",
-              "pos": "D",
-              "athleteId": "4419778",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4419778.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-29",
-              "date": "2026-10-23T02:22Z",
-              "note": "ir"
-            },
-            {
-              "name": "Max Domi",
-              "pos": "C",
-              "athleteId": "3042014",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042014.png",
-              "status": "Injured Reserve",
-              "type": "Back",
-              "detail": "Surgery",
-              "returnDate": "2027-04-10",
-              "date": "2026-09-30T18:51Z",
-              "note": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
-            },
-            {
-              "name": "Cade Webber",
-              "pos": "D",
-              "athleteId": "4781709",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4781709.png",
-              "status": "Injured Reserve",
-              "type": "Elbow",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-09-29T14:55Z",
-              "note": "ir-nr"
-            },
-            {
-              "name": "Elvis Merzlikins",
-              "pos": "G",
-              "athleteId": "3151038",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3151038.png",
-              "status": "Injured Reserve",
-              "type": "Shoulder",
-              "detail": "Surgery",
-              "returnDate": "2027-04-03",
-              "date": "2026-09-29T14:24Z",
-              "note": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sportsnet."
-            },
-            {
-              "name": "William Villeneuve",
-              "pos": "D",
-              "athleteId": "4697767",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4697767.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Surgery",
-              "returnDate": "2026-12-30",
-              "date": "2026-09-29T04:30Z",
-              "note": "ir-nr"
-            }
-          ],
-          "Tampa Bay Lightning": [
-            {
-              "name": "Andrei Vasilevskiy",
-              "pos": "G",
-              "athleteId": "2976847",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2976847.png",
-              "status": "Out",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-22",
-              "date": "2026-12-19T17:00Z",
-              "note": "Vasilevskiy isn't expected to be available for Tampa Bay's two-game road trip, which starts in Toronto on Saturday, Gabby Shirley of the Lightning's official si"
-            },
-            {
-              "name": "Yanni Gourde",
-              "pos": "C",
-              "athleteId": "3094261",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3094261.png",
-              "status": "Out",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-19T16:58Z",
-              "note": "Gourde (undisclosed) is not expected to play in Saturday's road contest against the Maple Leafs, per Gabby Shirley of the Lightning's official site."
-            },
-            {
-              "name": "Emil Lilleberg",
-              "pos": "D",
-              "athleteId": "5146599",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5146599.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2027-01-26",
-              "date": "2026-12-07T15:54Z",
-              "note": "ir"
-            },
-            {
-              "name": "Brandon Hagel",
-              "pos": "LW",
-              "athleteId": "4065019",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4065019.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-20",
-              "date": "2026-12-05T16:12Z",
-              "note": "Hagel (lower body) was put on injured reserve Saturday, per Eduardo A. Encina of the Tampa Bay Times."
-            },
-            {
-              "name": "Pontus Holmberg",
-              "pos": "RW",
-              "athleteId": "4588205",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4588205.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-11-27T19:34Z",
-              "note": "ir"
-            },
-            {
-              "name": "Conor Geekie",
-              "pos": "C",
-              "athleteId": "5080155",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080155.png",
-              "status": "Injured Reserve",
-              "type": "Shoulder",
-              "detail": "",
-              "returnDate": "2027-03-30",
-              "date": "2026-11-24T15:34Z",
-              "note": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months."
-            }
-          ]
-        },
-        "rest": {
-          "Toronto Maple Leafs": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-18",
-            "gamesLast7": 3
-          },
-          "Tampa Bay Lightning": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-18",
-            "gamesLast7": 3
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 1.5,
-            "spreadOdds": {
-              "home": -225,
-              "away": 185
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": 110,
-              "under": -130
-            },
-            "ml": {
-              "home": 114,
-              "away": -135
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": 1.5,
-            "spreadOdds": {
-              "home": -218,
-              "away": 180
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": 102,
-              "under": -122
-            },
-            "ml": {
-              "home": 114,
-              "away": -135
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": 118,
-        "loggedFair": 0.5374,
-        "currentOdds": 120,
-        "currentBook": "BetOnline.ag",
-        "currentFair": 0.4422,
-        "currentEdge": 0.1231,
-        "checkedAt": "2026-12-19T20:30:57.331Z",
-        "history": [
-          {
-            "at": "2026-12-18T20:31:28.009Z",
-            "odds": 118,
-            "fair": 0.4422
-          },
-          {
-            "at": "2026-12-19T14:06:32.884Z",
-            "odds": 130,
-            "fair": 0.42
-          },
-          {
-            "at": "2026-12-19T20:30:57.331Z",
-            "odds": 120,
-            "fair": 0.4422
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": 114,
-          "fair": 0.448558885283451
-        },
-        "now": {
-          "line": null,
-          "odds": 114,
-          "fair": 0.448558885283451
-        },
-        "moved": null,
-        "label": "DraftKings opened +114, now +114"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-18T20:31:28.009Z",
-          "line": null,
-          "odds": 114,
-          "fair": 0.4486
-        },
-        {
-          "at": "2026-12-19T14:06:32.884Z",
-          "line": null,
-          "odds": 124,
-          "fair": 0.4279
-        },
-        {
-          "at": "2026-12-19T19:01:45.048Z",
-          "line": null,
-          "odds": 114,
-          "fair": 0.4486
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 7,
-        "open": {
-          "line": null,
-          "odds": 130
-        },
-        "now": {
-          "line": null,
-          "odds": 123
-        },
-        "moved": "toward",
-        "label": "The market (7 books) opened +130, now +123"
-      },
-      "sgo": {
-        "at": "2026-12-19T22:52:33.806Z",
-        "n": 7,
-        "best": {
-          "book": "BetMGM",
-          "odds": 115
-        },
-        "fair": 0.4501,
-        "vendorFair": 0.4484,
-        "open": {
-          "line": null,
-          "odds": 130
-        },
-        "now": {
-          "line": null,
-          "odds": 123
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-18T20:31:28.009Z",
-          "fair": 0.4455,
-          "vendorFair": 0.4444,
-          "line": null,
-          "odds": 125,
-          "best": 118,
-          "n": 4
-        },
-        {
-          "at": "2026-12-19T14:06:32.884Z",
-          "fair": 0.4299,
-          "vendorFair": 0.4274,
-          "line": null,
-          "odds": 134,
-          "best": 130,
-          "n": 7
-        },
-        {
-          "at": "2026-12-19T19:01:45.048Z",
-          "fair": 0.4481,
-          "vendorFair": 0.4464,
-          "line": null,
-          "odds": 124,
-          "best": 117,
-          "n": 7
-        },
-        {
-          "at": "2026-12-19T22:52:33.806Z",
-          "fair": 0.4501,
-          "vendorFair": 0.4484,
-          "line": null,
-          "odds": 123,
-          "best": 115,
-          "n": 7
-        }
-      ],
-      "status": "graded",
-      "started": true,
-      "result": "Loss",
-      "units": -1,
-      "score": {
-        "home": 1,
-        "away": 5
-      },
-      "loggedAt": "2026-12-18T20:31:28.009Z",
-      "valueTo": 112,
-      "bar": 0.0647,
-      "past": 0.014,
-      "barParts": {
-        "error": 0.0647,
-        "units": 0.39,
-        "unit": "goals",
-        "gp": 34,
-        "floor": 0.03
-      },
-      "now": {
-        "at": "2026-12-19T20:30:57.331Z",
-        "odds": 120,
-        "book": "BetOnline.ag",
-        "modelProb": 0.5776,
-        "edge": 0.1231,
-        "bar": 0.0641
-      },
-      "standing": "clears",
-      "availability": null
-    },
-    {
-      "id": "8b5e0f0f03-spreads-Columbus-Blue-Jackets",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "Los Angeles Kings @ Columbus Blue Jackets",
-      "home": "Columbus Blue Jackets",
-      "away": "Los Angeles Kings",
-      "marketKey": "spreads",
-      "outcome": {
-        "name": "Columbus Blue Jackets",
-        "point": 1.5
-      },
-      "commence": "2026-12-20T00:10:00Z",
-      "start": "Yesterday 7:10 PM ET",
-      "market": "Puck line",
-      "pick": "Columbus Blue Jackets +1.5",
-      "odds": -235,
-      "book": "BetMGM",
-      "prices": {
-        "DraftKings": -278,
-        "BetMGM": -235,
-        "FanDuel": -290,
-        "theScore Bet": -260,
-        "Bovada": -260,
-        "Caesars": -275,
-        "ESPN BET": -260
-      },
-      "pricesAt": "2026-12-19T22:52:33.806Z",
-      "books": 6,
-      "anchor": "Pinnacle",
-      "modelProb": 0.7628,
-      "ev": 0.0874,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 0.5,
-        "total": 6.2,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 32,
-        "gpHome": 33,
-        "gpAway": 32,
-        "thin": false,
-        "parts": {
-          "ratingHome": -0.3,
-          "ratingAway": -0.2,
-          "lastHome": 0,
-          "lastAway": -0.3,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0.3,
-          "scoringOut": 0,
-          "pace": 6
-        },
-        "reasons": {
-          "for": [
-            "Home edge +0.2 for Columbus Blue Jackets",
-            "Los Angeles Kings without Darcy Kuemper (G) (+0.3)",
-            "Projected margin +0.5 for Columbus Blue Jackets against +1.5"
-          ],
-          "against": [
-            "Columbus Blue Jackets rate -0.3 a game over 33 (15-18), Los Angeles Kings -0.2 over 32 (14-18); last season 0 and -0.3 a game",
-            "Columbus Blue Jackets trending: last five -1.2 vs -0.6 on the season"
-          ]
-        }
-      },
-      "marketFair": 0.7076,
-      "marketEdge": 0.0061,
-      "rationale": "Our probability at +1.5 is 76.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.5 for the home side). BetMGM offers -235, which implies only 70.1%. Its bar is 4.9 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 1.2. Not graded against other books' prices; for reference the market makes it 70.8%.",
-      "factors": [
-        "Best price -235 at BetMGM",
-        "Probability 76.3% from game data, not other books",
-        "Edge 6.1 points over the price, 1.2 past its bar of 4.9",
-        "Market reference 70.8%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 76.3%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetMGM implies 70.1%, so the edge is 6.1 points. Its bar is 4.9 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 1.2 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at +1.5 is 76.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.5 for the home side). BetMGM offers -235, which implies only 70.1%. Its bar is 4.9 points: the model's own margin of error on this side, with 32 games behind the thinner team (±0.4 goals on the margin). It clears it by 1.2. Not graded against other books' prices; for reference the market makes it 70.8%.",
-        "support": [
-          "Home edge +0.2 for Columbus Blue Jackets.",
-          "Los Angeles Kings without Darcy Kuemper (G) (+0.3).",
-          "Projected margin +0.5 for Columbus Blue Jackets against +1.5."
-        ],
-        "risks": [
-          "Columbus Blue Jackets rate -0.3 a game over 33 (15-18), Los Angeles Kings -0.2 over 32 (14-18); last season 0 and -0.3 a game.",
-          "Columbus Blue Jackets trending: last five -1.2 vs -0.6 on the season."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 70.8% (+0.6 points against the best price). For reference only.",
-          "Market: DraftKings opened -1.5 (+200), now +1.5 (-278), moving against this side since the open.",
-          "Market: The market (5 books) opened 0 (-108), now 0 (+104), the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Jackets Jet Greaves · Kings Anton Forsberg.",
-          "Records: Los Angeles Kings 14-16-2 · Columbus Blue Jackets 15-17-1 · Nationwide Arena, Columbus."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892966",
-        "venue": "Nationwide Arena, Columbus",
-        "indoor": true,
-        "records": {
-          "Columbus Blue Jackets": {
-            "overall": "15-17-1",
-            "home": "8-9-1",
-            "away": "7-8-0"
-          },
-          "Los Angeles Kings": {
-            "overall": "14-16-2",
-            "home": "6-10-0",
-            "away": "8-6-2"
-          }
-        },
-        "probables": {
-          "Columbus Blue Jackets": "Jet Greaves",
-          "Los Angeles Kings": "Anton Forsberg"
-        },
-        "injuries": {
-          "Columbus Blue Jackets": [],
-          "Los Angeles Kings": [
-            {
-              "name": "Darcy Kuemper",
-              "pos": "G",
-              "athleteId": "2610321",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2610321.png",
-              "status": "Injured Reserve",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-12-18T19:06Z",
-              "note": "Kuemper (undisclosed) was placed on injured reserve Friday."
-            }
-          ]
-        },
-        "rest": {
-          "Columbus Blue Jackets": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-18",
-            "gamesLast7": 3
-          },
-          "Los Angeles Kings": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-18",
-            "gamesLast7": 3
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 1.5,
-            "spreadOdds": {
-              "home": -278,
-              "away": 225
-            },
-            "total": 5.5,
-            "totalOdds": {
-              "over": -125,
-              "under": 105
-            },
-            "ml": {
-              "home": -108,
-              "away": -112
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 200,
-              "away": -245
-            },
-            "total": 5.5,
-            "totalOdds": {
-              "over": -130,
-              "under": 110
-            },
-            "ml": {
-              "home": -118,
-              "away": -102
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": -1.5,
-          "odds": 200,
-          "fair": 0.3194444444444444
-        },
-        "now": {
-          "line": 1.5,
-          "odds": -278,
-          "fair": 0.705033164260632
-        },
-        "moved": "away",
-        "label": "DraftKings opened -1.5 (+200), now +1.5 (-278)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-19T20:30:57.331Z",
-          "line": 1.5,
-          "odds": -285,
-          "fair": 0.7095
-        },
-        {
-          "at": "2026-12-19T22:52:33.806Z",
-          "line": 1.5,
-          "odds": -278,
-          "fair": 0.705
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 5,
-        "open": {
-          "line": 0,
-          "odds": -108
-        },
-        "now": {
-          "line": 0,
-          "odds": 104
-        },
-        "moved": "away",
-        "label": "The market (5 books) opened 0 (-108), now 0 (+104)"
-      },
-      "sgo": {
-        "at": "2026-12-19T22:52:33.806Z",
-        "n": 5,
-        "best": {
-          "book": "ESPN BET",
-          "odds": -260
-        },
-        "fair": 0.6999,
-        "vendorFair": 0.4902,
-        "open": {
-          "line": 0,
-          "odds": -108
-        },
-        "now": {
-          "line": 0,
-          "odds": 104
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-19T20:30:57.331Z",
-          "fair": 0.696,
-          "vendorFair": 0.4975,
-          "line": 0,
-          "odds": 101,
-          "best": -235,
-          "n": 6
-        },
-        {
-          "at": "2026-12-19T22:52:33.806Z",
-          "fair": 0.6999,
-          "vendorFair": 0.4902,
-          "line": 0,
-          "odds": 104,
-          "best": -260,
-          "n": 5
-        }
-      ],
-      "status": "graded",
-      "started": true,
-      "result": "Win",
-      "units": 0.43,
-      "score": {
-        "home": 6,
-        "away": 5
-      },
-      "loggedAt": "2026-12-19T20:30:57.331Z",
-      "valueTo": -249,
-      "bar": 0.0491,
-      "past": 0.0122,
-      "barParts": {
-        "error": 0.0491,
-        "units": 0.4,
-        "unit": "goals",
-        "gp": 32,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
-      "id": "2718c7abe4-totals-Over",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "Dallas Stars @ Winnipeg Jets",
-      "home": "Winnipeg Jets",
-      "away": "Dallas Stars",
-      "marketKey": "totals",
-      "outcome": {
-        "name": "Over",
-        "point": 5.5
-      },
-      "commence": "2026-12-20T00:10:00Z",
-      "start": "Yesterday 7:10 PM ET",
-      "market": "Total",
-      "pick": "Over 5.5",
-      "odds": -111,
-      "book": "BetOnline.ag",
-      "prices": {
-        "DraftKings": -122,
-        "BetOnline.ag": -111,
-        "BetMGM": -120,
-        "BetRivers": -115,
-        "FanDuel": -128,
-        "Caesars": -122,
-        "Unibet": -123,
-        "ESPN BET": -125,
-        "Bovada": -122,
-        "PointsBet": -120
-      },
-      "pricesAt": "2026-12-19T22:52:33.806Z",
-      "books": 6,
-      "anchor": "Pinnacle",
-      "modelProb": 0.5669,
-      "ev": 0.0776,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 0.1,
-        "total": 6.2,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 33,
-        "gpHome": 36,
-        "gpAway": 33,
-        "thin": false,
-        "parts": {
-          "ratingHome": -0.1,
-          "ratingAway": 0.3,
-          "lastHome": -0.4,
-          "lastAway": 0.6,
-          "homeEdge": 0.24,
-          "rest": 0.1,
-          "injuriesHome": -0.1,
-          "injuriesAway": 0.2,
-          "scoringOut": 0,
-          "pace": 6
-        },
-        "reasons": {
-          "for": [
-            "Combined scoring 6.3 a game in Winnipeg Jets's games, 5.7 in Dallas Stars's (league average 6.3)",
-            "Projected total 6.2 against 5.5"
-          ],
-          "against": []
-        }
-      },
-      "marketFair": 0.509,
-      "marketEdge": -0.017,
-      "rationale": "Our probability at 5.5 is 56.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.2). BetOnline.ag offers -111, which implies only 52.6%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.1. Not graded against other books' prices; for reference the market makes it 50.9%.",
-      "factors": [
-        "Best price -111 at BetOnline.ag",
-        "Probability 56.7% from game data, not other books",
-        "Edge 4.1 points over the price, 1.1 past its bar of 3.0",
-        "Market reference 50.9%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 56.7%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 52.6%, so the edge is 4.1 points. Its bar is 3.0 points: the floor, because the model's own margin of error on this side is smaller. It clears it by 1.1 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at 5.5 is 56.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.2). BetOnline.ag offers -111, which implies only 52.6%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.1. Not graded against other books' prices; for reference the market makes it 50.9%.",
-        "support": [
-          "Combined scoring 6.3 a game in Winnipeg Jets's games, 5.7 in Dallas Stars's (league average 6.3).",
-          "Projected total 6.2 against 5.5."
-        ],
-        "risks": [
-          "At current prices our edge is 2.2 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.",
-          "Scorers out: Dylan DeMelo (D), lower body; Nick Bjugstad (C), pectoral; Tyler Seguin (C), lower body and 3 more. Fewer healthy scorers leans under."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 50.9% (-1.7 points against the best price). For reference only.",
-          "Market: the sharp line has moved toward this side since it was logged (50.9% → 52.8%).",
-          "Market: DraftKings opened 5.5 (-115), now 5.5 (-122), moving toward this side since the open.",
-          "Market: The market (5 books) opened 5.5 (-106), now 6 (+110), the consensus moving toward this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Jets Stuart Skinner · Stars Jake Oettinger.",
-          "Records: Dallas Stars 20-11-2 · Winnipeg Jets 17-14-5 · Canada Life Centre, Winnipeg."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892968",
-        "venue": "Canada Life Centre, Winnipeg",
-        "indoor": true,
-        "records": {
-          "Winnipeg Jets": {
-            "overall": "17-14-5",
-            "home": "9-6-2",
-            "away": "8-8-3"
-          },
-          "Dallas Stars": {
-            "overall": "20-11-2",
-            "home": "12-7-0",
-            "away": "8-4-2"
-          }
-        },
-        "probables": {
-          "Winnipeg Jets": "Stuart Skinner",
-          "Dallas Stars": "Jake Oettinger"
-        },
-        "injuries": {
-          "Winnipeg Jets": [
-            {
-              "name": "Dylan DeMelo",
-              "pos": "D",
-              "athleteId": "2590861",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2590861.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-12-10T16:38Z",
-              "note": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning"
-            },
-            {
-              "name": "Nick Bjugstad",
-              "pos": "C",
-              "athleteId": "5828",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5828.png",
-              "status": "Injured Reserve",
-              "type": "Pectoral",
-              "detail": "Surgery",
-              "returnDate": "2027-03-11",
-              "date": "2026-10-23T16:48Z",
-              "note": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Con"
-            }
-          ],
-          "Dallas Stars": [
-            {
-              "name": "Tyler Seguin",
-              "pos": "C",
-              "athleteId": "5430",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5430.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-19T18:10Z",
-              "note": "ir"
-            },
-            {
-              "name": "Tyler Myers",
-              "pos": "D",
-              "athleteId": "5052",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5052.png",
-              "status": "Day-To-Day",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-19",
-              "date": "2026-12-18T13:55Z",
-              "note": "day-to-day"
-            },
-            {
-              "name": "Radek Faksa",
-              "pos": "C",
-              "athleteId": "2976842",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2976842.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2027-02-08",
-              "date": "2026-12-07T18:34Z",
-              "note": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday."
-            },
-            {
-              "name": "Matt Duchene",
-              "pos": "C",
-              "athleteId": "5161",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5161.png",
-              "status": "Injured Reserve",
-              "type": "Abdomen",
-              "detail": "",
-              "returnDate": "2027-01-12",
-              "date": "2026-12-07T18:34Z",
-              "note": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports."
-            },
-            {
-              "name": "Lian Bichsel",
-              "pos": "D",
-              "athleteId": "5080162",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5080162.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2026-12-22",
-              "date": "2026-12-07T18:32Z",
-              "note": "Bichsel (lower body) got onto the ice for the first time Monday, Robert Tiffin of NHL.com reports."
-            }
-          ]
-        },
-        "rest": {
-          "Winnipeg Jets": {
-            "restDays": 4,
-            "b2b": false,
-            "lastGame": "2026-12-16",
-            "gamesLast7": 1
-          },
-          "Dallas Stars": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-18",
-            "gamesLast7": 3
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 1.5,
-            "spreadOdds": {
-              "home": -218,
-              "away": 180
-            },
-            "total": 5.5,
-            "totalOdds": {
-              "over": -122,
-              "under": 102
-            },
-            "ml": {
-              "home": 124,
-              "away": -148
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": 1.5,
-            "spreadOdds": {
-              "home": -230,
-              "away": 190
-            },
-            "total": 5.5,
-            "totalOdds": {
-              "over": -115,
-              "under": -105
-            },
-            "ml": {
-              "home": 110,
-              "away": -130
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": -111,
-        "loggedFair": 0.5669,
-        "currentOdds": -120,
-        "currentBook": "BetOnline.ag",
-        "currentFair": 0.5282,
-        "currentEdge": 0.0218,
-        "checkedAt": "2026-12-19T20:30:57.331Z",
-        "history": [
-          {
-            "at": "2026-12-18T20:31:28.009Z",
-            "odds": -111,
-            "fair": 0.509
-          },
-          {
-            "at": "2026-12-19T14:06:32.884Z",
-            "odds": -116,
-            "fair": 0.526
-          },
-          {
-            "at": "2026-12-19T20:30:57.331Z",
-            "odds": -120,
-            "fair": 0.5282
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 5.5,
-          "odds": -115,
-          "fair": 0.5108342361863488
-        },
-        "now": {
-          "line": 5.5,
-          "odds": -122,
-          "fair": 0.5260865852617197
-        },
-        "moved": "toward",
-        "label": "DraftKings opened 5.5 (-115), now 5.5 (-122)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-18T20:31:28.009Z",
-          "line": 5.5,
-          "odds": -112,
-          "fair": 0.5043
-        },
-        {
-          "at": "2026-12-19T14:06:32.884Z",
-          "line": 5.5,
-          "odds": -118,
-          "fair": 0.5174
-        },
-        {
-          "at": "2026-12-19T19:01:45.048Z",
-          "line": 5.5,
-          "odds": -122,
-          "fair": 0.5261
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 5,
-        "open": {
-          "line": 5.5,
-          "odds": -106
-        },
-        "now": {
-          "line": 6,
-          "odds": 110
-        },
-        "moved": "toward",
-        "label": "The market (5 books) opened 5.5 (-106), now 6 (+110)"
-      },
-      "sgo": {
-        "at": "2026-12-19T22:52:33.806Z",
-        "n": 5,
-        "best": {
-          "book": "PointsBet",
-          "odds": -120
-        },
-        "fair": 0.5277,
-        "vendorFair": 0.4762,
-        "open": {
-          "line": 5.5,
-          "odds": -106
-        },
-        "now": {
-          "line": 6,
-          "odds": 110
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-18T20:31:28.009Z",
-          "fair": 0.5084,
-          "vendorFair": 0.4505,
-          "line": 6,
-          "odds": 122,
-          "best": -112,
-          "n": 5
-        },
-        {
-          "at": "2026-12-19T14:06:32.884Z",
-          "fair": 0.5171,
-          "vendorFair": 0.463,
-          "line": 6,
-          "odds": 116,
-          "best": -113,
-          "n": 8
-        },
-        {
-          "at": "2026-12-19T19:01:45.048Z",
-          "fair": 0.5283,
-          "vendorFair": 0.4717,
-          "line": 6,
-          "odds": 112,
-          "best": -122,
-          "n": 7
-        },
-        {
-          "at": "2026-12-19T20:30:57.331Z",
-          "fair": 0.5265,
-          "vendorFair": 0.4739,
-          "line": 6,
-          "odds": 111,
-          "best": -120,
-          "n": 5
-        },
-        {
-          "at": "2026-12-19T22:52:33.806Z",
-          "fair": 0.5277,
-          "vendorFair": 0.4762,
-          "line": 6,
-          "odds": 110,
-          "best": -120,
-          "n": 5
-        }
-      ],
-      "status": "graded",
-      "started": true,
-      "result": "Win",
-      "units": 0.9,
-      "score": {
-        "home": 4,
-        "away": 2
-      },
-      "loggedAt": "2026-12-18T20:31:28.009Z",
-      "valueTo": -115,
-      "bar": 0.03,
-      "past": 0.0108,
-      "barParts": {
-        "error": 0.0258,
-        "units": 0.15,
-        "unit": "goals",
-        "gp": 33,
-        "floor": 0.03
-      },
-      "now": {
-        "at": "2026-12-19T20:30:57.331Z",
-        "odds": -120,
-        "book": "BetOnline.ag",
-        "modelProb": 0.5673,
-        "edge": 0.0218,
         "bar": 0.03
       },
       "standing": "below",
@@ -6061,11 +3217,14 @@ window.PICKS_DATA = {
       "mkt": null,
       "sgo": null,
       "sgoHistory": [],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 1,
+      "score": {
+        "home": 2,
+        "away": 2
+      },
       "loggedAt": "2026-12-19T14:06:32.884Z",
       "valueTo": -111,
       "bar": 0.0424,
@@ -6309,11 +3468,14 @@ window.PICKS_DATA = {
       "mkt": null,
       "sgo": null,
       "sgoHistory": [],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 4,
+        "away": 0
+      },
       "loggedAt": "2026-12-19T14:06:32.884Z",
       "valueTo": -108,
       "bar": 0.0539,
@@ -6332,6 +3494,1296 @@ window.PICKS_DATA = {
         "modelProb": 0.5711,
         "edge": 0.0661,
         "bar": 0.0539
+      },
+      "standing": "clears",
+      "availability": null
+    },
+    {
+      "id": "62a071dd8e-totals-Under",
+      "sport": "Soccer",
+      "league": "Premier League",
+      "sportKey": "soccer_epl",
+      "event": "Arsenal vs. Manchester United",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "marketKey": "totals",
+      "outcome": {
+        "name": "Under",
+        "point": 3.5
+      },
+      "commence": "2026-12-20T16:30:00Z",
+      "start": "Today 11:30 AM ET",
+      "market": "Total",
+      "pick": "Under 3.5 goals",
+      "odds": -138,
+      "book": "Bovada",
+      "prices": {
+        "Bovada": -138,
+        "BetRivers": -150,
+        "BetMGM": -145
+      },
+      "pricesAt": "2026-12-19T14:06:32.884Z",
+      "books": 3,
+      "anchor": null,
+      "modelProb": 0.6746,
+      "ev": 0.1634,
+      "confidence": "High",
+      "basis": "game",
+      "model": {
+        "margin": 1.4,
+        "total": 2.8,
+        "sd": 1.7,
+        "sdTotal": 1.6,
+        "gp": 15,
+        "gpHome": 15,
+        "gpAway": 15,
+        "thin": false,
+        "parts": {
+          "ratingHome": 0.9,
+          "ratingAway": -0.3,
+          "lastHome": 1.2,
+          "lastAway": 0.5,
+          "homeEdge": 0.24,
+          "rest": 0,
+          "injuriesHome": 0,
+          "injuriesAway": 0,
+          "scoringOut": 0,
+          "pace": 2.9
+        },
+        "reasons": {
+          "for": [
+            "Combined scoring 2.5 a game in Arsenal's games, 3.4 in Manchester United's (league average 2.8)",
+            "Projected total 2.8 against 3.5"
+          ],
+          "against": []
+        }
+      },
+      "marketFair": 0.5562,
+      "marketEdge": -0.0236,
+      "rationale": "Our probability at 3.5 is 67.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.8). Bovada offers -138, which implies only 58.0%. Its bar is 4.0 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.17 goals on the total). It clears it by 5.5. Not graded against other books' prices; for reference the market makes it 55.6%.",
+      "factors": [
+        "Best price -138 at Bovada",
+        "Probability 67.5% from game data, not other books",
+        "Edge 9.5 points over the price, 5.5 past its bar of 4.0",
+        "Market reference 55.6%"
+      ],
+      "breakdown": {
+        "tier": "High",
+        "tierWhy": "Our probability for this side is 67.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at Bovada implies 58.0%, so the edge is 9.5 points. Its bar is 4.0 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.17 goals on the total); it falls as the season fills in and never drops under 3.0 points. It clears it by 5.5 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability at 3.5 is 67.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 2.8). Bovada offers -138, which implies only 58.0%. Its bar is 4.0 points: the model's own margin of error on this side, with 15 games behind the thinner team (±0.17 goals on the total). It clears it by 5.5. Not graded against other books' prices; for reference the market makes it 55.6%.",
+        "support": [
+          "Combined scoring 2.5 a game in Arsenal's games, 3.4 in Manchester United's (league average 2.8).",
+          "Projected total 2.8 against 3.5."
+        ],
+        "risks": [],
+        "notes": [
+          "Where the market sits: the de-vigged consensus of 3 books makes this side 55.6% (-2.4 points against the best price). For reference only.",
+          "Market: the sharp line has moved toward this side since it was logged (55.6% → 56.7%).",
+          "Market: DraftKings opened 2.5 (+135), now 3.5 (-145), moving against this side since the open.",
+          "Weather at kickoff: Clear, 46°F, wind 10 mph, 27% rain.",
+          "Records: Manchester United 2-5-8 · Arsenal 10-4-1 · Emirates Stadium, London."
+        ],
+        "verdict": "The game data lines up behind this side at this price."
+      },
+      "context": {
+        "espnEventId": "401879204",
+        "venue": "Emirates Stadium, London",
+        "indoor": false,
+        "records": {
+          "Arsenal": {
+            "overall": "10-4-1",
+            "home": null,
+            "away": null
+          },
+          "Manchester United": {
+            "overall": "2-5-8",
+            "home": null,
+            "away": null
+          }
+        },
+        "probables": {},
+        "injuries": {
+          "Arsenal": [],
+          "Manchester United": []
+        },
+        "rest": {
+          "Arsenal": {
+            "restDays": 7,
+            "b2b": false,
+            "lastGame": "2026-12-13",
+            "gamesLast7": 0
+          },
+          "Manchester United": {
+            "restDays": 7,
+            "b2b": false,
+            "lastGame": "2026-12-13",
+            "gamesLast7": 1
+          }
+        },
+        "weather": {
+          "city": "London, England",
+          "tempF": 46,
+          "windMph": 10,
+          "precipPct": 27,
+          "summary": "Clear",
+          "source": "Open-Meteo"
+        },
+        "broadcast": "NBC, Tele",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": -110,
+              "away": -125
+            },
+            "total": 3.5,
+            "totalOdds": {
+              "over": 115,
+              "under": -145
+            },
+            "ml": {
+              "home": -265,
+              "away": 650
+            },
+            "draw": 450
+          },
+          "open": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 105,
+              "away": -160
+            },
+            "total": 2.5,
+            "totalOdds": {
+              "over": -185,
+              "under": 135
+            },
+            "ml": {
+              "home": -225,
+              "away": 500
+            },
+            "draw": 360
+          }
+        }
+      },
+      "movement": {
+        "loggedOdds": -138,
+        "loggedFair": 0.6746,
+        "currentOdds": -150,
+        "currentBook": "BetMGM",
+        "currentFair": 0.5671,
+        "currentEdge": 0.0725,
+        "checkedAt": "2026-12-20T14:07:09.511Z",
+        "history": [
+          {
+            "at": "2026-12-19T14:06:32.884Z",
+            "odds": -138,
+            "fair": 0.5562
+          },
+          {
+            "at": "2026-12-19T20:30:57.331Z",
+            "odds": -138,
+            "fair": 0.5574
+          },
+          {
+            "at": "2026-12-20T14:07:09.511Z",
+            "odds": -150,
+            "fair": 0.5671
+          }
+        ]
+      },
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": 2.5,
+          "odds": 135,
+          "fair": 0.3959708232025009
+        },
+        "now": {
+          "line": 3.5,
+          "odds": -145,
+          "fair": 0.5599461158509206
+        },
+        "moved": "away",
+        "label": "DraftKings opened 2.5 (+135), now 3.5 (-145)"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-12-19T14:06:32.884Z",
+          "line": 3.5,
+          "odds": -140,
+          "fair": 0.5564
+        },
+        {
+          "at": "2026-12-20T01:44:41.567Z",
+          "line": 3.5,
+          "odds": -145,
+          "fair": 0.5599
+        }
+      ],
+      "mkt": null,
+      "sgo": null,
+      "sgoHistory": [],
+      "status": "graded",
+      "started": true,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "loggedAt": "2026-12-19T14:06:32.884Z",
+      "valueTo": -173,
+      "bar": 0.0402,
+      "past": 0.0546,
+      "barParts": {
+        "error": 0.0402,
+        "units": 0.17,
+        "unit": "goals",
+        "gp": 15,
+        "floor": 0.03
+      },
+      "now": {
+        "at": "2026-12-20T14:07:09.511Z",
+        "odds": -150,
+        "book": "BetMGM",
+        "modelProb": 0.6725,
+        "edge": 0.0725,
+        "bar": 0.0402
+      },
+      "standing": "clears",
+      "availability": null
+    },
+    {
+      "id": "29211b6e78-h2h-Jacksonville-Jaguars",
+      "sport": "NFL",
+      "league": "NFL",
+      "sportKey": "americanfootball_nfl",
+      "event": "Jacksonville Jaguars @ Houston Texans",
+      "home": "Houston Texans",
+      "away": "Jacksonville Jaguars",
+      "marketKey": "h2h",
+      "outcome": {
+        "name": "Jacksonville Jaguars",
+        "point": null
+      },
+      "commence": "2026-12-20T18:00:00Z",
+      "start": "Today 1:00 PM ET",
+      "market": "Moneyline",
+      "pick": "Jacksonville Jaguars ML",
+      "odds": 177,
+      "book": "BetOnline.ag",
+      "prices": {
+        "DraftKings": 170,
+        "FanDuel": 168,
+        "BetOnline.ag": 177,
+        "BetRivers": 175,
+        "BetMGM": 165,
+        "theScore Bet": 165,
+        "Bovada": 172,
+        "Caesars": 167,
+        "Unibet": 170,
+        "PointsBet": 165,
+        "ESPN BET": 165
+      },
+      "pricesAt": "2026-12-20T14:07:09.511Z",
+      "books": 8,
+      "anchor": "Pinnacle",
+      "modelProb": 0.5474,
+      "ev": 0.5163,
+      "confidence": "High",
+      "basis": "game",
+      "model": {
+        "margin": -1.7,
+        "total": 43.6,
+        "sd": 13.3,
+        "sdTotal": 13.4,
+        "gp": 13,
+        "gpHome": 13,
+        "gpAway": 13,
+        "thin": false,
+        "parts": {
+          "ratingHome": 2.2,
+          "ratingAway": 5.8,
+          "lastHome": 6.4,
+          "lastAway": 8.1,
+          "homeEdge": 2.146,
+          "rest": 0.2,
+          "injuriesHome": -2.2,
+          "injuriesAway": 0.6,
+          "scoringOut": 2,
+          "pace": 45.3,
+          "model": "nflverse",
+          "epaHome": 0.018,
+          "epaAway": 0.089,
+          "epaPoints": -0.8,
+          "qbPoints": 2,
+          "qbHome": "C.J. Stroud",
+          "qbAway": "Nick Mullens",
+          "marginSd": 3.67
+        },
+        "reasons": {
+          "for": [
+            "Houston Texans rate +2.2 and Jacksonville Jaguars +5.8 points a game against their schedules (this season's results, last season carried over); EPA a play +0.02 and +0.09 net of defence (nflverse)",
+            "Houston Texans without Ed Ingram (G), Marlin Klein (TE), Blake Fisher (OT) (-2.2)",
+            "Projected margin +1.7 for Jacksonville Jaguars"
+          ],
+          "against": [
+            "Nick Mullens starts for Jacksonville Jaguars (Trevor Lawrence is listed out): -0.03 EPA a dropback against +0.03 behind their numbers (-1.6 points)",
+            "Home edge +2.1 for Houston Texans",
+            "Jacksonville Jaguars without Jalen McLeod (LB) (+0.6)"
+          ]
+        }
+      },
+      "marketFair": 0.3538,
+      "marketEdge": -0.0072,
+      "rationale": "Our probability is 54.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -1.7 for the home side). BetOnline.ag offers +177, which implies only 36.1%. Its bar is 10.0 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.67 points on the margin). It clears it by 8.7. Not graded against other books' prices; for reference the market makes it 35.4%.",
+      "factors": [
+        "Best price +177 at BetOnline.ag",
+        "Probability 54.7% from game data, not other books",
+        "Edge 18.6 points over the price, 8.7 past its bar of 10.0",
+        "Market reference 35.4%"
+      ],
+      "breakdown": {
+        "tier": "High",
+        "tierWhy": "Our probability for this side is 54.7%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 36.1%, so the edge is 18.6 points. Its bar is 10.0 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.67 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 8.7 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability is 54.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -1.7 for the home side). BetOnline.ag offers +177, which implies only 36.1%. Its bar is 10.0 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.67 points on the margin). It clears it by 8.7. Not graded against other books' prices; for reference the market makes it 35.4%.",
+        "support": [
+          "Houston Texans rate +2.2 and Jacksonville Jaguars +5.8 points a game against their schedules (this season's results, last season carried over); EPA a play +0.02 and +0.09 net of defence (nflverse).",
+          "Houston Texans without Ed Ingram (G), Marlin Klein (TE), Blake Fisher (OT) (-2.2).",
+          "Projected margin +1.7 for Jacksonville Jaguars."
+        ],
+        "risks": [
+          "Nick Mullens starts for Jacksonville Jaguars (Trevor Lawrence is listed out): -0.03 EPA a dropback against +0.03 behind their numbers (-1.6 points).",
+          "Home edge +2.1 for Houston Texans.",
+          "Jacksonville Jaguars without Jalen McLeod (LB) (+0.6)."
+        ],
+        "notes": [
+          "Where the market sits: Pinnacle's de-vigged price makes this side 35.4% (-0.7 points against the best price). For reference only.",
+          "Market: DraftKings opened +130, now +168, moving against this side since the open.",
+          "Market: The market (8 books) opened +148, now +179, the consensus moving against this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Records: Jacksonville Jaguars 9-4 · Houston Texans 5-8 · Reliant Stadium, Houston."
+        ],
+        "verdict": "The game data lines up behind this side at this price."
+      },
+      "context": {
+        "espnEventId": "401873132",
+        "venue": "Reliant Stadium, Houston",
+        "indoor": true,
+        "records": {
+          "Houston Texans": {
+            "overall": "5-8",
+            "home": "2-4",
+            "away": "3-4"
+          },
+          "Jacksonville Jaguars": {
+            "overall": "9-4",
+            "home": "6-1",
+            "away": "3-3"
+          }
+        },
+        "probables": {},
+        "injuries": {
+          "Houston Texans": [
+            {
+              "name": "Henry To'oTo'o",
+              "pos": "LB",
+              "athleteId": "4426350",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426350.png",
+              "status": "Questionable",
+              "type": "Hand",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-20T00:15Z",
+              "note": "To'oTo'o (hand) is listed as questionable but expected to play against the Jaguars on Sunday, Aaron Wilson of KPRC 2 Houston reports."
+            },
+            {
+              "name": "Aireontae Ersery",
+              "pos": "OT",
+              "athleteId": "4429693",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429693.png",
+              "status": "Questionable",
+              "type": "Groin",
+              "detail": "Strain",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-19T02:34Z",
+              "note": "Ersery (groin) is questionable for Sunday's game against the Jaguars."
+            },
+            {
+              "name": "Trent Brown",
+              "pos": "OT",
+              "athleteId": "3043109",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3043109.png",
+              "status": "Questionable",
+              "type": "Finger",
+              "detail": "Surgery",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-19T02:33Z",
+              "note": "Brown (finger) is questionable for Sunday's game against the Jaguars."
+            },
+            {
+              "name": "Ed Ingram",
+              "pos": "G",
+              "athleteId": "4242227",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242227.png",
+              "status": "Out",
+              "type": "Ankle",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-24",
+              "date": "2026-12-19T02:32Z",
+              "note": "Ingram (ankle) has been ruled out for Sunday's game against the Jaguars."
+            },
+            {
+              "name": "Christian Barmore",
+              "pos": "DT",
+              "athleteId": "4372030",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372030.png",
+              "status": "Questionable",
+              "type": "Knee",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-19T01:05Z",
+              "note": "Barmore (knee) is listed as questionable for Sunday's game against the Jaguars."
+            },
+            {
+              "name": "Jake Hansen",
+              "pos": "LB",
+              "athleteId": "4033812",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4033812.png",
+              "status": "Questionable",
+              "type": "Back",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-19T01:01Z",
+              "note": "Hansen (back) is officially listed as questionable for Sunday's game versus Jacksonville."
+            },
+            {
+              "name": "Marlin Klein",
+              "pos": "TE",
+              "athleteId": "4695705",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695705.png",
+              "status": "Out",
+              "type": "Concussion",
+              "detail": "Concussion",
+              "returnDate": "2026-12-24",
+              "date": "2026-12-19T00:48Z",
+              "note": "Klein (concussion) is officially listed as out for Sunday's game versus Jacksonville."
+            },
+            {
+              "name": "Logan Hall",
+              "pos": "DE",
+              "athleteId": "4360189",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360189.png",
+              "status": "Questionable",
+              "type": "Knee",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-16T23:10Z",
+              "note": "questionable"
+            },
+            {
+              "name": "Blake Fisher",
+              "pos": "OT",
+              "athleteId": "4432699",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432699.png",
+              "status": "Injured Reserve",
+              "type": "Hamstring",
+              "detail": "Strain",
+              "returnDate": "2027-01-17",
+              "date": "2026-12-16T01:54Z",
+              "note": "The Texans placed Fisher (hamstring) on injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports."
+            }
+          ],
+          "Jacksonville Jaguars": [
+            {
+              "name": "Trevor Lawrence",
+              "pos": "QB",
+              "athleteId": "4360310",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
+              "status": "Out",
+              "type": "Concussion",
+              "detail": "Concussion",
+              "returnDate": "2026-12-27",
+              "date": "2026-12-19T17:17Z",
+              "note": "The Jaguars are \"hopeful\" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the C"
+            },
+            {
+              "name": "Kaevon Merriweather",
+              "pos": "S",
+              "athleteId": "4360502",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360502.png",
+              "status": "Questionable",
+              "type": "Foot",
+              "detail": "",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-18T20:50Z",
+              "note": "questionable"
+            },
+            {
+              "name": "Jalen McLeod",
+              "pos": "LB",
+              "athleteId": "4576129",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4576129.png",
+              "status": "Out",
+              "type": "Concussion",
+              "detail": "Concussion",
+              "returnDate": "2026-12-27",
+              "date": "2026-12-18T20:49Z",
+              "note": "out"
+            }
+          ]
+        },
+        "rest": {
+          "Houston Texans": {
+            "restDays": 7,
+            "b2b": false,
+            "lastGame": "2026-12-13",
+            "gamesLast7": 1
+          },
+          "Jacksonville Jaguars": {
+            "restDays": 6,
+            "b2b": false,
+            "lastGame": "2026-12-15",
+            "gamesLast7": 1
+          }
+        },
+        "weather": {
+          "summary": "Cloudy",
+          "tempF": 60,
+          "source": "ESPN"
+        },
+        "broadcast": "CBS",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -3.5,
+            "spreadOdds": {
+              "home": -117,
+              "away": -103
+            },
+            "total": 40.5,
+            "totalOdds": {
+              "over": -109,
+              "under": -110
+            },
+            "ml": {
+              "home": -201,
+              "away": 168
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": -3,
+            "spreadOdds": {
+              "home": -110,
+              "away": -110
+            },
+            "total": 43.5,
+            "totalOdds": {
+              "over": -110,
+              "under": -110
+            },
+            "ml": {
+              "home": -155,
+              "away": 130
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": {
+        "loggedOdds": 177,
+        "loggedFair": 0.5474,
+        "currentOdds": 172,
+        "currentBook": "Bovada",
+        "currentFair": 0.3529,
+        "currentEdge": 0.1798,
+        "checkedAt": "2026-12-20T14:07:09.511Z",
+        "history": [
+          {
+            "at": "2026-12-19T20:30:57.331Z",
+            "odds": 177,
+            "fair": 0.3538
+          },
+          {
+            "at": "2026-12-20T14:07:09.511Z",
+            "odds": 172,
+            "fair": 0.3529
+          }
+        ]
+      },
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": null,
+          "odds": 130,
+          "fair": 0.4170073589533933
+        },
+        "now": {
+          "line": null,
+          "odds": 168,
+          "fair": 0.3584698932926829
+        },
+        "moved": "away",
+        "label": "DraftKings opened +130, now +168"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-12-19T20:30:57.331Z",
+          "line": null,
+          "odds": 171,
+          "fair": 0.3548
+        },
+        {
+          "at": "2026-12-19T22:52:33.806Z",
+          "line": null,
+          "odds": 176,
+          "fair": 0.3481
+        },
+        {
+          "at": "2026-12-20T04:18:23.928Z",
+          "line": null,
+          "odds": 175,
+          "fair": 0.3493
+        },
+        {
+          "at": "2026-12-20T10:39:12.574Z",
+          "line": null,
+          "odds": 177,
+          "fair": 0.3466
+        },
+        {
+          "at": "2026-12-20T14:07:09.511Z",
+          "line": null,
+          "odds": 168,
+          "fair": 0.3585
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 8,
+        "open": {
+          "line": null,
+          "odds": 148
+        },
+        "now": {
+          "line": null,
+          "odds": 179
+        },
+        "moved": "away",
+        "label": "The market (8 books) opened +148, now +179"
+      },
+      "sgo": {
+        "at": "2026-12-20T14:07:09.511Z",
+        "n": 8,
+        "best": {
+          "book": "Bovada",
+          "odds": 172
+        },
+        "fair": 0.3584,
+        "vendorFair": 0.3584,
+        "open": {
+          "line": null,
+          "odds": 148
+        },
+        "now": {
+          "line": null,
+          "odds": 179
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-12-19T20:30:57.331Z",
+          "fair": 0.3552,
+          "vendorFair": 0.3559,
+          "line": null,
+          "odds": 181,
+          "best": 175,
+          "n": 8
+        },
+        {
+          "at": "2026-12-20T10:39:12.574Z",
+          "fair": 0.3535,
+          "vendorFair": 0.3546,
+          "line": null,
+          "odds": 182,
+          "best": 177,
+          "n": 8
+        },
+        {
+          "at": "2026-12-20T14:07:09.511Z",
+          "fair": 0.3584,
+          "vendorFair": 0.3584,
+          "line": null,
+          "odds": 179,
+          "best": 172,
+          "n": 8
+        }
+      ],
+      "status": "pending",
+      "started": true,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-12-19T20:30:57.331Z",
+      "valueTo": 124,
+      "bar": 0.0996,
+      "past": 0.0868,
+      "barParts": {
+        "error": 0.0996,
+        "units": 3.67,
+        "unit": "points",
+        "gp": 13,
+        "floor": 0.03
+      },
+      "now": {
+        "at": "2026-12-20T14:07:09.511Z",
+        "odds": 172,
+        "book": "Bovada",
+        "modelProb": 0.5474,
+        "edge": 0.1798,
+        "bar": 0.0996
+      },
+      "standing": "clears",
+      "availability": null
+    },
+    {
+      "id": "99719df35b-h2h-Miami-Dolphins",
+      "sport": "NFL",
+      "league": "NFL",
+      "sportKey": "americanfootball_nfl",
+      "event": "Miami Dolphins @ Green Bay Packers",
+      "home": "Green Bay Packers",
+      "away": "Miami Dolphins",
+      "marketKey": "h2h",
+      "outcome": {
+        "name": "Miami Dolphins",
+        "point": null
+      },
+      "commence": "2026-12-20T18:00:00Z",
+      "start": "Today 1:00 PM ET",
+      "market": "Moneyline",
+      "pick": "Miami Dolphins ML",
+      "odds": 810,
+      "book": "FanDuel",
+      "prices": {
+        "DraftKings": 680,
+        "FanDuel": 810,
+        "BetOnline.ag": 613,
+        "BetRivers": 575,
+        "BetMGM": 700,
+        "theScore Bet": 700,
+        "Bovada": 600,
+        "Caesars": 625,
+        "Unibet": 525,
+        "PointsBet": 650,
+        "ESPN BET": 700
+      },
+      "pricesAt": "2026-12-20T14:07:09.511Z",
+      "books": 8,
+      "anchor": "Pinnacle",
+      "modelProb": 0.1886,
+      "ev": 0.7163,
+      "confidence": "Lean",
+      "basis": "game",
+      "model": {
+        "margin": 12.7,
+        "total": 45.1,
+        "sd": 13.3,
+        "sdTotal": 13.4,
+        "gp": 13,
+        "gpHome": 13,
+        "gpAway": 13,
+        "thin": false,
+        "parts": {
+          "ratingHome": 1.2,
+          "ratingAway": -5.4,
+          "lastHome": 1.8,
+          "lastAway": -4.5,
+          "homeEdge": 2.146,
+          "rest": 0,
+          "injuriesHome": -2.3,
+          "injuriesAway": 1.6,
+          "scoringOut": 0,
+          "pace": 44.7,
+          "model": "nflverse",
+          "epaHome": 0.038,
+          "epaAway": -0.098,
+          "epaPoints": 1.6,
+          "qbPoints": 3.2,
+          "qbHome": "Jordan Love",
+          "qbAway": "Kyle McCord",
+          "marginSd": 3.75
+        },
+        "reasons": {
+          "for": [
+            "Green Bay Packers without Karl Brooks (DT), Tucker Kraft (TE), Brandon Cisse (CB) and 1 more (-2.3)"
+          ],
+          "against": [
+            "Green Bay Packers rate +1.2 and Miami Dolphins -5.4 points a game against their schedules (this season's results, last season carried over); EPA a play +0.04 and -0.1 net of defence (nflverse)",
+            "Kyle McCord starts for Miami Dolphins: -0.14 EPA a dropback against -0.04 behind their numbers (-2.9 points)",
+            "Home edge +2.1 for Green Bay Packers",
+            "Miami Dolphins without Dante Trader Jr. (S), Chukwuebuka Godrick (OT), Chris Johnson (CB) (+1.6)",
+            "Projected margin -12.7 for Miami Dolphins"
+          ]
+        }
+      },
+      "marketFair": 0.1321,
+      "marketEdge": 0.0223,
+      "rationale": "Our probability is 18.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +12.7 for the home side). FanDuel offers +810, which implies only 11.0%. Its bar is 7.1 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.75 points on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 13.2%.",
+      "factors": [
+        "Best price +810 at FanDuel",
+        "Probability 18.9% from game data, not other books",
+        "Edge 7.9 points over the price, 0.8 past its bar of 7.1",
+        "Market reference 13.2%"
+      ],
+      "breakdown": {
+        "tier": "Lean",
+        "tierWhy": "Our probability for this side is 18.9%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 11.0%, so the edge is 7.9 points. Its bar is 7.1 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.75 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 0.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability is 18.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +12.7 for the home side). FanDuel offers +810, which implies only 11.0%. Its bar is 7.1 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.75 points on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 13.2%.",
+        "support": [
+          "Green Bay Packers without Karl Brooks (DT), Tucker Kraft (TE), Brandon Cisse (CB) and 1 more (-2.3)."
+        ],
+        "risks": [
+          "Green Bay Packers rate +1.2 and Miami Dolphins -5.4 points a game against their schedules (this season's results, last season carried over); EPA a play +0.04 and -0.1 net of defence (nflverse).",
+          "Kyle McCord starts for Miami Dolphins: -0.14 EPA a dropback against -0.04 behind their numbers (-2.9 points).",
+          "Home edge +2.1 for Green Bay Packers.",
+          "Miami Dolphins without Dante Trader Jr. (S), Chukwuebuka Godrick (OT), Chris Johnson (CB) (+1.6).",
+          "Projected margin -12.7 for Miami Dolphins."
+        ],
+        "notes": [
+          "Where the market sits: Pinnacle's de-vigged price makes this side 13.2% (+2.2 points against the best price). For reference only.",
+          "Market: DraftKings opened +425, now +640, moving against this side since the open.",
+          "Market: The market (8 books) opened +429, now +682, the consensus moving against this side since the open.",
+          "Weather at kickoff: Overcast, 40°F, wind 12 mph, 28% rain.",
+          "Records: Miami Dolphins 1-12 · Green Bay Packers 7-6 · Lambeau Field, Green Bay."
+        ],
+        "verdict": "More working against this one than for it; size down."
+      },
+      "context": {
+        "espnEventId": "401873133",
+        "venue": "Lambeau Field, Green Bay",
+        "indoor": false,
+        "records": {
+          "Green Bay Packers": {
+            "overall": "7-6",
+            "home": "3-3",
+            "away": "4-3"
+          },
+          "Miami Dolphins": {
+            "overall": "1-12",
+            "home": "0-6",
+            "away": "1-6"
+          }
+        },
+        "probables": {},
+        "injuries": {
+          "Green Bay Packers": [
+            {
+              "name": "Karl Brooks",
+              "pos": "DT",
+              "athleteId": "4373423",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373423.png",
+              "status": "Injured Reserve",
+              "type": "Knee",
+              "detail": "Not Specified",
+              "returnDate": "2027-01-16",
+              "date": "2026-12-20T00:50Z",
+              "note": "The Packers placed Brooks (knee) on injured reserve Saturday."
+            },
+            {
+              "name": "Aaron Banks",
+              "pos": "G",
+              "athleteId": "4242390",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242390.png",
+              "status": "Questionable",
+              "type": "Elbow",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-19T02:49Z",
+              "note": "Banks (elbow) is questionable for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports."
+            },
+            {
+              "name": "Collin Oliver",
+              "pos": "DE",
+              "athleteId": "4683059",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683059.png",
+              "status": "Injured Reserve",
+              "type": "Calf",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-25",
+              "date": "2026-12-19T02:48Z",
+              "note": "Oliver (calf) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports."
+            },
+            {
+              "name": "Warren Brinson",
+              "pos": "DT",
+              "athleteId": "4429136",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429136.png",
+              "status": "Injured Reserve",
+              "type": "Groin",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-25",
+              "date": "2026-12-19T02:45Z",
+              "note": "Brinson (groin) has been ruled out for Sunday's game against the Dolphins, Wes Hodkiewicz of the Packers' official site reports."
+            },
+            {
+              "name": "Skyy Moore",
+              "pos": "WR",
+              "athleteId": "4430191",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430191.png",
+              "status": "Questionable",
+              "type": "Ribs",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-19T01:31Z",
+              "note": "Moore (ribs) is questionable for Sunday's game against the Dolphins."
+            },
+            {
+              "name": "Kamal Hadden",
+              "pos": "CB",
+              "athleteId": "4427356",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427356.png",
+              "status": "Questionable",
+              "type": "Hamstring",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-18T22:02Z",
+              "note": "questionable"
+            },
+            {
+              "name": "Tucker Kraft",
+              "pos": "TE",
+              "athleteId": "4572680",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4572680.png",
+              "status": "Injured Reserve",
+              "type": "Knee - MCL",
+              "detail": "Surgery",
+              "returnDate": "2027-02-15",
+              "date": "2026-12-17T16:58Z",
+              "note": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be ful"
+            },
+            {
+              "name": "Brandon Cisse",
+              "pos": "CB",
+              "athleteId": "5076652",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5076652.png",
+              "status": "Out",
+              "type": "Ankle",
+              "detail": "Sprain",
+              "returnDate": "2026-12-25",
+              "date": "2026-12-15T19:55Z",
+              "note": "Defensive coordinator Jonathan Gannon said Tuesday that Cisse is out with a high-ankle sprain for Week 15, Ryan Wood of USA Today reports."
+            },
+            {
+              "name": "Josh Whyle",
+              "pos": "TE",
+              "athleteId": "4360086",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360086.png",
+              "status": "Injured Reserve",
+              "type": "Concussion",
+              "detail": "Concussion",
+              "returnDate": "2027-02-15",
+              "date": "2026-12-14T21:52Z",
+              "note": "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com re"
+            }
+          ],
+          "Miami Dolphins": [
+            {
+              "name": "Ollie Gordon II",
+              "pos": "RB",
+              "athleteId": "4711533",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4711533.png",
+              "status": "Questionable",
+              "type": "Ankle",
+              "detail": "Soreness",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-20T12:32Z",
+              "note": "Gordon (ankle) isn't expected to play Sunday against the Packers, Ian Rapoport of NFL Network reports."
+            },
+            {
+              "name": "Trey Moore",
+              "pos": "LB",
+              "athleteId": "4879212",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4879212.png",
+              "status": "Injured Reserve",
+              "type": "Ankle",
+              "detail": "Surgery",
+              "returnDate": "2026-12-27",
+              "date": "2026-12-20T02:02Z",
+              "note": "The Dolphins did not activate Moore (ankle) from injured reserve Saturday, which means he has been ruled out for Sunday's game against the Packers."
+            },
+            {
+              "name": "Malik Willis",
+              "pos": "QB",
+              "athleteId": "4242512",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242512.png",
+              "status": "Questionable",
+              "type": "Groin",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-19T18:20Z",
+              "note": "The Dolphins activated Willis (groin) from injured reserve Saturday."
+            },
+            {
+              "name": "Dante Trader Jr.",
+              "pos": "S",
+              "athleteId": "4431664",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431664.png",
+              "status": "Doubtful",
+              "type": "Groin",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-19T01:08Z",
+              "note": "Trade (groin) is listed as doubtful for Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports."
+            },
+            {
+              "name": "Zayne Anderson",
+              "pos": "S",
+              "athleteId": "3932335",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3932335.png",
+              "status": "Questionable",
+              "type": "Neck",
+              "detail": "",
+              "returnDate": "2026-12-20",
+              "date": "2026-12-18T21:19Z",
+              "note": "questionable"
+            },
+            {
+              "name": "Chukwuebuka Godrick",
+              "pos": "OT",
+              "athleteId": "5144457",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5144457.png",
+              "status": "Injured Reserve",
+              "type": "Elbow",
+              "detail": "Surgery",
+              "returnDate": "2027-02-15",
+              "date": "2026-12-15T01:43Z",
+              "note": "The Dolphins placed Godrick (elbow) on injured reserve Monday."
+            },
+            {
+              "name": "Chris Johnson",
+              "pos": "CB",
+              "athleteId": "4869579",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869579.png",
+              "status": "Injured Reserve",
+              "type": "Shoulder",
+              "detail": "Surgery",
+              "returnDate": "2027-02-15",
+              "date": "2026-12-14T20:19Z",
+              "note": "Johnson underwent shoulder surgery Monday, Barry Jackson of the Miami Herald reports."
+            }
+          ]
+        },
+        "rest": {
+          "Green Bay Packers": {
+            "restDays": 7,
+            "b2b": false,
+            "lastGame": "2026-12-14",
+            "gamesLast7": 1
+          },
+          "Miami Dolphins": {
+            "restDays": 7,
+            "b2b": false,
+            "lastGame": "2026-12-13",
+            "gamesLast7": 1
+          }
+        },
+        "weather": {
+          "summary": "Overcast",
+          "tempF": 40,
+          "source": "Open-Meteo",
+          "city": "Green Bay, WI, USA",
+          "windMph": 12,
+          "precipPct": 28
+        },
+        "broadcast": "Fox",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -13.5,
+            "spreadOdds": {
+              "home": -116,
+              "away": -103
+            },
+            "total": 43.5,
+            "totalOdds": {
+              "over": -112,
+              "under": -107
+            },
+            "ml": {
+              "home": -970,
+              "away": 640
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": -10.5,
+            "spreadOdds": {
+              "home": -110,
+              "away": -110
+            },
+            "total": 45.5,
+            "totalOdds": {
+              "over": -110,
+              "under": -110
+            },
+            "ml": {
+              "home": -575,
+              "away": 425
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": {
+        "loggedOdds": 810,
+        "loggedFair": 0.1886,
+        "currentOdds": 810,
+        "currentBook": "FanDuel",
+        "currentFair": 0.1285,
+        "currentEdge": 0.0787,
+        "checkedAt": "2026-12-20T14:07:09.511Z",
+        "history": [
+          {
+            "at": "2026-12-19T20:30:57.331Z",
+            "odds": 810,
+            "fair": 0.1321
+          },
+          {
+            "at": "2026-12-20T14:07:09.511Z",
+            "odds": 810,
+            "fair": 0.1285
+          }
+        ]
+      },
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": null,
+          "odds": 425,
+          "fair": 0.18274111675126903
+        },
+        "now": {
+          "line": null,
+          "odds": 640,
+          "fair": 0.12972841901066925
+        },
+        "moved": "away",
+        "label": "DraftKings opened +425, now +640"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-12-19T20:30:57.331Z",
+          "line": null,
+          "odds": 600,
+          "fair": 0.1371
+        },
+        {
+          "at": "2026-12-19T22:52:33.806Z",
+          "line": null,
+          "odds": 610,
+          "fair": 0.1353
+        },
+        {
+          "at": "2026-12-20T04:18:23.928Z",
+          "line": null,
+          "odds": 630,
+          "fair": 0.1317
+        },
+        {
+          "at": "2026-12-20T14:07:09.511Z",
+          "line": null,
+          "odds": 640,
+          "fair": 0.1297
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 8,
+        "open": {
+          "line": null,
+          "odds": 429
+        },
+        "now": {
+          "line": null,
+          "odds": 682
+        },
+        "moved": "away",
+        "label": "The market (8 books) opened +429, now +682"
+      },
+      "sgo": {
+        "at": "2026-12-20T14:07:09.511Z",
+        "n": 8,
+        "best": {
+          "book": "FanDuel",
+          "odds": 810
+        },
+        "fair": 0.1273,
+        "vendorFair": 0.1279,
+        "open": {
+          "line": null,
+          "odds": 429
+        },
+        "now": {
+          "line": null,
+          "odds": 682
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-12-19T20:30:57.331Z",
+          "fair": 0.1291,
+          "vendorFair": 0.1297,
+          "line": null,
+          "odds": 671,
+          "best": 810,
+          "n": 8
+        },
+        {
+          "at": "2026-12-20T10:39:12.574Z",
+          "fair": 0.1278,
+          "vendorFair": 0.1279,
+          "line": null,
+          "odds": 682,
+          "best": 810,
+          "n": 8
+        },
+        {
+          "at": "2026-12-20T14:07:09.511Z",
+          "fair": 0.1273,
+          "vendorFair": 0.1279,
+          "line": null,
+          "odds": 682,
+          "best": 810,
+          "n": 8
+        }
+      ],
+      "status": "pending",
+      "started": true,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-12-19T20:30:57.331Z",
+      "valueTo": 749,
+      "bar": 0.0707,
+      "past": 0.008,
+      "barParts": {
+        "error": 0.0707,
+        "units": 3.75,
+        "unit": "points",
+        "gp": 13,
+        "floor": 0.03
+      },
+      "now": {
+        "at": "2026-12-20T14:07:09.511Z",
+        "odds": 810,
+        "book": "FanDuel",
+        "modelProb": 0.1886,
+        "edge": 0.0787,
+        "bar": 0.0707
       },
       "standing": "clears",
       "availability": null

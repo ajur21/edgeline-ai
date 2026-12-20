@@ -2577,6 +2577,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2718c7abe4-totals-Over@edgeline
+DTSTAMP:20261220T041823Z
+DTSTART:20261220T001000Z
+DTEND:20261220T031000Z
+SUMMARY:Over 5.5 -111 at BetOnline.ag · Won +0.90u
+DESCRIPTION:NHL · Dallas Stars @ Winnipeg Jets · Sat Dec 19\, 7:10 PM ET\
+ nTotal: Over 5.5 at -111 (BetOnline.ag). Won +0.90u.\nFinal: 2-4\nClosing 
+ line value: 0.0 pts (closed -122\, DraftKings close (ESPN)).\nRecord and e
+ very graded lean: https://ajur21.github.io/edgeline-ai/performance.html
+LOCATION:Canada Life Centre\, Winnipeg
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:NHL
+LAST-MODIFIED:20261220T041823Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8b5e0f0f03-spreads-Columbus-Blue-Jackets@edgeline
 DTSTAMP:20261220T041823Z
 DTSTART:20261220T001000Z
@@ -2588,23 +2605,6 @@ DESCRIPTION:NHL · Los Angeles Kings @ Columbus Blue Jackets · Sat Dec 19\
  s close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/e
  dgeline-ai/performance.html
 LOCATION:Nationwide Arena\, Columbus
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261220T041823Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2718c7abe4-totals-Over@edgeline
-DTSTAMP:20261220T041823Z
-DTSTART:20261220T001000Z
-DTEND:20261220T031000Z
-SUMMARY:Over 5.5 -111 at BetOnline.ag · Won +0.90u
-DESCRIPTION:NHL · Dallas Stars @ Winnipeg Jets · Sat Dec 19\, 7:10 PM ET\
- nTotal: Over 5.5 at -111 (BetOnline.ag). Won +0.90u.\nFinal: 2-4\nClosing 
- line value: 0.0 pts (closed -122\, DraftKings close (ESPN)).\nRecord and e
- very graded lean: https://ajur21.github.io/edgeline-ai/performance.html
-LOCATION:Canada Life Centre\, Winnipeg
 URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
 LAST-MODIFIED:20261220T041823Z
@@ -2649,98 +2649,42 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d77966ec6b-totals-Over@edgeline
-DTSTAMP:20261220T140709Z
+DTSTAMP:20261220T191018Z
 DTSTART:20261220T140000Z
 DTEND:20261220T170000Z
-SUMMARY:Over 2.5 goals +100 at Bovada · in play
+SUMMARY:Over 2.5 goals +100 at Bovada · Won +1.00u
 DESCRIPTION:Soccer · Sunderland vs. Crystal Palace · Sun Dec 20\, 9:00 AM
-  ET\nTotal: Over 2.5 goals at +100 (Bovada). Our probability 57.0% from ga
- me data\, the price implies 50.0%\, edge +7.0 pts\, EV +14.1% per unit. Co
- nfidence: Medium.\nOur probability at 2.5 is 57.0%\, from the game data: t
- his season's results and margins\, recent form\, rest\, the injury report 
- and home edge (projected total 2.9). Bovada offers +100\, which implies on
- ly 50.0%. Its bar is 4.2 points: the model's own margin of error on this s
- ide\, with 15 games behind the thinner team (±0.17 goals on the total). I
- t clears it by 2.8. Not graded against other books' prices\; for reference
-  the market makes it 47.4%.\nWhat supports it:\n- Combined scoring 2.3 a g
- ame in Sunderland's games\, 3.7 in Crystal Palace's (league average 2.8).\
- n- Projected total 2.9 against 2.5.\nWhat could go wrong:\n- Weather at ki
- ckoff: Drizzle\, 44°F\, wind 16 mph\, 60% rain. Wind\, rain or cold suppr
- esses scoring.\nVerdict: The game data lines up behind this side at this p
- rice.\nPrices: Bovada +100\, BetOnline.ag -102\, BetMGM -105\, BetRivers -
- 106.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#d779
- 66ec6b-totals-Over
+  ET\nTotal: Over 2.5 goals at +100 (Bovada). Won +1.00u.\nFinal: 2-2\nClos
+ ing line value: -8.6 pts (closed +130\, DraftKings close (ESPN)).\nRecord 
+ and every graded lean: https://ajur21.github.io/edgeline-ai/performance.ht
+ ml
 LOCATION:Stadium of Light\, Sunderland
-URL:https://ajur21.github.io/edgeline-ai/picks.html#d77966ec6b-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261220T140709Z
+LAST-MODIFIED:20261220T191018Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e659a79df5-totals-Under@edgeline
-DTSTAMP:20261220T140709Z
+DTSTAMP:20261220T191018Z
 DTSTART:20261220T140000Z
 DTEND:20261220T170000Z
-SUMMARY:Under 3 goals -102 at Bovada · in play
+SUMMARY:Under 3 goals -102 at Bovada · Lost -1.00u
 DESCRIPTION:Soccer · Brighton and Hove Albion vs. Ipswich Town · Sun Dec 
- 20\, 9:00 AM ET\nTotal: Under 3 goals at -102 (Bovada). Our probability 57
- .4% from game data\, the price implies 50.5%\, edge +6.9 pts\, EV +13.7% p
- er unit. Confidence: Lean.\nOur probability at 3 is 57.4%\, from the game 
- data: this season's results and margins\, recent form\, rest\, the injury 
- report and home edge (projected total 2.8). Bovada offers -102\, which imp
- lies only 50.5%. Its bar is 5.4 points: the model's own margin of error on
-  this side\, with 15 games behind the thinner team (±0.17 goals on the to
- tal). It clears it by 1.5. Not graded against other books' prices\; for re
- ference the market makes it 48.2%.\nWhat supports it:\n- Combined scoring 
- 2.6 a game in Brighton and Hove Albion's games\, 3.3 in Ipswich Town's (le
- ague average 2.8).\n- Projected total 2.8 against 3.\nVerdict: The game da
- ta lines up behind this side at this price.\nPrices: Bovada -102\, BetOnli
- ne.ag -102.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.ht
- ml#e659a79df5-totals-Under
+ 20\, 9:00 AM ET\nTotal: Under 3 goals at -102 (Bovada). Lost -1.00u.\nFina
+ l: 0-4\nThe line moved away the lean before close.\nRecord and every grade
+ d lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:American Express Stadium\, Falmer
-URL:https://ajur21.github.io/edgeline-ai/picks.html#e659a79df5-totals-Under
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261220T140709Z
+LAST-MODIFIED:20261220T191018Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:62a071dd8e-totals-Under@edgeline
-DTSTAMP:20261219T140632Z
-DTSTART:20261220T163000Z
-DTEND:20261220T193000Z
-SUMMARY:Lean of the day: Under 3.5 goals -138 at Bovada · High
-DESCRIPTION:Soccer · Arsenal vs. Manchester United · Sun Dec 20\, 11:30 A
- M ET\nTotal: Under 3.5 goals at -138 (Bovada). Our probability 67.5% from 
- game data\, the price implies 58.0%\, edge +9.5 pts\, EV +16.3% per unit. 
- Confidence: High.\nOur probability at 3.5 is 67.5%\, from the game data: t
- his season's results and margins\, recent form\, rest\, the injury report 
- and home edge (projected total 2.8). Bovada offers -138\, which implies on
- ly 58.0%. Its bar is 4.0 points: the model's own margin of error on this s
- ide\, with 15 games behind the thinner team (±0.17 goals on the total). I
- t clears it by 5.5. Not graded against other books' prices\; for reference
-  the market makes it 55.6%.\nWhat supports it:\n- Combined scoring 2.5 a g
- ame in Arsenal's games\, 3.4 in Manchester United's (league average 2.8).\
- n- Projected total 2.8 against 3.5.\nVerdict: The game data lines up behin
- d this side at this price.\nPrices: Bovada -138\, BetMGM -145\, BetRivers 
- -150.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#62a
- 071dd8e-totals-Under
-LOCATION:Emirates Stadium\, London
-URL:https://ajur21.github.io/edgeline-ai/picks.html#62a071dd8e-totals-Under
-CATEGORIES:Soccer
-LAST-MODIFIED:20261219T140632Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Under 3.5 goals -138 at Bovada · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-20@edgeline
-DTSTAMP:20261220T140709Z
+DTSTAMP:20261220T191018Z
 DTSTART:20261220T163000Z
 DTEND:20261220T210000Z
 SUMMARY:Parlay lean of the day: 2 legs +222 at Bovada
@@ -2751,7 +2695,7 @@ DESCRIPTION:All legs priced at Bovada. Fair 41.7%\, implied 31.1%\, EV +34.
  icks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261220T140709Z
+LAST-MODIFIED:20261220T191018Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2761,11 +2705,29 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:62a071dd8e-totals-Under@edgeline
+DTSTAMP:20261220T191018Z
+DTSTART:20261220T163000Z
+DTEND:20261220T193000Z
+SUMMARY:Under 3.5 goals -138 at Bovada · Lost -1.00u
+DESCRIPTION:Soccer · Arsenal vs. Manchester United · Sun Dec 20\, 11:30 A
+ M ET\nTotal: Under 3.5 goals at -138 (Bovada). Lost -1.00u.\nFinal: 2-3\nC
+ losing line value: -4.3 pts (closed -130\, DraftKings close (ESPN)).\nReco
+ rd and every graded lean: https://ajur21.github.io/edgeline-ai/performance
+ .html
+LOCATION:Emirates Stadium\, London
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:Soccer
+LAST-MODIFIED:20261220T191018Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:29211b6e78-h2h-Jacksonville-Jaguars@edgeline
 DTSTAMP:20261220T140709Z
 DTSTART:20261220T180000Z
 DTEND:20261220T210000Z
-SUMMARY:Jacksonville Jaguars ML +177 at BetOnline.ag · High
+SUMMARY:Jacksonville Jaguars ML +177 at BetOnline.ag · in play
 DESCRIPTION:NFL · Jacksonville Jaguars @ Houston Texans · Sun Dec 20\, 1:
  00 PM ET\nMoneyline: Jacksonville Jaguars ML at +177 (BetOnline.ag). Our p
  robability 54.7% from game data\, the price implies 36.1%\, edge +18.6 pts
@@ -2796,18 +2758,13 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261220T140709Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jacksonville Jaguars ML +177 at BetOnline.ag · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99719df35b-h2h-Miami-Dolphins@edgeline
 DTSTAMP:20261220T140709Z
 DTSTART:20261220T180000Z
 DTEND:20261220T210000Z
-SUMMARY:Miami Dolphins ML +810 at FanDuel · Low
+SUMMARY:Miami Dolphins ML +810 at FanDuel · in play
 DESCRIPTION:NFL · Miami Dolphins @ Green Bay Packers · Sun Dec 20\, 1:00 
  PM ET\nMoneyline: Miami Dolphins ML at +810 (FanDuel). Our probability 18.
  9% from game data\, the price implies 11.0%\, edge +7.9 pts\, EV +71.6% pe
@@ -2838,15 +2795,10 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261220T140709Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Miami Dolphins ML +810 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d8cd12e768-h2h-Arizona-Cardinals@edgeline
-DTSTAMP:20261220T140709Z
+DTSTAMP:20261220T191018Z
 DTSTART:20261220T210500Z
 DTEND:20261221T000500Z
 SUMMARY:Arizona Cardinals ML +210 at FanDuel · Medium
@@ -2869,15 +2821,15 @@ DESCRIPTION:NFL · New York Jets @ Arizona Cardinals · Sun Dec 20\, 4:05 P
  .\n- Geno Smith starts for New York Jets: -0.02 EPA a dropback against -0.
  05 behind their numbers (+1.2 points).\n- Arizona Cardinals without Jeremi
  yah Love (RB) (-0.6).\n- Projected margin -1.6 for Arizona Cardinals.\nVer
- dict: More working against this one than for it\; size down.\nPrices: Draf
- tKings +205\, BetRivers +200\, theScore Bet +200\, FanDuel +198\, Unibet +
- 195 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pick
- s.html#d8cd12e768-h2h-Arizona-Cardinals
+ dict: More working against this one than for it\; size down.\nPrices: BetR
+ ivers +200\, theScore Bet +200\, FanDuel +188\, Caesars +188\, BetOnline.a
+ g +186 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/p
+ icks.html#d8cd12e768-h2h-Arizona-Cardinals
 LOCATION:State Farm Stadium\, Glendale
 URL:https://ajur21.github.io/edgeline-ai/picks.html#d8cd12e768-h2h-Arizona-
  Cardinals
 CATEGORIES:NFL
-LAST-MODIFIED:20261220T140709Z
+LAST-MODIFIED:20261220T191018Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2888,7 +2840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8656fcbe77-h2h-Detroit-Red-Wings@edgeline
-DTSTAMP:20261220T140709Z
+DTSTAMP:20261220T191018Z
 DTSTART:20261220T221000Z
 DTEND:20261221T011000Z
 SUMMARY:Detroit Red Wings ML +116 at BetRivers · Medium
@@ -2911,15 +2863,14 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Detroit Red Wings · Sun Dec 20\,
  htning +0.1 over 34 (19-15)\; last season -0.2 and +0.7 a game.\n- Tampa B
  ay Lightning are rested (3 days).\n- Detroit Red Wings without Nate Daniel
  son (C)\, Mason Appleton (C) (-0.1).\nVerdict: The game data lines up behi
- nd this side at this price.\nPrices: BetRivers +116\, BetMGM +105\, ESPN B
- ET +105\, PointsBet +105\, DraftKings +102 and 3 more.\nFull breakdown: ht
- tps://ajur21.github.io/edgeline-ai/picks.html#8656fcbe77-h2h-Detroit-Red-W
- ings
+ nd this side at this price.\nPrices: BetRivers +116\, FanDuel -102\, Bovad
+ a -103\, BetMGM -105\, ESPN BET -105 and 3 more.\nFull breakdown: https://
+ ajur21.github.io/edgeline-ai/picks.html#8656fcbe77-h2h-Detroit-Red-Wings
 LOCATION:Little Caesars Arena\, Detroit
 URL:https://ajur21.github.io/edgeline-ai/picks.html#8656fcbe77-h2h-Detroit-
  Red-Wings
 CATEGORIES:NHL
-LAST-MODIFIED:20261220T140709Z
+LAST-MODIFIED:20261220T191018Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2930,7 +2881,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:637f2797c6-totals-Over@edgeline
-DTSTAMP:20261220T140709Z
+DTSTAMP:20261220T191018Z
 DTSTART:20261220T221000Z
 DTEND:20261221T011000Z
 SUMMARY:Over 5.5 -113 at BetOnline.ag · Low
@@ -2957,7 +2908,7 @@ DESCRIPTION:NHL · Dallas Stars @ Winnipeg Jets · Sun Dec 20\, 5:10 PM ET\
 LOCATION:Canada Life Centre\, Winnipeg
 URL:https://ajur21.github.io/edgeline-ai/picks.html#637f2797c6-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261220T140709Z
+LAST-MODIFIED:20261220T191018Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2968,7 +2919,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7aa1b5aba0-spreads-Seattle-Kraken@edgeline
-DTSTAMP:20261220T140709Z
+DTSTAMP:20261220T191018Z
 DTSTART:20261221T011000Z
 DTEND:20261221T041000Z
 SUMMARY:Seattle Kraken +1.5 +110 at FanDuel · High
@@ -2984,20 +2935,21 @@ DESCRIPTION:NHL · Seattle Kraken @ Colorado Avalanche · Sun Dec 20\, 8:10
  other books' prices\; for reference the market makes it 47.0%.\nWhat suppo
  rts it:\n- Colorado Avalanche trending: last five -1 vs +1 on the season.\
  n- Colorado Avalanche without Mackenzie Blackwood (G)\, Logan O'Connor (RW
- )\, Nathan MacKinnon (C) and 1 more (-0.5).\nWhat could go wrong:\n- Color
- ado Avalanche rate +0.5 a game over 35 (21-14)\, Seattle Kraken -0.1 over 
- 34 (15-19)\; last season +1.2 and -0.5 a game.\n- Home edge +0.2 for Color
- ado Avalanche.\n- Seattle Kraken without Mackie Samoskevich (RW)\, Berkly 
- Catton (C) (+0.2).\n- Projected margin -0.6 for Seattle Kraken against +1.
- 5.\nVerdict: More working against this one than for it\; size down.\nPrice
- s: DraftKings +110\, FanDuel +110\, BetMGM +110\, Caesars +107\, ESPN BET 
- +105 and 2 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pic
- ks.html#7aa1b5aba0-spreads-Seattle-Kraken
+ )\, Nathan MacKinnon (C) and 1 more (-0.5).\n- A better price is available
+  now: +115 at BetMGM.\nWhat could go wrong:\n- Colorado Avalanche rate +0.
+ 5 a game over 35 (21-14)\, Seattle Kraken -0.1 over 34 (15-19)\; last seas
+ on +1.2 and -0.5 a game.\n- Home edge +0.2 for Colorado Avalanche.\n- Seat
+ tle Kraken without Mackie Samoskevich (RW)\, Berkly Catton (C) (+0.2).\n- 
+ Projected margin -0.6 for Seattle Kraken against +1.5.\nVerdict: More work
+ ing against this one than for it\; size down.\nPrices: BetMGM +115\, FanDu
+ el +114\, DraftKings +110\, Caesars +110\, ESPN BET +110 and 2 more.\nFull
+  breakdown: https://ajur21.github.io/edgeline-ai/picks.html#7aa1b5aba0-spr
+ eads-Seattle-Kraken
 LOCATION:Ball Arena\, Denver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#7aa1b5aba0-spreads-Seat
  tle-Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261220T140709Z
+LAST-MODIFIED:20261220T191018Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
