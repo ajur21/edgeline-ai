@@ -2684,23 +2684,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-20@edgeline
-DTSTAMP:20261220T203054Z
+DTSTAMP:20261220T231451Z
 DTSTART:20261220T163000Z
 DTEND:20261220T210000Z
-SUMMARY:Parlay lean of the day: 2 legs +222 at Bovada
+SUMMARY:Parlay lean of the day: 2 legs +222 at Bovada · Lost -1.00u
 DESCRIPTION:All legs priced at Bovada. Fair 41.7%\, implied 31.1%\, EV +34.
  3% per unit.\n- Soccer: Under 3.5 goals -138 · Arsenal vs. Manchester Uni
  ted\n- NFL: Sean Tucker under 16.5 carries -115 · New Orleans Saints @ Ta
- mpa Bay Buccaneers\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/p
- icks.html#parlays
+ mpa Bay Buccaneers\nResult: Lost -1.00u\nEvery parlay: https://ajur21.gith
+ ub.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261220T203054Z
+LAST-MODIFIED:20261220T231451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +222 at Bovada
+DESCRIPTION:Parlay lean of the day: 2 legs +222 at Bovada · Lost -1.00u
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -2724,75 +2724,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:29211b6e78-h2h-Jacksonville-Jaguars@edgeline
-DTSTAMP:20261220T140709Z
+DTSTAMP:20261220T231451Z
 DTSTART:20261220T180000Z
 DTEND:20261220T210000Z
-SUMMARY:Jacksonville Jaguars ML +177 at BetOnline.ag · in play
+SUMMARY:Jacksonville Jaguars ML +177 at BetOnline.ag · Won +1.77u
 DESCRIPTION:NFL · Jacksonville Jaguars @ Houston Texans · Sun Dec 20\, 1:
- 00 PM ET\nMoneyline: Jacksonville Jaguars ML at +177 (BetOnline.ag). Our p
- robability 54.7% from game data\, the price implies 36.1%\, edge +18.6 pts
- \, EV +51.6% per unit. Confidence: High.\nOur probability is 54.7%\, from 
- the game data: this season's results and margins\, recent form\, rest\, th
- e injury report and home edge (projected margin -1.7 for the home side). B
- etOnline.ag offers +177\, which implies only 36.1%. Its bar is 10.0 points
- : the model's own margin of error on this side\, with 13 games behind the 
- thinner team (±3.67 points on the margin). It clears it by 8.7. Not grade
- d against other books' prices\; for reference the market makes it 35.4%.\n
- What supports it:\n- Houston Texans rate +2.2 and Jacksonville Jaguars +5.
- 8 points a game against their schedules (this season's results\, last seas
- on carried over)\; EPA a play +0.02 and +0.09 net of defence (nflverse).\n
- - Houston Texans without Ed Ingram (G)\, Marlin Klein (TE)\, Blake Fisher 
- (OT) (-2.2).\n- Projected margin +1.7 for Jacksonville Jaguars.\nWhat coul
- d go wrong:\n- Nick Mullens starts for Jacksonville Jaguars (Trevor Lawren
- ce is listed out): -0.03 EPA a dropback against +0.03 behind their numbers
-  (-1.6 points).\n- Home edge +2.1 for Houston Texans.\n- Jacksonville Jagu
- ars without Jalen McLeod (LB) (+0.6).\nVerdict: The game data lines up beh
- ind this side at this price.\nPrices: BetOnline.ag +177\, BetRivers +175\,
-  Bovada +172\, DraftKings +170\, Unibet +170 and 6 more.\nFull breakdown: 
- https://ajur21.github.io/edgeline-ai/picks.html#29211b6e78-h2h-Jacksonvill
- e-Jaguars
+ 00 PM ET\nMoneyline: Jacksonville Jaguars ML at +177 (BetOnline.ag). Won +
+ 1.77u.\nFinal: 16-10\nClosing line value: +1.2 pts (closed +158\, DraftKin
+ gs close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/
+ edgeline-ai/performance.html
 LOCATION:Reliant Stadium\, Houston
-URL:https://ajur21.github.io/edgeline-ai/picks.html#29211b6e78-h2h-Jacksonv
- ille-Jaguars
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL
-LAST-MODIFIED:20261220T140709Z
+LAST-MODIFIED:20261220T231451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:99719df35b-h2h-Miami-Dolphins@edgeline
-DTSTAMP:20261220T140709Z
+DTSTAMP:20261220T231451Z
 DTSTART:20261220T180000Z
 DTEND:20261220T210000Z
-SUMMARY:Miami Dolphins ML +810 at FanDuel · in play
+SUMMARY:Miami Dolphins ML +810 at FanDuel · Lost -1.00u
 DESCRIPTION:NFL · Miami Dolphins @ Green Bay Packers · Sun Dec 20\, 1:00 
- PM ET\nMoneyline: Miami Dolphins ML at +810 (FanDuel). Our probability 18.
- 9% from game data\, the price implies 11.0%\, edge +7.9 pts\, EV +71.6% pe
- r unit. Confidence: Lean.\nOur probability is 18.9%\, from the game data: 
- this season's results and margins\, recent form\, rest\, the injury report
-  and home edge (projected margin +12.7 for the home side). FanDuel offers 
- +810\, which implies only 11.0%. Its bar is 7.1 points: the model's own ma
- rgin of error on this side\, with 13 games behind the thinner team (±3.75
-  points on the margin). It clears it by 0.8. Not graded against other book
- s' prices\; for reference the market makes it 13.2%.\nWhat supports it:\n-
-  Green Bay Packers without Karl Brooks (DT)\, Tucker Kraft (TE)\, Brandon 
- Cisse (CB) and 1 more (-2.3).\nWhat could go wrong:\n- Green Bay Packers r
- ate +1.2 and Miami Dolphins -5.4 points a game against their schedules (th
- is season's results\, last season carried over)\; EPA a play +0.04 and -0.
- 1 net of defence (nflverse).\n- Kyle McCord starts for Miami Dolphins: -0.
- 14 EPA a dropback against -0.04 behind their numbers (-2.9 points).\n- Hom
- e edge +2.1 for Green Bay Packers.\n- Miami Dolphins without Dante Trader 
- Jr. (S)\, Chukwuebuka Godrick (OT)\, Chris Johnson (CB) (+1.6).\n- Project
- ed margin -12.7 for Miami Dolphins.\nVerdict: More working against this on
- e than for it\; size down.\nPrices: FanDuel +810\, BetMGM +700\, theScore 
- Bet +700\, ESPN BET +700\, DraftKings +680 and 6 more.\nFull breakdown: ht
- tps://ajur21.github.io/edgeline-ai/picks.html#99719df35b-h2h-Miami-Dolphin
- s
+ PM ET\nMoneyline: Miami Dolphins ML at +810 (FanDuel). Lost -1.00u.\nFinal
+ : 7-28\nClosing line value: +1.0 pts (closed +700\, DraftKings close (ESPN
+ )).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/pe
+ rformance.html
 LOCATION:Lambeau Field\, Green Bay
-URL:https://ajur21.github.io/edgeline-ai/picks.html#99719df35b-h2h-Miami-Do
- lphins
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL
-LAST-MODIFIED:20261220T140709Z
+LAST-MODIFIED:20261220T231451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2801,7 +2763,7 @@ UID:d8cd12e768-h2h-Arizona-Cardinals@edgeline
 DTSTAMP:20261220T203054Z
 DTSTART:20261220T210500Z
 DTEND:20261221T000500Z
-SUMMARY:Arizona Cardinals ML +210 at FanDuel · Medium
+SUMMARY:Arizona Cardinals ML +210 at FanDuel · in play
 DESCRIPTION:NFL · New York Jets @ Arizona Cardinals · Sun Dec 20\, 4:05 P
  M ET\nMoneyline: Arizona Cardinals ML at +210 (FanDuel). Our probability 4
  5.7% from game data\, the price implies 32.3%\, edge +13.4 pts\, EV +41.6%
@@ -2832,18 +2794,13 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261220T203054Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Arizona Cardinals ML +210 at FanDuel · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8656fcbe77-h2h-Detroit-Red-Wings@edgeline
 DTSTAMP:20261220T203054Z
 DTSTART:20261220T221000Z
 DTEND:20261221T011000Z
-SUMMARY:Detroit Red Wings ML +116 at BetRivers · Medium
+SUMMARY:Detroit Red Wings ML +116 at BetRivers · in play
 DESCRIPTION:NHL · Tampa Bay Lightning @ Detroit Red Wings · Sun Dec 20\, 
  5:10 PM ET\nMoneyline: Detroit Red Wings ML at +116 (BetRivers). Our proba
  bility 57.1% from game data\, the price implies 46.3%\, edge +10.8 pts\, E
@@ -2874,18 +2831,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261220T203054Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Detroit Red Wings ML +116 at BetRivers · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:637f2797c6-totals-Over@edgeline
 DTSTAMP:20261220T203054Z
 DTSTART:20261220T221000Z
 DTEND:20261221T011000Z
-SUMMARY:Over 5.5 -113 at BetOnline.ag · Low
+SUMMARY:Over 5.5 -113 at BetOnline.ag · in play
 DESCRIPTION:NHL · Dallas Stars @ Winnipeg Jets · Sun Dec 20\, 5:10 PM ET\
  nTotal: Over 5.5 at -113 (BetOnline.ag). Our probability 56.7% from game d
  ata\, the price implies 53.1%\, edge +3.7 pts\, EV +6.9% per unit. Confide
@@ -2912,15 +2864,10 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261220T203054Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 5.5 -113 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b1721a91ff-h2h-Golden-State-Warriors@edgeline
-DTSTAMP:20261220T203054Z
+DTSTAMP:20261220T231451Z
 DTSTART:20261221T011000Z
 DTEND:20261221T041000Z
 SUMMARY:Golden State Warriors ML -150 at theScore Bet · High
@@ -2946,14 +2893,15 @@ DESCRIPTION:NBA · Golden State Warriors @ Milwaukee Bucks · Sun Dec 20\,
   per the 3:30 PM ET official report.\n- Golden State Warriors have Stephen
   Curry (G) questionable\, De'Anthony Melton (G) questionable per the 3:30 
  PM ET official report.\nVerdict: The game data lines up behind this side a
- t this price.\nPrices: theScore Bet -150\, ESPN BET -150\, Unibet -154\, B
- etRivers -157\, PointsBet -159 and 6 more.\nFull breakdown: https://ajur21
- .github.io/edgeline-ai/picks.html#b1721a91ff-h2h-Golden-State-Warriors
+ t this price.\nPrices: theScore Bet -150\, ESPN BET -155\, BetRivers -157\
+ , PointsBet -159\, BetOnline.ag -160 and 6 more.\nFull breakdown: https://
+ ajur21.github.io/edgeline-ai/picks.html#b1721a91ff-h2h-Golden-State-Warrio
+ rs
 LOCATION:Fiserv Forum\, Milwaukee
 URL:https://ajur21.github.io/edgeline-ai/picks.html#b1721a91ff-h2h-Golden-S
  tate-Warriors
 CATEGORIES:NBA
-LAST-MODIFIED:20261220T203054Z
+LAST-MODIFIED:20261220T231451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2964,7 +2912,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7aa1b5aba0-spreads-Seattle-Kraken@edgeline
-DTSTAMP:20261220T203054Z
+DTSTAMP:20261220T231451Z
 DTSTART:20261221T011000Z
 DTEND:20261221T041000Z
 SUMMARY:Seattle Kraken +1.5 +110 at FanDuel · High
@@ -2981,20 +2929,20 @@ DESCRIPTION:NHL · Seattle Kraken @ Colorado Avalanche · Sun Dec 20\, 8:10
  rts it:\n- Colorado Avalanche trending: last five -1 vs +1 on the season.\
  n- Colorado Avalanche without Mackenzie Blackwood (G)\, Logan O'Connor (RW
  )\, Nathan MacKinnon (C) and 1 more (-0.5).\n- A better price is now avail
- able: +120 at DraftKings.\n- A better price is available now: +121 at Caes
+ able: +120 at DraftKings.\n- A better price is available now: +127 at Caes
  ars.\nWhat could go wrong:\n- Colorado Avalanche rate +0.5 a game over 35 
  (21-14)\, Seattle Kraken -0.1 over 34 (15-19)\; last season +1.2 and -0.5 
  a game.\n- Home edge +0.2 for Colorado Avalanche.\n- Seattle Kraken withou
  t Mackie Samoskevich (RW)\, Berkly Catton (C) (+0.2).\n- Projected margin 
  -0.6 for Seattle Kraken against +1.5.\nVerdict: The game data lines up beh
- ind this side at this price.\nPrices: Caesars +121\, DraftKings +120\, Bet
- MGM +120\, Bovada +120\, FanDuel +118 and 2 more.\nFull breakdown: https:/
+ ind this side at this price.\nPrices: Caesars +127\, Bovada +125\, DraftKi
+ ngs +124\, FanDuel +124\, BetMGM +120 and 2 more.\nFull breakdown: https:/
  /ajur21.github.io/edgeline-ai/picks.html#7aa1b5aba0-spreads-Seattle-Kraken
 LOCATION:Ball Arena\, Denver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#7aa1b5aba0-spreads-Seat
  tle-Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261220T203054Z
+LAST-MODIFIED:20261220T231451Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

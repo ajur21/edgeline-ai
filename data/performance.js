@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-20",
   "windowDays": 30,
   "record": {
-    "wins": 75,
-    "losses": 63,
+    "wins": 76,
+    "losses": 64,
     "pushes": 2
   },
-  "units": 34.02,
-  "roi": 24.3,
-  "avgEdge": 8.2,
-  "graded": 140,
+  "units": 34.79,
+  "roi": 24.5,
+  "avgEdge": 8.3,
+  "graded": 142,
   "daily": [
     {
       "date": "2026-11-21",
@@ -132,7 +132,7 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-20",
-      "units": 34.02
+      "units": 34.79
     }
   ],
   "bySport": [
@@ -148,8 +148,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "NFL",
-      "units": -3.33,
-      "record": "3-8"
+      "units": -2.56,
+      "record": "4-9"
     },
     {
       "sport": "NBA",
@@ -158,6 +158,36 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-20",
+      "sport": "NFL",
+      "event": "Miami Dolphins @ Green Bay Packers",
+      "pick": "Miami Dolphins ML",
+      "odds": 810,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0103,
+      "closeOdds": 700,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "NFL",
+      "event": "Jacksonville Jaguars @ Houston Texans",
+      "pick": "Jacksonville Jaguars ML",
+      "odds": 177,
+      "result": "Win",
+      "units": 1.77,
+      "clv": 0.0116,
+      "closeOdds": 158,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-20",
       "sport": "Soccer",
@@ -303,36 +333,6 @@ window.PERF_DATA = {
       "units": 0,
       "clv": null,
       "closeOdds": -130,
-      "closeLine": 3.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-19",
-      "sport": "Soccer",
-      "event": "Leeds United vs. Fulham",
-      "pick": "Over 2 goals",
-      "odds": -128,
-      "result": "Win",
-      "units": 0.78,
-      "clv": null,
-      "closeOdds": 135,
-      "closeLine": 2.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "toward",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-19",
-      "sport": "Soccer",
-      "event": "Bournemouth vs. Coventry City",
-      "pick": "Under 3 goals",
-      "odds": -102,
-      "result": "Win",
-      "units": 0.98,
-      "clv": null,
-      "closeOdds": -160,
       "closeLine": 3.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": "away",
@@ -643,9 +643,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-20",
-      "units": -1,
-      "wins": 1,
-      "losses": 2,
+      "units": -0.23,
+      "wins": 2,
+      "losses": 3,
       "pushes": 0
     }
   ],
@@ -761,31 +761,31 @@ window.PERF_DATA = {
   },
   "parlays": {
     "wins": 10,
-    "losses": 17,
+    "losses": 18,
     "pushes": 0,
-    "units": 8.1,
-    "n": 27
+    "units": 7.1,
+    "n": 28
   },
   "clv": {
-    "n": 120,
-    "avg": -1.15,
-    "beat": 38,
-    "beatPct": 31.7,
-    "graded": 140,
+    "n": 122,
+    "avg": -1.12,
+    "beat": 40,
+    "beatPct": 32.8,
+    "graded": 142,
     "lineToward": 5,
     "lineAway": 15,
-    "espnCloses": 140,
+    "espnCloses": 142,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 75,
-      "losses": 63,
+      "wins": 76,
+      "losses": 64,
       "pushes": 2,
-      "units": 34.02,
-      "n": 140,
-      "roi": 24.3,
-      "pending": 7,
+      "units": 34.79,
+      "n": 142,
+      "roi": 24.5,
+      "pending": 5,
       "since": "2026-11-05"
     },
     "price": {
