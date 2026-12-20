@@ -13,24 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:6c4d4bc698-totals-Over@edgeline
-DTSTAMP:20261120T063023Z
-DTSTART:20261120T031000Z
-DTEND:20261120T061000Z
-SUMMARY:Over 5.5 -110 at BetOnline.ag · Won +0.91u
-DESCRIPTION:NHL · Dallas Stars @ Vegas Golden Knights · Thu Nov 19\, 10:1
- 0 PM ET\nTotal: Over 5.5 at -110 (BetOnline.ag). Won +0.91u.\nFinal: 4-3\n
- Closing line value: -2.8 pts (closed -108\, DraftKings close (ESPN)).\nRec
- ord and every graded lean: https://ajur21.github.io/edgeline-ai/performanc
- e.html
-LOCATION:T-Mobile Arena\, Las Vegas
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261120T063023Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:prop-NBA-401909313-4433136-reb-over-10.5@edgeline
 DTSTAMP:20261121T062046Z
 DTSTART:20261121T030000Z
@@ -2492,7 +2474,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-19@edgeline
-DTSTAMP:20261220T014441Z
+DTSTAMP:20261220T041823Z
 DTSTART:20261219T150000Z
 DTEND:20261219T203000Z
 SUMMARY:Parlay lean of the day: 2 legs +240 at BetOnline.ag · Won +0.78u
@@ -2503,7 +2485,7 @@ DESCRIPTION:All legs priced at BetOnline.ag. Fair 43.1%\, implied 29.4%\, E
  #parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261220T014441Z
+LAST-MODIFIED:20261220T041823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2601,104 +2583,54 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba7995c240-h2h-Toronto-Maple-Leafs@edgeline
-DTSTAMP:20261219T225233Z
+DTSTAMP:20261220T041823Z
 DTSTART:20261220T001000Z
 DTEND:20261220T031000Z
-SUMMARY:Toronto Maple Leafs ML +118 at FanDuel · in play
+SUMMARY:Toronto Maple Leafs ML +118 at FanDuel · Lost -1.00u
 DESCRIPTION:NHL · Tampa Bay Lightning @ Toronto Maple Leafs · Sat Dec 19\
- , 7:10 PM ET\nMoneyline: Toronto Maple Leafs ML at +118 (FanDuel). Our pro
- bability 53.7% from game data\, the price implies 45.9%\, edge +7.9 pts\, 
- EV +17.2% per unit. Confidence: Lean.\nOur probability is 53.7%\, from the
-  game data: this season's results and margins\, recent form\, rest\, the i
- njury report and home edge (projected margin +0.2 for the home side). FanD
- uel offers +118\, which implies only 45.9%. Its bar is 6.5 points: the mod
- el's own margin of error on this side\, with 34 games behind the thinner t
- eam (±0.39 goals on the margin). It clears it by 1.4. Not graded against 
- other books' prices\; for reference the market makes it 44.2%.\nWhat suppo
- rts it:\n- Tampa Bay Lightning trending: last five -0.6 vs +0.1 on the sea
- son.\n- Home edge +0.2 for Toronto Maple Leafs.\n- Tampa Bay Lightning wit
- hout Emil Lilleberg (D)\, Brandon Hagel (LW)\, Pontus Holmberg (RW) and 1 
- more (+0.5).\n- Tampa Bay Lightning have Andrei Vasilevskiy (G) listed day
- -to-day or questionable.\n- Projected margin +0.2 for Toronto Maple Leafs.
- \n- A better price is now available: +120 at BetOnline.ag.\nWhat could go 
- wrong:\n- Toronto Maple Leafs rate -0.3 a game over 36 (12-24)\, Tampa Bay
-  Lightning +0.1 over 34 (19-15)\; last season -0.6 and +0.7 a game.\n- Tor
- onto Maple Leafs without Chris Tanev (D) (-0.1).\nVerdict: The game data l
- ines up behind this side at this price.\nPrices: BetOnline.ag +116\, BetMG
- M +115\, Bovada +115\, PointsBet +115\, DraftKings +114 and 4 more.\nFull 
- breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ba7995c240-h2h-
- Toronto-Maple-Leafs
+ , 7:10 PM ET\nMoneyline: Toronto Maple Leafs ML at +118 (FanDuel). Lost -1
+ .00u.\nFinal: 5-1\nClosing line value: -1.0 pts (closed +114\, DraftKings 
+ close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edg
+ eline-ai/performance.html
 LOCATION:Scotiabank Arena\, Toronto
-URL:https://ajur21.github.io/edgeline-ai/picks.html#ba7995c240-h2h-Toronto-
- Maple-Leafs
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261219T225233Z
+LAST-MODIFIED:20261220T041823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8b5e0f0f03-spreads-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261219T225233Z
+DTSTAMP:20261220T041823Z
 DTSTART:20261220T001000Z
 DTEND:20261220T031000Z
-SUMMARY:Columbus Blue Jackets +1.5 -235 at BetMGM · in play
+SUMMARY:Columbus Blue Jackets +1.5 -235 at BetMGM · Won +0.43u
 DESCRIPTION:NHL · Los Angeles Kings @ Columbus Blue Jackets · Sat Dec 19\
- , 7:10 PM ET\nPuck line: Columbus Blue Jackets +1.5 at -235 (BetMGM). Our 
- probability 76.3% from game data\, the price implies 70.1%\, edge +6.1 pts
- \, EV +8.7% per unit. Confidence: Lean.\nOur probability at +1.5 is 76.3%\
- , from the game data: this season's results and margins\, recent form\, re
- st\, the injury report and home edge (projected margin +0.5 for the home s
- ide). BetMGM offers -235\, which implies only 70.1%. Its bar is 4.9 points
- : the model's own margin of error on this side\, with 32 games behind the 
- thinner team (±0.4 goals on the margin). It clears it by 1.2. Not graded 
- against other books' prices\; for reference the market makes it 70.8%.\nWh
- at supports it:\n- Home edge +0.2 for Columbus Blue Jackets.\n- Los Angele
- s Kings without Darcy Kuemper (G) (+0.3).\n- Projected margin +0.5 for Col
- umbus Blue Jackets against +1.5.\nWhat could go wrong:\n- Columbus Blue Ja
- ckets rate -0.3 a game over 33 (15-18)\, Los Angeles Kings -0.2 over 32 (1
- 4-18)\; last season 0 and -0.3 a game.\n- Columbus Blue Jackets trending: 
- last five -1.2 vs -0.6 on the season.\nVerdict: The game data lines up beh
- ind this side at this price.\nPrices: BetMGM -235\, theScore Bet -260\, Bo
- vada -260\, ESPN BET -260\, Caesars -275 and 2 more.\nFull breakdown: http
- s://ajur21.github.io/edgeline-ai/picks.html#8b5e0f0f03-spreads-Columbus-Bl
- ue-Jackets
+ , 7:10 PM ET\nPuck line: Columbus Blue Jackets +1.5 at -235 (BetMGM). Won 
+ +0.43u.\nFinal: 5-6\nClosing line value: -0.6 pts (closed -265\, DraftKing
+ s close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/e
+ dgeline-ai/performance.html
 LOCATION:Nationwide Arena\, Columbus
-URL:https://ajur21.github.io/edgeline-ai/picks.html#8b5e0f0f03-spreads-Colu
- mbus-Blue-Jackets
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261219T225233Z
+LAST-MODIFIED:20261220T041823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2718c7abe4-totals-Over@edgeline
-DTSTAMP:20261219T225233Z
+DTSTAMP:20261220T041823Z
 DTSTART:20261220T001000Z
 DTEND:20261220T031000Z
-SUMMARY:Over 5.5 -111 at BetOnline.ag · in play
+SUMMARY:Over 5.5 -111 at BetOnline.ag · Won +0.90u
 DESCRIPTION:NHL · Dallas Stars @ Winnipeg Jets · Sat Dec 19\, 7:10 PM ET\
- nTotal: Over 5.5 at -111 (BetOnline.ag). Our probability 56.7% from game d
- ata\, the price implies 52.6%\, edge +4.1 pts\, EV +7.8% per unit. Confide
- nce: Lean.\nOur probability at 5.5 is 56.7%\, from the game data: this sea
- son's results and margins\, recent form\, rest\, the injury report and hom
- e edge (projected total 6.2). BetOnline.ag offers -111\, which implies onl
- y 52.6%. Its bar is 3.0 points (the floor: the model's own margin of error
-  here is smaller). It clears it by 1.1. Not graded against other books' pr
- ices\; for reference the market makes it 50.9%.\nWhat supports it:\n- Comb
- ined scoring 6.3 a game in Winnipeg Jets's games\, 5.7 in Dallas Stars's (
- league average 6.3).\n- Projected total 6.2 against 5.5.\nWhat could go wr
- ong:\n- At current prices our edge is 2.2 points\, under its bar of 3.0 po
- ints\; the pick stays posted and is graded at the price it was posted at.\
- n- Scorers out: Dylan DeMelo (D)\, lower body\; Nick Bjugstad (C)\, pector
- al\; Tyler Seguin (C)\, lower body and 3 more. Fewer healthy scorers leans
-  under.\nVerdict: The game data lines up behind this side at this price.\n
- Prices: BetOnline.ag -111\, BetRivers -115\, BetMGM -120\, PointsBet -120\
- , DraftKings -122 and 5 more.\nFull breakdown: https://ajur21.github.io/ed
- geline-ai/picks.html#2718c7abe4-totals-Over
+ nTotal: Over 5.5 at -111 (BetOnline.ag). Won +0.90u.\nFinal: 2-4\nClosing 
+ line value: 0.0 pts (closed -122\, DraftKings close (ESPN)).\nRecord and e
+ very graded lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Canada Life Centre\, Winnipeg
-URL:https://ajur21.github.io/edgeline-ai/picks.html#2718c7abe4-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261219T225233Z
+LAST-MODIFIED:20261220T041823Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2707,7 +2639,7 @@ UID:8da3d43eea-h2h-Los-Angeles-Lakers@edgeline
 DTSTAMP:20261220T014441Z
 DTSTART:20261220T021000Z
 DTEND:20261220T051000Z
-SUMMARY:Los Angeles Lakers ML +220 at BetRivers · Low
+SUMMARY:Los Angeles Lakers ML +220 at BetRivers · in play
 DESCRIPTION:NBA · Los Angeles Lakers @ Denver Nuggets · Sat Dec 19\, 9:10
   PM ET\nMoneyline: Los Angeles Lakers ML at +220 (BetRivers). Our probabil
  ity 42.5% from game data\, the price implies 31.3%\, edge +11.2 pts\, EV +
@@ -2738,18 +2670,13 @@ CATEGORIES:NBA
 LAST-MODIFIED:20261220T014441Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Los Angeles Lakers ML +220 at BetRivers · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f804559f7a-totals-Under@edgeline
 DTSTAMP:20261220T014441Z
 DTSTART:20261220T031000Z
 DTEND:20261220T061000Z
-SUMMARY:Under 6.5 +121 at BetOnline.ag · Low
+SUMMARY:Under 6.5 +121 at BetOnline.ag · in play
 DESCRIPTION:NHL · San Jose Sharks @ Vancouver Canucks · Sat Dec 19\, 10:1
  0 PM ET\nTotal: Under 6.5 at +121 (BetOnline.ag). Our probability 49.6% fr
  om game data\, the price implies 45.2%\, edge +4.4 pts\, EV +9.7% per unit
@@ -2773,11 +2700,6 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261220T014441Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 6.5 +121 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d77966ec6b-totals-Over@edgeline

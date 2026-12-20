@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-19",
   "windowDays": 30,
   "record": {
-    "wins": 73,
-    "losses": 64,
+    "wins": 75,
+    "losses": 65,
     "pushes": 2
   },
-  "units": 30.19,
-  "roi": 21.7,
+  "units": 30.52,
+  "roi": 21.5,
   "avgEdge": 8.1,
-  "graded": 139,
+  "graded": 142,
   "daily": [
     {
       "date": "2026-11-19",
@@ -132,14 +132,14 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-19",
-      "units": 30.19
+      "units": 30.52
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 8.1,
-      "record": "42-36"
+      "units": 8.43,
+      "record": "44-37"
     },
     {
       "sport": "Soccer",
@@ -158,6 +158,51 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-19",
+      "sport": "NHL",
+      "event": "Los Angeles Kings @ Columbus Blue Jackets",
+      "pick": "Columbus Blue Jackets +1.5",
+      "odds": -235,
+      "result": "Win",
+      "units": 0.43,
+      "clv": -0.0057,
+      "closeOdds": -265,
+      "closeLine": 1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-19",
+      "sport": "NHL",
+      "event": "Dallas Stars @ Winnipeg Jets",
+      "pick": "Over 5.5",
+      "odds": -111,
+      "result": "Win",
+      "units": 0.9,
+      "clv": 0,
+      "closeOdds": -122,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-19",
+      "sport": "NHL",
+      "event": "Tampa Bay Lightning @ Toronto Maple Leafs",
+      "pick": "Toronto Maple Leafs ML",
+      "odds": 118,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0101,
+      "closeOdds": 114,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-19",
       "sport": "NHL",
@@ -289,51 +334,6 @@ window.PERF_DATA = {
       "clv": -0.0129,
       "closeOdds": -162,
       "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-18",
-      "sport": "NHL",
-      "event": "Chicago Blackhawks @ Ottawa Senators",
-      "pick": "Over 5.5",
-      "odds": -115,
-      "result": "Win",
-      "units": 0.87,
-      "clv": -0.0132,
-      "closeOdds": -120,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-17",
-      "sport": "NFL",
-      "event": "San Francisco 49ers @ Los Angeles Chargers",
-      "pick": "Los Angeles Chargers ML",
-      "odds": 560,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0348,
-      "closeOdds": 416,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-17",
-      "sport": "NHL",
-      "event": "Dallas Stars @ Edmonton Oilers",
-      "pick": "Over 5.5",
-      "odds": -104,
-      "result": "Win",
-      "units": 0.96,
-      "clv": 0.0227,
-      "closeOdds": -125,
-      "closeLine": 5.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -636,9 +636,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-19",
-      "units": -1.24,
-      "wins": 2,
-      "losses": 3,
+      "units": -0.91,
+      "wins": 4,
+      "losses": 4,
       "pushes": 1
     }
   ],
@@ -760,25 +760,25 @@ window.PERF_DATA = {
     "n": 28
   },
   "clv": {
-    "n": 119,
-    "avg": -1.06,
+    "n": 122,
+    "avg": -1.04,
     "beat": 39,
-    "beatPct": 32.8,
-    "graded": 139,
+    "beatPct": 32,
+    "graded": 142,
     "lineToward": 5,
     "lineAway": 15,
-    "espnCloses": 139,
+    "espnCloses": 142,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 73,
-      "losses": 64,
+      "wins": 75,
+      "losses": 65,
       "pushes": 2,
-      "units": 30.19,
-      "n": 139,
-      "roi": 21.7,
-      "pending": 14,
+      "units": 30.52,
+      "n": 142,
+      "roi": 21.5,
+      "pending": 11,
       "since": "2026-11-05"
     },
     "price": {

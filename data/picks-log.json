@@ -86217,8 +86217,8 @@
    "Edge 7.9 points over the price, 1.4 past its bar of 6.5",
    "Market reference 44.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-18T20:31:28.009Z",
   "availability": null,
   "current": {
@@ -86659,7 +86659,30 @@
      "fair": 0.4422
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "5-1",
+  "finalScore": {
+   "home": 1,
+   "away": 5
+  },
+  "gradedAt": "2026-12-20T04:18:23.928Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892964",
+   "line": null,
+   "odds": 114,
+   "fair": 0.4486,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 114,
+    "fair": 0.4486
+   },
+   "samples": 3
+  },
+  "clv": -0.0101,
+  "lineMove": null
  },
  {
   "key": "2718c7abe48af87a32158f117d72fc5f|totals|Over|5.5",
@@ -86751,8 +86774,8 @@
    "Edge 4.1 points over the price, 1.1 past its bar of 3.0",
    "Market reference 50.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.9,
   "loggedAt": "2026-12-18T20:31:28.009Z",
   "availability": null,
   "current": {
@@ -87126,7 +87149,30 @@
      "fair": 0.5282
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-4",
+  "finalScore": {
+   "home": 4,
+   "away": 2
+  },
+  "gradedAt": "2026-12-20T04:18:23.928Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892968",
+   "line": 5.5,
+   "odds": -122,
+   "fair": 0.5261,
+   "moved": null,
+   "open": {
+    "line": 5.5,
+    "odds": -115,
+    "fair": 0.5108
+   },
+   "samples": 3
+  },
+  "clv": 0,
+  "lineMove": null
  },
  {
   "key": "f5e520d67f4c776f3b24ba967e835d4c|totals|Under|3",
@@ -87570,7 +87616,7 @@
      "spread": -1.5,
      "spreadOdds": {
       "home": -105,
-      "away": -135
+      "away": -130
      },
      "total": 3.5,
      "totalOdds": {
@@ -87578,10 +87624,10 @@
       "under": -145
      },
      "ml": {
-      "home": -260,
-      "away": 600
+      "home": -265,
+      "away": 650
      },
-     "draw": 450
+     "draw": 425
     },
     "open": {
      "spread": -1.5,
@@ -88089,10 +88135,10 @@
       "under": -130
      },
      "ml": {
-      "home": 140,
+      "home": 145,
       "away": 205
      },
-     "draw": 235
+     "draw": 225
     },
     "open": {
      "spread": -0.5,
@@ -89271,8 +89317,8 @@
       "under": -118
      },
      "ml": {
-      "home": -211,
-      "away": 176
+      "home": -210,
+      "away": 175
      },
      "draw": null
     },
@@ -89307,6 +89353,12 @@
     "line": null,
     "odds": 176,
     "fair": 0.3481
+   },
+   {
+    "at": "2026-12-20T04:18:23.928Z",
+    "line": null,
+    "odds": 175,
+    "fair": 0.3493
    }
   ],
   "dk": {
@@ -89318,11 +89370,11 @@
    },
    "now": {
     "line": null,
-    "odds": 176,
-    "fair": 0.3481239365989075
+    "odds": 175,
+    "fair": 0.34929577464788736
    },
    "moved": "away",
-   "label": "DraftKings opened +130, now +176"
+   "label": "DraftKings opened +130, now +175"
   },
   "mkt": {
    "book": "Market consensus",
@@ -89354,7 +89406,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 35.4% (-0.7 points against the best price). For reference only.",
-    "Market: DraftKings opened +130, now +176, moving against this side since the open.",
+    "Market: DraftKings opened +130, now +175, moving against this side since the open.",
     "Market: The market (8 books) opened +148, now +181, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: Jacksonville Jaguars 9-4 · Houston Texans 5-8 · Reliant Stadium, Houston."
@@ -90495,8 +90547,8 @@
       "under": -116
      },
      "ml": {
-      "home": 180,
-      "away": -216
+      "home": 181,
+      "away": -217
      },
      "draw": null
     },
@@ -90537,6 +90589,12 @@
     "line": null,
     "odds": 180,
     "fair": 0.3432
+   },
+   {
+    "at": "2026-12-20T04:18:23.928Z",
+    "line": null,
+    "odds": 181,
+    "fair": 0.342
    }
   ],
   "dk": {
@@ -90548,11 +90606,11 @@
    },
    "now": {
     "line": null,
-    "odds": 180,
-    "fair": 0.3431798436142485
+    "odds": 181,
+    "fair": 0.3420481888710252
    },
    "moved": "away",
-   "label": "DraftKings opened +100, now +180"
+   "label": "DraftKings opened +100, now +181"
   },
   "mkt": {
    "book": "Market consensus",
@@ -90585,7 +90643,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 33.9% (+1.6 points against the best price). For reference only.",
-    "Market: DraftKings opened +100, now +180, moving against this side since the open.",
+    "Market: DraftKings opened +100, now +181, moving against this side since the open.",
     "Market: The market (8 books) opened -108, now +204, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: New York Jets 4-9 · Arizona Cardinals 4-9 · State Farm Stadium, Glendale."
@@ -90735,8 +90793,8 @@
    "Edge 6.1 points over the price, 1.2 past its bar of 4.9",
    "Market reference 70.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.43,
   "loggedAt": "2026-12-19T20:30:57.331Z",
   "availability": null,
   "current": {
@@ -90968,7 +91026,30 @@
     "best": -260,
     "n": 5
    }
-  ]
+  ],
+  "result": "Win",
+  "score": "5-6",
+  "finalScore": {
+   "home": 6,
+   "away": 5
+  },
+  "gradedAt": "2026-12-20T04:18:23.928Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892966",
+   "line": 1.5,
+   "odds": -265,
+   "fair": 0.6958,
+   "moved": null,
+   "open": {
+    "line": -1.5,
+    "odds": 200,
+    "fair": 0.3194
+   },
+   "samples": 1
+  },
+  "clv": -0.0057,
+  "lineMove": null
  },
  {
   "key": "99719df35bc2efdcc72096f865ed8841|h2h|Miami Dolphins|null",
@@ -91318,12 +91399,12 @@
      },
      "total": 43.5,
      "totalOdds": {
-      "over": -102,
-      "under": -118
+      "over": -112,
+      "under": -107
      },
      "ml": {
-      "home": -900,
-      "away": 610
+      "home": -930,
+      "away": 630
      },
      "draw": null
     },
@@ -91358,6 +91439,12 @@
     "line": null,
     "odds": 610,
     "fair": 0.1353
+   },
+   {
+    "at": "2026-12-20T04:18:23.928Z",
+    "line": null,
+    "odds": 630,
+    "fair": 0.1317
    }
   ],
   "dk": {
@@ -91369,11 +91456,11 @@
    },
    "now": {
     "line": null,
-    "odds": 610,
-    "fair": 0.13531799729364008
+    "odds": 630,
+    "fair": 0.1317304003069446
    },
    "moved": "away",
-   "label": "DraftKings opened +425, now +610"
+   "label": "DraftKings opened +425, now +630"
   },
   "mkt": {
    "book": "Market consensus",
@@ -91405,7 +91492,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 13.2% (+2.2 points against the best price). For reference only.",
-    "Market: DraftKings opened +425, now +610, moving against this side since the open.",
+    "Market: DraftKings opened +425, now +630, moving against this side since the open.",
     "Market: The market (8 books) opened +429, now +671, the consensus moving against this side since the open.",
     "Weather at kickoff: Mainly clear, 41°F, wind 11 mph, 16% rain.",
     "Records: Miami Dolphins 1-12 · Green Bay Packers 7-6 · Lambeau Field, Green Bay."
@@ -92120,8 +92207,8 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -230,
-      "away": 190
+      "home": -245,
+      "away": 200
      },
      "total": 5.5,
      "totalOdds": {
@@ -92129,8 +92216,8 @@
       "under": 105
      },
      "ml": {
-      "home": 114,
-      "away": -135
+      "home": 105,
+      "away": -125
      },
      "draw": null
     },

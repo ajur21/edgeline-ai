@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-19T20:32:45.516Z",
- "checkedAt": "2026-12-20T01:45:04.024Z",
+ "checkedAt": "2026-12-20T04:18:26.414Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -453,10 +453,10 @@ window.NFL_WEEK_DATA = {
    "timeValid": true,
    "state": "in",
    "status": "STATUS_IN_PROGRESS",
-   "detail": "5:30 - 1st",
+   "detail": "2:42 - 4th",
    "score": {
-    "home": 0,
-    "away": 7
+    "home": 31,
+    "away": 28
    },
    "home": {
     "id": "2",
