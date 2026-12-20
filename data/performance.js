@@ -6,13 +6,13 @@ window.PERF_DATA = {
   "windowDays": 30,
   "record": {
     "wins": 73,
-    "losses": 63,
+    "losses": 64,
     "pushes": 2
   },
-  "units": 31.19,
-  "roi": 22.6,
-  "avgEdge": 8.2,
-  "graded": 138,
+  "units": 30.19,
+  "roi": 21.7,
+  "avgEdge": 8.1,
+  "graded": 139,
   "daily": [
     {
       "date": "2026-11-19",
@@ -132,14 +132,14 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-19",
-      "units": 31.19
+      "units": 30.19
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 9.1,
-      "record": "42-35"
+      "units": 8.1,
+      "record": "42-36"
     },
     {
       "sport": "Soccer",
@@ -158,6 +158,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-19",
+      "sport": "NHL",
+      "event": "Utah Mammoth @ Edmonton Oilers",
+      "pick": "Over 6",
+      "odds": -102,
+      "result": "Loss",
+      "units": -1,
+      "clv": null,
+      "closeOdds": -135,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
     {
       "date": "2026-12-19",
       "sport": "Soccer",
@@ -319,21 +334,6 @@ window.PERF_DATA = {
       "clv": 0.0227,
       "closeOdds": -125,
       "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-17",
-      "sport": "NBA",
-      "event": "Dallas Mavericks @ Philadelphia 76ers",
-      "pick": "Dallas Mavericks ML",
-      "odds": 274,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0072,
-      "closeOdds": 250,
-      "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -636,9 +636,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-19",
-      "units": -0.24,
+      "units": -1.24,
       "wins": 2,
-      "losses": 2,
+      "losses": 3,
       "pushes": 1
     }
   ],
@@ -764,21 +764,21 @@ window.PERF_DATA = {
     "avg": -1.06,
     "beat": 39,
     "beatPct": 32.8,
-    "graded": 138,
+    "graded": 139,
     "lineToward": 5,
-    "lineAway": 14,
-    "espnCloses": 138,
+    "lineAway": 15,
+    "espnCloses": 139,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 73,
-      "losses": 63,
+      "losses": 64,
       "pushes": 2,
-      "units": 31.19,
-      "n": 138,
-      "roi": 22.6,
-      "pending": 15,
+      "units": 30.19,
+      "n": 139,
+      "roi": 21.7,
+      "pending": 14,
       "since": "2026-11-05"
     },
     "price": {
