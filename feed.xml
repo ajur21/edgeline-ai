@@ -5,9 +5,17 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 12:45:21 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:07:02 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Mon Dec 21 slate: No lean tonight: 71 sides priced in 12 games, none clears its bar</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#market</link>
+<guid isPermaLink="false">slate-2026-12-21T14:07:02.106Z</guid>
+<pubDate>Mon, 21 Dec 2026 14:07:02 GMT</pubDate>
+<category>Slate</category>
+<description>&lt;p&gt;Every main-line side was given our probability from the game data. None sits above what its best price implies by its own bar (3 points or more: the model's margin of error on that side), so there is no bet.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NCAAF: Western Michigan Broncos ML +425 at theScore Bet (+16.5 pts against a bar of +13.3 pts) · Western Michigan Broncos @ Texas State Bobcats&lt;/li&gt;&lt;li&gt;NCAAF: Toledo Rockets ML +330 at DraftKings (+14.6 pts against a bar of +13.2 pts) · Toledo Rockets @ Georgia Southern Eagles&lt;/li&gt;&lt;li&gt;NCAAF: Middle Tennessee Blue Raiders ML +220 at FanDuel (+14.8 pts against a bar of +14.2 pts) · Appalachian State Mountaineers @ Middle Tennessee Blue Raiders&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Arizona Cardinals ML +210 · Lost -1.00u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -63,14 +71,6 @@
 <pubDate>Sun, 20 Dec 2026 23:14:51 GMT</pubDate>
 <category>NFL</category>
 <description>&lt;p&gt;NFL · Miami Dolphins @ Green Bay Packers · Sun Dec 20, 1:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Miami Dolphins ML at +810 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 7-28&lt;/p&gt;&lt;p&gt;Closing line value: +1.0 pts (closed +700, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Sun Dec 20 slate: 5 leans tonight from 173 priced sides</title>
-<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
-<guid isPermaLink="false">slate-2026-12-20T20:30:54.627Z</guid>
-<pubDate>Sun, 20 Dec 2026 20:30:54 GMT</pubDate>
-<category>Slate</category>
-<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Seattle Kraken ML +291 at BetOnline.ag (+13.8 pts against a bar of +6.4 pts) · Seattle Kraken @ Colorado Avalanche&lt;/li&gt;&lt;li&gt;NCAAF: Western Michigan Broncos ML +410 at Bovada (+16.0 pts against a bar of +13.3 pts) · Western Michigan Broncos @ Texas State Bobcats&lt;/li&gt;&lt;li&gt;NHL: Detroit Red Wings +1.5 -250 at BetMGM (+6.8 pts against a bar of +4.6 pts) · Tampa Bay Lightning @ Detroit Red Wings&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Under 3.5 goals -138 · Lost -1.00u</title>

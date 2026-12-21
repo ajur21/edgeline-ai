@@ -2,7 +2,7 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-21",
   "windowDays": 30,
   "record": {
     "wins": 80,
@@ -651,11 +651,11 @@ window.PERF_DATA = {
   ],
   "potd": {
     "wins": 17,
-    "losses": 12,
+    "losses": 11,
     "pushes": 0,
-    "units": 0.21,
-    "n": 29,
-    "props": 10,
+    "units": 1.21,
+    "n": 28,
+    "props": 9,
     "recent": [
       {
         "date": "2026-12-20",
@@ -761,10 +761,10 @@ window.PERF_DATA = {
   },
   "parlays": {
     "wins": 10,
-    "losses": 18,
+    "losses": 17,
     "pushes": 0,
-    "units": 7.1,
-    "n": 28
+    "units": 8.1,
+    "n": 27
   },
   "clv": {
     "n": 127,

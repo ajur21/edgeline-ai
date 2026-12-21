@@ -94598,5 +94598,15 @@
   },
   "clv": 0.1324,
   "lineMove": null
+ },
+ {
+  "type": "day",
+  "id": "day-2026-12-21",
+  "date": "2026-12-21",
+  "checkedAt": "2026-12-21T14:09:12.139Z",
+  "closedAt": null,
+  "candidates": 10,
+  "leans": 0,
+  "props": 10
  }
 ]
