@@ -2736,7 +2736,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5de6d12180-spreads-St-Louis-Blues@edgeline
-DTSTAMP:20261221T203056Z
+DTSTAMP:20261221T222649Z
 DTSTART:20261222T001000Z
 DTEND:20261222T031000Z
 SUMMARY:St Louis Blues +1.5 -125 at theScore Bet · Low
@@ -2755,14 +2755,14 @@ DESCRIPTION:NHL · St Louis Blues @ Florida Panthers · Mon Dec 21\, 7:10 P
  St Louis Blues trending: last five -1 vs +0.1 on the season.\n- Home edge 
  +0.2 for Florida Panthers.\n- Projected margin -0.5 for St Louis Blues aga
  inst +1.5.\nVerdict: More working against this one than for it\; size down
- .\nPrices: theScore Bet -125\, ESPN BET -125\, Caesars -127\, BetOnline.ag
-  -133\, BetRivers -134 and 4 more.\nFull breakdown: https://ajur21.github.
- io/edgeline-ai/picks.html#5de6d12180-spreads-St-Louis-Blues
+ .\nPrices: theScore Bet -125\, Caesars -127\, BetOnline.ag -133\, BetRiver
+ s -134\, DraftKings -135 and 4 more.\nFull breakdown: https://ajur21.githu
+ b.io/edgeline-ai/picks.html#5de6d12180-spreads-St-Louis-Blues
 LOCATION:Amerant Bank Arena\, Sunrise
 URL:https://ajur21.github.io/edgeline-ai/picks.html#5de6d12180-spreads-St-L
  ouis-Blues
 CATEGORIES:NHL
-LAST-MODIFIED:20261221T203056Z
+LAST-MODIFIED:20261221T222649Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2773,7 +2773,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-21@edgeline
-DTSTAMP:20261221T203056Z
+DTSTAMP:20261221T222649Z
 DTSTART:20261222T001000Z
 DTEND:20261222T041000Z
 SUMMARY:Parlay lean of the day: 2 legs +116 at ESPN BET
@@ -2784,7 +2784,7 @@ DESCRIPTION:All legs priced at ESPN BET. Fair 58.1%\, implied 46.3%\, EV +2
  #parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261221T203056Z
+LAST-MODIFIED:20261221T222649Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2795,7 +2795,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed4c5282f5-h2h-San-Antonio-Spurs@edgeline
-DTSTAMP:20261221T203056Z
+DTSTAMP:20261221T222649Z
 DTSTART:20261222T011000Z
 DTEND:20261222T041000Z
 SUMMARY:Lean of the day: San Antonio Spurs ML -467 at DraftKings · High
@@ -2815,20 +2815,19 @@ DESCRIPTION:NBA · Milwaukee Bucks @ San Antonio Spurs · Mon Dec 21\, 8:10
  San Antonio Spurs.\n- Milwaukee Bucks are on the second night of a back-to
  -back.\n- Milwaukee Bucks without Tyler Herro (G)\, Jaime Jaquez Jr. (F)\,
   Kyle Kuzma (F) and 2 more (+5.6)\, out per the 3:30 PM ET official report
- .\n- Projected margin +17.9 for San Antonio Spurs.\n- A better price is av
- ailable now: -455 at PointsBet.\nWhat could go wrong:\n- San Antonio Spurs
-  are on the second night of a back-to-back.\n- San Antonio Spurs without D
- e'Aaron Fox (G)\, Keldon Johnson (F)\, Devin Vassell (G) and 1 more (-6.9)
- \, out per the 3:30 PM ET official report.\nVerdict: The game data lines u
- p behind this side at this price.\nPrices: PointsBet -455\, DraftKings -46
- 7\, BetMGM -475\, BetOnline.ag -480\, Bovada -500 and 6 more.\nFull breakd
- own: https://ajur21.github.io/edgeline-ai/picks.html#ed4c5282f5-h2h-San-An
- tonio-Spurs
+ .\n- Projected margin +17.9 for San Antonio Spurs.\nWhat could go wrong:\n
+ - San Antonio Spurs are on the second night of a back-to-back.\n- San Anto
+ nio Spurs without De'Aaron Fox (G)\, Keldon Johnson (F)\, Devin Vassell (G
+ ) and 1 more (-6.9)\, out per the 3:30 PM ET official report.\nVerdict: Th
+ e game data lines up behind this side at this price.\nPrices: BetOnline.ag
+  -480\, FanDuel -500\, theScore Bet -500\, Caesars -500\, PointsBet -500 a
+ nd 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.htm
+ l#ed4c5282f5-h2h-San-Antonio-Spurs
 LOCATION:Frost Bank Center\, San Antonio
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ed4c5282f5-h2h-San-Anto
  nio-Spurs
 CATEGORIES:NBA
-LAST-MODIFIED:20261221T203056Z
+LAST-MODIFIED:20261221T222649Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-21T20:30:56.155Z",
+  "trackedAt": "2026-12-21T22:26:49.019Z",
   "playOfDay": {
     "id": "ed4c5282f5-h2h-San-Antonio-Spurs",
     "sport": "NBA",
@@ -23,19 +24,19 @@ window.PICKS_DATA = {
     "odds": -467,
     "book": "DraftKings",
     "prices": {
-      "FanDuel": -550,
-      "DraftKings": -467,
+      "FanDuel": -500,
+      "DraftKings": -520,
       "BetRivers": -590,
-      "BetMGM": -475,
+      "BetMGM": -525,
       "BetOnline.ag": -480,
-      "Bovada": -500,
+      "Bovada": -550,
       "theScore Bet": -500,
       "Unibet": -556,
       "Caesars": -500,
-      "PointsBet": -455,
-      "ESPN BET": -500
+      "PointsBet": -500,
+      "ESPN BET": -600
     },
-    "pricesAt": "2026-12-21T20:30:56.155Z",
+    "pricesAt": "2026-12-21T22:26:49.019Z",
     "books": 8,
     "anchor": "Pinnacle",
     "modelProb": 0.9223,
@@ -97,8 +98,7 @@ window.PICKS_DATA = {
         "Home edge +1.9 for San Antonio Spurs.",
         "Milwaukee Bucks are on the second night of a back-to-back.",
         "Milwaukee Bucks without Tyler Herro (G), Jaime Jaquez Jr. (F), Kyle Kuzma (F) and 2 more (+5.6), out per the 3:30 PM ET official report.",
-        "Projected margin +17.9 for San Antonio Spurs.",
-        "A better price is available now: -455 at PointsBet."
+        "Projected margin +17.9 for San Antonio Spurs."
       ],
       "risks": [
         "San Antonio Spurs are on the second night of a back-to-back.",
@@ -106,8 +106,8 @@ window.PICKS_DATA = {
       ],
       "notes": [
         "Where the market sits: Pinnacle's de-vigged price makes this side 79.9% (-2.5 points against the best price). For reference only.",
-        "Market: DraftKings opened -800, now -467, moving against this side since the open.",
-        "Market: The market (8 books) opened -463, now -396, the consensus moving against this side since the open.",
+        "Market: DraftKings opened -800, now -520, moving against this side since the open.",
+        "Market: The market (8 books) opened -463, now -420, the consensus moving against this side since the open.",
         "Indoor venue; weather is not a factor.",
         "Records: Milwaukee Bucks 5-25 · San Antonio Spurs 24-6 · Frost Bank Center, San Antonio."
       ],
@@ -275,19 +275,19 @@ window.PICKS_DATA = {
       "odds": {
         "provider": "DraftKings",
         "now": {
-          "spread": -10.5,
+          "spread": -11.5,
           "spreadOdds": {
-            "home": -115,
-            "away": -105
+            "home": -109,
+            "away": -111
           },
-          "total": 224.5,
+          "total": 223.5,
           "totalOdds": {
-            "over": -106,
-            "under": -114
+            "over": -107,
+            "under": -113
           },
           "ml": {
-            "home": -467,
-            "away": 360
+            "home": -520,
+            "away": 395
           },
           "draw": null
         },
@@ -320,11 +320,11 @@ window.PICKS_DATA = {
       },
       "now": {
         "line": null,
-        "odds": -467,
-        "fair": 0.7911756040070712
+        "odds": -520,
+        "fair": 0.8058860363180964
       },
       "moved": "away",
-      "label": "DraftKings opened -800, now -467"
+      "label": "DraftKings opened -800, now -520"
     },
     "dkHistory": [
       {
@@ -332,6 +332,12 @@ window.PICKS_DATA = {
         "line": null,
         "odds": -467,
         "fair": 0.7912
+      },
+      {
+        "at": "2026-12-21T22:26:49.019Z",
+        "line": null,
+        "odds": -520,
+        "fair": 0.8059
       }
     ],
     "mkt": {
@@ -343,27 +349,27 @@ window.PICKS_DATA = {
       },
       "now": {
         "line": null,
-        "odds": -396
+        "odds": -420
       },
       "moved": "away",
-      "label": "The market (8 books) opened -463, now -396"
+      "label": "The market (8 books) opened -463, now -420"
     },
     "sgo": {
-      "at": "2026-12-21T20:30:56.155Z",
+      "at": "2026-12-21T22:26:49.019Z",
       "n": 8,
       "best": {
-        "book": "PointsBet",
-        "odds": -455
+        "book": "FanDuel",
+        "odds": -500
       },
-      "fair": 0.7972,
-      "vendorFair": 0.7984,
+      "fair": 0.804,
+      "vendorFair": 0.8077,
       "open": {
         "line": null,
         "odds": -463
       },
       "now": {
         "line": null,
-        "odds": -396
+        "odds": -420
       }
     },
     "sgoHistory": [
@@ -374,6 +380,15 @@ window.PICKS_DATA = {
         "line": null,
         "odds": -396,
         "best": -455,
+        "n": 8
+      },
+      {
+        "at": "2026-12-21T22:26:49.019Z",
+        "fair": 0.804,
+        "vendorFair": 0.8077,
+        "line": null,
+        "odds": -420,
+        "best": -500,
         "n": 8
       }
     ],
@@ -400,7 +415,7 @@ window.PICKS_DATA = {
       "note": null,
       "swing": null,
       "changes": [],
-      "checkedAt": null,
+      "checkedAt": "2026-12-21T22:26:49.019Z",
       "posted": {
         "read": "2026-12-21T20:30:56.155Z",
         "report": {
@@ -1284,19 +1299,19 @@ window.PICKS_DATA = {
       "odds": -467,
       "book": "DraftKings",
       "prices": {
-        "FanDuel": -550,
-        "DraftKings": -467,
+        "FanDuel": -500,
+        "DraftKings": -520,
         "BetRivers": -590,
-        "BetMGM": -475,
+        "BetMGM": -525,
         "BetOnline.ag": -480,
-        "Bovada": -500,
+        "Bovada": -550,
         "theScore Bet": -500,
         "Unibet": -556,
         "Caesars": -500,
-        "PointsBet": -455,
-        "ESPN BET": -500
+        "PointsBet": -500,
+        "ESPN BET": -600
       },
-      "pricesAt": "2026-12-21T20:30:56.155Z",
+      "pricesAt": "2026-12-21T22:26:49.019Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.9223,
@@ -1358,8 +1373,7 @@ window.PICKS_DATA = {
           "Home edge +1.9 for San Antonio Spurs.",
           "Milwaukee Bucks are on the second night of a back-to-back.",
           "Milwaukee Bucks without Tyler Herro (G), Jaime Jaquez Jr. (F), Kyle Kuzma (F) and 2 more (+5.6), out per the 3:30 PM ET official report.",
-          "Projected margin +17.9 for San Antonio Spurs.",
-          "A better price is available now: -455 at PointsBet."
+          "Projected margin +17.9 for San Antonio Spurs."
         ],
         "risks": [
           "San Antonio Spurs are on the second night of a back-to-back.",
@@ -1367,8 +1381,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 79.9% (-2.5 points against the best price). For reference only.",
-          "Market: DraftKings opened -800, now -467, moving against this side since the open.",
-          "Market: The market (8 books) opened -463, now -396, the consensus moving against this side since the open.",
+          "Market: DraftKings opened -800, now -520, moving against this side since the open.",
+          "Market: The market (8 books) opened -463, now -420, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: Milwaukee Bucks 5-25 · San Antonio Spurs 24-6 · Frost Bank Center, San Antonio."
         ],
@@ -1536,19 +1550,19 @@ window.PICKS_DATA = {
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": -10.5,
+            "spread": -11.5,
             "spreadOdds": {
-              "home": -115,
-              "away": -105
+              "home": -109,
+              "away": -111
             },
-            "total": 224.5,
+            "total": 223.5,
             "totalOdds": {
-              "over": -106,
-              "under": -114
+              "over": -107,
+              "under": -113
             },
             "ml": {
-              "home": -467,
-              "away": 360
+              "home": -520,
+              "away": 395
             },
             "draw": null
           },
@@ -1581,11 +1595,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -467,
-          "fair": 0.7911756040070712
+          "odds": -520,
+          "fair": 0.8058860363180964
         },
         "moved": "away",
-        "label": "DraftKings opened -800, now -467"
+        "label": "DraftKings opened -800, now -520"
       },
       "dkHistory": [
         {
@@ -1593,6 +1607,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -467,
           "fair": 0.7912
+        },
+        {
+          "at": "2026-12-21T22:26:49.019Z",
+          "line": null,
+          "odds": -520,
+          "fair": 0.8059
         }
       ],
       "mkt": {
@@ -1604,27 +1624,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -396
+          "odds": -420
         },
         "moved": "away",
-        "label": "The market (8 books) opened -463, now -396"
+        "label": "The market (8 books) opened -463, now -420"
       },
       "sgo": {
-        "at": "2026-12-21T20:30:56.155Z",
+        "at": "2026-12-21T22:26:49.019Z",
         "n": 8,
         "best": {
-          "book": "PointsBet",
-          "odds": -455
+          "book": "FanDuel",
+          "odds": -500
         },
-        "fair": 0.7972,
-        "vendorFair": 0.7984,
+        "fair": 0.804,
+        "vendorFair": 0.8077,
         "open": {
           "line": null,
           "odds": -463
         },
         "now": {
           "line": null,
-          "odds": -396
+          "odds": -420
         }
       },
       "sgoHistory": [
@@ -1635,6 +1655,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -396,
           "best": -455,
+          "n": 8
+        },
+        {
+          "at": "2026-12-21T22:26:49.019Z",
+          "fair": 0.804,
+          "vendorFair": 0.8077,
+          "line": null,
+          "odds": -420,
+          "best": -500,
           "n": 8
         }
       ],
@@ -1661,7 +1690,7 @@ window.PICKS_DATA = {
         "note": null,
         "swing": null,
         "changes": [],
-        "checkedAt": null,
+        "checkedAt": "2026-12-21T22:26:49.019Z",
         "posted": {
           "read": "2026-12-21T20:30:56.155Z",
           "report": {
@@ -2088,9 +2117,9 @@ window.PICKS_DATA = {
         "Bovada": -135,
         "theScore Bet": -125,
         "Caesars": -127,
-        "ESPN BET": -125
+        "ESPN BET": -135
       },
-      "pricesAt": "2026-12-21T20:30:56.155Z",
+      "pricesAt": "2026-12-21T22:26:49.019Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.6303,
@@ -2151,7 +2180,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 55.9% (+0.4 points against the best price). For reference only.",
           "Market: DraftKings opened +1.5 (-166), now +1.5 (-135), moving against this side since the open.",
-          "Market: The market (6 books) opened 0 (+165), now +1.5 (-122), the consensus moving against this side since the open.",
+          "Market: The market (6 books) opened 0 (+165), now +1.5 (-121), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Panthers Jacob Markstrom · Blues Jordan Binnington.",
           "Records: St Louis Blues 19-14-4 · Florida Panthers 21-10-5 · Amerant Bank Arena, Sunrise."
@@ -2246,12 +2275,12 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -118,
-              "under": -102
+              "over": -122,
+              "under": 102
             },
             "ml": {
-              "home": -218,
-              "away": 180
+              "home": -225,
+              "away": 185
             },
             "draw": null
           },
@@ -2307,27 +2336,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -122
+          "odds": -121
         },
         "moved": "away",
-        "label": "The market (6 books) opened 0 (+165), now +1.5 (-122)"
+        "label": "The market (6 books) opened 0 (+165), now +1.5 (-121)"
       },
       "sgo": {
-        "at": "2026-12-21T20:30:56.155Z",
+        "at": "2026-12-21T22:26:49.019Z",
         "n": 6,
         "best": {
-          "book": "ESPN BET",
-          "odds": -125
+          "book": "Caesars",
+          "odds": -127
         },
-        "fair": 0.5468,
-        "vendorFair": 0.5495,
+        "fair": 0.5501,
+        "vendorFair": 0.5475,
         "open": {
           "line": 0,
           "odds": 165
         },
         "now": {
           "line": 1.5,
-          "odds": -122
+          "odds": -121
         }
       },
       "sgoHistory": [
@@ -2338,6 +2367,15 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": -122,
           "best": -125,
+          "n": 6
+        },
+        {
+          "at": "2026-12-21T22:26:49.019Z",
+          "fair": 0.5501,
+          "vendorFair": 0.5475,
+          "line": 1.5,
+          "odds": -121,
+          "best": -127,
           "n": 6
         }
       ],
