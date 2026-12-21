@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-20",
   "windowDays": 30,
   "record": {
-    "wins": 76,
-    "losses": 64,
+    "wins": 80,
+    "losses": 65,
     "pushes": 2
   },
-  "units": 34.79,
-  "roi": 24.5,
-  "avgEdge": 8.3,
-  "graded": 142,
+  "units": 37.6,
+  "roi": 25.6,
+  "avgEdge": 8.4,
+  "graded": 147,
   "daily": [
     {
       "date": "2026-11-21",
@@ -132,7 +132,7 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-20",
-      "units": 34.79
+      "units": 37.6
     }
   ],
   "bySport": [
@@ -143,21 +143,96 @@ window.PERF_DATA = {
     },
     {
       "sport": "NHL",
-      "units": 10.68,
-      "record": "43-34"
+      "units": 13.82,
+      "record": "46-34"
     },
     {
       "sport": "NFL",
-      "units": -2.56,
-      "record": "4-9"
+      "units": -3.56,
+      "record": "4-10"
     },
     {
       "sport": "NBA",
-      "units": 2.62,
-      "record": "8-3"
+      "units": 3.29,
+      "record": "9-3"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-20",
+      "sport": "NBA",
+      "event": "Golden State Warriors @ Milwaukee Bucks",
+      "pick": "Golden State Warriors ML",
+      "odds": -150,
+      "result": "Win",
+      "units": 0.67,
+      "clv": 0.1324,
+      "closeOdds": -321,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "NHL",
+      "event": "Seattle Kraken @ Colorado Avalanche",
+      "pick": "Seattle Kraken +1.5",
+      "odds": 110,
+      "result": "Win",
+      "units": 1.1,
+      "clv": -0.0592,
+      "closeOdds": 130,
+      "closeLine": 1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "NHL",
+      "event": "Dallas Stars @ Winnipeg Jets",
+      "pick": "Over 5.5",
+      "odds": -113,
+      "result": "Win",
+      "units": 0.88,
+      "clv": -0.0044,
+      "closeOdds": -122,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "NHL",
+      "event": "Tampa Bay Lightning @ Detroit Red Wings",
+      "pick": "Detroit Red Wings ML",
+      "odds": 116,
+      "result": "Win",
+      "units": 1.16,
+      "clv": 0.0478,
+      "closeOdds": -115,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "NFL",
+      "event": "New York Jets @ Arizona Cardinals",
+      "pick": "Arizona Cardinals ML",
+      "odds": 210,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0183,
+      "closeOdds": 182,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-20",
       "sport": "NFL",
@@ -261,81 +336,6 @@ window.PERF_DATA = {
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-19",
-      "sport": "NHL",
-      "event": "Los Angeles Kings @ Columbus Blue Jackets",
-      "pick": "Columbus Blue Jackets +1.5",
-      "odds": -235,
-      "result": "Win",
-      "units": 0.43,
-      "clv": -0.0057,
-      "closeOdds": -265,
-      "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-19",
-      "sport": "NHL",
-      "event": "Dallas Stars @ Winnipeg Jets",
-      "pick": "Over 5.5",
-      "odds": -111,
-      "result": "Win",
-      "units": 0.9,
-      "clv": 0,
-      "closeOdds": -122,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-19",
-      "sport": "NHL",
-      "event": "Tampa Bay Lightning @ Toronto Maple Leafs",
-      "pick": "Toronto Maple Leafs ML",
-      "odds": 118,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0101,
-      "closeOdds": 114,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-19",
-      "sport": "NHL",
-      "event": "Utah Mammoth @ Edmonton Oilers",
-      "pick": "Over 6",
-      "odds": -102,
-      "result": "Loss",
-      "units": -1,
-      "clv": null,
-      "closeOdds": -135,
-      "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-19",
-      "sport": "Soccer",
-      "event": "Liverpool vs. Tottenham Hotspur",
-      "pick": "Under 3 goals",
-      "odds": -110,
-      "result": "Push",
-      "units": 0,
-      "clv": null,
-      "closeOdds": -130,
-      "closeLine": 3.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
       "basis": "game"
     }
   ],
@@ -643,9 +643,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-20",
-      "units": -0.23,
-      "wins": 2,
-      "losses": 3,
+      "units": 2.58,
+      "wins": 6,
+      "losses": 4,
       "pushes": 0
     }
   ],
@@ -767,25 +767,25 @@ window.PERF_DATA = {
     "n": 28
   },
   "clv": {
-    "n": 122,
-    "avg": -1.12,
-    "beat": 40,
-    "beatPct": 32.8,
-    "graded": 142,
+    "n": 127,
+    "avg": -0.97,
+    "beat": 43,
+    "beatPct": 33.9,
+    "graded": 147,
     "lineToward": 5,
     "lineAway": 15,
-    "espnCloses": 142,
+    "espnCloses": 147,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 76,
-      "losses": 64,
+      "wins": 80,
+      "losses": 65,
       "pushes": 2,
-      "units": 34.79,
-      "n": 142,
-      "roi": 24.5,
-      "pending": 5,
+      "units": 37.6,
+      "n": 147,
+      "roi": 25.6,
+      "pending": 0,
       "since": "2026-11-05"
     },
     "price": {

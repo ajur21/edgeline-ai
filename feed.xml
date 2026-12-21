@@ -5,9 +5,49 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 23:14:51 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 04:46:43 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Graded: Arizona Cardinals ML +210 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">d8cd12e768-h2h-Arizona-Cardinals#graded</guid>
+<pubDate>Mon, 21 Dec 2026 04:46:43 GMT</pubDate>
+<category>NFL</category>
+<description>&lt;p&gt;NFL · New York Jets @ Arizona Cardinals · Sun Dec 20, 4:05 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Arizona Cardinals ML at +210 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 35-14&lt;/p&gt;&lt;p&gt;Closing line value: +1.8 pts (closed +182, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Detroit Red Wings ML +116 · Won +1.16u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">8656fcbe77-h2h-Detroit-Red-Wings#graded</guid>
+<pubDate>Mon, 21 Dec 2026 04:46:43 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Tampa Bay Lightning @ Detroit Red Wings · Sun Dec 20, 5:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Detroit Red Wings ML at +116 (BetRivers). Won +1.16u.&lt;/p&gt;&lt;p&gt;Final: 1-4&lt;/p&gt;&lt;p&gt;Closing line value: +4.8 pts (closed -115, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Over 5.5 -113 · Won +0.88u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">637f2797c6-totals-Over#graded</guid>
+<pubDate>Mon, 21 Dec 2026 04:46:43 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Dallas Stars @ Winnipeg Jets · Sun Dec 20, 5:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -113 (BetOnline.ag). Won +0.88u.&lt;/p&gt;&lt;p&gt;Final: 5-3&lt;/p&gt;&lt;p&gt;Closing line value: -0.4 pts (closed -122, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Golden State Warriors ML -150 · Won +0.67u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">b1721a91ff-h2h-Golden-State-Warriors#graded</guid>
+<pubDate>Mon, 21 Dec 2026 04:46:43 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Golden State Warriors @ Milwaukee Bucks · Sun Dec 20, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Golden State Warriors ML at -150 (theScore Bet). Won +0.67u.&lt;/p&gt;&lt;p&gt;Final: 116-101&lt;/p&gt;&lt;p&gt;Closing line value: +13.2 pts (closed -321, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Seattle Kraken +1.5 +110 · Won +1.10u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">7aa1b5aba0-spreads-Seattle-Kraken#graded</guid>
+<pubDate>Mon, 21 Dec 2026 04:46:43 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Seattle Kraken @ Colorado Avalanche · Sun Dec 20, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: Seattle Kraken +1.5 at +110 (FanDuel). Won +1.10u.&lt;/p&gt;&lt;p&gt;Final: 4-5&lt;/p&gt;&lt;p&gt;Closing line value: -5.9 pts (closed +130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Jacksonville Jaguars ML +177 · Won +1.77u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -31,14 +71,6 @@
 <pubDate>Sun, 20 Dec 2026 20:30:54 GMT</pubDate>
 <category>Slate</category>
 <description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Seattle Kraken ML +291 at BetOnline.ag (+13.8 pts against a bar of +6.4 pts) · Seattle Kraken @ Colorado Avalanche&lt;/li&gt;&lt;li&gt;NCAAF: Western Michigan Broncos ML +410 at Bovada (+16.0 pts against a bar of +13.3 pts) · Western Michigan Broncos @ Texas State Bobcats&lt;/li&gt;&lt;li&gt;NHL: Detroit Red Wings +1.5 -250 at BetMGM (+6.8 pts against a bar of +4.6 pts) · Tampa Bay Lightning @ Detroit Red Wings&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
-</item>
-<item>
-<title>NBA: Golden State Warriors ML -150 at theScore Bet (High, +15.1 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#b1721a91ff-h2h-Golden-State-Warriors</link>
-<guid isPermaLink="false">b1721a91ff-h2h-Golden-State-Warriors</guid>
-<pubDate>Sun, 20 Dec 2026 20:30:54 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · Golden State Warriors @ Milwaukee Bucks · Sun Dec 20, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Golden State Warriors ML at -150 (theScore Bet). Our probability 75.1% from game data, the price implies 60.0%, edge +15.1 pts, EV +25.1% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 75.1%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -8.1 for the home side). theScore Bet offers -150, which implies only 60.0%. Its bar is 8.3 points: the model's own margin of error on this side, with 27 games behind the thinner team (±3.28 points on the margin). It clears it by 6.8. Not graded against other books' prices; for reference the market makes it 59.0%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Milwaukee Bucks rate -9.1 a game over 29 (5-24), Golden State Warriors -0.4 over 27 (14-13); last season -6.2 and -0.6 a game.&lt;/li&gt;&lt;li&gt;Milwaukee Bucks trending: last five -15.2 vs -10.5 on the season.&lt;/li&gt;&lt;li&gt;Milwaukee Bucks without Nate Ament (F), Jaime Jaquez Jr. (F), Caris LeVert (G) and 1 more (-2.9), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Golden State Warriors have Gui Santos (F) probable per the 3:30 PM ET official report (ESPN still lists him day-to-day).&lt;/li&gt;&lt;li&gt;Projected margin +8.1 for Golden State Warriors.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +1.9 for Milwaukee Bucks.&lt;/li&gt;&lt;li&gt;Golden State Warriors without Draymond Green (F) (+1.6), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Golden State Warriors have Stephen Curry (G) questionable, De'Anthony Melton (G) questionable per the 3:30 PM ET official report.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: theScore Bet -150, ESPN BET -155, BetRivers -157, PointsBet -159, BetOnline.ag -160 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#b1721a91ff-h2h-Golden-State-Warriors&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Over 2.5 goals +100 · Won +1.00u</title>
@@ -119,38 +151,6 @@
 <pubDate>Sun, 20 Dec 2026 01:44:41 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Utah Mammoth @ Edmonton Oilers · Sat Dec 19, 3:40 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 6 at -102 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 2-3&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>NHL: Seattle Kraken +1.5 +110 at FanDuel (High, +13.5 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#7aa1b5aba0-spreads-Seattle-Kraken</link>
-<guid isPermaLink="false">7aa1b5aba0-spreads-Seattle-Kraken</guid>
-<pubDate>Sat, 19 Dec 2026 20:30:57 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Seattle Kraken @ Colorado Avalanche · Sun Dec 20, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: Seattle Kraken +1.5 at +110 (FanDuel). Our probability 61.2% from game data, the price implies 47.6%, edge +13.5 pts, EV +28.4% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability at +1.5 is 61.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.6 for the home side). FanDuel offers +110, which implies only 47.6%. Its bar is 5.9 points: the model's own margin of error on this side, with 34 games behind the thinner team (±0.39 goals on the margin). It clears it by 7.6. Not graded against other books' prices; for reference the market makes it 47.0%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Colorado Avalanche trending: last five -1 vs +1 on the season.&lt;/li&gt;&lt;li&gt;Colorado Avalanche without Mackenzie Blackwood (G), Logan O'Connor (RW), Nathan MacKinnon (C) and 1 more (-0.5).&lt;/li&gt;&lt;li&gt;A better price is now available: +120 at DraftKings.&lt;/li&gt;&lt;li&gt;A better price is available now: +127 at Caesars.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Colorado Avalanche rate +0.5 a game over 35 (21-14), Seattle Kraken -0.1 over 34 (15-19); last season +1.2 and -0.5 a game.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Colorado Avalanche.&lt;/li&gt;&lt;li&gt;Seattle Kraken without Mackie Samoskevich (RW), Berkly Catton (C) (+0.2).&lt;/li&gt;&lt;li&gt;Projected margin -0.6 for Seattle Kraken against +1.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: Caesars +127, Bovada +125, DraftKings +124, FanDuel +124, BetMGM +120 and 2 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#7aa1b5aba0-spreads-Seattle-Kraken&lt;/p&gt;</description>
-</item>
-<item>
-<title>NFL: Arizona Cardinals ML +210 at FanDuel (Medium, +13.4 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#d8cd12e768-h2h-Arizona-Cardinals</link>
-<guid isPermaLink="false">d8cd12e768-h2h-Arizona-Cardinals</guid>
-<pubDate>Sat, 19 Dec 2026 20:30:57 GMT</pubDate>
-<category>NFL</category>
-<description>&lt;p&gt;NFL · New York Jets @ Arizona Cardinals · Sun Dec 20, 4:05 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Arizona Cardinals ML at +210 (FanDuel). Our probability 45.7% from game data, the price implies 32.3%, edge +13.4 pts, EV +41.6% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 45.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -1.6 for the home side). FanDuel offers +210, which implies only 32.3%. Its bar is 10.2 points: the model's own margin of error on this side, with 13 games behind the thinner team (±3.76 points on the margin). It clears it by 3.2. Not graded against other books' prices; for reference the market makes it 33.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +2.1 for Arizona Cardinals.&lt;/li&gt;&lt;li&gt;Arizona Cardinals rested longer (14 days against 7, +1.1).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Arizona Cardinals rate -5.4 and New York Jets -4.1 points a game against their schedules (this season's results, last season carried over); EPA a play -0.07 and -0.04 net of defence (nflverse).&lt;/li&gt;&lt;li&gt;Kedon Slovis starts for Arizona Cardinals: -0.09 EPA a dropback against -0.04 behind their numbers (-1.6 points).&lt;/li&gt;&lt;li&gt;Geno Smith starts for New York Jets: -0.02 EPA a dropback against -0.05 behind their numbers (+1.2 points).&lt;/li&gt;&lt;li&gt;Arizona Cardinals without Jeremiyah Love (RB) (-0.6).&lt;/li&gt;&lt;li&gt;Projected margin -1.6 for Arizona Cardinals.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: BetRivers +200, theScore Bet +200, FanDuel +188, Caesars +188, BetOnline.ag +186 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#d8cd12e768-h2h-Arizona-Cardinals&lt;/p&gt;</description>
-</item>
-<item>
-<title>NHL: Detroit Red Wings ML +116 at BetRivers (Medium, +10.8 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#8656fcbe77-h2h-Detroit-Red-Wings</link>
-<guid isPermaLink="false">8656fcbe77-h2h-Detroit-Red-Wings</guid>
-<pubDate>Sat, 19 Dec 2026 20:30:57 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Tampa Bay Lightning @ Detroit Red Wings · Sun Dec 20, 5:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Detroit Red Wings ML at +116 (BetRivers). Our probability 57.1% from game data, the price implies 46.3%, edge +10.8 pts, EV +23.3% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 57.1%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.4 for the home side). BetRivers offers +116, which implies only 46.3%. Its bar is 6.5 points: the model's own margin of error on this side, with 34 games behind the thinner team (±0.39 goals on the margin). It clears it by 4.3. Not graded against other books' prices; for reference the market makes it 45.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Detroit Red Wings trending: last five +0.2 vs -0.6 on the season.&lt;/li&gt;&lt;li&gt;Tampa Bay Lightning trending: last five -0.6 vs +0.1 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Detroit Red Wings.&lt;/li&gt;&lt;li&gt;Tampa Bay Lightning without Andrei Vasilevskiy (G), Yanni Gourde (C), Emil Lilleberg (D) and 3 more (+0.7).&lt;/li&gt;&lt;li&gt;Projected margin +0.4 for Detroit Red Wings.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Detroit Red Wings rate -0.3 a game over 35 (12-23), Tampa Bay Lightning +0.1 over 34 (19-15); last season -0.2 and +0.7 a game.&lt;/li&gt;&lt;li&gt;Tampa Bay Lightning are rested (3 days).&lt;/li&gt;&lt;li&gt;Detroit Red Wings without Nate Danielson (C), Mason Appleton (C) (-0.1).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetRivers +116, FanDuel -104, PointsBet -105, DraftKings -108, Bovada -108 and 3 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8656fcbe77-h2h-Detroit-Red-Wings&lt;/p&gt;</description>
-</item>
-<item>
-<title>NHL: Over 5.5 -113 at BetOnline.ag (Low, +3.7 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#637f2797c6-totals-Over</link>
-<guid isPermaLink="false">637f2797c6-totals-Over</guid>
-<pubDate>Sat, 19 Dec 2026 20:30:57 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Dallas Stars @ Winnipeg Jets · Sun Dec 20, 5:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -113 (BetOnline.ag). Our probability 56.7% from game data, the price implies 53.1%, edge +3.7 pts, EV +6.9% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 56.7%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.2). BetOnline.ag offers -113, which implies only 53.1%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.7. Not graded against other books' prices; for reference the market makes it 52.2%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 6.3 a game in Winnipeg Jets's games, 5.7 in Dallas Stars's (league average 6.3).&lt;/li&gt;&lt;li&gt;Projected total 6.2 against 5.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;At current prices our edge is 2.1 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.&lt;/li&gt;&lt;li&gt;Scorers out: Dylan DeMelo (D), lower body; Nick Bjugstad (C), pectoral; Mikko Rantanen (RW), hand and 3 more. Fewer healthy scorers leans under.&lt;/li&gt;&lt;li&gt;Winnipeg Jets and Dallas Stars on a back-to-back; tired legs lean under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag -113, Unibet -119, DraftKings -120, BetMGM -120, Caesars -121 and 4 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#637f2797c6-totals-Over&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Under 3 goals -110 · Push</title>

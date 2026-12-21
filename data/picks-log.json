@@ -89747,8 +89747,8 @@
    "Edge 13.5 points over the price, 7.6 past its bar of 5.9",
    "Market reference 47.0%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.1,
   "loggedAt": "2026-12-19T20:30:57.331Z",
   "availability": null,
   "current": {
@@ -90139,7 +90139,30 @@
      "fair": 0.4456
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "4-5",
+  "finalScore": {
+   "home": 5,
+   "away": 4
+  },
+  "gradedAt": "2026-12-21T04:46:43.100Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892977",
+   "line": 1.5,
+   "odds": 130,
+   "fair": 0.417,
+   "moved": null,
+   "open": {
+    "line": 1.5,
+    "odds": -102,
+    "fair": 0.4826
+   },
+   "samples": 3
+  },
+  "clv": -0.0592,
+  "lineMove": null
  },
  {
   "key": "8656fcbe77822d6ef8d0f33ed0424fda|h2h|Detroit Red Wings|null",
@@ -90236,8 +90259,8 @@
    "Edge 10.8 points over the price, 4.3 past its bar of 6.5",
    "Market reference 45.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.16,
   "loggedAt": "2026-12-19T20:30:57.331Z",
   "availability": null,
   "current": {
@@ -90641,7 +90664,30 @@
      "fair": 0.4954
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "1-4",
+  "finalScore": {
+   "home": 4,
+   "away": 1
+  },
+  "gradedAt": "2026-12-21T04:46:43.100Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892971",
+   "line": null,
+   "odds": -115,
+   "fair": 0.5108,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 114,
+    "fair": 0.4486
+   },
+   "samples": 3
+  },
+  "clv": 0.0478,
+  "lineMove": null
  },
  {
   "key": "d8cd12e7684fa2aa39f5b188ef6e62e0|h2h|Arizona Cardinals|null",
@@ -90748,8 +90794,8 @@
    "Edge 13.4 points over the price, 3.2 past its bar of 10.2",
    "Market reference 33.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-19T20:30:57.331Z",
   "availability": null,
   "current": {
@@ -91261,7 +91307,30 @@
      "fair": 0.3493
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "35-14",
+  "finalScore": {
+   "home": 14,
+   "away": 35
+  },
+  "gradedAt": "2026-12-21T04:46:43.100Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401873135",
+   "line": null,
+   "odds": 182,
+   "fair": 0.3409,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 100,
+    "fair": 0.4783
+   },
+   "samples": 3
+  },
+  "clv": 0.0183,
+  "lineMove": null
  },
  {
   "key": "8b5e0f0f038018d3a7fa55c2e4ec1227|spreads|Columbus Blue Jackets|1.5",
@@ -92718,8 +92787,8 @@
    "Edge 3.7 points over the price, 0.7 past its bar of 3.0",
    "Market reference 52.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.88,
   "loggedAt": "2026-12-19T20:30:57.331Z",
   "availability": null,
   "current": {
@@ -93121,7 +93190,30 @@
      "fair": 0.5244
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "5-3",
+  "finalScore": {
+   "home": 3,
+   "away": 5
+  },
+  "gradedAt": "2026-12-21T04:46:43.100Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892973",
+   "line": 5.5,
+   "odds": -122,
+   "fair": 0.5261,
+   "moved": null,
+   "open": {
+    "line": 5.5,
+    "odds": -120,
+    "fair": 0.5217
+   },
+   "samples": 3
+  },
+  "clv": -0.0044,
+  "lineMove": null
  },
  {
   "key": "8da3d43eeaf0f9bfd42607bad6dd5899|h2h|Los Angeles Lakers|null",
@@ -93921,8 +94013,8 @@
    "Edge 15.1 points over the price, 6.8 past its bar of 8.3",
    "Market reference 59.0%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.67,
   "loggedAt": "2026-12-20T20:30:54.627Z",
   "availability": {
    "posted": {
@@ -94482,6 +94574,29 @@
     "best": -155,
     "n": 8
    }
-  ]
+  ],
+  "result": "Win",
+  "score": "116-101",
+  "finalScore": {
+   "home": 101,
+   "away": 116
+  },
+  "gradedAt": "2026-12-21T04:46:43.100Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401910157",
+   "line": null,
+   "odds": -321,
+   "fair": 0.7324,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -198,
+    "fair": 0.6378
+   },
+   "samples": 1
+  },
+  "clv": 0.1324,
+  "lineMove": null
  }
 ]
