@@ -13,24 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:6ef39b0fd8-totals-Under@edgeline
-DTSTAMP:20261121T202535Z
-DTSTART:20261121T123000Z
-DTEND:20261121T153000Z
-SUMMARY:Under 3.5 goals -121 at BetOnline.ag · Won +0.83u
-DESCRIPTION:Soccer · Manchester City vs. Fulham · Sat Nov 21\, 7:30 AM ET
- \nTotal: Under 3.5 goals at -121 (BetOnline.ag). Won +0.83u.\nFinal: 1-1\n
- Closing line value: +1.2 pts (closed -145\, DraftKings close (ESPN)).\nRec
- ord and every graded lean: https://ajur21.github.io/edgeline-ai/performanc
- e.html
-LOCATION:Etihad Stadium\, Manchester
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261121T202535Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e67ee3a6f9-h2h-Ipswich-Town@edgeline
 DTSTAMP:20261121T202535Z
 DTSTART:20261121T150000Z
@@ -2661,28 +2643,6 @@ CATEGORIES:Soccer
 LAST-MODIFIED:20261220T191018Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-12-20@edgeline
-DTSTAMP:20261221T044643Z
-DTSTART:20261220T163000Z
-DTEND:20261220T210000Z
-SUMMARY:Parlay lean of the day: 2 legs +222 at Bovada · Lost -1.00u
-DESCRIPTION:All legs priced at Bovada. Fair 41.7%\, implied 31.1%\, EV +34.
- 3% per unit.\n- Soccer: Under 3.5 goals -138 · Arsenal vs. Manchester Uni
- ted\n- NFL: Sean Tucker under 16.5 carries -115 · New Orleans Saints @ Ta
- mpa Bay Buccaneers\nResult: Lost -1.00u\nEvery parlay: https://ajur21.gith
- ub.io/edgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261221T044643Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +222 at Bovada · Lost -1.00u
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:62a071dd8e-totals-Under@edgeline

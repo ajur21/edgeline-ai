@@ -5,7 +5,7 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 04:46:43 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 12:45:21 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -73,6 +73,14 @@
 <description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NHL: Seattle Kraken ML +291 at BetOnline.ag (+13.8 pts against a bar of +6.4 pts) · Seattle Kraken @ Colorado Avalanche&lt;/li&gt;&lt;li&gt;NCAAF: Western Michigan Broncos ML +410 at Bovada (+16.0 pts against a bar of +13.3 pts) · Western Michigan Broncos @ Texas State Bobcats&lt;/li&gt;&lt;li&gt;NHL: Detroit Red Wings +1.5 -250 at BetMGM (+6.8 pts against a bar of +4.6 pts) · Tampa Bay Lightning @ Detroit Red Wings&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
 </item>
 <item>
+<title>Graded: Under 3.5 goals -138 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">62a071dd8e-totals-Under#graded</guid>
+<pubDate>Sun, 20 Dec 2026 19:10:18 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Arsenal vs. Manchester United · Sun Dec 20, 11:30 AM ET&lt;/p&gt;&lt;p&gt;Total: Under 3.5 goals at -138 (Bovada). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 2-3&lt;/p&gt;&lt;p&gt;Closing line value: -4.3 pts (closed -130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
 <title>Graded: Over 2.5 goals +100 · Won +1.00u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
 <guid isPermaLink="false">d77966ec6b-totals-Over#graded</guid>
@@ -87,22 +95,6 @@
 <pubDate>Sun, 20 Dec 2026 19:10:18 GMT</pubDate>
 <category>Soccer</category>
 <description>&lt;p&gt;Soccer · Brighton and Hove Albion vs. Ipswich Town · Sun Dec 20, 9:00 AM ET&lt;/p&gt;&lt;p&gt;Total: Under 3 goals at -102 (Bovada). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 0-4&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Under 3.5 goals -138 · Lost -1.00u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">62a071dd8e-totals-Under#graded</guid>
-<pubDate>Sun, 20 Dec 2026 19:10:18 GMT</pubDate>
-<category>Soccer</category>
-<description>&lt;p&gt;Soccer · Arsenal vs. Manchester United · Sun Dec 20, 11:30 AM ET&lt;/p&gt;&lt;p&gt;Total: Under 3.5 goals at -138 (Bovada). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 2-3&lt;/p&gt;&lt;p&gt;Closing line value: -4.3 pts (closed -130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parlay lean of the day: 2 legs +222 at Bovada</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
-<guid isPermaLink="false">parlay-2026-12-20</guid>
-<pubDate>Sun, 20 Dec 2026 14:10:44 GMT</pubDate>
-<category>Parlay</category>
-<description>&lt;p&gt;All legs priced at Bovada. Fair 41.7%, implied 31.1%, EV +34.3% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Soccer: Under 3.5 goals -138 · Arsenal vs. Manchester United&lt;/li&gt;&lt;li&gt;NFL: Sean Tucker under 16.5 carries -115 · New Orleans Saints @ Tampa Bay Buccaneers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Result: Lost -1.00u&lt;/p&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Under 6.5 +121 · Won +1.21u</title>
@@ -647,6 +639,14 @@
 <pubDate>Sun, 06 Dec 2026 22:18:15 GMT</pubDate>
 <category>NFL</category>
 <description>&lt;p&gt;NFL · Los Angeles Chargers @ Tampa Bay Buccaneers · Sun Dec 6, 1:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Tampa Bay Buccaneers ML at -270 (theScore Bet). Won +0.37u.&lt;/p&gt;&lt;p&gt;Final: 12-20&lt;/p&gt;&lt;p&gt;Closing line value: -1.0 pts (closed -298, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Charlotte FC ML +136 · Won +1.36u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">27758f2fbe-h2h-Charlotte-FC#graded</guid>
+<pubDate>Sun, 06 Dec 2026 20:35:46 GMT</pubDate>
+<category>Soccer</category>
+<description>&lt;p&gt;Soccer · Charlotte FC vs. FC Cincinnati · Sun Dec 6, 12:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Charlotte FC ML at +136 (BetOnline.ag). Won +1.36u.&lt;/p&gt;&lt;p&gt;Final: 1-3&lt;/p&gt;&lt;p&gt;Closing line value: -2.0 pts (closed +130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
