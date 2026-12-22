@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-21T20:32:30.949Z",
- "checkedAt": null,
+ "checkedAt": "2026-12-22T03:44:15.466Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -2841,10 +2841,13 @@ window.NFL_WEEK_DATA = {
    "week": 15,
    "kickoff": "2026-12-22T01:15Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "12/21 - 8:15 PM EST",
-   "score": null,
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
+   "detail": "8:27 - 4th",
+   "score": {
+    "home": 20,
+    "away": 13
+   },
    "home": {
     "id": "12",
     "abbr": "KC",
@@ -2871,7 +2874,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-12-21T20:32:30.949Z",
-    "locked": false,
+    "locked": true,
     "margin": 10.83,
     "total": 42.2,
     "marginSd": 3.75,
@@ -3010,30 +3013,8 @@ window.NFL_WEEK_DATA = {
     "at": "2026-12-21T19:00:00-06:00",
     "source": "National Weather Service"
    },
-   "leanFrom": {
-    "home": {
-     "prob": 0.7732,
-     "bar": 0.078,
-     "price": -228
-    },
-    "away": {
-     "prob": 0.2268,
-     "bar": 0.0781,
-     "price": 573
-    }
-   },
-   "board": {
-    "eventId": "b2759105c27a25289ea1938f290c50fd",
-    "pricedAt": "2026-12-21T20:30:56.155Z",
-    "home": {
-     "odds": -585,
-     "book": "BetOnline.ag"
-    },
-    "away": {
-     "odds": 540,
-     "book": "FanDuel"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": null,
    "result": null
   }

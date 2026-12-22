@@ -2641,8 +2641,9 @@
     "model": "nflverse",
     "marginSd": 3.75
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-22T01:15Z"
   }
  }
 }

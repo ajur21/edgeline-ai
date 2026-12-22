@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-21",
   "windowDays": 30,
   "record": {
-    "wins": 80,
+    "wins": 82,
     "losses": 65,
     "pushes": 2
   },
-  "units": 37.6,
-  "roi": 25.6,
+  "units": 38.61,
+  "roi": 25.9,
   "avgEdge": 8.4,
-  "graded": 147,
+  "graded": 149,
   "daily": [
     {
       "date": "2026-11-21",
@@ -133,6 +133,10 @@ window.PERF_DATA = {
     {
       "date": "2026-12-20",
       "units": 37.6
+    },
+    {
+      "date": "2026-12-21",
+      "units": 38.61
     }
   ],
   "bySport": [
@@ -143,8 +147,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "NHL",
-      "units": 13.82,
-      "record": "46-34"
+      "units": 14.62,
+      "record": "47-34"
     },
     {
       "sport": "NFL",
@@ -153,11 +157,41 @@ window.PERF_DATA = {
     },
     {
       "sport": "NBA",
-      "units": 3.29,
-      "record": "9-3"
+      "units": 3.5,
+      "record": "10-3"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-21",
+      "sport": "NBA",
+      "event": "Milwaukee Bucks @ San Antonio Spurs",
+      "pick": "San Antonio Spurs ML",
+      "odds": -467,
+      "result": "Win",
+      "units": 0.21,
+      "clv": -0.0006,
+      "closeOdds": -597,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-21",
+      "sport": "NHL",
+      "event": "St Louis Blues @ Florida Panthers",
+      "pick": "St Louis Blues +1.5",
+      "odds": -125,
+      "result": "Win",
+      "units": 0.8,
+      "clv": -0.0129,
+      "closeOdds": -130,
+      "closeLine": 1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-20",
       "sport": "NBA",
@@ -304,36 +338,6 @@ window.PERF_DATA = {
       "clv": -0.086,
       "closeOdds": 130,
       "closeLine": 2.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-19",
-      "sport": "NHL",
-      "event": "San Jose Sharks @ Vancouver Canucks",
-      "pick": "Under 6.5",
-      "odds": 121,
-      "result": "Win",
-      "units": 1.21,
-      "clv": 0.0048,
-      "closeOdds": 110,
-      "closeLine": 6.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-19",
-      "sport": "NBA",
-      "event": "Los Angeles Lakers @ Denver Nuggets",
-      "pick": "Los Angeles Lakers ML",
-      "odds": 220,
-      "result": "Win",
-      "units": 2.2,
-      "clv": 0.0024,
-      "closeOdds": 205,
-      "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -647,16 +651,33 @@ window.PERF_DATA = {
       "wins": 6,
       "losses": 4,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-21",
+      "units": 1.01,
+      "wins": 2,
+      "losses": 0,
+      "pushes": 0
     }
   ],
   "potd": {
-    "wins": 17,
+    "wins": 18,
     "losses": 11,
     "pushes": 0,
-    "units": 1.21,
-    "n": 28,
+    "units": 1.42,
+    "n": 29,
     "props": 9,
     "recent": [
+      {
+        "date": "2026-12-21",
+        "kind": "lean",
+        "sport": "NBA",
+        "event": "Milwaukee Bucks @ San Antonio Spurs",
+        "pick": "San Antonio Spurs ML",
+        "odds": -467,
+        "result": "Win",
+        "units": 0.21
+      },
       {
         "date": "2026-12-20",
         "kind": "lean",
@@ -746,46 +767,36 @@ window.PERF_DATA = {
         "odds": -130,
         "result": "Loss",
         "units": -1
-      },
-      {
-        "date": "2026-12-11",
-        "kind": "prop",
-        "sport": "NBA",
-        "event": "San Antonio Spurs @ Boston Celtics",
-        "pick": "Stephon Castle over 16.5 points",
-        "odds": -105,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
   "parlays": {
-    "wins": 10,
+    "wins": 11,
     "losses": 17,
     "pushes": 0,
-    "units": 8.1,
-    "n": 27
+    "units": 9.26,
+    "n": 28
   },
   "clv": {
-    "n": 127,
-    "avg": -0.97,
+    "n": 129,
+    "avg": -0.96,
     "beat": 43,
-    "beatPct": 33.9,
-    "graded": 147,
+    "beatPct": 33.3,
+    "graded": 149,
     "lineToward": 5,
     "lineAway": 15,
-    "espnCloses": 147,
+    "espnCloses": 149,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 80,
+      "wins": 82,
       "losses": 65,
       "pushes": 2,
-      "units": 37.6,
-      "n": 147,
-      "roi": 25.6,
-      "pending": 7,
+      "units": 38.61,
+      "n": 149,
+      "roi": 25.9,
+      "pending": 5,
       "since": "2026-11-05"
     },
     "price": {

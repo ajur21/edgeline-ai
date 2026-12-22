@@ -94871,12 +94871,12 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": 105,
-      "under": -125
+      "over": 114,
+      "under": -135
      },
      "ml": {
-      "home": -225,
-      "away": 185
+      "home": -245,
+      "away": 200
      },
      "draw": null
     },
@@ -94905,6 +94905,12 @@
     "line": null,
     "odds": 185,
     "fair": 0.3364
+   },
+   {
+    "at": "2026-12-22T03:44:11.429Z",
+    "line": null,
+    "odds": 200,
+    "fair": 0.3194
    }
   ],
   "dk": {
@@ -94916,11 +94922,11 @@
    },
    "now": {
     "line": null,
-    "odds": 185,
-    "fair": 0.33635187580853815
+    "odds": 200,
+    "fair": 0.3194444444444444
    },
    "moved": "away",
-   "label": "DraftKings opened +180, now +185"
+   "label": "DraftKings opened +180, now +200"
   },
   "mkt": {
    "book": "Market consensus",
@@ -94953,7 +94959,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 32.3% (+0.1 points against the best price). For reference only.",
-    "Market: DraftKings opened +180, now +185, moving against this side since the open.",
+    "Market: DraftKings opened +180, now +200, moving against this side since the open.",
     "Market: The market (5 books) opened +165, now +207, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Lightning Dennis Hildeby · Blues Joel Hofer.",
@@ -95475,8 +95481,8 @@
    "Edge 9.9 points over the price, 6.2 past its bar of 3.6",
    "Market reference 79.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.21,
   "loggedAt": "2026-12-21T20:30:56.155Z",
   "availability": {
    "posted": {
@@ -96005,7 +96011,30 @@
    }
   ],
   "potd": "2026-12-21",
-  "potdAt": "2026-12-21T20:34:19.811Z"
+  "potdAt": "2026-12-21T20:34:19.811Z",
+  "result": "Win",
+  "score": "103-118",
+  "finalScore": {
+   "home": 118,
+   "away": 103
+  },
+  "gradedAt": "2026-12-22T03:44:11.429Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401910166",
+   "line": null,
+   "odds": -597,
+   "fair": 0.823,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -800,
+    "fair": 0.8538
+   },
+   "samples": 1
+  },
+  "clv": -0.0006,
+  "lineMove": null
  },
  {
   "key": "ef50e8971b9ce8ebd505fdb998876cb6|h2h|Columbus Blue Jackets|null",
@@ -96439,8 +96468,8 @@
    "Edge 7.5 points over the price, 1.7 past its bar of 5.7",
    "Market reference 55.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.8,
   "loggedAt": "2026-12-21T20:30:56.155Z",
   "availability": null,
   "current": {
@@ -96690,7 +96719,30 @@
     "best": -127,
     "n": 6
    }
-  ]
+  ],
+  "result": "Win",
+  "score": "7-5",
+  "finalScore": {
+   "home": 5,
+   "away": 7
+  },
+  "gradedAt": "2026-12-22T03:44:11.429Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401892979",
+   "line": 1.5,
+   "odds": -130,
+   "fair": 0.5427,
+   "moved": null,
+   "open": {
+    "line": 1.5,
+    "odds": -166,
+    "fair": 0.5996
+   },
+   "samples": 1
+  },
+  "clv": -0.0129,
+  "lineMove": null
  },
  {
   "key": "e9ce4a9543be82d7b4c60684864c9133|totals|Over|5.5",
@@ -97540,8 +97592,8 @@
   "type": "parlay",
   "id": "parlay-2026-12-21",
   "date": "2026-12-21",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.16,
   "loggedAt": "2026-12-21T20:34:19.811Z",
   "book": "ESPN BET",
   "legs": [
@@ -97555,6 +97607,8 @@
   "decimal": 2.16,
   "odds": 116,
   "fairProb": 0.5813,
-  "ev": 0.2557
+  "ev": 0.2557,
+  "gradedAt": "2026-12-22T03:44:11.429Z",
+  "result": "Win"
  }
 ]

@@ -5,16 +5,32 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 22:26:49 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 03:44:11 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Graded: St Louis Blues +1.5 -125 · Won +0.80u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">5de6d12180-spreads-St-Louis-Blues#graded</guid>
+<pubDate>Tue, 22 Dec 2026 03:44:11 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · St Louis Blues @ Florida Panthers · Mon Dec 21, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: St Louis Blues +1.5 at -125 (theScore Bet). Won +0.80u.&lt;/p&gt;&lt;p&gt;Final: 7-5&lt;/p&gt;&lt;p&gt;Closing line value: -1.3 pts (closed -130, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: San Antonio Spurs ML -467 · Won +0.21u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">ed4c5282f5-h2h-San-Antonio-Spurs#graded</guid>
+<pubDate>Tue, 22 Dec 2026 03:44:11 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Milwaukee Bucks @ San Antonio Spurs · Mon Dec 21, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: San Antonio Spurs ML at -467 (DraftKings). Won +0.21u.&lt;/p&gt;&lt;p&gt;Final: 103-118&lt;/p&gt;&lt;p&gt;Closing line value: -0.1 pts (closed -597, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
 <item>
 <title>Parlay lean of the day: 2 legs +116 at ESPN BET</title>
 <link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
 <guid isPermaLink="false">parlay-2026-12-21</guid>
 <pubDate>Mon, 21 Dec 2026 20:34:19 GMT</pubDate>
 <category>Parlay</category>
-<description>&lt;p&gt;All legs priced at ESPN BET. Fair 58.1%, implied 46.3%, EV +25.6% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NBA: San Antonio Spurs ML -500 · Milwaukee Bucks @ San Antonio Spurs&lt;/li&gt;&lt;li&gt;NHL: St Louis Blues +1.5 -125 · St Louis Blues @ Florida Panthers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
+<description>&lt;p&gt;All legs priced at ESPN BET. Fair 58.1%, implied 46.3%, EV +25.6% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NBA: San Antonio Spurs ML -500 · Milwaukee Bucks @ San Antonio Spurs&lt;/li&gt;&lt;li&gt;NHL: St Louis Blues +1.5 -125 · St Louis Blues @ Florida Panthers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Result: Won +1.16u&lt;/p&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
 </item>
 <item>
 <title>Mon Dec 21 slate: 7 leans tonight from 174 priced sides</title>
@@ -41,28 +57,12 @@
 <description>&lt;p&gt;NHL · San Jose Sharks @ Seattle Kraken · Tue Dec 22, 9:40 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Seattle Kraken ML at +107 (BetOnline.ag). Our probability 61.9% from game data, the price implies 48.3%, edge +13.6 pts, EV +28.1% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 61.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.7 for the home side). BetOnline.ag offers +107, which implies only 48.3%. Its bar is 6.2 points: the model's own margin of error on this side, with 35 games behind the thinner team (±0.39 goals on the margin). It clears it by 7.4. Not graded against other books' prices; for reference the market makes it 47.2%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Seattle Kraken rate -0.1 a game over 35 (15-20), San Jose Sharks -0.4 over 39 (18-21); last season -0.5 and -0.5 a game.&lt;/li&gt;&lt;li&gt;Seattle Kraken trending: last five +0.4 vs -0.2 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Seattle Kraken.&lt;/li&gt;&lt;li&gt;San Jose Sharks without Yaroslav Askarov (G), Igor Chernyshov (LW), Quentin Musty (LW) (+0.4).&lt;/li&gt;&lt;li&gt;Projected margin +0.7 for Seattle Kraken.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;San Jose Sharks trending: last five +1 vs -0.9 on the season.&lt;/li&gt;&lt;li&gt;San Jose Sharks are rested (3 days).&lt;/li&gt;&lt;li&gt;Seattle Kraken without Mackie Samoskevich (RW), Berkly Catton (C) (-0.2).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag +107, BetMGM +105, theScore Bet +105, ESPN BET +105, FanDuel +104 and 3 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#98ab16981c-h2h-Seattle-Kraken&lt;/p&gt;</description>
 </item>
 <item>
-<title>Lean of the day: San Antonio Spurs ML -467 at DraftKings (High, +9.9 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#ed4c5282f5-h2h-San-Antonio-Spurs</link>
-<guid isPermaLink="false">ed4c5282f5-h2h-San-Antonio-Spurs</guid>
-<pubDate>Mon, 21 Dec 2026 20:30:56 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · Milwaukee Bucks @ San Antonio Spurs · Mon Dec 21, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: San Antonio Spurs ML at -467 (DraftKings). Our probability 92.2% from game data, the price implies 82.4%, edge +9.9 pts, EV +12.0% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 92.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +17.9 for the home side). DraftKings offers -467, which implies only 82.4%. Its bar is 3.6 points: the model's own margin of error on this side, with 30 games behind the thinner team (±3.18 points on the margin). It clears it by 6.2. Not graded against other books' prices; for reference the market makes it 79.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;San Antonio Spurs rate +8 a game over 31 (24-7), Milwaukee Bucks -9.3 over 30 (5-25); last season +8.1 and -6.2 a game.&lt;/li&gt;&lt;li&gt;Milwaukee Bucks trending: last five -16 vs -10.6 on the season.&lt;/li&gt;&lt;li&gt;Home edge +1.9 for San Antonio Spurs.&lt;/li&gt;&lt;li&gt;Milwaukee Bucks are on the second night of a back-to-back.&lt;/li&gt;&lt;li&gt;Milwaukee Bucks without Tyler Herro (G), Jaime Jaquez Jr. (F), Kyle Kuzma (F) and 2 more (+5.6), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Projected margin +17.9 for San Antonio Spurs.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;San Antonio Spurs are on the second night of a back-to-back.&lt;/li&gt;&lt;li&gt;San Antonio Spurs without De'Aaron Fox (G), Keldon Johnson (F), Devin Vassell (G) and 1 more (-6.9), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag -480, FanDuel -500, theScore Bet -500, Caesars -500, PointsBet -500 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ed4c5282f5-h2h-San-Antonio-Spurs&lt;/p&gt;</description>
-</item>
-<item>
 <title>NHL: Columbus Blue Jackets ML +142 at FanDuel (Medium, +9.5 pts)</title>
 <link>https://ajur21.github.io/edgeline-ai/picks.html#ef50e8971b-h2h-Columbus-Blue-Jackets</link>
 <guid isPermaLink="false">ef50e8971b-h2h-Columbus-Blue-Jackets</guid>
 <pubDate>Mon, 21 Dec 2026 20:30:56 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Montréal Canadiens @ Columbus Blue Jackets · Tue Dec 22, 7:11 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +142 (FanDuel). Our probability 50.8% from game data, the price implies 41.3%, edge +9.5 pts, EV +22.9% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 50.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin 0 for the home side). FanDuel offers +142, which implies only 41.3%. Its bar is 6.5 points: the model's own margin of error on this side, with 34 games behind the thinner team (±0.39 goals on the margin). It clears it by 3.0. Not graded against other books' prices; for reference the market makes it 40.1%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +0.2 for Columbus Blue Jackets.&lt;/li&gt;&lt;li&gt;Columbus Blue Jackets are rested (3 days).&lt;/li&gt;&lt;li&gt;Montréal Canadiens without Kaiden Guhle (D), Chris Kreider (LW) (+0.2).&lt;/li&gt;&lt;li&gt;Projected margin +0.05 for Columbus Blue Jackets.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Columbus Blue Jackets rate -0.3 a game over 34 (16-18), Montréal Canadiens +0.1 over 37 (18-19); last season 0 and +0.3 a game.&lt;/li&gt;&lt;li&gt;Columbus Blue Jackets trending: last five -1.6 vs -0.5 on the season.&lt;/li&gt;&lt;li&gt;Montréal Canadiens trending: last five +1 vs -0.1 on the season.&lt;/li&gt;&lt;li&gt;Montréal Canadiens are rested (3 days).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: FanDuel +142, BetMGM +140, theScore Bet +140, ESPN BET +140, BetRivers +138 and 2 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ef50e8971b-h2h-Columbus-Blue-Jackets&lt;/p&gt;</description>
-</item>
-<item>
-<title>NHL: St Louis Blues +1.5 -125 at theScore Bet (Low, +7.5 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#5de6d12180-spreads-St-Louis-Blues</link>
-<guid isPermaLink="false">5de6d12180-spreads-St-Louis-Blues</guid>
-<pubDate>Mon, 21 Dec 2026 20:30:56 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · St Louis Blues @ Florida Panthers · Mon Dec 21, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Puck line: St Louis Blues +1.5 at -125 (theScore Bet). Our probability 63.0% from game data, the price implies 55.6%, edge +7.5 pts, EV +13.5% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at +1.5 is 63.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.5 for the home side). theScore Bet offers -125, which implies only 55.6%. Its bar is 5.7 points: the model's own margin of error on this side, with 36 games behind the thinner team (±0.39 goals on the margin). It clears it by 1.7. Not graded against other books' prices; for reference the market makes it 55.9%.&lt;/p&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Florida Panthers rate +0.2 a game over 36 (21-15), St Louis Blues -0.1 over 37 (19-18); last season -0.3 and -0.3 a game.&lt;/li&gt;&lt;li&gt;St Louis Blues trending: last five -1 vs +0.1 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Florida Panthers.&lt;/li&gt;&lt;li&gt;Projected margin -0.5 for St Louis Blues against +1.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: theScore Bet -125, Caesars -127, BetOnline.ag -133, BetRivers -134, DraftKings -135 and 4 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#5de6d12180-spreads-St-Louis-Blues&lt;/p&gt;</description>
 </item>
 <item>
 <title>NHL: Over 5.5 -110 at FanDuel (Low, +4.0 pts)</title>
