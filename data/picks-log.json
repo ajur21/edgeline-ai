@@ -94965,7 +94965,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "rTEHkDGtLQUGplZKknQJ",
-   "at": "2026-12-22T20:31:15.986Z",
+   "at": "2026-12-22T20:44:35.526Z",
    "books": {
     "FanDuel": 188,
     "Caesars": 175,
@@ -94999,7 +94999,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-22T20:31:15.986Z",
+  "pricesAt": "2026-12-22T20:44:35.526Z",
   "sgoHistory": [
    {
     "at": "2026-12-21T20:30:56.155Z",
@@ -95295,8 +95295,8 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -135,
-      "under": 114
+      "over": -142,
+      "under": 120
      },
      "ml": {
       "home": 102,
@@ -95392,7 +95392,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "vjyU0f7GzNzvji5PTr09",
-   "at": "2026-12-22T20:31:15.986Z",
+   "at": "2026-12-22T20:44:35.526Z",
    "books": {
     "FanDuel": 104,
     "Caesars": 100,
@@ -95426,7 +95426,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-22T20:31:15.986Z",
+  "pricesAt": "2026-12-22T20:44:35.526Z",
   "sgoHistory": [
    {
     "at": "2026-12-21T20:30:56.155Z",
@@ -96399,10 +96399,10 @@
    },
    "now": {
     "line": null,
-    "odds": 148
+    "odds": 147
    },
    "moved": "away",
-   "label": "The market (7 books) opened +133, now +148"
+   "label": "The market (7 books) opened +133, now +147"
   },
   "breakdown": {
    "tier": "Medium",
@@ -96424,7 +96424,7 @@
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 40.1% (-1.2 points against the best price). For reference only.",
     "Market: DraftKings opened +130, now +136, moving against this side since the open.",
-    "Market: The market (7 books) opened +133, now +148, the consensus moving against this side since the open.",
+    "Market: The market (7 books) opened +133, now +147, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Jackets Jet Greaves · Canadiens Jacob Fowler.",
     "Records: Montréal Canadiens 18-12-7 · Columbus Blue Jackets 17-17-1 · Nationwide Arena, Columbus."
@@ -96435,7 +96435,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "3GfLjiaYRGzcSxMI34ia",
-   "at": "2026-12-22T20:31:15.986Z",
+   "at": "2026-12-22T20:44:35.526Z",
    "books": {
     "FanDuel": 134,
     "Caesars": 130,
@@ -96454,8 +96454,8 @@
    "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 148,
-    "fair": 0.4032,
+    "odds": 147,
+    "fair": 0.4049,
     "sameLine": true
    },
    "open": {
@@ -96464,12 +96464,12 @@
    },
    "now": {
     "line": null,
-    "odds": 148
+    "odds": 147
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-22T20:31:15.986Z",
+  "pricesAt": "2026-12-22T20:44:35.526Z",
   "sgoHistory": [
    {
     "at": "2026-12-21T20:30:56.155Z",
@@ -96495,6 +96495,15 @@
     "vendorFair": 0.4032,
     "line": null,
     "odds": 148,
+    "best": 142,
+    "n": 7
+   },
+   {
+    "at": "2026-12-22T20:44:35.526Z",
+    "fair": 0.4033,
+    "vendorFair": 0.4049,
+    "line": null,
+    "odds": 147,
     "best": 142,
     "n": 7
    }
@@ -97241,7 +97250,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "yWG5jhTHp8ROZiZlYCpi",
-   "at": "2026-12-22T20:31:15.986Z",
+   "at": "2026-12-22T20:44:35.526Z",
    "books": {
     "FanDuel": -118,
     "DraftKings": -115,
@@ -97276,7 +97285,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-22T20:31:15.986Z",
+  "pricesAt": "2026-12-22T20:44:35.526Z",
   "sgoHistory": [
    {
     "at": "2026-12-21T20:30:56.155Z",
@@ -97740,7 +97749,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "vbf4s42pnmibsZQIQ06i",
-   "at": "2026-12-22T20:31:15.986Z",
+   "at": "2026-12-22T20:44:35.526Z",
    "books": {
     "FanDuel": 102,
     "DraftKings": 105,
@@ -97775,7 +97784,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-22T20:31:15.986Z",
+  "pricesAt": "2026-12-22T20:44:35.526Z",
   "sgoHistory": [
    {
     "at": "2026-12-21T20:30:56.155Z",
