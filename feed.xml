@@ -5,7 +5,7 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 03:44:11 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:01:30 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -23,14 +23,6 @@
 <pubDate>Tue, 22 Dec 2026 03:44:11 GMT</pubDate>
 <category>NBA</category>
 <description>&lt;p&gt;NBA · Milwaukee Bucks @ San Antonio Spurs · Mon Dec 21, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: San Antonio Spurs ML at -467 (DraftKings). Won +0.21u.&lt;/p&gt;&lt;p&gt;Final: 103-118&lt;/p&gt;&lt;p&gt;Closing line value: -0.1 pts (closed -597, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parlay lean of the day: 2 legs +116 at ESPN BET</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
-<guid isPermaLink="false">parlay-2026-12-21</guid>
-<pubDate>Mon, 21 Dec 2026 20:34:19 GMT</pubDate>
-<category>Parlay</category>
-<description>&lt;p&gt;All legs priced at ESPN BET. Fair 58.1%, implied 46.3%, EV +25.6% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NBA: San Antonio Spurs ML -500 · Milwaukee Bucks @ San Antonio Spurs&lt;/li&gt;&lt;li&gt;NHL: St Louis Blues +1.5 -125 · St Louis Blues @ Florida Panthers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Result: Won +1.16u&lt;/p&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
 </item>
 <item>
 <title>Mon Dec 21 slate: 7 leans tonight from 174 priced sides</title>
@@ -647,6 +639,14 @@
 <pubDate>Tue, 08 Dec 2026 04:09:17 GMT</pubDate>
 <category>NBA</category>
 <description>&lt;p&gt;NBA · Miami Heat @ Indiana Pacers · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Miami Heat ML at +114 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 110-138&lt;/p&gt;&lt;p&gt;Closing line value: -6.0 pts (closed +136, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Ottawa Senators ML +102 · Won +1.02u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">e3fc566649-h2h-Ottawa-Senators#graded</guid>
+<pubDate>Mon, 07 Dec 2026 04:07:22 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Ottawa Senators @ Montréal Canadiens · Sun Dec 6, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Ottawa Senators ML at +102 (FanDuel). Won +1.02u.&lt;/p&gt;&lt;p&gt;Final: 2-1&lt;/p&gt;&lt;p&gt;Closing line value: -2.1 pts (closed +102, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

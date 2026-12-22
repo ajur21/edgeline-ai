@@ -95238,13 +95238,13 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -250,
-      "away": 205
+      "home": -238,
+      "away": 195
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -125,
-      "under": 105
+      "over": -130,
+      "under": 110
      },
      "ml": {
       "home": 102,

@@ -3,579 +3,35 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-21T20:30:56.155Z",
-  "trackedAt": "2026-12-22T03:44:11.429Z",
-  "playOfDay": {
-    "id": "ed4c5282f5-h2h-San-Antonio-Spurs",
-    "sport": "NBA",
-    "league": "NBA",
-    "sportKey": "basketball_nba",
-    "event": "Milwaukee Bucks @ San Antonio Spurs",
-    "home": "San Antonio Spurs",
-    "away": "Milwaukee Bucks",
-    "marketKey": "h2h",
-    "outcome": {
-      "name": "San Antonio Spurs",
-      "point": null
-    },
-    "commence": "2026-12-22T01:10:00Z",
-    "start": "Today 8:10 PM ET",
-    "market": "Moneyline",
-    "pick": "San Antonio Spurs ML",
-    "odds": -467,
-    "book": "DraftKings",
-    "prices": {
-      "FanDuel": -500,
-      "DraftKings": -520,
-      "BetRivers": -590,
-      "BetMGM": -525,
-      "BetOnline.ag": -480,
-      "Bovada": -550,
-      "theScore Bet": -500,
-      "Unibet": -556,
-      "Caesars": -500,
-      "PointsBet": -500,
-      "ESPN BET": -600
-    },
-    "pricesAt": "2026-12-21T22:26:49.019Z",
-    "books": 8,
-    "anchor": "Pinnacle",
-    "modelProb": 0.9223,
-    "ev": 0.1198,
-    "confidence": "High",
-    "basis": "game",
-    "model": {
-      "margin": 17.9,
-      "total": 225.7,
-      "sd": 14.3,
-      "sdTotal": 19,
-      "gp": 30,
-      "gpHome": 31,
-      "gpAway": 30,
-      "thin": false,
-      "parts": {
-        "ratingHome": 8,
-        "ratingAway": -9.3,
-        "lastHome": 8.1,
-        "lastAway": -6.2,
-        "homeEdge": 1.9,
-        "rest": 0,
-        "injuriesHome": -6.9,
-        "injuriesAway": 5.6,
-        "scoringOut": 0,
-        "pace": 225.7
-      },
-      "reasons": {
-        "for": [
-          "San Antonio Spurs rate +8 a game over 31 (24-7), Milwaukee Bucks -9.3 over 30 (5-25); last season +8.1 and -6.2 a game",
-          "Milwaukee Bucks trending: last five -16 vs -10.6 on the season",
-          "Home edge +1.9 for San Antonio Spurs",
-          "Milwaukee Bucks are on the second night of a back-to-back",
-          "Milwaukee Bucks without Tyler Herro (G), Jaime Jaquez Jr. (F), Kyle Kuzma (F) and 2 more (+5.6), out per the 3:30 PM ET official report",
-          "Projected margin +17.9 for San Antonio Spurs"
-        ],
-        "against": [
-          "San Antonio Spurs are on the second night of a back-to-back",
-          "San Antonio Spurs without De'Aaron Fox (G), Keldon Johnson (F), Devin Vassell (G) and 1 more (-6.9), out per the 3:30 PM ET official report"
-        ]
-      }
-    },
-    "marketFair": 0.7988,
-    "marketEdge": -0.0248,
-    "rationale": "Our probability is 92.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +17.9 for the home side). DraftKings offers -467, which implies only 82.4%. Its bar is 3.6 points: the model's own margin of error on this side, with 30 games behind the thinner team (±3.18 points on the margin). It clears it by 6.2. Not graded against other books' prices; for reference the market makes it 79.9%.",
-    "factors": [
-      "Best price -467 at DraftKings",
-      "Probability 92.2% from game data, not other books",
-      "Edge 9.9 points over the price, 6.2 past its bar of 3.6",
-      "Market reference 79.9%"
-    ],
-    "breakdown": {
-      "tier": "High",
-      "tierWhy": "Our probability for this side is 92.2%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at DraftKings implies 82.4%, so the edge is 9.9 points. Its bar is 3.6 points: the model's own margin of error on this side, with 30 games behind the thinner team (±3.18 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 6.2 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-      "price": "Our probability is 92.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +17.9 for the home side). DraftKings offers -467, which implies only 82.4%. Its bar is 3.6 points: the model's own margin of error on this side, with 30 games behind the thinner team (±3.18 points on the margin). It clears it by 6.2. Not graded against other books' prices; for reference the market makes it 79.9%.",
-      "support": [
-        "San Antonio Spurs rate +8 a game over 31 (24-7), Milwaukee Bucks -9.3 over 30 (5-25); last season +8.1 and -6.2 a game.",
-        "Milwaukee Bucks trending: last five -16 vs -10.6 on the season.",
-        "Home edge +1.9 for San Antonio Spurs.",
-        "Milwaukee Bucks are on the second night of a back-to-back.",
-        "Milwaukee Bucks without Tyler Herro (G), Jaime Jaquez Jr. (F), Kyle Kuzma (F) and 2 more (+5.6), out per the 3:30 PM ET official report.",
-        "Projected margin +17.9 for San Antonio Spurs."
-      ],
-      "risks": [
-        "San Antonio Spurs are on the second night of a back-to-back.",
-        "San Antonio Spurs without De'Aaron Fox (G), Keldon Johnson (F), Devin Vassell (G) and 1 more (-6.9), out per the 3:30 PM ET official report."
-      ],
-      "notes": [
-        "Where the market sits: Pinnacle's de-vigged price makes this side 79.9% (-2.5 points against the best price). For reference only.",
-        "Market: DraftKings opened -800, now -520, moving against this side since the open.",
-        "Market: The market (8 books) opened -463, now -420, the consensus moving against this side since the open.",
-        "Indoor venue; weather is not a factor.",
-        "Records: Milwaukee Bucks 5-25 · San Antonio Spurs 24-6 · Frost Bank Center, San Antonio."
-      ],
-      "verdict": "The game data lines up behind this side at this price."
-    },
-    "context": {
-      "espnEventId": "401910166",
-      "venue": "Frost Bank Center, San Antonio",
-      "indoor": true,
-      "records": {
-        "San Antonio Spurs": {
-          "overall": "24-6",
-          "home": "11-4",
-          "away": "13-2"
-        },
-        "Milwaukee Bucks": {
-          "overall": "5-25",
-          "home": "4-12",
-          "away": "1-13"
-        }
-      },
-      "probables": {},
-      "injuries": {
-        "San Antonio Spurs": [
-          {
-            "name": "Devin Vassell",
-            "pos": "G",
-            "athleteId": "4395630",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395630.png",
-            "status": "Out",
-            "type": "Hip",
-            "detail": "",
-            "returnDate": "2026-12-23",
-            "date": "2026-12-21T18:02Z",
-            "note": "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports."
-          },
-          {
-            "name": "Victor Wembanyama",
-            "pos": "F",
-            "athleteId": "5104157",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
-            "status": "Out",
-            "type": "Rest",
-            "detail": "",
-            "returnDate": "2026-12-23",
-            "date": "2026-12-21T18:00Z",
-            "note": "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports."
-          },
-          {
-            "name": "Jayden Quaintance",
-            "pos": "F",
-            "athleteId": "5101845",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5101845.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "Surgery",
-            "returnDate": "2027-01-01",
-            "date": "2026-12-14T22:27Z",
-            "note": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
-          },
-          {
-            "name": "De'Aaron Fox",
-            "pos": "G",
-            "athleteId": "4066259",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066259.png",
-            "status": "Out",
-            "type": "Hamstring",
-            "detail": "Strain",
-            "returnDate": "2027-01-06",
-            "date": "2026-12-14T17:28Z",
-            "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
-          },
-          {
-            "name": "Keldon Johnson",
-            "pos": "F",
-            "athleteId": "4395723",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395723.png",
-            "status": "Out",
-            "type": "Hamstring",
-            "detail": "Strain",
-            "returnDate": "2027-01-01",
-            "date": "2026-12-10T16:22Z",
-            "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
-          }
-        ],
-        "Milwaukee Bucks": [
-          {
-            "name": "Caris LeVert",
-            "pos": "G",
-            "athleteId": "2991043",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991043.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "",
-            "returnDate": "2026-12-23",
-            "date": "2026-12-21T19:33Z",
-            "note": "LeVert (knee) has been ruled out for Monday's game against San Antonio due to left patellar tendinopathy."
-          },
-          {
-            "name": "Kyle Kuzma",
-            "pos": "F",
-            "athleteId": "3134907",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134907.png",
-            "status": "Out",
-            "type": "Groin",
-            "detail": "",
-            "returnDate": "2026-12-23",
-            "date": "2026-12-21T19:30Z",
-            "note": "Kuzma (adductor injury management) has been ruled out for Monday's game at San Antonio."
-          },
-          {
-            "name": "Jaime Jaquez Jr.",
-            "pos": "F",
-            "athleteId": "4432848",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432848.png",
-            "status": "Out",
-            "type": "Ankle",
-            "detail": "Inflammation",
-            "returnDate": "2026-12-23",
-            "date": "2026-12-21T19:22Z",
-            "note": "Jaquez (ankle) has been ruled out for Monday's game against the Spurs."
-          },
-          {
-            "name": "Tyler Herro",
-            "pos": "G",
-            "athleteId": "4395725",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png",
-            "status": "Out",
-            "type": "Back",
-            "detail": "Spasms",
-            "returnDate": "2026-12-23",
-            "date": "2026-12-21T19:18Z",
-            "note": "Herro (back) has been ruled out for Monday's game against the Spurs."
-          },
-          {
-            "name": "Myles Turner",
-            "pos": "C",
-            "athleteId": "3133628",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133628.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "Sprain",
-            "returnDate": "2027-01-12",
-            "date": "2026-11-30T19:18Z",
-            "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma"
-          }
-        ]
-      },
-      "rest": {
-        "San Antonio Spurs": {
-          "restDays": 1,
-          "b2b": true,
-          "lastGame": "2026-12-21",
-          "gamesLast7": 4
-        },
-        "Milwaukee Bucks": {
-          "restDays": 1,
-          "b2b": true,
-          "lastGame": "2026-12-21",
-          "gamesLast7": 3
-        }
-      },
-      "weather": null,
-      "broadcast": "NBA League Pass, MyMi, Bucks App",
-      "odds": {
-        "provider": "DraftKings",
-        "now": {
-          "spread": -11.5,
-          "spreadOdds": {
-            "home": -109,
-            "away": -111
-          },
-          "total": 223.5,
-          "totalOdds": {
-            "over": -107,
-            "under": -113
-          },
-          "ml": {
-            "home": -520,
-            "away": 395
-          },
-          "draw": null
-        },
-        "open": {
-          "spread": -15.5,
-          "spreadOdds": {
-            "home": -109,
-            "away": -111
-          },
-          "total": 226.5,
-          "totalOdds": {
-            "over": -110,
-            "under": -110
-          },
-          "ml": {
-            "home": -800,
-            "away": 557
-          },
-          "draw": null
-        }
-      }
-    },
-    "movement": null,
-    "dk": {
-      "book": "DraftKings",
-      "open": {
-        "line": null,
-        "odds": -800,
-        "fair": 0.8538011695906432
-      },
-      "now": {
-        "line": null,
-        "odds": -520,
-        "fair": 0.8058860363180964
-      },
-      "moved": "away",
-      "label": "DraftKings opened -800, now -520"
-    },
-    "dkHistory": [
-      {
-        "at": "2026-12-21T20:30:56.155Z",
-        "line": null,
-        "odds": -467,
-        "fair": 0.7912
-      },
-      {
-        "at": "2026-12-21T22:26:49.019Z",
-        "line": null,
-        "odds": -520,
-        "fair": 0.8059
-      }
-    ],
-    "mkt": {
-      "book": "Market consensus",
-      "n": 8,
-      "open": {
-        "line": null,
-        "odds": -463
-      },
-      "now": {
-        "line": null,
-        "odds": -420
-      },
-      "moved": "away",
-      "label": "The market (8 books) opened -463, now -420"
-    },
-    "sgo": {
-      "at": "2026-12-21T22:26:49.019Z",
-      "n": 8,
-      "best": {
-        "book": "FanDuel",
-        "odds": -500
-      },
-      "fair": 0.804,
-      "vendorFair": 0.8077,
-      "open": {
-        "line": null,
-        "odds": -463
-      },
-      "now": {
-        "line": null,
-        "odds": -420
-      }
-    },
-    "sgoHistory": [
-      {
-        "at": "2026-12-21T20:30:56.155Z",
-        "fair": 0.7972,
-        "vendorFair": 0.7984,
-        "line": null,
-        "odds": -396,
-        "best": -455,
-        "n": 8
-      },
-      {
-        "at": "2026-12-21T22:26:49.019Z",
-        "fair": 0.804,
-        "vendorFair": 0.8077,
-        "line": null,
-        "odds": -420,
-        "best": -500,
-        "n": 8
-      }
-    ],
-    "status": "graded",
-    "started": true,
-    "result": "Win",
-    "units": 0.21,
-    "score": {
-      "home": 118,
-      "away": 103
-    },
-    "loggedAt": "2026-12-21T20:30:56.155Z",
-    "valueTo": -775,
-    "bar": 0.0365,
-    "past": 0.0622,
-    "barParts": {
-      "error": 0.0365,
-      "units": 3.18,
-      "unit": "points",
-      "gp": 30,
-      "floor": 0.03
-    },
-    "now": null,
-    "standing": null,
-    "availability": {
-      "changed": false,
-      "note": null,
-      "swing": null,
-      "changes": [],
-      "checkedAt": "2026-12-21T22:26:49.019Z",
-      "posted": {
-        "read": "2026-12-21T20:30:56.155Z",
-        "report": {
-          "source": "NBA official injury report",
-          "label": "3:30 PM ET",
-          "at": "2026-12-21T20:30:00.000Z",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_30PM.pdf"
-        },
-        "players": [
-          {
-            "side": "home",
-            "name": "Maliq Brown",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "De'Aaron Fox",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Keldon Johnson",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Jayden Quaintance",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Devin Vassell",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Victor Wembanyama",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Tyler Herro",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Jaime Jaquez Jr.",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Kyle Kuzma",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Caris LeVert",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Myles Turner",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-21T20:30:00.000Z"
-          }
-        ]
-      }
-    },
-    "kind": "lean",
-    "lockedAt": "2026-12-21T20:34:19.811Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-21",
-    "date": "2026-12-21",
-    "book": "ESPN BET",
-    "odds": 116,
-    "decimal": 2.16,
-    "fairProb": 0.5813,
-    "ev": 0.2557,
-    "status": "graded",
-    "result": "Win",
-    "units": 1.16,
-    "lockedAt": "2026-12-21T20:34:19.811Z",
-    "legs": [
-      {
-        "id": "ed4c5282f5-h2h-San-Antonio-Spurs",
-        "kind": "lean",
-        "pick": "San Antonio Spurs ML",
-        "event": "Milwaukee Bucks @ San Antonio Spurs",
-        "sport": "NBA",
-        "price": -500,
-        "commence": "2026-12-22T01:10:00Z",
-        "started": true,
-        "result": "Win",
-        "void": false
-      },
-      {
-        "id": "5de6d12180-spreads-St-Louis-Blues",
-        "kind": "lean",
-        "pick": "St Louis Blues +1.5",
-        "event": "St Louis Blues @ Florida Panthers",
-        "sport": "NHL",
-        "price": -125,
-        "commence": "2026-12-22T00:10:00Z",
-        "started": true,
-        "result": "Win",
-        "void": false
-      }
-    ]
-  },
+  "trackedAt": "2026-12-22T06:01:30.164Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-21",
-    "lockAt": "2026-12-21T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-21T20:34:19.811Z",
+    "date": "2026-12-22",
+    "lockAt": "2026-12-22T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "kind": "lean",
-        "sport": "Soccer",
-        "event": "Arsenal vs. Manchester United",
-        "pick": "Under 3.5 goals",
-        "odds": -138,
+        "sport": "NBA",
+        "event": "Milwaukee Bucks @ San Antonio Spurs",
+        "pick": "San Antonio Spurs ML",
+        "odds": -467,
         "status": "graded",
-        "result": "Loss",
-        "units": -1
+        "result": "Win",
+        "units": 0.21
       },
       "parlay": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "legs": 2,
-        "odds": 222,
+        "odds": 116,
         "status": "graded",
-        "result": "Loss",
-        "units": -1
+        "result": "Win",
+        "units": 1.16
       }
     }
   },
@@ -594,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-23T00:12:00Z",
-      "start": "Tomorrow 7:12 PM ET",
+      "start": "Today 7:12 PM ET",
       "market": "Moneyline",
       "pick": "St Louis Blues ML",
       "odds": 210,
@@ -968,7 +424,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-23T02:40:00Z",
-      "start": "Tomorrow 9:40 PM ET",
+      "start": "Today 9:40 PM ET",
       "market": "Moneyline",
       "pick": "Seattle Kraken ML",
       "odds": 107,
@@ -1168,13 +624,13 @@ window.PICKS_DATA = {
           "now": {
             "spread": 1.5,
             "spreadOdds": {
-              "home": -250,
-              "away": 205
+              "home": -238,
+              "away": 195
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -125,
-              "under": 105
+              "over": -130,
+              "under": 110
             },
             "ml": {
               "home": 102,
@@ -1302,7 +758,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-23T00:11:00Z",
-      "start": "Tomorrow 7:11 PM ET",
+      "start": "Today 7:11 PM ET",
       "market": "Moneyline",
       "pick": "Columbus Blue Jackets ML",
       "odds": 142,
@@ -1610,7 +1066,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2026-12-23T01:10:00Z",
-      "start": "Tomorrow 8:10 PM ET",
+      "start": "Today 8:10 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -110,
@@ -1969,7 +1425,7 @@ window.PICKS_DATA = {
         "point": 6.5
       },
       "commence": "2026-12-23T00:10:00Z",
-      "start": "Tomorrow 7:10 PM ET",
+      "start": "Today 7:10 PM ET",
       "market": "Total",
       "pick": "Under 6.5",
       "odds": 108,
@@ -2386,7 +1842,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-22T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Puck line",
       "pick": "St Louis Blues +1.5",
       "odds": -125,
@@ -2699,7 +2155,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-22T01:10:00Z",
-      "start": "Today 8:10 PM ET",
+      "start": "Yesterday 8:10 PM ET",
       "market": "Moneyline",
       "pick": "San Antonio Spurs ML",
       "odds": -467,

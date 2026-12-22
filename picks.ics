@@ -2664,28 +2664,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-12-21@edgeline
-DTSTAMP:20261222T034411Z
-DTSTART:20261222T001000Z
-DTEND:20261222T041000Z
-SUMMARY:Parlay lean of the day: 2 legs +116 at ESPN BET · Won +1.16u
-DESCRIPTION:All legs priced at ESPN BET. Fair 58.1%\, implied 46.3%\, EV +2
- 5.6% per unit.\n- NBA: San Antonio Spurs ML -500 · Milwaukee Bucks @ San 
- Antonio Spurs\n- NHL: St Louis Blues +1.5 -125 · St Louis Blues @ Florida
-  Panthers\nResult: Won +1.16u\nEvery parlay: https://ajur21.github.io/edge
- line-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261222T034411Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +116 at ESPN BET · Won +1.16u
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:5de6d12180-spreads-St-Louis-Blues@edgeline
 DTSTAMP:20261222T034411Z
 DTSTART:20261222T001000Z
