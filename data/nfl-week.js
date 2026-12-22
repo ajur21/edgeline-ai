@@ -3,17 +3,17 @@ window.NFL_WEEK_DATA = {
  "sample": false,
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
- "generatedAt": "2026-12-21T20:32:30.949Z",
- "checkedAt": "2026-12-22T06:01:31.558Z",
+ "generatedAt": "2026-12-22T14:07:20.564Z",
+ "checkedAt": null,
  "season": 2026,
  "week": {
   "type": 2,
-  "number": 15,
-  "label": "Week 15",
-  "start": "2026-12-16T08:00Z",
-  "end": "2026-12-23T07:59Z",
-  "from": "2026-12-18T01:15:00.000Z",
-  "to": "2026-12-22T01:15:00.000Z",
+  "number": 16,
+  "label": "Week 16",
+  "start": "2026-12-23T08:00Z",
+  "end": "2026-12-30T07:59Z",
+  "from": "2026-12-25T01:15:00.000Z",
+  "to": "2026-12-29T01:15:00.000Z",
   "games": 16,
   "byes": []
  },
@@ -52,224 +52,33 @@ window.NFL_WEEK_DATA = {
    "label": "Week 10"
   },
   "week": {
-   "label": "Week 15",
-   "w": 9,
-   "l": 6,
-   "p": 1,
-   "pending": 0,
-   "pct": 0.6,
-   "avgProb": 0.6656
+   "label": "Week 16",
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "pending": 16,
+   "pct": null,
+   "avgProb": null
   },
   "season": {
    "w": 56,
    "l": 31,
    "p": 1,
-   "pending": 0,
+   "pending": 16,
    "pct": 0.6437,
    "avgProb": 0.6547
   }
  },
  "games": [
   {
-   "id": "401873124",
-   "week": 15,
-   "kickoff": "2026-12-18T01:15Z",
+   "id": "401873140",
+   "week": 16,
+   "kickoff": "2026-12-25T01:15Z",
    "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 21,
-    "away": 31
-   },
-   "home": {
-    "id": "24",
-    "abbr": "LAC",
-    "name": "Los Angeles Chargers",
-    "short": "Chargers",
-    "record": "2-12"
-   },
-   "away": {
-    "id": "25",
-    "abbr": "SF",
-    "name": "San Francisco 49ers",
-    "short": "49ers",
-    "record": "13-1"
-   },
-   "venue": {
-    "name": "SoFi Stadium",
-    "city": "Inglewood",
-    "state": "CA",
-    "country": "USA",
-    "indoor": false
-   },
-   "neutral": false,
-   "tv": "Prime Video",
-   "projection": {
-    "model": "nflverse",
-    "at": "2026-12-17T20:32:26.984Z",
-    "locked": true,
-    "margin": -10.9,
-    "total": 46.9,
-    "marginSd": 3.75,
-    "home": 18,
-    "away": 28.9,
-    "winner": "away",
-    "prob": 0.7747,
-    "probHome": 0.2253,
-    "probAway": 0.7747,
-    "games": {
-     "home": 13,
-     "away": 13
-    },
-    "thin": false,
-    "parts": {
-     "home": 2.15,
-     "rating": -8.81,
-     "epa": -2.99,
-     "qb": -0.94,
-     "rest": 0,
-     "injuries": -0.31
-    },
-    "ratings": {
-     "home": -3.29,
-     "away": 5.65
-    },
-    "epa": {
-     "home": -0.096,
-     "away": 0.158
-    },
-    "rest": {
-     "home": 4,
-     "away": 4
-    }
-   },
-   "qb": {
-    "home": {
-     "id": "00-0036355",
-     "name": "Justin Herbert",
-     "epa": 0.016,
-     "ref": 0.004,
-     "points": 0.4,
-     "starts": 12,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
-     "id": "00-0037834",
-     "name": "Brock Purdy",
-     "epa": 0.162,
-     "ref": 0.118,
-     "points": 1.3,
-     "starts": 12,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "points": -0.9
-   },
-   "injuries": {
-    "home": {
-     "list": [
-      {
-       "name": "Kimani Vidal",
-       "pos": "RB",
-       "status": "Out",
-       "played": 11
-      },
-      {
-       "name": "Daiyan Henley",
-       "pos": "LB",
-       "status": "Out",
-       "played": 9
-      },
-      {
-       "name": "Denzel Perryman",
-       "pos": "LB",
-       "status": "Injured Reserve",
-       "played": 5
-      },
-      {
-       "name": "Rashawn Slater",
-       "pos": "OT",
-       "status": "Injured Reserve",
-       "played": 4
-      }
-     ],
-     "more": 3,
-     "points": 1.7
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Deommodore Lenoir",
-       "pos": "CB",
-       "status": "Out",
-       "played": 13
-      },
-      {
-       "name": "De'Zhaun Stribling",
-       "pos": "WR",
-       "status": "Injured Reserve",
-       "played": 1
-      },
-      {
-       "name": "Dominick Puni",
-       "pos": "G",
-       "status": "Questionable",
-       "played": 12
-      },
-      {
-       "name": "Dre Greenlaw",
-       "pos": "LB",
-       "status": "Questionable",
-       "played": 11
-      }
-     ],
-     "more": 2,
-     "points": 1.3
-    }
-   },
-   "weather": null,
-   "leanFrom": null,
-   "board": null,
-   "posted": {
-    "id": "790af23308-h2h-Los-Angeles-Chargers",
-    "pick": "Los Angeles Chargers ML",
-    "market": "Moneyline",
-    "marketKey": "h2h",
-    "odds": 560,
-    "book": "FanDuel",
-    "status": "graded",
-    "result": "Loss"
-   },
-   "result": {
-    "home": 21,
-    "away": 31,
-    "winner": "away",
-    "call": "Win",
-    "gradedAt": "2026-12-18T04:40:12.094Z"
-   }
-  },
-  {
-   "id": "401873125",
-   "week": 15,
-   "kickoff": "2026-12-19T22:00Z",
-   "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 17,
-    "away": 25
-   },
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/24 - 8:15 PM EST",
+   "score": null,
    "home": {
     "id": "21",
     "abbr": "PHI",
@@ -278,11 +87,11 @@ window.NFL_WEEK_DATA = {
     "record": "4-10"
    },
    "away": {
-    "id": "26",
-    "abbr": "SEA",
-    "name": "Seattle Seahawks",
-    "short": "Seahawks",
-    "record": "9-5"
+    "id": "34",
+    "abbr": "HOU",
+    "name": "Houston Texans",
+    "short": "Texans",
+    "record": "5-9"
    },
    "venue": {
     "name": "Lincoln Financial Field",
@@ -292,250 +101,238 @@ window.NFL_WEEK_DATA = {
     "indoor": false
    },
    "neutral": false,
-   "tv": "Fox",
+   "tv": "Prime Video",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-19T20:32:45.516Z",
-    "locked": true,
-    "margin": -11.96,
-    "total": 43.8,
-    "marginSd": 3.75,
-    "home": 15.9,
-    "away": 27.9,
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": -3.58,
+    "total": 44.1,
+    "marginSd": 3.74,
+    "home": 20.3,
+    "away": 23.9,
     "winner": "away",
-    "prob": 0.7962,
-    "probHome": 0.2038,
-    "probAway": 0.7962,
+    "prob": 0.5981,
+    "probHome": 0.4019,
+    "probAway": 0.5981,
     "games": {
-     "home": 13,
-     "away": 13
+     "home": 14,
+     "away": 14
     },
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -8.31,
-     "epa": -1.55,
-     "qb": -3.21,
-     "rest": 0,
-     "injuries": -1.04
+     "rating": -5.13,
+     "epa": -1.41,
+     "qb": 1.05,
+     "rest": 0.15,
+     "injuries": -0.39
     },
     "ratings": {
      "home": -3.04,
-     "away": 5.39
+     "away": 2.17
     },
     "epa": {
      "home": -0.101,
-     "away": 0.03
+     "away": 0.018
     },
     "rest": {
-     "home": 6,
-     "away": 6
+     "home": 5,
+     "away": 4
     }
    },
    "qb": {
     "home": {
-     "id": "00-0039398",
-     "name": "Joe Milton III",
-     "epa": -0.095,
+     "id": "00-0036389",
+     "name": "Jalen Hurts",
+     "epa": 0.045,
      "ref": -0.005,
-     "points": -2.7,
-     "starts": 5,
+     "points": 1.5,
+     "starts": 6,
      "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
+     "kind": "backup",
+     "replaces": "Joe Milton III",
+     "replacesStatus": "Doubtful",
      "lastStarter": null,
      "status": null
     },
     "away": {
-     "id": "00-0034869",
-     "name": "Sam Darnold",
-     "epa": 0.007,
-     "ref": -0.011,
-     "points": 0.5,
-     "starts": 7,
+     "id": "00-0039163",
+     "name": "C.J. Stroud",
+     "epa": 0.031,
+     "ref": 0.016,
+     "points": 0.4,
+     "starts": 13,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": -3.2
+    "points": 1.1
    },
    "injuries": {
     "home": {
      "list": [
       {
+       "name": "Byron Young",
+       "pos": "DT",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Jalen Carter",
+       "pos": "DT",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
        "name": "Darius Cooper",
        "pos": "WR",
-       "status": "Out",
+       "status": "Questionable",
        "played": 13
       },
       {
-       "name": "Jalyx Hunt",
+       "name": "Jeremiah Trotter Jr.",
        "pos": "LB",
-       "status": "Injured Reserve",
-       "played": 12
-      },
-      {
-       "name": "Kelee Ringo",
-       "pos": "CB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Riq Woolen",
-       "pos": "CB",
-       "status": "Out",
-       "played": 12
+       "status": "Questionable",
+       "played": 13
       }
      ],
-     "more": 5,
+     "more": 12,
      "points": 3.2
     },
     "away": {
      "list": [
       {
-       "name": "DeMarcus Lawrence",
-       "pos": "LB",
-       "status": "Out",
-       "played": 13
-      },
-      {
-       "name": "Nehemiah Pritchett",
-       "pos": "CB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Ty Okada",
-       "pos": "S",
-       "status": "Out",
-       "played": 9
-      },
-      {
-       "name": "Jadarian Price",
-       "pos": "RB",
+       "name": "Dominique Robinson",
+       "pos": "DE",
        "status": "Injured Reserve",
-       "played": 8
+       "played": 14
+      },
+      {
+       "name": "Xavier Hutchinson",
+       "pos": "WR",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Will Anderson Jr.",
+       "pos": "DE",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Tommy Togiai",
+       "pos": "DT",
+       "status": "Questionable",
+       "played": 14
       }
      ],
-     "more": 3,
-     "points": 2.2
+     "more": 8,
+     "points": 2.8
     }
    },
    "weather": {
-    "mph": 5,
-    "dir": "NW",
-    "temp": 39,
+    "mph": 10,
+    "dir": "SW",
+    "temp": 57,
     "unit": "F",
-    "precip": 0,
-    "text": "Partly Sunny",
-    "at": "2026-12-19T17:00:00-05:00",
+    "precip": 95,
+    "text": "Light Rain",
+    "at": "2026-12-24T20:00:00-05:00",
     "source": "National Weather Service"
    },
-   "leanFrom": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.4019,
+     "bar": 0.0991,
+     "price": 231
+    },
+    "away": {
+     "prob": 0.5981,
+     "bar": 0.0991,
+     "price": 101
+    }
+   },
    "board": null,
    "posted": null,
-   "result": {
-    "home": 17,
-    "away": 25,
-    "winner": "away",
-    "call": "Win",
-    "gradedAt": "2026-12-20T01:45:04.024Z"
-   }
+   "result": null
   },
   {
-   "id": "401873126",
-   "week": 15,
-   "kickoff": "2026-12-20T01:20Z",
+   "id": "401873141",
+   "week": 16,
+   "kickoff": "2026-12-25T18:00Z",
    "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 34,
-    "away": 28
-   },
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/25 - 1:00 PM EST",
+   "score": null,
    "home": {
-    "id": "2",
-    "abbr": "BUF",
-    "name": "Buffalo Bills",
-    "short": "Bills",
-    "record": "12-2"
-   },
-   "away": {
     "id": "3",
     "abbr": "CHI",
     "name": "Chicago Bears",
     "short": "Bears",
     "record": "11-3"
    },
+   "away": {
+    "id": "9",
+    "abbr": "GB",
+    "name": "Green Bay Packers",
+    "short": "Packers",
+    "record": "8-6"
+   },
    "venue": {
-    "name": "Highmark Stadium",
-    "city": "Orchard Park",
-    "state": "NY",
+    "name": "Soldier Field",
+    "city": "Chicago",
+    "state": "IL",
     "country": "USA",
     "indoor": false
    },
    "neutral": false,
-   "tv": "CBS",
+   "tv": "Netflix",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-19T20:32:45.516Z",
-    "locked": true,
-    "margin": 6.35,
-    "total": 48.8,
-    "marginSd": 3.74,
-    "home": 27.6,
-    "away": 21.2,
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": 3.61,
+    "total": 47.3,
+    "marginSd": 3.66,
+    "home": 25.4,
+    "away": 21.8,
     "winner": "home",
-    "prob": 0.67,
-    "probHome": 0.67,
-    "probAway": 0.33,
+    "prob": 0.5989,
+    "probHome": 0.5989,
+    "probAway": 0.4011,
     "games": {
-     "home": 13,
-     "away": 13
+     "home": 14,
+     "away": 14
     },
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 2.22,
-     "epa": 0.77,
-     "qb": -0.3,
-     "rest": 0,
-     "injuries": 1.52
+     "rating": 2.2,
+     "epa": -0.03,
+     "qb": 0.14,
+     "rest": 0.15,
+     "injuries": -1
     },
     "ratings": {
-     "home": 5.69,
-     "away": 3.44
+     "home": 3.44,
+     "away": 1.2
     },
     "epa": {
-     "home": 0.101,
-     "away": 0.035
+     "home": 0.035,
+     "away": 0.038
     },
     "rest": {
      "home": 6,
-     "away": 6
+     "away": 5
     }
    },
    "qb": {
     "home": {
-     "id": "00-0034857",
-     "name": "Josh Allen",
-     "epa": 0.12,
-     "ref": 0.117,
-     "points": 0.1,
-     "starts": 13,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
      "id": "00-0039918",
      "name": "Caleb Williams",
      "epa": 0.011,
@@ -543,23 +340,245 @@ window.NFL_WEEK_DATA = {
      "points": 0.4,
      "starts": 10,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": -0.3
+    "away": {
+     "id": "00-0036264",
+     "name": "Jordan Love",
+     "epa": 0.114,
+     "ref": 0.104,
+     "points": 0.3,
+     "starts": 13,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "points": 0.1
    },
    "injuries": {
     "home": {
      "list": [
       {
-       "name": "Keleki Latu",
-       "pos": "TE",
-       "status": "Out",
+       "name": "Elijah Hicks",
+       "pos": "S",
+       "status": "Doubtful",
        "played": 13
       },
+      {
+       "name": "Cam Lewis",
+       "pos": "CB",
+       "status": "Doubtful",
+       "played": 12
+      },
+      {
+       "name": "Colston Loveland",
+       "pos": "TE",
+       "status": "Doubtful",
+       "played": 11
+      },
+      {
+       "name": "Ozzy Trapilo",
+       "pos": "OT",
+       "status": "Injured Reserve",
+       "played": 8
+      }
+     ],
+     "more": 6,
+     "points": 2.9
+    },
+    "away": {
+     "list": [
+      {
+       "name": "Tucker Kraft",
+       "pos": "TE",
+       "status": "Injured Reserve",
+       "played": 13
+      },
+      {
+       "name": "Karl Brooks",
+       "pos": "DT",
+       "status": "Injured Reserve",
+       "played": 13
+      },
+      {
+       "name": "Brandon Cisse",
+       "pos": "CB",
+       "status": "Doubtful",
+       "played": 13
+      },
+      {
+       "name": "Josh Whyle",
+       "pos": "TE",
+       "status": "Injured Reserve",
+       "played": 8
+      }
+     ],
+     "more": 2,
+     "points": 1.9
+    }
+   },
+   "weather": {
+    "mph": 20,
+    "dir": "WSW",
+    "temp": 32,
+    "unit": "F",
+    "precip": 0,
+    "text": "Sunny",
+    "at": "2026-12-25T12:00:00-06:00",
+    "source": "National Weather Service"
+   },
+   "leanFrom": {
+    "home": {
+     "prob": 0.5989,
+     "bar": 0.0971,
+     "price": 100
+    },
+    "away": {
+     "prob": 0.4011,
+     "bar": 0.0971,
+     "price": 229
+    }
+   },
+   "board": null,
+   "posted": null,
+   "result": null
+  },
+  {
+   "id": "401873142",
+   "week": 16,
+   "kickoff": "2026-12-25T21:30Z",
+   "timeValid": true,
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/25 - 4:30 PM EST",
+   "score": null,
+   "home": {
+    "id": "7",
+    "abbr": "DEN",
+    "name": "Denver Broncos",
+    "short": "Broncos",
+    "record": "11-3"
+   },
+   "away": {
+    "id": "2",
+    "abbr": "BUF",
+    "name": "Buffalo Bills",
+    "short": "Bills",
+    "record": "12-2"
+   },
+   "venue": {
+    "name": "Empower Field at Mile High",
+    "city": "Denver",
+    "state": "CO",
+    "country": "USA",
+    "indoor": false
+   },
+   "neutral": false,
+   "tv": "Netflix",
+   "projection": {
+    "model": "nflverse",
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": -1.63,
+    "total": 48.2,
+    "marginSd": 3.74,
+    "home": 23.3,
+    "away": 24.9,
+    "winner": "away",
+    "prob": 0.5449,
+    "probHome": 0.4551,
+    "probAway": 0.5449,
+    "games": {
+     "home": 14,
+     "away": 14
+    },
+    "thin": false,
+    "parts": {
+     "home": 2.15,
+     "rating": -3.03,
+     "epa": -1.13,
+     "qb": -0.1,
+     "rest": -0.15,
+     "injuries": 0.64
+    },
+    "ratings": {
+     "home": 2.61,
+     "away": 5.69
+    },
+    "epa": {
+     "home": 0.005,
+     "away": 0.101
+    },
+    "rest": {
+     "home": 5,
+     "away": 6
+    }
+   },
+   "qb": {
+    "home": {
+     "id": "00-0039732",
+     "name": "Bo Nix",
+     "epa": 0.021,
+     "ref": 0.021,
+     "points": 0,
+     "starts": 13,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "away": {
+     "id": "00-0034857",
+     "name": "Josh Allen",
+     "epa": 0.12,
+     "ref": 0.117,
+     "points": 0.1,
+     "starts": 13,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "points": -0.1
+   },
+   "injuries": {
+    "home": {
+     "list": [
+      {
+       "name": "Mike McGlinchey",
+       "pos": "OT",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Alex Singleton",
+       "pos": "LB",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Jonathon Cooper",
+       "pos": "LB",
+       "status": "Questionable",
+       "played": 7
+      }
+     ],
+     "more": 0,
+     "points": 0.6
+    },
+    "away": {
+     "list": [
       {
        "name": "Dee Alford",
        "pos": "CB",
@@ -573,97 +592,75 @@ window.NFL_WEEK_DATA = {
        "played": 6
       },
       {
-       "name": "Greg Rousseau",
-       "pos": "LB",
+       "name": "Keleki Latu",
+       "pos": "TE",
+       "status": "Questionable",
+       "played": 13
+      },
+      {
+       "name": "Landon Jackson",
+       "pos": "DE",
        "status": "Questionable",
        "played": 12
       }
      ],
-     "more": 0,
-     "points": 1.4
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Devin Bush",
-       "pos": "LB",
-       "status": "Injured Reserve",
-       "played": 13
-      },
-      {
-       "name": "Cam Lewis",
-       "pos": "CB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Clark Phillips III",
-       "pos": "CB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Colston Loveland",
-       "pos": "TE",
-       "status": "Out",
-       "played": 11
-      }
-     ],
-     "more": 4,
-     "points": 2.9
+     "more": 1,
+     "points": 1.3
     }
    },
    "weather": {
-    "mph": 5,
+    "mph": 3,
     "dir": "S",
-    "temp": 30,
+    "temp": 52,
     "unit": "F",
-    "precip": 17,
-    "text": "Slight Chance Snow Showers",
-    "at": "2026-12-19T20:00:00-05:00",
+    "precip": 0,
+    "text": "Mostly Sunny",
+    "at": "2026-12-25T14:00:00-07:00",
     "source": "National Weather Service"
    },
-   "leanFrom": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.4551,
+     "bar": 0.1018,
+     "price": 184
+    },
+    "away": {
+     "prob": 0.5449,
+     "bar": 0.1018,
+     "price": 126
+    }
+   },
    "board": null,
    "posted": null,
-   "result": {
-    "home": 34,
-    "away": 28,
-    "winner": "home",
-    "call": "Win",
-    "gradedAt": "2026-12-20T10:39:32.498Z"
-   }
+   "result": null
   },
   {
-   "id": "401873127",
-   "week": 15,
-   "kickoff": "2026-12-20T18:00Z",
+   "id": "401873143",
+   "week": 16,
+   "kickoff": "2026-12-26T01:15Z",
    "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 21,
-    "away": 22
-   },
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/25 - 8:15 PM EST",
+   "score": null,
    "home": {
-    "id": "28",
-    "abbr": "WSH",
-    "name": "Washington Commanders",
-    "short": "Commanders",
-    "record": "6-7-1"
+    "id": "26",
+    "abbr": "SEA",
+    "name": "Seattle Seahawks",
+    "short": "Seahawks",
+    "record": "9-5"
    },
    "away": {
-    "id": "1",
-    "abbr": "ATL",
-    "name": "Atlanta Falcons",
-    "short": "Falcons",
-    "record": "4-10"
+    "id": "14",
+    "abbr": "LAR",
+    "name": "Los Angeles Rams",
+    "short": "Rams",
+    "record": "8-6"
    },
    "venue": {
-    "name": "Northwest Stadium",
-    "city": "Landover",
-    "state": "MD",
+    "name": "Lumen Field",
+    "city": "Seattle",
+    "state": "WA",
     "country": "USA",
     "indoor": false
    },
@@ -671,363 +668,177 @@ window.NFL_WEEK_DATA = {
    "tv": "Fox",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-20T14:08:18.406Z",
-    "locked": true,
-    "margin": 5.43,
-    "total": 45.3,
-    "marginSd": 3.76,
-    "home": 25.4,
-    "away": 19.9,
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": 3.68,
+    "total": 42.8,
+    "marginSd": 3.73,
+    "home": 23.2,
+    "away": 19.6,
     "winner": "home",
-    "prob": 0.6467,
-    "probHome": 0.6467,
-    "probAway": 0.3533,
+    "prob": 0.6006,
+    "probHome": 0.6006,
+    "probAway": 0.3994,
     "games": {
-     "home": 13,
-     "away": 13
+     "home": 14,
+     "away": 14
     },
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 1.83,
-     "epa": 0.64,
-     "qb": 1.07,
-     "rest": 0,
-     "injuries": -0.25
+     "rating": 1.61,
+     "epa": -0.45,
+     "qb": 0.54,
+     "rest": 0.15,
+     "injuries": -0.32
     },
     "ratings": {
-     "home": -1.74,
-     "away": -3.6
+     "home": 5.39,
+     "away": 3.76
     },
     "epa": {
-     "home": -0.017,
-     "away": -0.072
-    },
-    "rest": {
-     "home": 7,
-     "away": 7
-    }
-   },
-   "qb": {
-    "home": {
-     "id": "00-0039910",
-     "name": "Jayden Daniels",
-     "epa": 0.004,
-     "ref": -0.005,
-     "points": 0.3,
-     "starts": 12,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
-     "id": "00-0027973",
-     "name": "Andy Dalton",
-     "epa": -0.056,
-     "ref": -0.029,
-     "points": -0.8,
-     "starts": 1,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "points": 1.1
-   },
-   "injuries": {
-    "home": {
-     "list": [
-      {
-       "name": "Charles Omenihu",
-       "pos": "DE",
-       "status": "Out",
-       "played": 10
-      },
-      {
-       "name": "Dyami Brown",
-       "pos": "WR",
-       "status": "Injured Reserve",
-       "played": 9
-      },
-      {
-       "name": "Antonio Williams",
-       "pos": "WR",
-       "status": "Questionable",
-       "played": 11
-      },
-      {
-       "name": "Sam Cosmi",
-       "pos": "G",
-       "status": "Questionable",
-       "played": 11
-      }
-     ],
-     "more": 0,
-     "points": 1.2
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Billy Bowman Jr.",
-       "pos": "CB",
-       "status": "Out",
-       "played": 5
-      },
-      {
-       "name": "Josh Woods",
-       "pos": "LB",
-       "status": "Questionable",
-       "played": 13
-      },
-      {
-       "name": "LaCale London",
-       "pos": "DE",
-       "status": "Questionable",
-       "played": 12
-      },
-      {
-       "name": "DeMarcco Hellams",
-       "pos": "S",
-       "status": "Questionable",
-       "played": 12
-      }
-     ],
-     "more": 0,
-     "points": 0.9
-    }
-   },
-   "weather": {
-    "mph": 7,
-    "dir": "SW",
-    "temp": 46,
-    "unit": "F",
-    "precip": 1,
-    "text": "Mostly Sunny",
-    "at": "2026-12-20T13:00:00-05:00",
-    "source": "National Weather Service"
-   },
-   "leanFrom": null,
-   "board": null,
-   "posted": null,
-   "result": {
-    "home": 21,
-    "away": 22,
-    "winner": "away",
-    "call": "Loss",
-    "gradedAt": "2026-12-20T23:15:21.296Z"
-   }
-  },
-  {
-   "id": "401873128",
-   "week": 15,
-   "kickoff": "2026-12-20T18:00Z",
-   "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final/OT",
-   "score": {
-    "home": 13,
-    "away": 13
-   },
-   "home": {
-    "id": "23",
-    "abbr": "PIT",
-    "name": "Pittsburgh Steelers",
-    "short": "Steelers",
-    "record": "8-5-1"
-   },
-   "away": {
-    "id": "33",
-    "abbr": "BAL",
-    "name": "Baltimore Ravens",
-    "short": "Ravens",
-    "record": "4-9-1"
-   },
-   "venue": {
-    "name": "Acrisure Stadium",
-    "city": "Pittsburgh",
-    "state": "PA",
-    "country": "USA",
-    "indoor": false
-   },
-   "neutral": false,
-   "tv": "CBS",
-   "projection": {
-    "model": "nflverse",
-    "at": "2026-12-20T14:08:18.406Z",
-    "locked": true,
-    "margin": 4.37,
-    "total": 44.2,
-    "marginSd": 3.74,
-    "home": 24.3,
-    "away": 19.9,
-    "winner": "home",
-    "prob": 0.619,
-    "probHome": 0.619,
-    "probAway": 0.381,
-    "games": {
-     "home": 13,
-     "away": 13
-    },
-    "thin": false,
-    "parts": {
-     "home": 2.15,
-     "rating": 2.4,
-     "epa": -0.43,
-     "qb": -0.17,
-     "rest": -0.15,
-     "injuries": 0.58
-    },
-    "ratings": {
-     "home": 0.99,
-     "away": -1.44
-    },
-    "epa": {
-     "home": -0.031,
-     "away": 0.006
+     "home": 0.03,
+     "away": 0.068
     },
     "rest": {
      "home": 6,
-     "away": 7
+     "away": 5
     }
    },
    "qb": {
     "home": {
-     "id": "00-0034771",
-     "name": "Mason Rudolph",
-     "epa": -0.045,
-     "ref": 0.015,
-     "points": -1.8,
-     "starts": 3,
+     "id": "00-0034869",
+     "name": "Sam Darnold",
+     "epa": 0.007,
+     "ref": -0.011,
+     "points": 0.5,
+     "starts": 7,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
     "away": {
-     "id": "00-0033119",
-     "name": "Jacoby Brissett",
-     "epa": -0.035,
-     "ref": 0.019,
-     "points": -1.6,
-     "starts": 3,
+     "id": "00-0026498",
+     "name": "Matthew Stafford",
+     "epa": 0.093,
+     "ref": 0.093,
+     "points": 0,
+     "starts": 13,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": -0.2
+    "points": 0.5
    },
    "injuries": {
     "home": {
      "list": [
       {
-       "name": "Travis Homer",
+       "name": "George Holani",
        "pos": "RB",
        "status": "Injured Reserve",
-       "played": 12
+       "played": 10
       },
       {
-       "name": "Jack Sawyer",
-       "pos": "LB",
+       "name": "Ty Okada",
+       "pos": "S",
        "status": "Out",
-       "played": 11
-      },
-      {
-       "name": "Mason McCormick",
-       "pos": "G",
-       "status": "Injured Reserve",
        "played": 9
       },
       {
-       "name": "Sean Murphy-Bunting",
+       "name": "Julian Neal",
        "pos": "CB",
-       "status": "Out",
+       "status": "Injured Reserve",
        "played": 4
+      },
+      {
+       "name": "Tyrice Knight",
+       "pos": "LB",
+       "status": "Questionable",
+       "played": 14
+      }
+     ],
+     "more": 4,
+     "points": 1.9
+    },
+    "away": {
+     "list": [
+      {
+       "name": "Warren McClendon Jr.",
+       "pos": "OT",
+       "status": "Injured Reserve",
+       "played": 13
+      },
+      {
+       "name": "Omar Speights",
+       "pos": "LB",
+       "status": "Doubtful",
+       "played": 12
+      },
+      {
+       "name": "Puka Nacua",
+       "pos": "WR",
+       "status": "Injured Reserve",
+       "played": 7
+      },
+      {
+       "name": "Davante Adams",
+       "pos": "WR",
+       "status": "Injured Reserve",
+       "played": 6
       }
      ],
      "more": 1,
      "points": 1.6
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Keyon Martin",
-       "pos": "CB",
-       "status": "Out",
-       "played": 13
-      },
-      {
-       "name": "Devontez Walker",
-       "pos": "WR",
-       "status": "Injured Reserve",
-       "played": 12
-      },
-      {
-       "name": "Nate Wiggins",
-       "pos": "CB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Trey Hendrickson",
-       "pos": "LB",
-       "status": "Injured Reserve",
-       "played": 10
-      }
-     ],
-     "more": 2,
-     "points": 2.2
     }
    },
    "weather": {
-    "mph": 12,
-    "dir": "SW",
-    "temp": 42,
+    "mph": 7,
+    "dir": "S",
+    "temp": 46,
     "unit": "F",
-    "precip": 2,
+    "precip": 11,
     "text": "Partly Sunny",
-    "at": "2026-12-20T13:00:00-05:00",
+    "at": "2026-12-25T17:00:00-08:00",
     "source": "National Weather Service"
    },
-   "leanFrom": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.6006,
+     "bar": 0.0987,
+     "price": 100
+    },
+    "away": {
+     "prob": 0.3994,
+     "bar": 0.0987,
+     "price": 233
+    }
+   },
    "board": null,
    "posted": null,
-   "result": {
-    "home": 13,
-    "away": 13,
-    "winner": "tie",
-    "call": "Push",
-    "gradedAt": "2026-12-20T23:15:21.296Z"
-   }
+   "result": null
   },
   {
-   "id": "401873129",
-   "week": 15,
-   "kickoff": "2026-12-20T18:00Z",
+   "id": "401873145",
+   "week": 16,
+   "kickoff": "2026-12-26T21:30Z",
    "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 45,
-    "away": 20
-   },
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/26 - 4:30 PM EST",
+   "score": null,
    "home": {
-    "id": "29",
-    "abbr": "CAR",
-    "name": "Carolina Panthers",
-    "short": "Panthers",
-    "record": "8-6"
+    "id": "11",
+    "abbr": "IND",
+    "name": "Indianapolis Colts",
+    "short": "Colts",
+    "record": "4-10"
    },
    "away": {
     "id": "4",
@@ -1037,46 +848,46 @@ window.NFL_WEEK_DATA = {
     "record": "9-5"
    },
    "venue": {
-    "name": "Bank of America Stadium",
-    "city": "Charlotte",
-    "state": "NC",
+    "name": "Lucas Oil Stadium",
+    "city": "Indianapolis",
+    "state": "IN",
     "country": "USA",
-    "indoor": false
+    "indoor": true
    },
    "neutral": false,
-   "tv": "Fox",
+   "tv": "NFL Net",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-20T14:08:18.406Z",
-    "locked": true,
-    "margin": -4.43,
-    "total": 50.2,
-    "marginSd": 3.75,
-    "home": 22.9,
-    "away": 27.3,
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": -6.46,
+    "total": 47.1,
+    "marginSd": 3.74,
+    "home": 20.3,
+    "away": 26.8,
     "winner": "away",
-    "prob": 0.6205,
-    "probHome": 0.3795,
-    "probAway": 0.6205,
+    "prob": 0.6727,
+    "probHome": 0.3273,
+    "probAway": 0.6727,
     "games": {
-     "home": 13,
-     "away": 13
+     "home": 14,
+     "away": 14
     },
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -3.3,
-     "epa": -0.38,
-     "qb": -1.22,
+     "rating": -4.16,
+     "epa": -1.38,
+     "qb": -1.98,
      "rest": 0,
-     "injuries": -1.67
+     "injuries": -1.09
     },
     "ratings": {
-     "home": -1.17,
+     "home": -2.04,
      "away": 2.18
     },
     "epa": {
-     "home": 0.024,
+     "home": -0.061,
      "away": 0.056
     },
     "rest": {
@@ -1086,14 +897,14 @@ window.NFL_WEEK_DATA = {
    },
    "qb": {
     "home": {
-     "id": "00-0039150",
-     "name": "Bryce Young",
-     "epa": -0.064,
-     "ref": -0.064,
-     "points": 0,
-     "starts": 13,
+     "id": "00-0039164",
+     "name": "Anthony Richardson",
+     "epa": -0.084,
+     "ref": -0.058,
+     "points": -0.8,
+     "starts": 2,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -1107,44 +918,44 @@ window.NFL_WEEK_DATA = {
      "points": 1.2,
      "starts": 13,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": -1.2
+    "points": -2
    },
    "injuries": {
     "home": {
      "list": [
       {
-       "name": "Feleipe Franks",
-       "pos": "TE",
-       "status": "Injured Reserve",
-       "played": 13
+       "name": "Grover Stewart",
+       "pos": "DT",
+       "status": "Doubtful",
+       "played": 14
       },
       {
-       "name": "Darren Waller",
-       "pos": "TE",
+       "name": "CJ Allen",
+       "pos": "LB",
        "status": "Doubtful",
        "played": 12
       },
       {
-       "name": "Devin Lloyd",
-       "pos": "LB",
-       "status": "Out",
-       "played": 12
+       "name": "Sauce Gardner",
+       "pos": "CB",
+       "status": "Injured Reserve",
+       "played": 11
       },
       {
-       "name": "Patrick Jones II",
-       "pos": "LB",
-       "status": "Out",
-       "played": 9
+       "name": "Will Mallory",
+       "pos": "TE",
+       "status": "Injured Reserve",
+       "played": 3
       }
      ],
-     "more": 3,
-     "points": 2.3
+     "more": 4,
+     "points": 2.1
     },
     "away": {
      "list": [
@@ -1155,55 +966,787 @@ window.NFL_WEEK_DATA = {
        "played": 9
       },
       {
-       "name": "Samaje Perine",
+       "name": "Chase Brown",
        "pos": "RB",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Jordan Battle",
+       "pos": "S",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Swayze Bozeman",
+       "pos": "LB",
+       "status": "Questionable",
+       "played": 9
+      }
+     ],
+     "more": 0,
+     "points": 1
+    }
+   },
+   "weather": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.3273,
+     "bar": 0.0925,
+     "price": 326
+    },
+    "away": {
+     "prob": 0.6727,
+     "bar": 0.0925,
+     "price": -138
+    }
+   },
+   "board": null,
+   "posted": null,
+   "result": null
+  },
+  {
+   "id": "401873147",
+   "week": 16,
+   "kickoff": "2026-12-27T01:00Z",
+   "timeValid": true,
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/26 - 8:00 PM EST",
+   "score": null,
+   "home": {
+    "id": "16",
+    "abbr": "MIN",
+    "name": "Minnesota Vikings",
+    "short": "Vikings",
+    "record": "10-4"
+   },
+   "away": {
+    "id": "28",
+    "abbr": "WSH",
+    "name": "Washington Commanders",
+    "short": "Commanders",
+    "record": "6-7-1"
+   },
+   "venue": {
+    "name": "U.S. Bank Stadium",
+    "city": "Minneapolis",
+    "state": "MN",
+    "country": "USA",
+    "indoor": true
+   },
+   "neutral": false,
+   "tv": "NFL Net",
+   "projection": {
+    "model": "nflverse",
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": 8.43,
+    "total": 41.9,
+    "marginSd": 3.77,
+    "home": 25.1,
+    "away": 16.7,
+    "winner": "home",
+    "prob": 0.7202,
+    "probHome": 0.7202,
+    "probAway": 0.2798,
+    "games": {
+     "home": 14,
+     "away": 14
+    },
+    "thin": false,
+    "parts": {
+     "home": 2.15,
+     "rating": 4.34,
+     "epa": -0.28,
+     "qb": 1.93,
+     "rest": 0,
+     "injuries": 0.29
+    },
+    "ratings": {
+     "home": 2.67,
+     "away": -1.74
+    },
+    "epa": {
+     "home": -0.041,
+     "away": -0.017
+    },
+    "rest": {
+     "home": 7,
+     "away": 7
+    }
+   },
+   "qb": {
+    "home": {
+     "id": "00-0029604",
+     "name": "Kirk Cousins",
+     "epa": 0.051,
+     "ref": -0.023,
+     "points": 2.2,
+     "starts": 5,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "away": {
+     "id": "00-0039910",
+     "name": "Jayden Daniels",
+     "epa": 0.004,
+     "ref": -0.005,
+     "points": 0.3,
+     "starts": 12,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "points": 1.9
+   },
+   "injuries": {
+    "home": {
+     "list": [
+      {
+       "name": "Kyle Van Noy",
+       "pos": "LB",
+       "status": "Doubtful",
+       "played": 14
+      },
+      {
+       "name": "Gavin Bartholomew",
+       "pos": "TE",
+       "status": "Injured Reserve",
+       "played": 13
+      },
+      {
+       "name": "Andrew Van Ginkel",
+       "pos": "LB",
+       "status": "Injured Reserve",
+       "played": 12
+      },
+      {
+       "name": "James Pierre",
+       "pos": "CB",
+       "status": "Questionable",
+       "played": 14
+      }
+     ],
+     "more": 0,
+     "points": 1.6
+    },
+    "away": {
+     "list": [
+      {
+       "name": "Quan Martin",
+       "pos": "S",
+       "status": "Doubtful",
+       "played": 14
+      },
+      {
+       "name": "Drew Stevens",
+       "pos": "PK",
+       "status": "Injured Reserve",
+       "played": 14
+      },
+      {
+       "name": "Treylon Burks",
+       "pos": "WR",
+       "status": "Doubtful",
+       "played": 12
+      },
+      {
+       "name": "Dyami Brown",
+       "pos": "WR",
+       "status": "Injured Reserve",
+       "played": 9
+      }
+     ],
+     "more": 1,
+     "points": 1.9
+    }
+   },
+   "weather": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.7202,
+     "bar": 0.0871,
+     "price": -172
+    },
+    "away": {
+     "prob": 0.2798,
+     "bar": 0.0871,
+     "price": 419
+    }
+   },
+   "board": null,
+   "posted": null,
+   "result": null
+  },
+  {
+   "id": "401873144",
+   "week": 16,
+   "kickoff": "2026-12-27T18:00Z",
+   "timeValid": true,
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/27 - 1:00 PM EST",
+   "score": null,
+   "home": {
+    "id": "23",
+    "abbr": "PIT",
+    "name": "Pittsburgh Steelers",
+    "short": "Steelers",
+    "record": "8-5-1"
+   },
+   "away": {
+    "id": "29",
+    "abbr": "CAR",
+    "name": "Carolina Panthers",
+    "short": "Panthers",
+    "record": "8-6"
+   },
+   "venue": {
+    "name": "Acrisure Stadium",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "country": "USA",
+    "indoor": false
+   },
+   "neutral": false,
+   "tv": "Fox",
+   "projection": {
+    "model": "nflverse",
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": 4.07,
+    "total": 45.3,
+    "marginSd": 3.74,
+    "home": 24.7,
+    "away": 20.6,
+    "winner": "home",
+    "prob": 0.611,
+    "probHome": 0.611,
+    "probAway": 0.389,
+    "games": {
+     "home": 14,
+     "away": 14
+    },
+    "thin": false,
+    "parts": {
+     "home": 2.15,
+     "rating": 2.13,
+     "epa": -0.65,
+     "qb": 0.39,
+     "rest": 0,
+     "injuries": 0.05
+    },
+    "ratings": {
+     "home": 0.99,
+     "away": -1.17
+    },
+    "epa": {
+     "home": -0.031,
+     "away": 0.024
+    },
+    "rest": {
+     "home": 7,
+     "away": 7
+    }
+   },
+   "qb": {
+    "home": {
+     "id": "00-0023459",
+     "name": "Aaron Rodgers",
+     "epa": 0.028,
+     "ref": 0.015,
+     "points": 0.4,
+     "starts": 10,
+     "games": 13,
+     "kind": "backup",
+     "replaces": "Mason Rudolph",
+     "replacesStatus": "Out",
+     "lastStarter": null,
+     "status": null
+    },
+    "away": {
+     "id": "00-0039150",
+     "name": "Bryce Young",
+     "epa": -0.064,
+     "ref": -0.064,
+     "points": 0,
+     "starts": 13,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "points": 0.4
+   },
+   "injuries": {
+    "home": {
+     "list": [
+      {
+       "name": "Travis Homer",
+       "pos": "RB",
+       "status": "Injured Reserve",
+       "played": 12
+      },
+      {
+       "name": "Mason McCormick",
+       "pos": "G",
+       "status": "Injured Reserve",
+       "played": 9
+      },
+      {
+       "name": "Keeanu Benton",
+       "pos": "DT",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Chris Boswell",
+       "pos": "PK",
        "status": "Questionable",
        "played": 13
       }
      ],
-     "more": 0,
-     "points": 0.6
+     "more": 2,
+     "points": 1.5
+    },
+    "away": {
+     "list": [
+      {
+       "name": "Feleipe Franks",
+       "pos": "TE",
+       "status": "Injured Reserve",
+       "played": 13
+      },
+      {
+       "name": "Devin Lloyd",
+       "pos": "LB",
+       "status": "Doubtful",
+       "played": 12
+      },
+      {
+       "name": "Xavier Legette",
+       "pos": "WR",
+       "status": "Injured Reserve",
+       "played": 5
+      },
+      {
+       "name": "Jaycee Horn",
+       "pos": "CB",
+       "status": "Injured Reserve",
+       "played": 3
+      }
+     ],
+     "more": 2,
+     "points": 1.6
     }
    },
    "weather": {
-    "mph": 7,
-    "dir": "SW",
-    "temp": 50,
+    "mph": 8,
+    "dir": "W",
+    "temp": 42,
     "unit": "F",
-    "precip": 0,
-    "text": "Sunny",
-    "at": "2026-12-20T13:00:00-05:00",
+    "precip": 23,
+    "text": "Slight Chance Rain And Snow",
+    "at": "2026-12-27T13:00:00-05:00",
     "source": "National Weather Service"
    },
-   "leanFrom": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.611,
+     "bar": 0.0983,
+     "price": -105
+    },
+    "away": {
+     "prob": 0.389,
+     "bar": 0.0983,
+     "price": 244
+    }
+   },
    "board": null,
    "posted": null,
-   "result": {
-    "home": 45,
-    "away": 20,
-    "winner": "home",
-    "call": "Loss",
-    "gradedAt": "2026-12-20T23:15:21.296Z"
-   }
+   "result": null
   },
   {
-   "id": "401873130",
-   "week": 15,
-   "kickoff": "2026-12-20T18:00Z",
+   "id": "401873146",
+   "week": 16,
+   "kickoff": "2026-12-27T18:00Z",
    "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 21,
-    "away": 13
-   },
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/27 - 1:00 PM EST",
+   "score": null,
    "home": {
-    "id": "19",
-    "abbr": "NYG",
-    "name": "New York Giants",
-    "short": "Giants",
-    "record": "8-5-1"
+    "id": "1",
+    "abbr": "ATL",
+    "name": "Atlanta Falcons",
+    "short": "Falcons",
+    "record": "4-10"
+   },
+   "away": {
+    "id": "27",
+    "abbr": "TB",
+    "name": "Tampa Bay Buccaneers",
+    "short": "Buccaneers",
+    "record": "5-9"
+   },
+   "venue": {
+    "name": "Mercedes-Benz Stadium",
+    "city": "Atlanta",
+    "state": "GA",
+    "country": "USA",
+    "indoor": true
+   },
+   "neutral": false,
+   "tv": "CBS",
+   "projection": {
+    "model": "nflverse",
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": -2.79,
+    "total": 45.2,
+    "marginSd": 3.66,
+    "home": 21.2,
+    "away": 24,
+    "winner": "away",
+    "prob": 0.5768,
+    "probHome": 0.4232,
+    "probAway": 0.5768,
+    "games": {
+     "home": 14,
+     "away": 14
+    },
+    "thin": false,
+    "parts": {
+     "home": 2.15,
+     "rating": -3.68,
+     "epa": -0.52,
+     "qb": -1.43,
+     "rest": 0,
+     "injuries": 0.7
+    },
+    "ratings": {
+     "home": -3.6,
+     "away": 0.14
+    },
+    "epa": {
+     "home": -0.072,
+     "away": -0.027
+    },
+    "rest": {
+     "home": 7,
+     "away": 7
+    }
+   },
+   "qb": {
+    "home": {
+     "id": "00-0027973",
+     "name": "Andy Dalton",
+     "epa": -0.056,
+     "ref": -0.029,
+     "points": -0.8,
+     "starts": 1,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "away": {
+     "id": "00-0034855",
+     "name": "Baker Mayfield",
+     "epa": 0.026,
+     "ref": 0.005,
+     "points": 0.6,
+     "starts": 10,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "points": -1.4
+   },
+   "injuries": {
+    "home": {
+     "list": [
+      {
+       "name": "Drake London",
+       "pos": "WR",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Bijan Robinson",
+       "pos": "RB",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Billy Bowman Jr.",
+       "pos": "CB",
+       "status": "Questionable",
+       "played": 5
+      }
+     ],
+     "more": 0,
+     "points": 0.6
+    },
+    "away": {
+     "list": [
+      {
+       "name": "Kameron Johnson",
+       "pos": "WR",
+       "status": "Out",
+       "played": 14
+      },
+      {
+       "name": "Tristan Wirfs",
+       "pos": "OT",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Bucky Irving",
+       "pos": "RB",
+       "status": "Questionable",
+       "played": 13
+      },
+      {
+       "name": "Justin Skule",
+       "pos": "OT",
+       "status": "Questionable",
+       "played": 11
+      }
+     ],
+     "more": 1,
+     "points": 1.3
+    }
+   },
+   "weather": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.4232,
+     "bar": 0.0984,
+     "price": 208
+    },
+    "away": {
+     "prob": 0.5768,
+     "bar": 0.0984,
+     "price": 110
+    }
+   },
+   "board": null,
+   "posted": null,
+   "result": null
+  },
+  {
+   "id": "401873148",
+   "week": 16,
+   "kickoff": "2026-12-27T18:00Z",
+   "timeValid": true,
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/27 - 1:00 PM EST",
+   "score": null,
+   "home": {
+    "id": "18",
+    "abbr": "NO",
+    "name": "New Orleans Saints",
+    "short": "Saints",
+    "record": "4-10"
+   },
+   "away": {
+    "id": "22",
+    "abbr": "ARI",
+    "name": "Arizona Cardinals",
+    "short": "Cardinals",
+    "record": "4-10"
+   },
+   "venue": {
+    "name": "Caesars Superdome",
+    "city": "New Orleans",
+    "state": "LA",
+    "country": "USA",
+    "indoor": true
+   },
+   "neutral": false,
+   "tv": "Fox",
+   "projection": {
+    "model": "nflverse",
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": 4.7,
+    "total": 46.6,
+    "marginSd": 3.76,
+    "home": 25.6,
+    "away": 20.9,
+    "winner": "home",
+    "prob": 0.6278,
+    "probHome": 0.6278,
+    "probAway": 0.3722,
+    "games": {
+     "home": 14,
+     "away": 14
+    },
+    "thin": false,
+    "parts": {
+     "home": 2.15,
+     "rating": 1.24,
+     "epa": 0.22,
+     "qb": -0.35,
+     "rest": 0,
+     "injuries": 1.45
+    },
+    "ratings": {
+     "home": -4.17,
+     "away": -5.43
+    },
+    "epa": {
+     "home": -0.051,
+     "away": -0.069
+    },
+    "rest": {
+     "home": 7,
+     "away": 7
+    }
+   },
+   "qb": {
+    "home": {
+     "id": "00-0039376",
+     "name": "Spencer Rattler",
+     "epa": -0.121,
+     "ref": -0.055,
+     "points": -1.9,
+     "starts": 2,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "away": {
+     "id": "00-0039577",
+     "name": "Kedon Slovis",
+     "epa": -0.094,
+     "ref": -0.04,
+     "points": -1.6,
+     "starts": 1,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": "Questionable"
+    },
+    "points": -0.3
+   },
+   "injuries": {
+    "home": {
+     "list": [
+      {
+       "name": "Barion Brown",
+       "pos": "WR",
+       "status": "Doubtful",
+       "played": 11
+      },
+      {
+       "name": "Pete Werner",
+       "pos": "LB",
+       "status": "Questionable",
+       "played": 12
+      },
+      {
+       "name": "Kaden Elliss",
+       "pos": "LB",
+       "status": "Questionable",
+       "played": 11
+      },
+      {
+       "name": "Martin Emerson Jr.",
+       "pos": "CB",
+       "status": "Questionable",
+       "played": 9
+      }
+     ],
+     "more": 0,
+     "points": 1
+    },
+    "away": {
+     "list": [
+      {
+       "name": "L.J. Collier",
+       "pos": "DE",
+       "status": "Out",
+       "played": 14
+      },
+      {
+       "name": "Hjalte Froholdt",
+       "pos": "C",
+       "status": "Out",
+       "played": 13
+      },
+      {
+       "name": "Jayden Williams",
+       "pos": "OT",
+       "status": "Out",
+       "played": 12
+      },
+      {
+       "name": "Jeremiyah Love",
+       "pos": "RB",
+       "status": "Injured Reserve",
+       "played": 6
+      }
+     ],
+     "more": 4,
+     "points": 2.4
+    }
+   },
+   "weather": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.6278,
+     "bar": 0.0975,
+     "price": -112
+    },
+    "away": {
+     "prob": 0.3722,
+     "bar": 0.0976,
+     "price": 265
+    }
+   },
+   "board": null,
+   "posted": null,
+   "result": null
+  },
+  {
+   "id": "401873149",
+   "week": 16,
+   "kickoff": "2026-12-27T18:00Z",
+   "timeValid": true,
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/27 - 1:00 PM EST",
+   "score": null,
+   "home": {
+    "id": "33",
+    "abbr": "BAL",
+    "name": "Baltimore Ravens",
+    "short": "Ravens",
+    "record": "4-9-1"
    },
    "away": {
     "id": "5",
@@ -1213,9 +1756,9 @@ window.NFL_WEEK_DATA = {
     "record": "8-6"
    },
    "venue": {
-    "name": "MetLife Stadium",
-    "city": "East Rutherford",
-    "state": "NJ",
+    "name": "M&T Bank Stadium",
+    "city": "Baltimore",
+    "state": "MD",
     "country": "USA",
     "indoor": false
    },
@@ -1223,36 +1766,36 @@ window.NFL_WEEK_DATA = {
    "tv": "CBS",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-20T14:08:18.406Z",
-    "locked": true,
-    "margin": 1.89,
-    "total": 43.7,
-    "marginSd": 3.76,
-    "home": 22.8,
-    "away": 20.9,
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": 2.44,
+    "total": 44.4,
+    "marginSd": 3.67,
+    "home": 23.4,
+    "away": 21,
     "winner": "home",
-    "prob": 0.5522,
-    "probHome": 0.5522,
-    "probAway": 0.4478,
+    "prob": 0.5673,
+    "probHome": 0.5673,
+    "probAway": 0.4327,
     "games": {
-     "home": 13,
-     "away": 13
+     "home": 14,
+     "away": 14
     },
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 0.17,
-     "epa": 0.15,
-     "qb": 0.01,
+     "rating": 0.68,
+     "epa": 0.48,
+     "qb": -0.48,
      "rest": 0,
-     "injuries": -0.58
+     "injuries": -0.37
     },
     "ratings": {
-     "home": -1.96,
+     "home": -1.44,
      "away": -2.13
     },
     "epa": {
-     "home": -0.022,
+     "home": 0.006,
      "away": -0.035
     },
     "rest": {
@@ -1262,14 +1805,14 @@ window.NFL_WEEK_DATA = {
    },
    "qb": {
     "home": {
-     "id": "00-0039923",
-     "name": "J.J. McCarthy",
-     "epa": -0.082,
-     "ref": -0.045,
-     "points": -1.1,
-     "starts": 7,
+     "id": "00-0033119",
+     "name": "Jacoby Brissett",
+     "epa": -0.035,
+     "ref": 0.019,
+     "points": -1.6,
+     "starts": 3,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -1283,121 +1826,319 @@ window.NFL_WEEK_DATA = {
      "points": -1.1,
      "starts": 3,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": 0
+    "points": -0.5
    },
    "injuries": {
     "home": {
      "list": [
       {
-       "name": "Darnell Mooney",
+       "name": "Devontez Walker",
        "pos": "WR",
-       "status": "Out",
-       "played": 13
-      },
-      {
-       "name": "Bryan Hudson",
-       "pos": "C",
        "status": "Injured Reserve",
-       "played": 13
-      },
-      {
-       "name": "Francis Mauigoa",
-       "pos": "OT",
-       "status": "Out",
        "played": 12
       },
       {
-       "name": "Chauncey Golston",
-       "pos": "DE",
+       "name": "Trey Hendrickson",
+       "pos": "LB",
        "status": "Injured Reserve",
-       "played": 4
+       "played": 10
+      },
+      {
+       "name": "Roger Rosengarten",
+       "pos": "OT",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Keyon Martin",
+       "pos": "CB",
+       "status": "Questionable",
+       "played": 13
       }
      ],
-     "more": 0,
-     "points": 1.6
+     "more": 1,
+     "points": 1.5
     },
     "away": {
      "list": [
       {
+       "name": "Tytus Howard",
+       "pos": "OT",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Quincy Williams",
+       "pos": "LB",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Tyson Campbell",
+       "pos": "CB",
+       "status": "Questionable",
+       "played": 13
+      },
+      {
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "status": "Out",
+       "status": "Questionable",
        "played": 11
+      }
+     ],
+     "more": 1,
+     "points": 1.1
+    }
+   },
+   "weather": {
+    "mph": 6,
+    "dir": "NW",
+    "temp": 49,
+    "unit": "F",
+    "precip": 11,
+    "text": "Partly Sunny",
+    "at": "2026-12-27T13:00:00-05:00",
+    "source": "National Weather Service"
+   },
+   "leanFrom": {
+    "home": {
+     "prob": 0.5673,
+     "bar": 0.099,
+     "price": 114
+    },
+    "away": {
+     "prob": 0.4327,
+     "bar": 0.099,
+     "price": 200
+    }
+   },
+   "board": null,
+   "posted": null,
+   "result": null
+  },
+  {
+   "id": "401873150",
+   "week": 16,
+   "kickoff": "2026-12-27T18:00Z",
+   "timeValid": true,
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/27 - 1:00 PM EST",
+   "score": null,
+   "home": {
+    "id": "15",
+    "abbr": "MIA",
+    "name": "Miami Dolphins",
+    "short": "Dolphins",
+    "record": "1-13"
+   },
+   "away": {
+    "id": "24",
+    "abbr": "LAC",
+    "name": "Los Angeles Chargers",
+    "short": "Chargers",
+    "record": "2-12"
+   },
+   "venue": {
+    "name": "Hard Rock Stadium",
+    "city": "Miami Gardens",
+    "state": "FL",
+    "country": "USA",
+    "indoor": false
+   },
+   "neutral": false,
+   "tv": "Fox",
+   "projection": {
+    "model": "nflverse",
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": -3.52,
+    "total": 43.8,
+    "marginSd": 3.74,
+    "home": 20.1,
+    "away": 23.7,
+    "winner": "away",
+    "prob": 0.5963,
+    "probHome": 0.4037,
+    "probAway": 0.5963,
+    "games": {
+     "home": 14,
+     "away": 14
+    },
+    "thin": false,
+    "parts": {
+     "home": 2.15,
+     "rating": -2.12,
+     "epa": -0.02,
+     "qb": -3.28,
+     "rest": -0.46,
+     "injuries": 0.21
+    },
+    "ratings": {
+     "home": -5.44,
+     "away": -3.29
+    },
+    "epa": {
+     "home": -0.098,
+     "away": -0.096
+    },
+    "rest": {
+     "home": 7,
+     "away": 10
+    }
+   },
+   "qb": {
+    "home": {
+     "id": "00-0040014",
+     "name": "Kyle McCord",
+     "epa": -0.139,
+     "ref": -0.041,
+     "points": -2.9,
+     "starts": 5,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "away": {
+     "id": "00-0036355",
+     "name": "Justin Herbert",
+     "epa": 0.016,
+     "ref": 0.004,
+     "points": 0.4,
+     "starts": 12,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "points": -3.3
+   },
+   "injuries": {
+    "home": {
+     "list": [
+      {
+       "name": "Jonah Savaiinaea",
+       "pos": "G",
+       "status": "Questionable",
+       "played": 14
       },
       {
-       "name": "Mike Hall Jr.",
-       "pos": "DT",
-       "status": "Out",
-       "played": 10
+       "name": "Jaylen Wright",
+       "pos": "RB",
+       "status": "Questionable",
+       "played": 12
       },
       {
-       "name": "Denzel Boston",
-       "pos": "WR",
+       "name": "Ollie Gordon II",
+       "pos": "RB",
+       "status": "Questionable",
+       "played": 12
+      },
+      {
+       "name": "Dante Trader Jr.",
+       "pos": "S",
        "status": "Questionable",
        "played": 12
       }
      ],
-     "more": 0,
+     "more": 1,
      "points": 1
+    },
+    "away": {
+     "list": [
+      {
+       "name": "Kimani Vidal",
+       "pos": "RB",
+       "status": "Doubtful",
+       "played": 11
+      },
+      {
+       "name": "RJ Mickens",
+       "pos": "S",
+       "status": "Questionable",
+       "played": 13
+      },
+      {
+       "name": "Tre' Harris",
+       "pos": "WR",
+       "status": "Questionable",
+       "played": 11
+      },
+      {
+       "name": "Donte Jackson",
+       "pos": "CB",
+       "status": "Questionable",
+       "played": 11
+      }
+     ],
+     "more": 1,
+     "points": 1.2
     }
    },
    "weather": {
-    "mph": 9,
-    "dir": "W",
-    "temp": 41,
+    "mph": 12,
+    "dir": "N",
+    "temp": 74,
     "unit": "F",
-    "precip": 0,
-    "text": "Sunny",
-    "at": "2026-12-20T13:00:00-05:00",
+    "precip": 17,
+    "text": "Slight Chance Rain Showers",
+    "at": "2026-12-27T13:00:00-05:00",
     "source": "National Weather Service"
    },
-   "leanFrom": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.4037,
+     "bar": 0.0993,
+     "price": 229
+    },
+    "away": {
+     "prob": 0.5963,
+     "bar": 0.0993,
+     "price": 102
+    }
+   },
    "board": null,
    "posted": null,
-   "result": {
-    "home": 21,
-    "away": 13,
-    "winner": "home",
-    "call": "Win",
-    "gradedAt": "2026-12-20T23:15:21.296Z"
-   }
+   "result": null
   },
   {
-   "id": "401873131",
-   "week": 15,
-   "kickoff": "2026-12-20T18:00Z",
+   "id": "401873151",
+   "week": 16,
+   "kickoff": "2026-12-27T18:00Z",
    "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 20,
-    "away": 14
-   },
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/27 - 1:00 PM EST",
+   "score": null,
    "home": {
-    "id": "10",
-    "abbr": "TEN",
-    "name": "Tennessee Titans",
-    "short": "Titans",
-    "record": "3-11"
+    "id": "20",
+    "abbr": "NYJ",
+    "name": "New York Jets",
+    "short": "Jets",
+    "record": "5-9"
    },
    "away": {
-    "id": "11",
-    "abbr": "IND",
-    "name": "Indianapolis Colts",
-    "short": "Colts",
-    "record": "4-10"
+    "id": "17",
+    "abbr": "NE",
+    "name": "New England Patriots",
+    "short": "Patriots",
+    "record": "8-6"
    },
    "venue": {
-    "name": "Nissan Stadium",
-    "city": "Nashville",
-    "state": "TN",
+    "name": "MetLife Stadium",
+    "city": "East Rutherford",
+    "state": "NJ",
     "country": "USA",
     "indoor": false
    },
@@ -1405,37 +2146,209 @@ window.NFL_WEEK_DATA = {
    "tv": "CBS",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-20T14:08:18.406Z",
-    "locked": true,
-    "margin": -1.08,
-    "total": 47.5,
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": 2.79,
+    "total": 43.6,
     "marginSd": 3.67,
     "home": 23.2,
-    "away": 24.3,
-    "winner": "away",
-    "prob": 0.53,
-    "probHome": 0.47,
-    "probAway": 0.53,
+    "away": 20.4,
+    "winner": "home",
+    "prob": 0.5766,
+    "probHome": 0.5766,
+    "probAway": 0.4234,
     "games": {
-     "home": 13,
-     "away": 13
+     "home": 14,
+     "away": 14
     },
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -4.03,
-     "epa": 0.04,
-     "qb": 0.79,
-     "rest": 0,
-     "injuries": -0.04
+     "rating": -5.71,
+     "epa": -0.73,
+     "qb": 6.13,
+     "rest": 0.15,
+     "injuries": 0.8
     },
     "ratings": {
-     "home": -6.13,
-     "away": -2.04
+     "home": -4.15,
+     "away": 1.65
     },
     "epa": {
-     "home": -0.057,
-     "away": -0.061
+     "home": -0.042,
+     "away": 0.021
+    },
+    "rest": {
+     "home": 7,
+     "away": 6
+    }
+   },
+   "qb": {
+    "home": {
+     "id": "00-0030565",
+     "name": "Geno Smith",
+     "epa": -0.015,
+     "ref": -0.055,
+     "points": 1.2,
+     "starts": 13,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "away": {
+     "id": "00-0038476",
+     "name": "Tommy DeVito",
+     "epa": -0.131,
+     "ref": 0.037,
+     "points": -5,
+     "starts": 2,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "points": 6.1
+   },
+   "injuries": {
+    "home": {
+     "list": [
+      {
+       "name": "Dylan Parham",
+       "pos": "G",
+       "status": "Questionable",
+       "played": 10
+      }
+     ],
+     "more": 0,
+     "points": 0.2
+    },
+    "away": {
+     "list": [
+      {
+       "name": "Caleb Lomu",
+       "pos": "OT",
+       "status": "Injured Reserve",
+       "played": 13
+      },
+      {
+       "name": "TreVeyon Henderson",
+       "pos": "RB",
+       "status": "Injured Reserve",
+       "played": 6
+      },
+      {
+       "name": "A.J. Brown",
+       "pos": "WR",
+       "status": "Injured Reserve",
+       "played": 4
+      },
+      {
+       "name": "Reggie Gilliam",
+       "pos": "FB",
+       "status": "Questionable",
+       "played": 9
+      }
+     ],
+     "more": 0,
+     "points": 1
+    }
+   },
+   "weather": {
+    "mph": 5,
+    "dir": "NW",
+    "temp": 48,
+    "unit": "F",
+    "precip": 9,
+    "text": "Partly Sunny",
+    "at": "2026-12-27T13:00:00-05:00",
+    "source": "National Weather Service"
+   },
+   "leanFrom": {
+    "home": {
+     "prob": 0.5766,
+     "bar": 0.0986,
+     "price": 110
+    },
+    "away": {
+     "prob": 0.4234,
+     "bar": 0.0985,
+     "price": 208
+    }
+   },
+   "board": null,
+   "posted": null,
+   "result": null
+  },
+  {
+   "id": "401873152",
+   "week": 16,
+   "kickoff": "2026-12-27T21:05Z",
+   "timeValid": true,
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/27 - 4:05 PM EST",
+   "score": null,
+   "home": {
+    "id": "13",
+    "abbr": "LV",
+    "name": "Las Vegas Raiders",
+    "short": "Raiders",
+    "record": "5-9"
+   },
+   "away": {
+    "id": "10",
+    "abbr": "TEN",
+    "name": "Tennessee Titans",
+    "short": "Titans",
+    "record": "3-11"
+   },
+   "venue": {
+    "name": "Allegiant Stadium",
+    "city": "Las Vegas",
+    "state": "NV",
+    "country": "USA",
+    "indoor": true
+   },
+   "neutral": false,
+   "tv": "Fox",
+   "projection": {
+    "model": "nflverse",
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": 1.41,
+    "total": 49.8,
+    "marginSd": 3.76,
+    "home": 25.6,
+    "away": 24.2,
+    "winner": "home",
+    "prob": 0.539,
+    "probHome": 0.539,
+    "probAway": 0.461,
+    "games": {
+     "home": 14,
+     "away": 14
+    },
+    "thin": false,
+    "parts": {
+     "home": 2.15,
+     "rating": 1.58,
+     "epa": 0.04,
+     "qb": -2.64,
+     "rest": 0,
+     "injuries": 0.29
+    },
+    "ratings": {
+     "home": -4.52,
+     "away": -6.13
+    },
+    "epa": {
+     "home": -0.054,
+     "away": -0.057
     },
     "rest": {
      "home": 7,
@@ -1444,6 +2357,20 @@ window.NFL_WEEK_DATA = {
    },
    "qb": {
     "home": {
+     "id": "00-0041562",
+     "name": "Fernando Mendoza",
+     "epa": -0.093,
+     "ref": -0.006,
+     "points": -2.6,
+     "starts": 4,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "away": {
      "id": "00-0040676",
      "name": "Cam Ward",
      "epa": -0.102,
@@ -1451,37 +2378,47 @@ window.NFL_WEEK_DATA = {
      "points": 0,
      "starts": 13,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "away": {
-     "id": "00-0039164",
-     "name": "Anthony Richardson",
-     "epa": -0.084,
-     "ref": -0.058,
-     "points": -0.8,
-     "starts": 2,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "points": 0.8
+    "points": -2.6
    },
    "injuries": {
     "home": {
      "list": [
       {
-       "name": "Truman Jones",
+       "name": "Maxx Crosby",
        "pos": "DE",
-       "status": "Out",
-       "played": 12
+       "status": "Questionable",
+       "played": 14
       },
+      {
+       "name": "Trey Zuhn III",
+       "pos": "C",
+       "status": "Questionable",
+       "played": 13
+      },
+      {
+       "name": "Jack Bech",
+       "pos": "WR",
+       "status": "Questionable",
+       "played": 9
+      },
+      {
+       "name": "Darrell Luter Jr.",
+       "pos": "CB",
+       "status": "Questionable",
+       "played": 8
+      }
+     ],
+     "more": 2,
+     "points": 1
+    },
+    "away": {
+     "list": [
       {
        "name": "James Williams Sr.",
        "pos": "LB",
@@ -1499,80 +2436,239 @@ window.NFL_WEEK_DATA = {
        "pos": "G",
        "status": "Injured Reserve",
        "played": 3
+      },
+      {
+       "name": "John Franklin-Myers",
+       "pos": "DE",
+       "status": "Questionable",
+       "played": 13
       }
      ],
      "more": 2,
-     "points": 1.5
+     "points": 1.3
+    }
+   },
+   "weather": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.539,
+     "bar": 0.1024,
+     "price": 130
+    },
+    "away": {
+     "prob": 0.461,
+     "bar": 0.1024,
+     "price": 179
+    }
+   },
+   "board": null,
+   "posted": null,
+   "result": null
+  },
+  {
+   "id": "401873153",
+   "week": 16,
+   "kickoff": "2026-12-27T21:25Z",
+   "timeValid": true,
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/27 - 4:25 PM EST",
+   "score": null,
+   "home": {
+    "id": "12",
+    "abbr": "KC",
+    "name": "Kansas City Chiefs",
+    "short": "Chiefs",
+    "record": "9-5"
+   },
+   "away": {
+    "id": "25",
+    "abbr": "SF",
+    "name": "San Francisco 49ers",
+    "short": "49ers",
+    "record": "13-1"
+   },
+   "venue": {
+    "name": "Arrowhead Stadium",
+    "city": "Kansas City",
+    "state": "MO",
+    "country": "USA",
+    "indoor": false
+   },
+   "neutral": false,
+   "tv": "CBS",
+   "projection": {
+    "model": "nflverse",
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": -1.64,
+    "total": 45.9,
+    "marginSd": 3.74,
+    "home": 22.1,
+    "away": 23.8,
+    "winner": "away",
+    "prob": 0.5453,
+    "probHome": 0.4547,
+    "probAway": 0.5453,
+    "games": {
+     "home": 14,
+     "away": 14
+    },
+    "thin": false,
+    "parts": {
+     "home": 2.15,
+     "rating": -1.26,
+     "epa": -0.74,
+     "qb": -0.86,
+     "rest": -0.61,
+     "injuries": -0.32
+    },
+    "ratings": {
+     "home": 4.37,
+     "away": 5.65
+    },
+    "epa": {
+     "home": 0.095,
+     "away": 0.158
+    },
+    "rest": {
+     "home": 6,
+     "away": 10
+    }
+   },
+   "qb": {
+    "home": {
+     "id": "00-0033873",
+     "name": "Patrick Mahomes",
+     "epa": 0.144,
+     "ref": 0.128,
+     "points": 0.5,
+     "starts": 13,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "away": {
+     "id": "00-0037834",
+     "name": "Brock Purdy",
+     "epa": 0.162,
+     "ref": 0.118,
+     "points": 1.3,
+     "starts": 12,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "points": -0.9
+   },
+   "injuries": {
+    "home": {
+     "list": [
+      {
+       "name": "Felix Anudike-Uzomah",
+       "pos": "DE",
+       "status": "Doubtful",
+       "played": 14
+      },
+      {
+       "name": "Melvin Smith Jr.",
+       "pos": "CB",
+       "status": "Injured Reserve",
+       "played": 4
+      },
+      {
+       "name": "Bryson Eason",
+       "pos": "DT",
+       "status": "Questionable",
+       "played": 10
+      },
+      {
+       "name": "Jaylon Moore",
+       "pos": "OT",
+       "status": "Questionable",
+       "played": 8
+      }
+     ],
+     "more": 0,
+     "points": 1
     },
     "away": {
      "list": [
       {
-       "name": "Drew Ogletree",
-       "pos": "TE",
-       "status": "Out",
+       "name": "De'Zhaun Stribling",
+       "pos": "WR",
+       "status": "Injured Reserve",
+       "played": 1
+      },
+      {
+       "name": "Deommodore Lenoir",
+       "pos": "CB",
+       "status": "Questionable",
        "played": 13
       },
       {
-       "name": "Sauce Gardner",
-       "pos": "CB",
-       "status": "Injured Reserve",
+       "name": "Mike Evans",
+       "pos": "WR",
+       "status": "Questionable",
        "played": 11
       },
       {
-       "name": "Arden Key",
-       "pos": "DE",
-       "status": "Out",
-       "played": 7
-      },
-      {
-       "name": "Will Mallory",
-       "pos": "TE",
-       "status": "Injured Reserve",
-       "played": 3
+       "name": "Deebo Samuel Sr.",
+       "pos": "WR",
+       "status": "Questionable",
+       "played": 10
       }
      ],
-     "more": 2,
-     "points": 1.5
+     "more": 0,
+     "points": 0.6
     }
    },
    "weather": {
-    "mph": 10,
-    "dir": "SW",
-    "temp": 55,
+    "mph": 5,
+    "dir": "WSW",
+    "temp": 45,
     "unit": "F",
     "precip": 0,
     "text": "Sunny",
-    "at": "2026-12-20T12:00:00-06:00",
+    "at": "2026-12-27T15:00:00-06:00",
     "source": "National Weather Service"
    },
-   "leanFrom": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.4547,
+     "bar": 0.1016,
+     "price": 184
+    },
+    "away": {
+     "prob": 0.5453,
+     "bar": 0.1016,
+     "price": 126
+    }
+   },
    "board": null,
    "posted": null,
-   "result": {
-    "home": 20,
-    "away": 14,
-    "winner": "home",
-    "call": "Loss",
-    "gradedAt": "2026-12-20T23:15:21.296Z"
-   }
+   "result": null
   },
   {
-   "id": "401873132",
-   "week": 15,
-   "kickoff": "2026-12-20T18:00Z",
+   "id": "401873154",
+   "week": 16,
+   "kickoff": "2026-12-28T01:20Z",
    "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 10,
-    "away": 16
-   },
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/27 - 8:20 PM EST",
+   "score": null,
    "home": {
-    "id": "34",
-    "abbr": "HOU",
-    "name": "Houston Texans",
-    "short": "Texans",
+    "id": "6",
+    "abbr": "DAL",
+    "name": "Dallas Cowboys",
+    "short": "Cowboys",
     "record": "5-9"
    },
    "away": {
@@ -1583,818 +2679,55 @@ window.NFL_WEEK_DATA = {
     "record": "10-4"
    },
    "venue": {
-    "name": "Reliant Stadium",
-    "city": "Houston",
+    "name": "AT&T Stadium",
+    "city": "Arlington",
     "state": "TX",
     "country": "USA",
     "indoor": true
    },
    "neutral": false,
-   "tv": "CBS",
+   "tv": "NBC",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-20T14:08:18.406Z",
-    "locked": true,
-    "margin": -1.72,
-    "total": 43.6,
-    "marginSd": 3.67,
-    "home": 20.9,
-    "away": 22.6,
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": -5.15,
+    "total": 49,
+    "marginSd": 3.74,
+    "home": 21.9,
+    "away": 27.1,
     "winner": "away",
-    "prob": 0.5474,
-    "probHome": 0.4526,
-    "probAway": 0.5474,
+    "prob": 0.6394,
+    "probHome": 0.3606,
+    "probAway": 0.6394,
     "games": {
-     "home": 13,
-     "away": 13
+     "home": 14,
+     "away": 14
     },
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -3.56,
-     "epa": -0.83,
-     "qb": 2.02,
-     "rest": 0.15,
-     "injuries": -1.65
+     "rating": -6.79,
+     "epa": -0.4,
+     "qb": 0.08,
+     "rest": 0,
+     "injuries": -0.18
     },
     "ratings": {
-     "home": 2.17,
+     "home": -1.11,
      "away": 5.78
     },
     "epa": {
-     "home": 0.018,
+     "home": 0.054,
      "away": 0.089
     },
     "rest": {
      "home": 7,
-     "away": 6
-    }
-   },
-   "qb": {
-    "home": {
-     "id": "00-0039163",
-     "name": "C.J. Stroud",
-     "epa": 0.031,
-     "ref": 0.016,
-     "points": 0.4,
-     "starts": 13,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
-     "id": "00-0033319",
-     "name": "Nick Mullens",
-     "epa": -0.025,
-     "ref": 0.028,
-     "points": -1.6,
-     "starts": 0,
-     "games": 13,
-     "kind": "backup",
-     "replaces": "Trevor Lawrence",
-     "replacesStatus": "Out",
-     "lastStarter": null,
-     "status": null
-    },
-    "points": 2
-   },
-   "injuries": {
-    "home": {
-     "list": [
-      {
-       "name": "Ed Ingram",
-       "pos": "G",
-       "status": "Out",
-       "played": 11
-      },
-      {
-       "name": "Blake Fisher",
-       "pos": "OT",
-       "status": "Injured Reserve",
-       "played": 10
-      },
-      {
-       "name": "Marlin Klein",
-       "pos": "TE",
-       "status": "Out",
-       "played": 9
-      },
-      {
-       "name": "Logan Hall",
-       "pos": "DE",
-       "status": "Questionable",
-       "played": 13
-      }
-     ],
-     "more": 4,
-     "points": 2.2
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Jalen McLeod",
-       "pos": "LB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Kaevon Merriweather",
-       "pos": "S",
-       "status": "Questionable",
-       "played": 7
-      }
-     ],
-     "more": 0,
-     "points": 0.6
-    }
-   },
-   "weather": null,
-   "leanFrom": null,
-   "board": null,
-   "posted": {
-    "id": "29211b6e78-h2h-Jacksonville-Jaguars",
-    "pick": "Jacksonville Jaguars ML",
-    "market": "Moneyline",
-    "marketKey": "h2h",
-    "odds": 177,
-    "book": "BetOnline.ag",
-    "status": "graded",
-    "result": "Win"
-   },
-   "result": {
-    "home": 10,
-    "away": 16,
-    "winner": "away",
-    "call": "Win",
-    "gradedAt": "2026-12-20T23:15:21.296Z"
-   }
-  },
-  {
-   "id": "401873133",
-   "week": 15,
-   "kickoff": "2026-12-20T18:00Z",
-   "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 28,
-    "away": 7
-   },
-   "home": {
-    "id": "9",
-    "abbr": "GB",
-    "name": "Green Bay Packers",
-    "short": "Packers",
-    "record": "8-6"
-   },
-   "away": {
-    "id": "15",
-    "abbr": "MIA",
-    "name": "Miami Dolphins",
-    "short": "Dolphins",
-    "record": "1-13"
-   },
-   "venue": {
-    "name": "Lambeau Field",
-    "city": "Green Bay",
-    "state": "WI",
-    "country": "USA",
-    "indoor": false
-   },
-   "neutral": false,
-   "tv": "Fox",
-   "projection": {
-    "model": "nflverse",
-    "at": "2026-12-20T14:08:18.406Z",
-    "locked": true,
-    "margin": 12.75,
-    "total": 44.5,
-    "marginSd": 3.75,
-    "home": 28.6,
-    "away": 15.9,
-    "winner": "home",
-    "prob": 0.8114,
-    "probHome": 0.8114,
-    "probAway": 0.1886,
-    "games": {
-     "home": 13,
-     "away": 13
-    },
-    "thin": false,
-    "parts": {
-     "home": 2.15,
-     "rating": 6.54,
-     "epa": 1.6,
-     "qb": 3.17,
-     "rest": 0,
-     "injuries": -0.71
-    },
-    "ratings": {
-     "home": 1.2,
-     "away": -5.44
-    },
-    "epa": {
-     "home": 0.038,
-     "away": -0.098
-    },
-    "rest": {
-     "home": 7,
      "away": 7
     }
    },
    "qb": {
     "home": {
-     "id": "00-0036264",
-     "name": "Jordan Love",
-     "epa": 0.114,
-     "ref": 0.104,
-     "points": 0.3,
-     "starts": 13,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
-     "id": "00-0040014",
-     "name": "Kyle McCord",
-     "epa": -0.139,
-     "ref": -0.041,
-     "points": -2.9,
-     "starts": 5,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "points": 3.2
-   },
-   "injuries": {
-    "home": {
-     "list": [
-      {
-       "name": "Tucker Kraft",
-       "pos": "TE",
-       "status": "Injured Reserve",
-       "played": 13
-      },
-      {
-       "name": "Karl Brooks",
-       "pos": "DT",
-       "status": "Injured Reserve",
-       "played": 13
-      },
-      {
-       "name": "Brandon Cisse",
-       "pos": "CB",
-       "status": "Out",
-       "played": 13
-      },
-      {
-       "name": "Josh Whyle",
-       "pos": "TE",
-       "status": "Injured Reserve",
-       "played": 8
-      }
-     ],
-     "more": 3,
-     "points": 2.3
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Chris Johnson",
-       "pos": "CB",
-       "status": "Injured Reserve",
-       "played": 12
-      },
-      {
-       "name": "Dante Trader Jr.",
-       "pos": "S",
-       "status": "Doubtful",
-       "played": 12
-      },
-      {
-       "name": "Chukwuebuka Godrick",
-       "pos": "OT",
-       "status": "Injured Reserve",
-       "played": 6
-      },
-      {
-       "name": "Zayne Anderson",
-       "pos": "S",
-       "status": "Questionable",
-       "played": 13
-      }
-     ],
-     "more": 1,
-     "points": 1.6
-    }
-   },
-   "weather": {
-    "mph": 9,
-    "dir": "WSW",
-    "temp": 38,
-    "unit": "F",
-    "precip": 54,
-    "text": "Chance Light Rain",
-    "at": "2026-12-20T12:00:00-06:00",
-    "source": "National Weather Service"
-   },
-   "leanFrom": null,
-   "board": null,
-   "posted": {
-    "id": "99719df35b-h2h-Miami-Dolphins",
-    "pick": "Miami Dolphins ML",
-    "market": "Moneyline",
-    "marketKey": "h2h",
-    "odds": 810,
-    "book": "FanDuel",
-    "status": "graded",
-    "result": "Loss"
-   },
-   "result": {
-    "home": 28,
-    "away": 7,
-    "winner": "home",
-    "call": "Win",
-    "gradedAt": "2026-12-20T23:15:21.296Z"
-   }
-  },
-  {
-   "id": "401873134",
-   "week": 15,
-   "kickoff": "2026-12-20T18:00Z",
-   "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 20,
-    "away": 32
-   },
-   "home": {
-    "id": "27",
-    "abbr": "TB",
-    "name": "Tampa Bay Buccaneers",
-    "short": "Buccaneers",
-    "record": "5-9"
-   },
-   "away": {
-    "id": "18",
-    "abbr": "NO",
-    "name": "New Orleans Saints",
-    "short": "Saints",
-    "record": "4-10"
-   },
-   "venue": {
-    "name": "Raymond James Stadium",
-    "city": "Tampa",
-    "state": "FL",
-    "country": "USA",
-    "indoor": false
-   },
-   "neutral": false,
-   "tv": "Fox",
-   "projection": {
-    "model": "nflverse",
-    "at": "2026-12-20T14:08:18.406Z",
-    "locked": true,
-    "margin": 9.47,
-    "total": 45.3,
-    "marginSd": 3.73,
-    "home": 27.4,
-    "away": 17.9,
-    "winner": "home",
-    "prob": 0.7438,
-    "probHome": 0.7438,
-    "probAway": 0.2562,
-    "games": {
-     "home": 13,
-     "away": 13
-    },
-    "thin": false,
-    "parts": {
-     "home": 2.15,
-     "rating": 4.24,
-     "epa": 0.28,
-     "qb": 2.55,
-     "rest": 0,
-     "injuries": 0.25
-    },
-    "ratings": {
-     "home": 0.14,
-     "away": -4.17
-    },
-    "epa": {
-     "home": -0.027,
-     "away": -0.051
-    },
-    "rest": {
-     "home": 7,
-     "away": 7
-    }
-   },
-   "qb": {
-    "home": {
-     "id": "00-0034855",
-     "name": "Baker Mayfield",
-     "epa": 0.026,
-     "ref": 0.005,
-     "points": 0.6,
-     "starts": 10,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
-     "id": "00-0039376",
-     "name": "Spencer Rattler",
-     "epa": -0.121,
-     "ref": -0.055,
-     "points": -1.9,
-     "starts": 2,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "points": 2.5
-   },
-   "injuries": {
-    "home": {
-     "list": [
-      {
-       "name": "Bucky Irving",
-       "pos": "RB",
-       "status": "Out",
-       "played": 13
-      },
-      {
-       "name": "Justin Skule",
-       "pos": "OT",
-       "status": "Out",
-       "played": 11
-      },
-      {
-       "name": "Antoine Winfield Jr.",
-       "pos": "S",
-       "status": "Out",
-       "played": 6
-      },
-      {
-       "name": "Alex Anzalone",
-       "pos": "LB",
-       "status": "Questionable",
-       "played": 13
-      }
-     ],
-     "more": 0,
-     "points": 1.4
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Pete Werner",
-       "pos": "LB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Barion Brown",
-       "pos": "WR",
-       "status": "Out",
-       "played": 11
-      },
-      {
-       "name": "Martin Emerson Jr.",
-       "pos": "CB",
-       "status": "Out",
-       "played": 9
-      },
-      {
-       "name": "Isaiah Stalbird",
-       "pos": "LB",
-       "status": "Questionable",
-       "played": 12
-      }
-     ],
-     "more": 1,
-     "points": 1.7
-    }
-   },
-   "weather": {
-    "mph": 6,
-    "dir": "NE",
-    "temp": 64,
-    "unit": "F",
-    "precip": 0,
-    "text": "Partly Sunny",
-    "at": "2026-12-20T13:00:00-05:00",
-    "source": "National Weather Service"
-   },
-   "leanFrom": null,
-   "board": null,
-   "posted": null,
-   "result": {
-    "home": 20,
-    "away": 32,
-    "winner": "away",
-    "call": "Loss",
-    "gradedAt": "2026-12-20T23:15:21.296Z"
-   }
-  },
-  {
-   "id": "401873135",
-   "week": 15,
-   "kickoff": "2026-12-20T21:05Z",
-   "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 14,
-    "away": 35
-   },
-   "home": {
-    "id": "22",
-    "abbr": "ARI",
-    "name": "Arizona Cardinals",
-    "short": "Cardinals",
-    "record": "4-10"
-   },
-   "away": {
-    "id": "20",
-    "abbr": "NYJ",
-    "name": "New York Jets",
-    "short": "Jets",
-    "record": "5-9"
-   },
-   "venue": {
-    "name": "State Farm Stadium",
-    "city": "Glendale",
-    "state": "AZ",
-    "country": "USA",
-    "indoor": true
-   },
-   "neutral": false,
-   "tv": "Fox",
-   "projection": {
-    "model": "nflverse",
-    "at": "2026-12-20T20:32:01.295Z",
-    "locked": true,
-    "margin": -1.28,
-    "total": 46.2,
-    "marginSd": 3.76,
-    "home": 22.4,
-    "away": 23.7,
-    "winner": "away",
-    "prob": 0.5353,
-    "probHome": 0.4647,
-    "probAway": 0.5353,
-    "games": {
-     "home": 13,
-     "away": 13
-    },
-    "thin": false,
-    "parts": {
-     "home": 2.15,
-     "rating": -1.27,
-     "epa": -0.32,
-     "qb": -2.74,
-     "rest": 1.06,
-     "injuries": -0.15
-    },
-    "ratings": {
-     "home": -5.43,
-     "away": -4.15
-    },
-    "epa": {
-     "home": -0.069,
-     "away": -0.042
-    },
-    "rest": {
-     "home": 14,
-     "away": 7
-    }
-   },
-   "qb": {
-    "home": {
-     "id": "00-0039577",
-     "name": "Kedon Slovis",
-     "epa": -0.094,
-     "ref": -0.04,
-     "points": -1.6,
-     "starts": 1,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
-     "id": "00-0030565",
-     "name": "Geno Smith",
-     "epa": -0.015,
-     "ref": -0.055,
-     "points": 1.2,
-     "starts": 13,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "points": -2.7
-   },
-   "injuries": {
-    "home": {
-     "list": [
-      {
-       "name": "Hayden Conner",
-       "pos": "G",
-       "status": "Out",
-       "played": 13
-      },
-      {
-       "name": "Teagan Quitoriano",
-       "pos": "TE",
-       "status": "Out",
-       "played": 9
-      },
-      {
-       "name": "Wydett Williams Jr.",
-       "pos": "S",
-       "status": "Out",
-       "played": 8
-      },
-      {
-       "name": "Jeremiyah Love",
-       "pos": "RB",
-       "status": "Injured Reserve",
-       "played": 6
-      }
-     ],
-     "more": 2,
-     "points": 1.6
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Jaden Keller",
-       "pos": "LB",
-       "status": "Out",
-       "played": 10
-      },
-      {
-       "name": "Jelani Woods",
-       "pos": "TE",
-       "status": "Out",
-       "played": 9
-      },
-      {
-       "name": "Jack Heflin",
-       "pos": "DT",
-       "status": "Out",
-       "played": 8
-      },
-      {
-       "name": "Trevin Wallace",
-       "pos": "LB",
-       "status": "Out",
-       "played": 6
-      }
-     ],
-     "more": 1,
-     "points": 1.5
-    }
-   },
-   "weather": null,
-   "leanFrom": null,
-   "board": null,
-   "posted": {
-    "id": "d8cd12e768-h2h-Arizona-Cardinals",
-    "pick": "Arizona Cardinals ML",
-    "market": "Moneyline",
-    "marketKey": "h2h",
-    "odds": 210,
-    "book": "FanDuel",
-    "status": "graded",
-    "result": "Loss"
-   },
-   "result": {
-    "home": 14,
-    "away": 35,
-    "winner": "away",
-    "call": "Win",
-    "gradedAt": "2026-12-21T04:46:49.118Z"
-   }
-  },
-  {
-   "id": "401873136",
-   "week": 15,
-   "kickoff": "2026-12-20T21:25Z",
-   "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 30,
-    "away": 23
-   },
-   "home": {
-    "id": "14",
-    "abbr": "LAR",
-    "name": "Los Angeles Rams",
-    "short": "Rams",
-    "record": "8-6"
-   },
-   "away": {
-    "id": "6",
-    "abbr": "DAL",
-    "name": "Dallas Cowboys",
-    "short": "Cowboys",
-    "record": "5-9"
-   },
-   "venue": {
-    "name": "SoFi Stadium",
-    "city": "Inglewood",
-    "state": "CA",
-    "country": "USA",
-    "indoor": false
-   },
-   "neutral": false,
-   "tv": "CBS",
-   "projection": {
-    "model": "nflverse",
-    "at": "2026-12-20T20:32:01.295Z",
-    "locked": true,
-    "margin": 5.73,
-    "total": 49.3,
-    "marginSd": 3.74,
-    "home": 27.5,
-    "away": 21.8,
-    "winner": "home",
-    "prob": 0.6543,
-    "probHome": 0.6543,
-    "probAway": 0.3457,
-    "games": {
-     "home": 13,
-     "away": 13
-    },
-    "thin": false,
-    "parts": {
-     "home": 2.15,
-     "rating": 4.8,
-     "epa": 0.16,
-     "qb": -0.08,
-     "rest": -0.91,
-     "injuries": -0.38
-    },
-    "ratings": {
-     "home": 3.76,
-     "away": -1.11
-    },
-    "epa": {
-     "home": 0.068,
-     "away": 0.054
-    },
-    "rest": {
-     "home": 7,
-     "away": 13
-    }
-   },
-   "qb": {
-    "home": {
-     "id": "00-0026498",
-     "name": "Matthew Stafford",
-     "epa": 0.093,
-     "ref": 0.093,
-     "points": 0,
-     "starts": 13,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
      "id": "00-0033077",
      "name": "Dak Prescott",
      "epa": 0.102,
@@ -2402,46 +2735,30 @@ window.NFL_WEEK_DATA = {
      "points": 0.1,
      "starts": 13,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": -0.1
+    "away": {
+     "id": "00-0036971",
+     "name": "Trevor Lawrence",
+     "epa": 0.028,
+     "ref": 0.028,
+     "points": 0,
+     "starts": 13,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": "Questionable"
+    },
+    "points": 0.1
    },
    "injuries": {
     "home": {
-     "list": [
-      {
-       "name": "Warren McClendon Jr.",
-       "pos": "OT",
-       "status": "Injured Reserve",
-       "played": 13
-      },
-      {
-       "name": "Omar Speights",
-       "pos": "LB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Josh Wallace",
-       "pos": "CB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Maximus Pulley",
-       "pos": "S",
-       "status": "Out",
-       "played": 9
-      }
-     ],
-     "more": 5,
-     "points": 2.8
-    },
-    "away": {
      "list": [
       {
        "name": "T.J. Bass",
@@ -2456,297 +2773,142 @@ window.NFL_WEEK_DATA = {
        "played": 12
       },
       {
-       "name": "Justin Barron",
-       "pos": "LB",
-       "status": "Out",
-       "played": 12
-      },
-      {
-       "name": "Alijah Clark",
-       "pos": "S",
-       "status": "Out",
-       "played": 12
-      }
-     ],
-     "more": 2,
-     "points": 2.5
-    }
-   },
-   "weather": null,
-   "leanFrom": null,
-   "board": null,
-   "posted": null,
-   "result": {
-    "home": 30,
-    "away": 23,
-    "winner": "home",
-    "call": "Win",
-    "gradedAt": "2026-12-21T04:46:49.118Z"
-   }
-  },
-  {
-   "id": "401873137",
-   "week": 15,
-   "kickoff": "2026-12-20T21:25Z",
-   "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 30,
-    "away": 31
-   },
-   "home": {
-    "id": "13",
-    "abbr": "LV",
-    "name": "Las Vegas Raiders",
-    "short": "Raiders",
-    "record": "5-9"
-   },
-   "away": {
-    "id": "7",
-    "abbr": "DEN",
-    "name": "Denver Broncos",
-    "short": "Broncos",
-    "record": "11-3"
-   },
-   "venue": {
-    "name": "Allegiant Stadium",
-    "city": "Las Vegas",
-    "state": "NV",
-    "country": "USA",
-    "indoor": true
-   },
-   "neutral": false,
-   "tv": "CBS",
-   "projection": {
-    "model": "nflverse",
-    "at": "2026-12-20T20:32:01.295Z",
-    "locked": true,
-    "margin": -8.54,
-    "total": 48,
-    "marginSd": 3.67,
-    "home": 19.7,
-    "away": 28.3,
-    "winner": "away",
-    "prob": 0.7227,
-    "probHome": 0.2773,
-    "probAway": 0.7227,
-    "games": {
-     "home": 13,
-     "away": 13
-    },
-    "thin": false,
-    "parts": {
-     "home": 2.15,
-     "rating": -7.02,
-     "epa": -0.7,
-     "qb": -2.61,
-     "rest": 0,
-     "injuries": -0.35
-    },
-    "ratings": {
-     "home": -4.52,
-     "away": 2.61
-    },
-    "epa": {
-     "home": -0.054,
-     "away": 0.005
-    },
-    "rest": {
-     "home": 7,
-     "away": 7
-    }
-   },
-   "qb": {
-    "home": {
-     "id": "00-0041562",
-     "name": "Fernando Mendoza",
-     "epa": -0.093,
-     "ref": -0.006,
-     "points": -2.6,
-     "starts": 4,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
-     "id": "00-0039732",
-     "name": "Bo Nix",
-     "epa": 0.021,
-     "ref": 0.021,
-     "points": 0,
-     "starts": 13,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "points": -2.6
-   },
-   "injuries": {
-    "home": {
-     "list": [
-      {
-       "name": "Jack Bech",
-       "pos": "WR",
-       "status": "Out",
-       "played": 9
-      },
-      {
-       "name": "Darrell Luter Jr.",
+       "name": "Shavon Revel Jr.",
        "pos": "CB",
-       "status": "Out",
-       "played": 8
+       "status": "Questionable",
+       "played": 13
       },
       {
-       "name": "JJ Pegues",
-       "pos": "DT",
-       "status": "Out",
-       "played": 6
-      },
-      {
-       "name": "Carter Runyon",
-       "pos": "TE",
-       "status": "Out",
-       "played": 3
+       "name": "Cobie Durant",
+       "pos": "CB",
+       "status": "Questionable",
+       "played": 10
       }
      ],
      "more": 1,
-     "points": 1
+     "points": 1.4
     },
     "away": {
      "list": [
       {
-       "name": "Jonathon Cooper",
+       "name": "Cole Van Lanen",
+       "pos": "OT",
+       "status": "Out",
+       "played": 14
+      },
+      {
+       "name": "LeQuint Allen Jr.",
+       "pos": "RB",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Jalen McLeod",
        "pos": "LB",
-       "status": "Out",
-       "played": 7
+       "status": "Questionable",
+       "played": 12
       },
       {
-       "name": "Lil'Jordan Humphrey",
-       "pos": "WR",
-       "status": "Out",
-       "played": 6
-      },
-      {
-       "name": "Taylor Rapp",
-       "pos": "S",
-       "status": "Out",
-       "played": 5
+       "name": "Daniel Faalele",
+       "pos": "G",
+       "status": "Questionable",
+       "played": 9
       }
      ],
-     "more": 0,
-     "points": 0.7
+     "more": 1,
+     "points": 1.3
     }
    },
    "weather": null,
-   "leanFrom": null,
+   "leanFrom": {
+    "home": {
+     "prob": 0.3606,
+     "bar": 0.096,
+     "price": 278
+    },
+    "away": {
+     "prob": 0.6394,
+     "bar": 0.0959,
+     "price": -119
+    }
+   },
    "board": null,
    "posted": null,
-   "result": {
-    "home": 30,
-    "away": 31,
-    "winner": "away",
-    "call": "Win",
-    "gradedAt": "2026-12-21T04:46:49.118Z"
-   }
+   "result": null
   },
   {
-   "id": "401873138",
-   "week": 15,
-   "kickoff": "2026-12-21T01:20Z",
+   "id": "401873155",
+   "week": 16,
+   "kickoff": "2026-12-29T01:15Z",
    "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 24,
-    "away": 27
-   },
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "12/28 - 8:15 PM EST",
+   "score": null,
    "home": {
-    "id": "16",
-    "abbr": "MIN",
-    "name": "Minnesota Vikings",
-    "short": "Vikings",
-    "record": "10-4"
-   },
-   "away": {
     "id": "8",
     "abbr": "DET",
     "name": "Detroit Lions",
     "short": "Lions",
     "record": "11-3"
    },
+   "away": {
+    "id": "19",
+    "abbr": "NYG",
+    "name": "New York Giants",
+    "short": "Giants",
+    "record": "8-5-1"
+   },
    "venue": {
-    "name": "U.S. Bank Stadium",
-    "city": "Minneapolis",
-    "state": "MN",
+    "name": "Ford Field",
+    "city": "Detroit",
+    "state": "MI",
     "country": "USA",
     "indoor": true
    },
    "neutral": false,
-   "tv": "NBC",
+   "tv": "ESPN, ABC",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-20T20:32:01.295Z",
-    "locked": true,
-    "margin": 3.85,
-    "total": 44.1,
-    "marginSd": 3.66,
-    "home": 24,
-    "away": 20.1,
+    "at": "2026-12-22T14:07:20.564Z",
+    "locked": false,
+    "margin": 9.05,
+    "total": 48,
+    "marginSd": 3.76,
+    "home": 28.5,
+    "away": 19.5,
     "winner": "home",
-    "prob": 0.6051,
-    "probHome": 0.6051,
-    "probAway": 0.3949,
+    "prob": 0.7344,
+    "probHome": 0.7344,
+    "probAway": 0.2656,
     "games": {
-     "home": 13,
-     "away": 13
+     "home": 14,
+     "away": 14
     },
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -0.99,
-     "epa": -1.38,
-     "qb": 2.17,
-     "rest": 0.46,
-     "injuries": 1.44
+     "rating": 5.55,
+     "epa": 1.16,
+     "qb": 1.12,
+     "rest": 0,
+     "injuries": -0.93
     },
     "ratings": {
-     "home": 2.67,
-     "away": 3.68
+     "home": 3.68,
+     "away": -1.96
     },
     "epa": {
-     "home": -0.041,
-     "away": 0.076
+     "home": 0.076,
+     "away": -0.022
     },
     "rest": {
-     "home": 10,
-     "away": 7
+     "home": 8,
+     "away": 8
     }
    },
    "qb": {
     "home": {
-     "id": "00-0029604",
-     "name": "Kirk Cousins",
-     "epa": 0.051,
-     "ref": -0.023,
-     "points": 2.2,
-     "starts": 5,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
-    },
-    "away": {
      "id": "00-0033106",
      "name": "Jared Goff",
      "epa": 0.125,
@@ -2754,53 +2916,31 @@ window.NFL_WEEK_DATA = {
      "points": 0,
      "starts": 13,
      "games": 13,
-     "kind": "starter",
+     "kind": "assumed",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": 2.2
+    "away": {
+     "id": "00-0039923",
+     "name": "J.J. McCarthy",
+     "epa": -0.082,
+     "ref": -0.045,
+     "points": -1.1,
+     "starts": 7,
+     "games": 13,
+     "kind": "assumed",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": null,
+     "status": null
+    },
+    "points": 1.1
    },
    "injuries": {
     "home": {
      "list": [
-      {
-       "name": "Gavin Bartholomew",
-       "pos": "TE",
-       "status": "Injured Reserve",
-       "played": 13
-      },
-      {
-       "name": "Andrew Van Ginkel",
-       "pos": "LB",
-       "status": "Injured Reserve",
-       "played": 12
-      },
-      {
-       "name": "Josh Oliver",
-       "pos": "TE",
-       "status": "Injured Reserve",
-       "played": 3
-      },
-      {
-       "name": "T.J. Hockenson",
-       "pos": "TE",
-       "status": "Questionable",
-       "played": 12
-      }
-     ],
-     "more": 0,
-     "points": 1.3
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Sione Vaki",
-       "pos": "RB",
-       "status": "Out",
-       "played": 13
-      },
       {
        "name": "Blake Miller",
        "pos": "OT",
@@ -2814,215 +2954,68 @@ window.NFL_WEEK_DATA = {
        "played": 12
       },
       {
-       "name": "Tyler Lacy",
-       "pos": "DT",
+       "name": "Joe Bachie",
+       "pos": "LB",
+       "status": "Injured Reserve",
+       "played": 7
+      },
+      {
+       "name": "Devin Cochran",
+       "pos": "OT",
        "status": "Out",
-       "played": 12
+       "played": 2
       }
      ],
-     "more": 6,
-     "points": 2.8
+     "more": 8,
+     "points": 2.4
+    },
+    "away": {
+     "list": [
+      {
+       "name": "Bryan Hudson",
+       "pos": "C",
+       "status": "Injured Reserve",
+       "played": 13
+      },
+      {
+       "name": "Chauncey Golston",
+       "pos": "DE",
+       "status": "Injured Reserve",
+       "played": 4
+      },
+      {
+       "name": "Jon Runyan",
+       "pos": "G",
+       "status": "Questionable",
+       "played": 14
+      },
+      {
+       "name": "Darnell Mooney",
+       "pos": "WR",
+       "status": "Questionable",
+       "played": 13
+      }
+     ],
+     "more": 2,
+     "points": 1.5
     }
    },
    "weather": null,
-   "leanFrom": null,
-   "board": null,
-   "posted": null,
-   "result": {
-    "home": 24,
-    "away": 27,
-    "winner": "away",
-    "call": "Loss",
-    "gradedAt": "2026-12-21T04:46:49.118Z"
-   }
-  },
-  {
-   "id": "401873139",
-   "week": 15,
-   "kickoff": "2026-12-22T01:15Z",
-   "timeValid": true,
-   "state": "post",
-   "status": "STATUS_FINAL",
-   "detail": "Final",
-   "score": {
-    "home": 20,
-    "away": 23
-   },
-   "home": {
-    "id": "12",
-    "abbr": "KC",
-    "name": "Kansas City Chiefs",
-    "short": "Chiefs",
-    "record": "9-4"
-   },
-   "away": {
-    "id": "17",
-    "abbr": "NE",
-    "name": "New England Patriots",
-    "short": "Patriots",
-    "record": "7-6"
-   },
-   "venue": {
-    "name": "Arrowhead Stadium",
-    "city": "Kansas City",
-    "state": "MO",
-    "country": "USA",
-    "indoor": false
-   },
-   "neutral": false,
-   "tv": "ESPN, ABC",
-   "projection": {
-    "model": "nflverse",
-    "at": "2026-12-21T20:32:30.949Z",
-    "locked": true,
-    "margin": 10.83,
-    "total": 42.2,
-    "marginSd": 3.75,
-    "home": 26.5,
-    "away": 15.7,
-    "winner": "home",
-    "prob": 0.7732,
-    "probHome": 0.7732,
-    "probAway": 0.2268,
-    "games": {
-     "home": 13,
-     "away": 13
-    },
-    "thin": false,
-    "parts": {
-     "home": 2.15,
-     "rating": 2.68,
-     "epa": 0.88,
-     "qb": 5.43,
-     "rest": -0.46,
-     "injuries": 0.15
-    },
-    "ratings": {
-     "home": 4.37,
-     "away": 1.65
-    },
-    "epa": {
-     "home": 0.095,
-     "away": 0.021
-    },
-    "rest": {
-     "home": 8,
-     "away": 11
-    }
-   },
-   "qb": {
+   "leanFrom": {
     "home": {
-     "id": "00-0033873",
-     "name": "Patrick Mahomes",
-     "epa": 0.144,
-     "ref": 0.128,
-     "points": 0.5,
-     "starts": 13,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": null
+     "prob": 0.7344,
+     "bar": 0.0847,
+     "price": -185
     },
     "away": {
-     "id": "00-0038476",
-     "name": "Tommy DeVito",
-     "epa": -0.131,
-     "ref": 0.037,
-     "points": -5,
-     "starts": 2,
-     "games": 13,
-     "kind": "starter",
-     "replaces": null,
-     "replacesStatus": null,
-     "lastStarter": null,
-     "status": "Questionable"
-    },
-    "points": 5.4
-   },
-   "injuries": {
-    "home": {
-     "list": [
-      {
-       "name": "L'Jarius Sneed",
-       "pos": "CB",
-       "status": "Injured Reserve",
-       "played": 6
-      },
-      {
-       "name": "Melvin Smith Jr.",
-       "pos": "CB",
-       "status": "Injured Reserve",
-       "played": 4
-      },
-      {
-       "name": "Jeffrey Bassa",
-       "pos": "LB",
-       "status": "Questionable",
-       "played": 13
-      },
-      {
-       "name": "Bryson Eason",
-       "pos": "DT",
-       "status": "Questionable",
-       "played": 10
-      }
-     ],
-     "more": 1,
-     "points": 1
-    },
-    "away": {
-     "list": [
-      {
-       "name": "Caleb Lomu",
-       "pos": "OT",
-       "status": "Out",
-       "played": 13
-      },
-      {
-       "name": "TreVeyon Henderson",
-       "pos": "RB",
-       "status": "Injured Reserve",
-       "played": 6
-      },
-      {
-       "name": "A.J. Brown",
-       "pos": "WR",
-       "status": "Injured Reserve",
-       "played": 4
-      },
-      {
-       "name": "DeMario Douglas",
-       "pos": "WR",
-       "status": "Questionable",
-       "played": 13
-      }
-     ],
-     "more": 0,
-     "points": 1.1
+     "prob": 0.2656,
+     "bar": 0.0847,
+     "price": 453
     }
    },
-   "weather": {
-    "mph": 20,
-    "dir": "S",
-    "temp": 56,
-    "unit": "F",
-    "precip": 0,
-    "text": "Mostly Cloudy",
-    "at": "2026-12-21T19:00:00-06:00",
-    "source": "National Weather Service"
-   },
-   "leanFrom": null,
    "board": null,
    "posted": null,
-   "result": {
-    "home": 20,
-    "away": 23,
-    "winner": "away",
-    "call": "Loss",
-    "gradedAt": "2026-12-22T06:01:31.558Z"
-   }
+   "result": null
   }
  ]
 };

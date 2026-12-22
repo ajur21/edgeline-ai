@@ -13,24 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:230a356290-h2h-Hull-City@edgeline
-DTSTAMP:20261122T203638Z
-DTSTART:20261122T140000Z
-DTEND:20261122T170000Z
-SUMMARY:Hull City ML +560 at BetOnline.ag · Won +5.60u
-DESCRIPTION:Soccer · Hull City vs. Brighton and Hove Albion · Sun Nov 22\
- , 9:00 AM ET\nMoneyline: Hull City ML at +560 (BetOnline.ag). Won +5.60u.\
- nFinal: 0-2\nClosing line value: -0.5 pts (closed +550\, DraftKings close 
- (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-
- ai/performance.html
-LOCATION:The MKM Stadium\, Hull
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261122T203638Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:403a887013-h2h-Arizona-Cardinals@edgeline
 DTSTAMP:20261122T205801Z
 DTSTART:20261122T180000Z
@@ -2701,7 +2683,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:afc1846227-totals-Under@edgeline
-DTSTAMP:20261221T203056Z
+DTSTAMP:20261222T140647Z
 DTSTART:20261223T001000Z
 DTEND:20261223T031000Z
 SUMMARY:Under 6.5 +108 at BetOnline.ag · Low
@@ -2716,16 +2698,19 @@ DESCRIPTION:NHL · Buffalo Sabres @ Pittsburgh Penguins · Tue Dec 22\, 7:1
  books' prices\; for reference the market makes it 47.0%.\nWhat supports it
  :\n- Combined scoring 6.5 a game in Pittsburgh Penguins's games\, 6.5 in B
  uffalo Sabres's (league average 6.3).\n- Projected total 6.4 against 6.5.\
- n- Scorers out: Rickard Rakell (RW)\, upper body\; Blake Lizotte (C)\, low
- er body\; Owen Pickering (D)\, shoulder and 8 more. Fewer healthy scorers 
- leans under.\nVerdict: The game data lines up behind this side at this pri
- ce.\nPrices: BetOnline.ag +108\, Caesars +106\, DraftKings +105\, BetMGM +
- 105\, theScore Bet +105 and 4 more.\nFull breakdown: https://ajur21.github
- .io/edgeline-ai/picks.html#afc1846227-totals-Under
+ n- A better price is available now: +110 at PointsBet.\n- Scorers out: Ric
+ kard Rakell (RW)\, upper body\; Blake Lizotte (C)\, lower body\; Owen Pick
+ ering (D)\, shoulder and 6 more. Fewer healthy scorers leans under.\nWhat 
+ could go wrong:\n- At current prices our edge is 2.6 points\, under its ba
+ r of 3.0 points\; the pick stays posted and is graded at the price it was 
+ posted at.\nVerdict: The game data lines up behind this side at this price
+ .\nPrices: PointsBet +110\, BetOnline.ag +108\, Caesars +106\, DraftKings 
+ +105\, BetMGM +105 and 6 more.\nFull breakdown: https://ajur21.github.io/e
+ dgeline-ai/picks.html#afc1846227-totals-Under
 LOCATION:PPG Paints Arena\, Pittsburgh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#afc1846227-totals-Under
 CATEGORIES:NHL
-LAST-MODIFIED:20261221T203056Z
+LAST-MODIFIED:20261222T140647Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2736,7 +2721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ef50e8971b-h2h-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261221T203056Z
+DTSTAMP:20261222T140647Z
 DTSTART:20261223T001100Z
 DTEND:20261223T031100Z
 SUMMARY:Columbus Blue Jackets ML +142 at FanDuel · Medium
@@ -2753,20 +2738,23 @@ DESCRIPTION:NHL · Montréal Canadiens @ Columbus Blue Jackets · Tue Dec 2
  pports it:\n- Home edge +0.2 for Columbus Blue Jackets.\n- Columbus Blue J
  ackets are rested (3 days).\n- Montréal Canadiens without Kaiden Guhle (D
  )\, Chris Kreider (LW) (+0.2).\n- Projected margin +0.05 for Columbus Blue
-  Jackets.\nWhat could go wrong:\n- Columbus Blue Jackets rate -0.3 a game 
- over 34 (16-18)\, Montréal Canadiens +0.1 over 37 (18-19)\; last season 0
-  and +0.3 a game.\n- Columbus Blue Jackets trending: last five -1.6 vs -0.
- 5 on the season.\n- Montréal Canadiens trending: last five +1 vs -0.1 on 
- the season.\n- Montréal Canadiens are rested (3 days).\nVerdict: The game
-  data lines up behind this side at this price.\nPrices: FanDuel +142\, Bet
- MGM +140\, theScore Bet +140\, ESPN BET +140\, BetRivers +138 and 2 more.\
- nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ef50e8971
- b-h2h-Columbus-Blue-Jackets
+  Jackets.\n- A better price is available now: +145 at ESPN BET.\nWhat coul
+ d go wrong:\n- Columbus Blue Jackets rate -0.3 a game over 34 (16-18)\, Mo
+ ntréal Canadiens +0.1 over 37 (18-19)\; last season 0 and +0.3 a game.\n-
+  Columbus Blue Jackets trending: last five -1.6 vs -0.5 on the season.\n- 
+ Montréal Canadiens trending: last five +1 vs -0.1 on the season.\n- Montr
+ éal Canadiens are rested (3 days).\n- At current prices our edge is 5.8 p
+ oints\, under its bar of 6.4 points\; the pick stays posted and is graded 
+ at the price it was posted at.\nVerdict: The game data lines up behind thi
+ s side at this price.\nPrices: ESPN BET +145\, Bovada +145\, BetMGM +140\,
+  theScore Bet +140\, BetRivers +138 and 4 more.\nFull breakdown: https://a
+ jur21.github.io/edgeline-ai/picks.html#ef50e8971b-h2h-Columbus-Blue-Jacket
+ s
 LOCATION:Nationwide Arena\, Columbus
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ef50e8971b-h2h-Columbus
  -Blue-Jackets
 CATEGORIES:NHL
-LAST-MODIFIED:20261221T203056Z
+LAST-MODIFIED:20261222T140647Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2777,7 +2765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a535413087-h2h-St-Louis-Blues@edgeline
-DTSTAMP:20261221T203056Z
+DTSTAMP:20261222T140647Z
 DTSTART:20261223T001200Z
 DTEND:20261223T031200Z
 SUMMARY:St Louis Blues ML +210 at BetRivers · High
@@ -2799,14 +2787,14 @@ DESCRIPTION:NHL · St Louis Blues @ Tampa Bay Lightning · Tue Dec 22\, 7:1
  Blues -0.1 over 37 (19-18)\; last season +0.7 and -0.3 a game.\n- St Louis
   Blues trending: last five -1 vs +0.1 on the season.\n- Home edge +0.2 for
   Tampa Bay Lightning.\nVerdict: The game data lines up behind this side at
-  this price.\nPrices: BetRivers +210\, FanDuel +202\, theScore Bet +200\, 
- ESPN BET +200\, BetMGM +195 and 3 more.\nFull breakdown: https://ajur21.gi
- thub.io/edgeline-ai/picks.html#a535413087-h2h-St-Louis-Blues
+  this price.\nPrices: BetRivers +210\, DraftKings +200\, theScore Bet +200
+ \, BetMGM +195\, BetOnline.ag +195 and 5 more.\nFull breakdown: https://aj
+ ur21.github.io/edgeline-ai/picks.html#a535413087-h2h-St-Louis-Blues
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a535413087-h2h-St-Louis
  -Blues
 CATEGORIES:NHL
-LAST-MODIFIED:20261221T203056Z
+LAST-MODIFIED:20261222T140647Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2817,7 +2805,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ce4a9543-totals-Over@edgeline
-DTSTAMP:20261221T203056Z
+DTSTAMP:20261222T140647Z
 DTSTART:20261223T011000Z
 DTEND:20261223T041000Z
 SUMMARY:Over 5.5 -110 at FanDuel · Low
@@ -2832,16 +2820,18 @@ DESCRIPTION:NHL · Calgary Flames @ Dallas Stars · Tue Dec 22\, 8:10 PM ET
  r reference the market makes it 51.0%.\nWhat supports it:\n- Combined scor
  ing 5.8 a game in Dallas Stars's games\, 6.1 in Calgary Flames's (league a
  verage 6.3).\n- Projected total 6.2 against 5.5.\nWhat could go wrong:\n- 
- Scorers out: Mikko Rantanen (RW)\, hand\; Tyler Seguin (C)\, lower body\; 
- Radek Faksa (C)\, lower body and 3 more. Fewer healthy scorers leans under
- .\nVerdict: The game data lines up behind this side at this price.\nPrices
- : FanDuel -110\, Caesars -113\, DraftKings -115\, BetMGM -115\, BetRivers 
- -115 and 4 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pic
- ks.html#e9ce4a9543-totals-Over
+ At current prices our edge is 2.9 points\, under its bar of 3.0 points\; t
+ he pick stays posted and is graded at the price it was posted at.\n- Score
+ rs out: Mikko Rantanen (RW)\, hand\; Tyler Seguin (C)\, lower body\; Radek
+  Faksa (C)\, lower body and 3 more. Fewer healthy scorers leans under.\nVe
+ rdict: The game data lines up behind this side at this price.\nPrices: Cae
+ sars -113\, DraftKings -115\, BetRivers -115\, theScore Bet -115\, ESPN BE
+ T -115 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/p
+ icks.html#e9ce4a9543-totals-Over
 LOCATION:American Airlines Center\, Dallas
 URL:https://ajur21.github.io/edgeline-ai/picks.html#e9ce4a9543-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261221T203056Z
+LAST-MODIFIED:20261222T140647Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2852,7 +2842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:98ab16981c-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261221T203056Z
+DTSTAMP:20261222T140647Z
 DTSTART:20261223T024000Z
 DTEND:20261223T054000Z
 SUMMARY:Seattle Kraken ML +107 at BetOnline.ag · High
@@ -2871,18 +2861,19 @@ DESCRIPTION:NHL · San Jose Sharks @ Seattle Kraken · Tue Dec 22\, 9:40 PM
   trending: last five +0.4 vs -0.2 on the season.\n- Home edge +0.2 for Sea
  ttle Kraken.\n- San Jose Sharks without Yaroslav Askarov (G)\, Igor Cherny
  shov (LW)\, Quentin Musty (LW) (+0.4).\n- Projected margin +0.7 for Seattl
- e Kraken.\nWhat could go wrong:\n- San Jose Sharks trending: last five +1 
- vs -0.9 on the season.\n- San Jose Sharks are rested (3 days).\n- Seattle 
- Kraken without Mackie Samoskevich (RW)\, Berkly Catton (C) (-0.2).\nVerdic
- t: The game data lines up behind this side at this price.\nPrices: BetOnli
- ne.ag +107\, BetMGM +105\, theScore Bet +105\, ESPN BET +105\, FanDuel +10
- 4 and 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.
- html#98ab16981c-h2h-Seattle-Kraken
+ e Kraken.\n- A better price is now available: +110 at BetOnline.ag.\n- A b
+ etter price is available now: +110 at ESPN BET.\nWhat could go wrong:\n- S
+ an Jose Sharks trending: last five +1 vs -0.9 on the season.\n- San Jose S
+ harks are rested (3 days).\n- Seattle Kraken without Mackie Samoskevich (R
+ W)\, Berkly Catton (C) (-0.2).\nVerdict: The game data lines up behind thi
+ s side at this price.\nPrices: ESPN BET +110\, BetOnline.ag +107\, Bovada 
+ +107\, BetMGM +105\, theScore Bet +105 and 5 more.\nFull breakdown: https:
+ //ajur21.github.io/edgeline-ai/picks.html#98ab16981c-h2h-Seattle-Kraken
 LOCATION:Climate Pledge Arena\, Seattle
 URL:https://ajur21.github.io/edgeline-ai/picks.html#98ab16981c-h2h-Seattle-
  Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261221T203056Z
+LAST-MODIFIED:20261222T140647Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
