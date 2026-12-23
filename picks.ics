@@ -2573,6 +2573,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:slate-2026-12-23@edgeline
+DTSTAMP:20261223T141646Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:No lean tonight: 36 sides priced in 6 games\, none clears its bar
+DESCRIPTION:Every main-line side was given our probability from the game da
+ ta. None sits above what its best price implies by its own bar (3 points o
+ r more: the model's margin of error on that side)\, so there is no bet.\nI
+ n a replay of past seasons these leans did not beat the closing price (NHL
+  −4.8%\, NBA −7.9%\, NFL −9.5% ROI at the close). They become picks 
+ when the live record beats the close.\nClosest to the bar:\n- NCAAF: UTSA 
+ Roadrunners ML +300 at FanDuel (+34.5 pts against a bar of +13.7 pts) · U
+ TSA Roadrunners @ Air Force Falcons\n- NCAAF: Oregon State Beavers ML -115
+  at FanDuel (+12.2 pts against a bar of +13.2 pts) · Stanford Cardinal @ 
+ Oregon State Beavers\n- NCAAF: New Mexico Lobos ML +151 at BetOnline.ag (+
+ 11.4 pts against a bar of +13.8 pts) · Liberty Flames @ New Mexico Lobos\
+ nThe market board: https://ajur21.github.io/edgeline-ai/picks.html#market
+URL:https://ajur21.github.io/edgeline-ai/picks.html#market
+CATEGORIES:Slate
+LAST-MODIFIED:20261223T141646Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:afc1846227-totals-Under@edgeline
 DTSTAMP:20261223T052522Z
 DTSTART:20261223T001000Z

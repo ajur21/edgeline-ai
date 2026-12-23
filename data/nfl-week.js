@@ -3,7 +3,7 @@ window.NFL_WEEK_DATA = {
  "sample": false,
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
- "generatedAt": "2026-12-22T20:31:50.537Z",
+ "generatedAt": "2026-12-23T14:16:59.485Z",
  "checkedAt": null,
  "season": 2026,
  "week": {
@@ -104,17 +104,17 @@ window.NFL_WEEK_DATA = {
    "tv": "Prime Video",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": -3.39,
+    "margin": -3.55,
     "total": 44.1,
-    "marginSd": 3.74,
-    "home": 20.4,
+    "marginSd": 3.67,
+    "home": 20.3,
     "away": 23.8,
     "winner": "away",
-    "prob": 0.5929,
-    "probHome": 0.4071,
-    "probAway": 0.5929,
+    "prob": 0.5972,
+    "probHome": 0.4028,
+    "probAway": 0.5972,
     "games": {
      "home": 14,
      "away": 14
@@ -122,19 +122,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -5.13,
-     "epa": -1.41,
-     "qb": 1.05,
+     "rating": -4.99,
+     "epa": -1.14,
+     "qb": 1.11,
      "rest": 0.15,
-     "injuries": -0.2
+     "injuries": -0.82
     },
     "ratings": {
-     "home": -3.04,
-     "away": 2.17
+     "home": -3.11,
+     "away": 1.96
     },
     "epa": {
-     "home": -0.101,
-     "away": 0.018
+     "home": -0.094,
+     "away": 0.004
     },
     "rest": {
      "home": 5,
@@ -146,10 +146,10 @@ window.NFL_WEEK_DATA = {
      "id": "00-0036389",
      "name": "Jalen Hurts",
      "epa": 0.045,
-     "ref": -0.005,
+     "ref": -0.006,
      "points": 1.5,
      "starts": 6,
-     "games": 13,
+     "games": 14,
      "kind": "backup",
      "replaces": "Joe Milton III",
      "replacesStatus": "Doubtful",
@@ -159,12 +159,12 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0039163",
      "name": "C.J. Stroud",
-     "epa": 0.031,
-     "ref": 0.016,
+     "epa": 0.023,
+     "ref": 0.01,
      "points": 0.4,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -194,14 +194,14 @@ window.NFL_WEEK_DATA = {
        "played": 13
       },
       {
-       "name": "Jeremiah Trotter Jr.",
+       "name": "Nolan Smith Jr.",
        "pos": "LB",
        "status": "Questionable",
        "played": 13
       }
      ],
-     "more": 12,
-     "points": 3.2
+     "more": 9,
+     "points": 2.7
     },
     "away": {
      "list": [
@@ -218,42 +218,42 @@ window.NFL_WEEK_DATA = {
        "played": 11
       },
       {
-       "name": "Xavier Hutchinson",
-       "pos": "WR",
+       "name": "Tommy Togiai",
+       "pos": "DT",
        "status": "Questionable",
        "played": 14
       },
       {
-       "name": "Will Anderson Jr.",
+       "name": "Logan Hall",
        "pos": "DE",
        "status": "Questionable",
-       "played": 14
+       "played": 13
       }
      ],
-     "more": 8,
-     "points": 3
+     "more": 3,
+     "points": 1.9
     }
    },
    "weather": {
     "mph": 10,
-    "dir": "SW",
-    "temp": 57,
+    "dir": "W",
+    "temp": 58,
     "unit": "F",
-    "precip": 95,
-    "text": "Light Rain",
+    "precip": 100,
+    "text": "Rain",
     "at": "2026-12-24T20:00:00-05:00",
     "source": "National Weather Service"
    },
    "leanFrom": {
     "home": {
-     "prob": 0.4071,
-     "bar": 0.0995,
-     "price": 226
+     "prob": 0.4028,
+     "bar": 0.0975,
+     "price": 228
     },
     "away": {
-     "prob": 0.5929,
-     "bar": 0.0995,
-     "price": 103
+     "prob": 0.5972,
+     "bar": 0.0975,
+     "price": 101
     }
    },
    "board": null,
@@ -294,17 +294,17 @@ window.NFL_WEEK_DATA = {
    "tv": "Netflix",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": 3.88,
+    "margin": 4.23,
     "total": 47.3,
-    "marginSd": 3.66,
-    "home": 25.6,
-    "away": 21.7,
+    "marginSd": 3.6,
+    "home": 25.7,
+    "away": 21.5,
     "winner": "home",
-    "prob": 0.606,
-    "probHome": 0.606,
-    "probAway": 0.394,
+    "prob": 0.6152,
+    "probHome": 0.6152,
+    "probAway": 0.3848,
     "games": {
      "home": 14,
      "away": 14
@@ -312,19 +312,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 2.2,
-     "epa": -0.03,
-     "qb": 0.14,
+     "rating": 1.73,
+     "epa": 0,
+     "qb": 0.15,
      "rest": 0.15,
-     "injuries": -0.73
+     "injuries": 0.05
     },
     "ratings": {
-     "home": 3.44,
-     "away": 1.2
+     "home": 3.47,
+     "away": 1.72
     },
     "epa": {
-     "home": 0.035,
-     "away": 0.038
+     "home": 0.045,
+     "away": 0.046
     },
     "rest": {
      "home": 6,
@@ -335,12 +335,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0039918",
      "name": "Caleb Williams",
-     "epa": 0.011,
-     "ref": -0.003,
+     "epa": 0.016,
+     "ref": 0.002,
      "points": 0.4,
-     "starts": 10,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 11,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -349,12 +349,12 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0036264",
      "name": "Jordan Love",
-     "epa": 0.114,
-     "ref": 0.104,
+     "epa": 0.115,
+     "ref": 0.106,
      "points": 0.3,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -372,26 +372,26 @@ window.NFL_WEEK_DATA = {
        "played": 13
       },
       {
-       "name": "Cam Lewis",
-       "pos": "CB",
-       "status": "Doubtful",
-       "played": 12
-      },
-      {
        "name": "Ozzy Trapilo",
        "pos": "OT",
        "status": "Injured Reserve",
        "played": 8
       },
       {
-       "name": "Cole Kmet",
-       "pos": "TE",
+       "name": "Kyler Gordon",
+       "pos": "CB",
+       "status": "Doubtful",
+       "played": 5
+      },
+      {
+       "name": "Zavier Scott",
+       "pos": "RB",
        "status": "Injured Reserve",
-       "played": 7
+       "played": 4
       }
      ],
-     "more": 6,
-     "points": 2.6
+     "more": 7,
+     "points": 2.5
     },
     "away": {
      "list": [
@@ -420,8 +420,8 @@ window.NFL_WEEK_DATA = {
        "played": 8
       }
      ],
-     "more": 2,
-     "points": 1.9
+     "more": 4,
+     "points": 2.5
     }
    },
    "weather": {
@@ -430,20 +430,20 @@ window.NFL_WEEK_DATA = {
     "temp": 32,
     "unit": "F",
     "precip": 0,
-    "text": "Mostly Sunny",
+    "text": "Sunny",
     "at": "2026-12-25T12:00:00-06:00",
     "source": "National Weather Service"
    },
    "leanFrom": {
     "home": {
-     "prob": 0.606,
-     "bar": 0.0967,
-     "price": -103
+     "prob": 0.6152,
+     "bar": 0.0943,
+     "price": -108
     },
     "away": {
-     "prob": 0.394,
-     "bar": 0.0967,
-     "price": 237
+     "prob": 0.3848,
+     "bar": 0.0943,
+     "price": 245
     }
    },
    "board": null,
@@ -484,17 +484,17 @@ window.NFL_WEEK_DATA = {
    "tv": "Netflix",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": -1.63,
+    "margin": -2.15,
     "total": 48.2,
-    "marginSd": 3.74,
-    "home": 23.3,
-    "away": 24.9,
+    "marginSd": 3.68,
+    "home": 23,
+    "away": 25.2,
     "winner": "away",
-    "prob": 0.5449,
-    "probHome": 0.4551,
-    "probAway": 0.5449,
+    "prob": 0.5592,
+    "probHome": 0.4408,
+    "probAway": 0.5592,
     "games": {
      "home": 14,
      "away": 14
@@ -502,19 +502,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -3.03,
-     "epa": -1.13,
+     "rating": -3.29,
+     "epa": -1.15,
      "qb": -0.1,
      "rest": -0.15,
-     "injuries": 0.64
+     "injuries": 0.39
     },
     "ratings": {
-     "home": 2.61,
-     "away": 5.69
+     "home": 2.46,
+     "away": 5.8
     },
     "epa": {
-     "home": 0.005,
-     "away": 0.101
+     "home": 0.009,
+     "away": 0.106
     },
     "rest": {
      "home": 5,
@@ -525,12 +525,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0039732",
      "name": "Bo Nix",
-     "epa": 0.021,
-     "ref": 0.021,
+     "epa": 0.025,
+     "ref": 0.025,
      "points": 0,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -539,12 +539,12 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0034857",
      "name": "Josh Allen",
-     "epa": 0.12,
-     "ref": 0.117,
+     "epa": 0.123,
+     "ref": 0.12,
      "points": 0.1,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -568,14 +568,20 @@ window.NFL_WEEK_DATA = {
        "played": 14
       },
       {
-       "name": "Jonathon Cooper",
-       "pos": "LB",
+       "name": "JL Skinner",
+       "pos": "S",
        "status": "Questionable",
-       "played": 7
+       "played": 14
+      },
+      {
+       "name": "Eyioma Uwazurike",
+       "pos": "DE",
+       "status": "Questionable",
+       "played": 10
       }
      ],
-     "more": 0,
-     "points": 0.6
+     "more": 1,
+     "points": 1.1
     },
     "away": {
      "list": [
@@ -604,14 +610,14 @@ window.NFL_WEEK_DATA = {
        "played": 12
       }
      ],
-     "more": 1,
-     "points": 1.3
+     "more": 2,
+     "points": 1.4
     }
    },
    "weather": {
     "mph": 3,
-    "dir": "S",
-    "temp": 53,
+    "dir": "SE",
+    "temp": 52,
     "unit": "F",
     "precip": 0,
     "text": "Mostly Sunny",
@@ -620,14 +626,14 @@ window.NFL_WEEK_DATA = {
    },
    "leanFrom": {
     "home": {
-     "prob": 0.4551,
-     "bar": 0.1018,
-     "price": 184
+     "prob": 0.4408,
+     "bar": 0.0995,
+     "price": 193
     },
     "away": {
-     "prob": 0.5449,
-     "bar": 0.1018,
-     "price": 126
+     "prob": 0.5592,
+     "bar": 0.0995,
+     "price": 118
     }
    },
    "board": null,
@@ -668,17 +674,17 @@ window.NFL_WEEK_DATA = {
    "tv": "Fox",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": 3.68,
+    "margin": 5.1,
     "total": 42.8,
-    "marginSd": 3.73,
-    "home": 23.2,
-    "away": 19.6,
+    "marginSd": 3.66,
+    "home": 23.9,
+    "away": 18.8,
     "winner": "home",
-    "prob": 0.6006,
-    "probHome": 0.6006,
-    "probAway": 0.3994,
+    "prob": 0.6381,
+    "probHome": 0.6381,
+    "probAway": 0.3619,
     "games": {
      "home": 14,
      "away": 14
@@ -686,19 +692,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 1.61,
-     "epa": -0.45,
+     "rating": 1.65,
+     "epa": -0.39,
      "qb": 0.54,
      "rest": 0.15,
-     "injuries": -0.32
+     "injuries": 1
     },
     "ratings": {
      "home": 5.39,
-     "away": 3.76
+     "away": 3.71
     },
     "epa": {
-     "home": 0.03,
-     "away": 0.068
+     "home": 0.035,
+     "away": 0.069
     },
     "rest": {
      "home": 6,
@@ -709,12 +715,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0034869",
      "name": "Sam Darnold",
-     "epa": 0.007,
-     "ref": -0.011,
+     "epa": 0.011,
+     "ref": -0.008,
      "points": 0.5,
-     "starts": 7,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 8,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -723,12 +729,12 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0026498",
      "name": "Matthew Stafford",
-     "epa": 0.093,
-     "ref": 0.093,
+     "epa": 0.095,
+     "ref": 0.095,
      "points": 0,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -746,26 +752,26 @@ window.NFL_WEEK_DATA = {
        "played": 10
       },
       {
-       "name": "Ty Okada",
-       "pos": "S",
-       "status": "Out",
-       "played": 9
-      },
-      {
        "name": "Julian Neal",
        "pos": "CB",
        "status": "Injured Reserve",
        "played": 4
       },
       {
-       "name": "Tyrice Knight",
-       "pos": "LB",
+       "name": "Josh Jobe",
+       "pos": "CB",
        "status": "Questionable",
        "played": 14
+      },
+      {
+       "name": "Zach Charbonnet",
+       "pos": "RB",
+       "status": "Questionable",
+       "played": 7
       }
      ],
-     "more": 4,
-     "points": 1.9
+     "more": 1,
+     "points": 0.9
     },
     "away": {
      "list": [
@@ -794,8 +800,8 @@ window.NFL_WEEK_DATA = {
        "played": 6
       }
      ],
-     "more": 1,
-     "points": 1.6
+     "more": 3,
+     "points": 1.9
     }
    },
    "weather": {
@@ -803,21 +809,21 @@ window.NFL_WEEK_DATA = {
     "dir": "S",
     "temp": 46,
     "unit": "F",
-    "precip": 11,
+    "precip": 13,
     "text": "Partly Sunny",
     "at": "2026-12-25T17:00:00-08:00",
     "source": "National Weather Service"
    },
    "leanFrom": {
     "home": {
-     "prob": 0.6006,
-     "bar": 0.0987,
-     "price": 100
+     "prob": 0.6381,
+     "bar": 0.0939,
+     "price": -119
     },
     "away": {
-     "prob": 0.3994,
-     "bar": 0.0987,
-     "price": 233
+     "prob": 0.3619,
+     "bar": 0.094,
+     "price": 274
     }
    },
    "board": null,
@@ -858,17 +864,17 @@ window.NFL_WEEK_DATA = {
    "tv": "NFL Net",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": -5.8,
+    "margin": -4.58,
     "total": 46.1,
-    "marginSd": 3.74,
-    "home": 20.1,
-    "away": 25.9,
+    "marginSd": 3.67,
+    "home": 20.7,
+    "away": 25.3,
     "winner": "away",
-    "prob": 0.6561,
-    "probHome": 0.3439,
-    "probAway": 0.6561,
+    "prob": 0.6244,
+    "probHome": 0.3756,
+    "probAway": 0.6244,
     "games": {
      "home": 14,
      "away": 14
@@ -876,19 +882,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -4.16,
-     "epa": -1.38,
-     "qb": -1.98,
+     "rating": -3.55,
+     "epa": -1.32,
+     "qb": -1.94,
      "rest": 0,
-     "injuries": -0.43
+     "injuries": 0.09
     },
     "ratings": {
-     "home": -2.04,
-     "away": 2.18
+     "home": -2.36,
+     "away": 1.24
     },
     "epa": {
-     "home": -0.061,
-     "away": 0.056
+     "home": -0.064,
+     "away": 0.049
     },
     "rest": {
      "home": 7,
@@ -899,12 +905,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0039164",
      "name": "Anthony Richardson",
-     "epa": -0.084,
-     "ref": -0.058,
+     "epa": -0.086,
+     "ref": -0.06,
      "points": -0.8,
-     "starts": 2,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 3,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -914,17 +920,17 @@ window.NFL_WEEK_DATA = {
      "id": "00-0036442",
      "name": "Joe Burrow",
      "epa": 0.102,
-     "ref": 0.062,
+     "ref": 0.063,
      "points": 1.2,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": "Questionable"
     },
-    "points": -2
+    "points": -1.9
    },
    "injuries": {
     "home": {
@@ -942,10 +948,10 @@ window.NFL_WEEK_DATA = {
        "played": 12
       },
       {
-       "name": "Sauce Gardner",
-       "pos": "CB",
+       "name": "Akeem Davis-Gaither",
+       "pos": "LB",
        "status": "Injured Reserve",
-       "played": 11
+       "played": 8
       },
       {
        "name": "Will Mallory",
@@ -954,8 +960,8 @@ window.NFL_WEEK_DATA = {
        "played": 3
       }
      ],
-     "more": 4,
-     "points": 2.1
+     "more": 5,
+     "points": 2
     },
     "away": {
      "list": [
@@ -984,21 +990,21 @@ window.NFL_WEEK_DATA = {
        "played": 14
       }
      ],
-     "more": 1,
-     "points": 1.6
+     "more": 3,
+     "points": 2.1
     }
    },
    "weather": null,
    "leanFrom": {
     "home": {
-     "prob": 0.3439,
-     "bar": 0.0943,
-     "price": 301
+     "prob": 0.3756,
+     "bar": 0.0954,
+     "price": 257
     },
     "away": {
-     "prob": 0.6561,
-     "bar": 0.0943,
-     "price": -128
+     "prob": 0.6244,
+     "bar": 0.0954,
+     "price": -112
     }
    },
    "board": null,
@@ -1039,17 +1045,17 @@ window.NFL_WEEK_DATA = {
    "tv": "NFL Net",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": 8.43,
+    "margin": 9.05,
     "total": 41.9,
-    "marginSd": 3.77,
-    "home": 25.1,
-    "away": 16.7,
+    "marginSd": 3.7,
+    "home": 25.5,
+    "away": 16.4,
     "winner": "home",
-    "prob": 0.7202,
-    "probHome": 0.7202,
-    "probAway": 0.2798,
+    "prob": 0.7344,
+    "probHome": 0.7344,
+    "probAway": 0.2656,
     "games": {
      "home": 14,
      "away": 14
@@ -1057,19 +1063,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 4.34,
-     "epa": -0.28,
-     "qb": 1.93,
+     "rating": 4.52,
+     "epa": -0.22,
+     "qb": 1.7,
      "rest": 0,
-     "injuries": 0.29
+     "injuries": 0.91
     },
     "ratings": {
-     "home": 2.67,
-     "away": -1.74
+     "home": 2.61,
+     "away": -1.97
     },
     "epa": {
-     "home": -0.041,
-     "away": -0.017
+     "home": -0.042,
+     "away": -0.023
     },
     "rest": {
      "home": 7,
@@ -1080,12 +1086,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0029604",
      "name": "Kirk Cousins",
-     "epa": 0.051,
-     "ref": -0.023,
-     "points": 2.2,
-     "starts": 5,
-     "games": 13,
-     "kind": "assumed",
+     "epa": 0.048,
+     "ref": -0.018,
+     "points": 2,
+     "starts": 6,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -1094,18 +1100,18 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0039910",
      "name": "Jayden Daniels",
-     "epa": 0.004,
-     "ref": -0.005,
+     "epa": 0.007,
+     "ref": -0.002,
      "points": 0.3,
-     "starts": 12,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 13,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": 1.9
+    "points": 1.7
    },
    "injuries": {
     "home": {
@@ -1129,14 +1135,14 @@ window.NFL_WEEK_DATA = {
        "played": 12
       },
       {
-       "name": "James Pierre",
-       "pos": "CB",
+       "name": "Aaron Jones Sr.",
+       "pos": "RB",
        "status": "Questionable",
        "played": 14
       }
      ],
-     "more": 0,
-     "points": 1.6
+     "more": 3,
+     "points": 2.4
     },
     "away": {
      "list": [
@@ -1159,27 +1165,27 @@ window.NFL_WEEK_DATA = {
        "played": 12
       },
       {
-       "name": "Dyami Brown",
-       "pos": "WR",
-       "status": "Injured Reserve",
-       "played": 9
+       "name": "K'Lavon Chaisson",
+       "pos": "LB",
+       "status": "Questionable",
+       "played": 14
       }
      ],
-     "more": 1,
-     "points": 1.9
+     "more": 8,
+     "points": 3.3
     }
    },
    "weather": null,
    "leanFrom": {
     "home": {
-     "prob": 0.7202,
-     "bar": 0.0871,
-     "price": -172
+     "prob": 0.7344,
+     "bar": 0.0835,
+     "price": -186
     },
     "away": {
-     "prob": 0.2798,
-     "bar": 0.0871,
-     "price": 419
+     "prob": 0.2656,
+     "bar": 0.0835,
+     "price": 450
     }
    },
    "board": null,
@@ -1220,17 +1226,17 @@ window.NFL_WEEK_DATA = {
    "tv": "Fox",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": 4.07,
+    "margin": -1.06,
     "total": 45.3,
-    "marginSd": 3.74,
-    "home": 24.7,
-    "away": 20.6,
-    "winner": "home",
-    "prob": 0.611,
-    "probHome": 0.611,
-    "probAway": 0.389,
+    "marginSd": 3.67,
+    "home": 22.1,
+    "away": 23.2,
+    "winner": "away",
+    "prob": 0.5293,
+    "probHome": 0.4707,
+    "probAway": 0.5293,
     "games": {
      "home": 14,
      "away": 14
@@ -1238,19 +1244,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 2.13,
-     "epa": -0.65,
-     "qb": 0.39,
+     "rating": 0.98,
+     "epa": -0.96,
+     "qb": -3.27,
      "rest": 0,
      "injuries": 0.05
     },
     "ratings": {
-     "home": 0.99,
-     "away": -1.17
+     "home": 0.76,
+     "away": -0.23
     },
     "epa": {
-     "home": -0.031,
-     "away": 0.024
+     "home": -0.039,
+     "away": 0.043
     },
     "rest": {
      "home": 7,
@@ -1259,34 +1265,34 @@ window.NFL_WEEK_DATA = {
    },
    "qb": {
     "home": {
-     "id": "00-0023459",
-     "name": "Aaron Rodgers",
-     "epa": 0.028,
-     "ref": 0.015,
-     "points": 0.4,
-     "starts": 10,
-     "games": 13,
-     "kind": "backup",
-     "replaces": "Mason Rudolph",
-     "replacesStatus": "Out",
-     "lastStarter": null,
+     "id": "00-0040203",
+     "name": "Will Howard",
+     "epa": -0.1,
+     "ref": 0.01,
+     "points": -3.3,
+     "starts": 0,
+     "games": 14,
+     "kind": "change",
+     "replaces": null,
+     "replacesStatus": null,
+     "lastStarter": "Mason Rudolph",
      "status": null
     },
     "away": {
      "id": "00-0039150",
      "name": "Bryce Young",
-     "epa": -0.064,
-     "ref": -0.064,
+     "epa": -0.052,
+     "ref": -0.052,
      "points": 0,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": 0.4
+    "points": -3.3
    },
    "injuries": {
     "home": {
@@ -1351,25 +1357,25 @@ window.NFL_WEEK_DATA = {
     }
    },
    "weather": {
-    "mph": 7,
-    "dir": "W",
+    "mph": 5,
+    "dir": "NE",
     "temp": 42,
     "unit": "F",
-    "precip": 31,
+    "precip": 35,
     "text": "Chance Light Rain",
     "at": "2026-12-27T13:00:00-05:00",
     "source": "National Weather Service"
    },
    "leanFrom": {
     "home": {
-     "prob": 0.611,
-     "bar": 0.0983,
-     "price": -105
+     "prob": 0.4707,
+     "bar": 0.1001,
+     "price": 170
     },
     "away": {
-     "prob": 0.389,
-     "bar": 0.0983,
-     "price": 244
+     "prob": 0.5293,
+     "bar": 0.1001,
+     "price": 133
     }
    },
    "board": null,
@@ -1410,17 +1416,17 @@ window.NFL_WEEK_DATA = {
    "tv": "CBS",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": -2.79,
+    "margin": -1.87,
     "total": 45.2,
-    "marginSd": 3.66,
-    "home": 21.2,
-    "away": 24,
+    "marginSd": 3.6,
+    "home": 21.7,
+    "away": 23.5,
     "winner": "away",
-    "prob": 0.5768,
-    "probHome": 0.4232,
-    "probAway": 0.5768,
+    "prob": 0.5517,
+    "probHome": 0.4483,
+    "probAway": 0.5517,
     "games": {
      "home": 14,
      "away": 14
@@ -1428,19 +1434,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -3.68,
-     "epa": -0.52,
-     "qb": -1.43,
+     "rating": -2.94,
+     "epa": -0.31,
+     "qb": -1.46,
      "rest": 0,
      "injuries": 0.7
     },
     "ratings": {
-     "home": -3.6,
-     "away": 0.14
+     "home": -3.42,
+     "away": -0.44
     },
     "epa": {
-     "home": -0.072,
-     "away": -0.027
+     "home": -0.063,
+     "away": -0.037
     },
     "rest": {
      "home": 7,
@@ -1449,34 +1455,34 @@ window.NFL_WEEK_DATA = {
    },
    "qb": {
     "home": {
-     "id": "00-0027973",
-     "name": "Andy Dalton",
-     "epa": -0.056,
-     "ref": -0.029,
-     "points": -0.8,
-     "starts": 1,
-     "games": 13,
-     "kind": "assumed",
+     "id": "00-0035710",
+     "name": "Daniel Jones",
+     "epa": -0.061,
+     "ref": -0.03,
+     "points": -0.9,
+     "starts": 0,
+     "games": 14,
+     "kind": "change",
      "replaces": null,
      "replacesStatus": null,
-     "lastStarter": null,
+     "lastStarter": "Andy Dalton",
      "status": null
     },
     "away": {
      "id": "00-0034855",
      "name": "Baker Mayfield",
-     "epa": 0.026,
-     "ref": 0.005,
+     "epa": 0.019,
+     "ref": 0,
      "points": 0.6,
-     "starts": 10,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 11,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": -1.4
+    "points": -1.5
    },
    "injuries": {
     "home": {
@@ -1537,14 +1543,14 @@ window.NFL_WEEK_DATA = {
    "weather": null,
    "leanFrom": {
     "home": {
-     "prob": 0.4232,
-     "bar": 0.0984,
-     "price": 208
+     "prob": 0.4483,
+     "bar": 0.0977,
+     "price": 186
     },
     "away": {
-     "prob": 0.5768,
-     "bar": 0.0984,
-     "price": 110
+     "prob": 0.5517,
+     "bar": 0.0977,
+     "price": 121
     }
    },
    "board": null,
@@ -1585,17 +1591,17 @@ window.NFL_WEEK_DATA = {
    "tv": "Fox",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": 4.7,
+    "margin": 6.52,
     "total": 46.6,
-    "marginSd": 3.76,
-    "home": 25.6,
-    "away": 20.9,
+    "marginSd": 3.69,
+    "home": 26.6,
+    "away": 20,
     "winner": "home",
-    "prob": 0.6278,
-    "probHome": 0.6278,
-    "probAway": 0.3722,
+    "prob": 0.6742,
+    "probHome": 0.6742,
+    "probAway": 0.3258,
     "games": {
      "home": 14,
      "away": 14
@@ -1603,19 +1609,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 1.24,
-     "epa": 0.22,
-     "qb": -0.35,
+     "rating": 2.69,
+     "epa": 0.43,
+     "qb": -0.04,
      "rest": 0,
-     "injuries": 1.45
+     "injuries": 1.29
     },
     "ratings": {
-     "home": -4.17,
-     "away": -5.43
+     "home": -3.47,
+     "away": -6.2
     },
     "epa": {
-     "home": -0.051,
-     "away": -0.069
+     "home": -0.043,
+     "away": -0.08
     },
     "rest": {
      "home": 7,
@@ -1626,12 +1632,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0039376",
      "name": "Spencer Rattler",
-     "epa": -0.121,
-     "ref": -0.055,
-     "points": -1.9,
-     "starts": 2,
-     "games": 13,
-     "kind": "assumed",
+     "epa": -0.118,
+     "ref": -0.058,
+     "points": -1.8,
+     "starts": 3,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -1640,18 +1646,18 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0039577",
      "name": "Kedon Slovis",
-     "epa": -0.094,
-     "ref": -0.04,
-     "points": -1.6,
-     "starts": 1,
-     "games": 13,
-     "kind": "assumed",
+     "epa": -0.105,
+     "ref": -0.045,
+     "points": -1.8,
+     "starts": 2,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": "Questionable"
     },
-    "points": -0.3
+    "points": 0
    },
    "injuries": {
     "home": {
@@ -1659,8 +1665,14 @@ window.NFL_WEEK_DATA = {
       {
        "name": "Barion Brown",
        "pos": "WR",
-       "status": "Doubtful",
+       "status": "Out",
        "played": 11
+      },
+      {
+       "name": "CJ Donaldson",
+       "pos": "RB",
+       "status": "Injured Reserve",
+       "played": 9
       },
       {
        "name": "Pete Werner",
@@ -1673,16 +1685,10 @@ window.NFL_WEEK_DATA = {
        "pos": "LB",
        "status": "Questionable",
        "played": 11
-      },
-      {
-       "name": "Martin Emerson Jr.",
-       "pos": "CB",
-       "status": "Questionable",
-       "played": 9
       }
      ],
-     "more": 0,
-     "points": 1
+     "more": 1,
+     "points": 1.3
     },
     "away": {
      "list": [
@@ -1705,27 +1711,27 @@ window.NFL_WEEK_DATA = {
        "played": 12
       },
       {
-       "name": "Jeremiyah Love",
-       "pos": "RB",
+       "name": "Teagan Quitoriano",
+       "pos": "TE",
        "status": "Injured Reserve",
-       "played": 6
+       "played": 9
       }
      ],
      "more": 4,
-     "points": 2.4
+     "points": 2.6
     }
    },
    "weather": null,
    "leanFrom": {
     "home": {
-     "prob": 0.6278,
-     "bar": 0.0975,
-     "price": -112
+     "prob": 0.6742,
+     "bar": 0.0913,
+     "price": -139
     },
     "away": {
-     "prob": 0.3722,
-     "bar": 0.0976,
-     "price": 265
+     "prob": 0.3258,
+     "bar": 0.0913,
+     "price": 327
     }
    },
    "board": null,
@@ -1766,17 +1772,17 @@ window.NFL_WEEK_DATA = {
    "tv": "CBS",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": 1.98,
+    "margin": 2.2,
     "total": 44.4,
-    "marginSd": 3.67,
-    "home": 23.2,
-    "away": 21.2,
+    "marginSd": 3.6,
+    "home": 23.3,
+    "away": 21.1,
     "winner": "home",
-    "prob": 0.5546,
-    "probHome": 0.5546,
-    "probAway": 0.4454,
+    "prob": 0.5606,
+    "probHome": 0.5606,
+    "probAway": 0.4394,
     "games": {
      "home": 14,
      "away": 14
@@ -1784,19 +1790,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 0.68,
-     "epa": 0.48,
-     "qb": -0.48,
+     "rating": 0.98,
+     "epa": 0.44,
+     "qb": -0.53,
      "rest": 0,
      "injuries": -0.84
     },
     "ratings": {
-     "home": -1.44,
-     "away": -2.13
+     "home": -1.29,
+     "away": -2.29
     },
     "epa": {
-     "home": 0.006,
-     "away": -0.035
+     "home": -0.003,
+     "away": -0.04
     },
     "rest": {
      "home": 7,
@@ -1807,12 +1813,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0033119",
      "name": "Jacoby Brissett",
-     "epa": -0.035,
-     "ref": 0.019,
+     "epa": -0.038,
+     "ref": 0.016,
      "points": -1.6,
-     "starts": 3,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 4,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -1822,11 +1828,11 @@ window.NFL_WEEK_DATA = {
      "id": "00-0040668",
      "name": "Shedeur Sanders",
      "epa": -0.103,
-     "ref": -0.066,
+     "ref": -0.067,
      "points": -1.1,
-     "starts": 3,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 4,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -1898,24 +1904,24 @@ window.NFL_WEEK_DATA = {
    },
    "weather": {
     "mph": 6,
-    "dir": "NW",
-    "temp": 50,
+    "dir": "E",
+    "temp": 48,
     "unit": "F",
-    "precip": 27,
-    "text": "Chance Light Rain",
+    "precip": 21,
+    "text": "Slight Chance Light Rain",
     "at": "2026-12-27T13:00:00-05:00",
     "source": "National Weather Service"
    },
    "leanFrom": {
     "home": {
-     "prob": 0.5546,
-     "bar": 0.0995,
-     "price": 120
+     "prob": 0.5606,
+     "bar": 0.0975,
+     "price": 116
     },
     "away": {
-     "prob": 0.4454,
-     "bar": 0.0995,
-     "price": 190
+     "prob": 0.4394,
+     "bar": 0.0974,
+     "price": 193
     }
    },
    "board": null,
@@ -1956,17 +1962,17 @@ window.NFL_WEEK_DATA = {
    "tv": "Fox",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": -3.52,
+    "margin": -3.62,
     "total": 43.8,
-    "marginSd": 3.74,
+    "marginSd": 3.68,
     "home": 20.1,
     "away": 23.7,
     "winner": "away",
-    "prob": 0.5963,
-    "probHome": 0.4037,
-    "probAway": 0.5963,
+    "prob": 0.599,
+    "probHome": 0.401,
+    "probAway": 0.599,
     "games": {
      "home": 14,
      "away": 14
@@ -1974,18 +1980,18 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -2.12,
-     "epa": -0.02,
-     "qb": -3.28,
+     "rating": -2.39,
+     "epa": -0.06,
+     "qb": -3.07,
      "rest": -0.46,
      "injuries": 0.21
     },
     "ratings": {
-     "home": -5.44,
-     "away": -3.29
+     "home": -5.84,
+     "away": -3.41
     },
     "epa": {
-     "home": -0.098,
+     "home": -0.101,
      "away": -0.096
     },
     "rest": {
@@ -1998,11 +2004,11 @@ window.NFL_WEEK_DATA = {
      "id": "00-0040014",
      "name": "Kyle McCord",
      "epa": -0.139,
-     "ref": -0.041,
-     "points": -2.9,
-     "starts": 5,
-     "games": 13,
-     "kind": "assumed",
+     "ref": -0.047,
+     "points": -2.7,
+     "starts": 6,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -2014,15 +2020,15 @@ window.NFL_WEEK_DATA = {
      "epa": 0.016,
      "ref": 0.004,
      "points": 0.4,
-     "starts": 12,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 13,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": -3.3
+    "points": -3.1
    },
    "injuries": {
     "home": {
@@ -2087,25 +2093,25 @@ window.NFL_WEEK_DATA = {
     }
    },
    "weather": {
-    "mph": 9,
-    "dir": "NE",
+    "mph": 7,
+    "dir": "N",
     "temp": 77,
     "unit": "F",
-    "precip": 25,
+    "precip": 51,
     "text": "Chance Rain Showers",
     "at": "2026-12-27T13:00:00-05:00",
     "source": "National Weather Service"
    },
    "leanFrom": {
     "home": {
-     "prob": 0.4037,
-     "bar": 0.0993,
-     "price": 229
+     "prob": 0.401,
+     "bar": 0.0974,
+     "price": 230
     },
     "away": {
-     "prob": 0.5963,
-     "bar": 0.0993,
-     "price": 102
+     "prob": 0.599,
+     "bar": 0.0974,
+     "price": 100
     }
    },
    "board": null,
@@ -2146,17 +2152,17 @@ window.NFL_WEEK_DATA = {
    "tv": "CBS",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": 2.79,
+    "margin": 2.34,
     "total": 43.6,
-    "marginSd": 3.67,
-    "home": 23.2,
-    "away": 20.4,
+    "marginSd": 3.6,
+    "home": 23,
+    "away": 20.6,
     "winner": "home",
-    "prob": 0.5766,
-    "probHome": 0.5766,
-    "probAway": 0.4234,
+    "prob": 0.5645,
+    "probHome": 0.5645,
+    "probAway": 0.4355,
     "games": {
      "home": 14,
      "away": 14
@@ -2164,19 +2170,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -5.71,
-     "epa": -0.73,
-     "qb": 6.13,
+     "rating": -5.28,
+     "epa": -0.72,
+     "qb": 5.37,
      "rest": 0.15,
-     "injuries": 0.8
+     "injuries": 0.66
     },
     "ratings": {
-     "home": -4.15,
-     "away": 1.65
+     "home": -3.4,
+     "away": 1.96
     },
     "epa": {
-     "home": -0.042,
-     "away": 0.021
+     "home": -0.035,
+     "away": 0.026
     },
     "rest": {
      "home": 7,
@@ -2187,12 +2193,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0030565",
      "name": "Geno Smith",
-     "epa": -0.015,
-     "ref": -0.055,
-     "points": 1.2,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "epa": -0.012,
+     "ref": -0.051,
+     "points": 1.1,
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -2201,18 +2207,18 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0038476",
      "name": "Tommy DeVito",
-     "epa": -0.131,
-     "ref": 0.037,
-     "points": -5,
-     "starts": 2,
-     "games": 13,
-     "kind": "assumed",
+     "epa": -0.111,
+     "ref": 0.032,
+     "points": -4.2,
+     "starts": 3,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": 6.1
+    "points": 5.4
    },
    "injuries": {
     "home": {
@@ -2242,12 +2248,6 @@ window.NFL_WEEK_DATA = {
        "played": 6
       },
       {
-       "name": "A.J. Brown",
-       "pos": "WR",
-       "status": "Injured Reserve",
-       "played": 4
-      },
-      {
        "name": "Reggie Gilliam",
        "pos": "FB",
        "status": "Questionable",
@@ -2255,12 +2255,12 @@ window.NFL_WEEK_DATA = {
       }
      ],
      "more": 0,
-     "points": 1
+     "points": 0.8
     }
    },
    "weather": {
-    "mph": 5,
-    "dir": "NW",
+    "mph": 3,
+    "dir": "E",
     "temp": 48,
     "unit": "F",
     "precip": 15,
@@ -2270,14 +2270,14 @@ window.NFL_WEEK_DATA = {
    },
    "leanFrom": {
     "home": {
-     "prob": 0.5766,
-     "bar": 0.0986,
-     "price": 110
+     "prob": 0.5645,
+     "bar": 0.0974,
+     "price": 115
     },
     "away": {
-     "prob": 0.4234,
-     "bar": 0.0985,
-     "price": 208
+     "prob": 0.4355,
+     "bar": 0.0974,
+     "price": 196
     }
    },
    "board": null,
@@ -2318,17 +2318,17 @@ window.NFL_WEEK_DATA = {
    "tv": "Fox",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": 1.41,
+    "margin": 1.63,
     "total": 49.8,
-    "marginSd": 3.76,
-    "home": 25.6,
-    "away": 24.2,
+    "marginSd": 3.7,
+    "home": 25.7,
+    "away": 24.1,
     "winner": "home",
-    "prob": 0.539,
-    "probHome": 0.539,
-    "probAway": 0.461,
+    "prob": 0.5449,
+    "probHome": 0.5449,
+    "probAway": 0.4551,
     "games": {
      "home": 14,
      "away": 14
@@ -2336,19 +2336,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 1.58,
-     "epa": 0.04,
-     "qb": -2.64,
+     "rating": 1.49,
+     "epa": 0.06,
+     "qb": -2.35,
      "rest": 0,
      "injuries": 0.29
     },
     "ratings": {
-     "home": -4.52,
-     "away": -6.13
+     "home": -4.36,
+     "away": -5.87
     },
     "epa": {
-     "home": -0.054,
-     "away": -0.057
+     "home": -0.049,
+     "away": -0.054
     },
     "rest": {
      "home": 7,
@@ -2359,12 +2359,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0041562",
      "name": "Fernando Mendoza",
-     "epa": -0.093,
-     "ref": -0.006,
-     "points": -2.6,
-     "starts": 4,
-     "games": 13,
-     "kind": "assumed",
+     "epa": -0.087,
+     "ref": -0.008,
+     "points": -2.3,
+     "starts": 5,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -2373,18 +2373,18 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0040676",
      "name": "Cam Ward",
-     "epa": -0.102,
-     "ref": -0.103,
+     "epa": -0.097,
+     "ref": -0.098,
      "points": 0,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": -2.6
+    "points": -2.3
    },
    "injuries": {
     "home": {
@@ -2451,14 +2451,14 @@ window.NFL_WEEK_DATA = {
    "weather": null,
    "leanFrom": {
     "home": {
-     "prob": 0.539,
-     "bar": 0.1024,
-     "price": 130
+     "prob": 0.5449,
+     "bar": 0.1006,
+     "price": 126
     },
     "away": {
-     "prob": 0.461,
-     "bar": 0.1024,
-     "price": 179
+     "prob": 0.4551,
+     "bar": 0.1006,
+     "price": 183
     }
    },
    "board": null,
@@ -2499,17 +2499,17 @@ window.NFL_WEEK_DATA = {
    "tv": "CBS",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": -1.64,
+    "margin": -2.08,
     "total": 45.9,
-    "marginSd": 3.74,
-    "home": 22.1,
-    "away": 23.8,
+    "marginSd": 3.67,
+    "home": 21.9,
+    "away": 24,
     "winner": "away",
-    "prob": 0.5453,
-    "probHome": 0.4547,
-    "probAway": 0.5453,
+    "prob": 0.5575,
+    "probHome": 0.4425,
+    "probAway": 0.5575,
     "games": {
      "home": 14,
      "away": 14
@@ -2517,19 +2517,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -1.26,
-     "epa": -0.74,
-     "qb": -0.86,
+     "rating": -1.64,
+     "epa": -0.82,
+     "qb": -0.84,
      "rest": -0.61,
      "injuries": -0.32
     },
     "ratings": {
-     "home": 4.37,
-     "away": 5.65
+     "home": 4.05,
+     "away": 5.71
     },
     "epa": {
-     "home": 0.095,
-     "away": 0.158
+     "home": 0.083,
+     "away": 0.153
     },
     "rest": {
      "home": 6,
@@ -2540,12 +2540,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0033873",
      "name": "Patrick Mahomes",
-     "epa": 0.144,
-     "ref": 0.128,
-     "points": 0.5,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "epa": 0.139,
+     "ref": 0.125,
+     "points": 0.4,
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -2554,18 +2554,18 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0037834",
      "name": "Brock Purdy",
-     "epa": 0.162,
-     "ref": 0.118,
+     "epa": 0.164,
+     "ref": 0.121,
      "points": 1.3,
-     "starts": 12,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 13,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": -0.9
+    "points": -0.8
    },
    "injuries": {
     "home": {
@@ -2641,14 +2641,14 @@ window.NFL_WEEK_DATA = {
    },
    "leanFrom": {
     "home": {
-     "prob": 0.4547,
-     "bar": 0.1016,
-     "price": 184
+     "prob": 0.4425,
+     "bar": 0.0993,
+     "price": 192
     },
     "away": {
-     "prob": 0.5453,
-     "bar": 0.1016,
-     "price": 126
+     "prob": 0.5575,
+     "bar": 0.0994,
+     "price": 119
     }
    },
    "board": null,
@@ -2689,17 +2689,17 @@ window.NFL_WEEK_DATA = {
    "tv": "NBC",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": -5.15,
+    "margin": -5.17,
     "total": 49,
-    "marginSd": 3.74,
+    "marginSd": 3.67,
     "home": 21.9,
     "away": 27.1,
     "winner": "away",
-    "prob": 0.6394,
-    "probHome": 0.3606,
-    "probAway": 0.6394,
+    "prob": 0.6399,
+    "probHome": 0.3601,
+    "probAway": 0.6399,
     "games": {
      "home": 14,
      "away": 14
@@ -2707,19 +2707,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": -6.79,
-     "epa": -0.4,
-     "qb": 0.08,
+     "rating": -6.95,
+     "epa": -0.26,
+     "qb": 0.07,
      "rest": 0,
      "injuries": -0.18
     },
     "ratings": {
-     "home": -1.11,
-     "away": 5.78
+     "home": -1.16,
+     "away": 5.9
     },
     "epa": {
-     "home": 0.054,
-     "away": 0.089
+     "home": 0.058,
+     "away": 0.079
     },
     "rest": {
      "home": 7,
@@ -2730,12 +2730,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0033077",
      "name": "Dak Prescott",
-     "epa": 0.102,
+     "epa": 0.101,
      "ref": 0.099,
      "points": 0.1,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -2747,9 +2747,9 @@ window.NFL_WEEK_DATA = {
      "epa": 0.028,
      "ref": 0.028,
      "points": 0,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -2793,7 +2793,7 @@ window.NFL_WEEK_DATA = {
       {
        "name": "Cole Van Lanen",
        "pos": "OT",
-       "status": "Out",
+       "status": "Injured Reserve",
        "played": 14
       },
       {
@@ -2822,14 +2822,14 @@ window.NFL_WEEK_DATA = {
    "weather": null,
    "leanFrom": {
     "home": {
-     "prob": 0.3606,
-     "bar": 0.096,
-     "price": 278
+     "prob": 0.3601,
+     "bar": 0.0943,
+     "price": 277
     },
     "away": {
-     "prob": 0.6394,
-     "bar": 0.0959,
-     "price": -119
+     "prob": 0.6399,
+     "bar": 0.0943,
+     "price": -120
     }
    },
    "board": null,
@@ -2870,17 +2870,17 @@ window.NFL_WEEK_DATA = {
    "tv": "ESPN, ABC",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-22T20:31:50.537Z",
+    "at": "2026-12-23T14:16:59.485Z",
     "locked": false,
-    "margin": 9.28,
+    "margin": 9.09,
     "total": 48,
-    "marginSd": 3.76,
-    "home": 28.6,
-    "away": 19.4,
+    "marginSd": 3.69,
+    "home": 28.5,
+    "away": 19.5,
     "winner": "home",
-    "prob": 0.7396,
-    "probHome": 0.7396,
-    "probAway": 0.2604,
+    "prob": 0.7354,
+    "probHome": 0.7354,
+    "probAway": 0.2646,
     "games": {
      "home": 14,
      "away": 14
@@ -2888,19 +2888,19 @@ window.NFL_WEEK_DATA = {
     "thin": false,
     "parts": {
      "home": 2.15,
-     "rating": 5.55,
-     "epa": 1.16,
-     "qb": 1.12,
+     "rating": 5.59,
+     "epa": 1.06,
+     "qb": 0.87,
      "rest": 0,
-     "injuries": -0.7
+     "injuries": -0.57
     },
     "ratings": {
-     "home": 3.68,
-     "away": -1.96
+     "home": 3.89,
+     "away": -1.78
     },
     "epa": {
-     "home": 0.076,
-     "away": -0.022
+     "home": 0.075,
+     "away": -0.015
     },
     "rest": {
      "home": 8,
@@ -2911,12 +2911,12 @@ window.NFL_WEEK_DATA = {
     "home": {
      "id": "00-0033106",
      "name": "Jared Goff",
-     "epa": 0.125,
-     "ref": 0.124,
+     "epa": 0.124,
+     "ref": 0.123,
      "points": 0,
-     "starts": 13,
-     "games": 13,
-     "kind": "assumed",
+     "starts": 14,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
@@ -2925,18 +2925,18 @@ window.NFL_WEEK_DATA = {
     "away": {
      "id": "00-0039923",
      "name": "J.J. McCarthy",
-     "epa": -0.082,
-     "ref": -0.045,
-     "points": -1.1,
-     "starts": 7,
-     "games": 13,
-     "kind": "assumed",
+     "epa": -0.071,
+     "ref": -0.043,
+     "points": -0.8,
+     "starts": 8,
+     "games": 14,
+     "kind": "starter",
      "replaces": null,
      "replacesStatus": null,
      "lastStarter": null,
      "status": null
     },
-    "points": 1.1
+    "points": 0.9
    },
    "injuries": {
     "home": {
@@ -2966,8 +2966,8 @@ window.NFL_WEEK_DATA = {
        "played": 2
       }
      ],
-     "more": 7,
-     "points": 2.2
+     "more": 6,
+     "points": 2.1
     },
     "away": {
      "list": [
@@ -3003,14 +3003,14 @@ window.NFL_WEEK_DATA = {
    "weather": null,
    "leanFrom": {
     "home": {
-     "prob": 0.7396,
-     "bar": 0.0839,
-     "price": -190
+     "prob": 0.7354,
+     "bar": 0.0831,
+     "price": -187
     },
     "away": {
-     "prob": 0.2604,
-     "bar": 0.0839,
-     "price": 467
+     "prob": 0.2646,
+     "bar": 0.0831,
+     "price": 451
     }
    },
    "board": null,

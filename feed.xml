@@ -5,9 +5,17 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 13:23:29 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:16:46 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Wed Dec 23 slate: No lean tonight: 36 sides priced in 6 games, none clears its bar</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#market</link>
+<guid isPermaLink="false">slate-2026-12-23T14:16:46.451Z</guid>
+<pubDate>Wed, 23 Dec 2026 14:16:46 GMT</pubDate>
+<category>Slate</category>
+<description>&lt;p&gt;Every main-line side was given our probability from the game data. None sits above what its best price implies by its own bar (3 points or more: the model's margin of error on that side), so there is no bet.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NCAAF: UTSA Roadrunners ML +300 at FanDuel (+34.5 pts against a bar of +13.7 pts) · UTSA Roadrunners @ Air Force Falcons&lt;/li&gt;&lt;li&gt;NCAAF: Oregon State Beavers ML -115 at FanDuel (+12.2 pts against a bar of +13.2 pts) · Stanford Cardinal @ Oregon State Beavers&lt;/li&gt;&lt;li&gt;NCAAF: New Mexico Lobos ML +151 at BetOnline.ag (+11.4 pts against a bar of +13.8 pts) · Liberty Flames @ New Mexico Lobos&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Under 6.5 +108 · Lost -1.00u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -47,14 +55,6 @@
 <pubDate>Wed, 23 Dec 2026 05:25:22 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · San Jose Sharks @ Seattle Kraken · Tue Dec 22, 9:40 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Seattle Kraken ML at +107 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 5-2&lt;/p&gt;&lt;p&gt;Closing line value: -0.9 pts (closed +102, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Tue Dec 22 slate: 5 leans tonight from 120 priced sides</title>
-<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
-<guid isPermaLink="false">slate-2026-12-22T20:31:15.986Z</guid>
-<pubDate>Tue, 22 Dec 2026 20:31:15 GMT</pubDate>
-<category>Slate</category>
-<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NCAAF: UTSA Roadrunners ML +295 at Bovada (+34.2 pts against a bar of +13.7 pts) · UTSA Roadrunners @ Air Force Falcons&lt;/li&gt;&lt;li&gt;NHL: Seattle Kraken +1.5 -218 at DraftKings (+10.9 pts against a bar of +4.5 pts) · San Jose Sharks @ Seattle Kraken&lt;/li&gt;&lt;li&gt;NCAAF: Toledo Rockets ML +410 at BetRivers (+17.3 pts against a bar of +13.1 pts) · Toledo Rockets @ Georgia Southern Eagles&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: San Antonio Spurs ML -467 · Won +0.21u</title>
