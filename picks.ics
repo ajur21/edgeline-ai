@@ -13,79 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:prop-NFL-401873075-4686658-recYds-under-9.5@edgeline
-DTSTAMP:20261123T013336Z
-DTSTART:20261122T212500Z
-DTEND:20261123T002500Z
-SUMMARY:Lean of the day: Mike Washington Jr. under 9.5 receiving yards -107
-  at DraftKings · Won +0.93u
-DESCRIPTION:NFL · Las Vegas Raiders @ Denver Broncos · Sun Nov 22\, 4:25 
- PM ET\nPlayer prop: Mike Washington Jr. under 9.5 receiving yards at -107 
- (DraftKings). Our chance 62.5% (the model's own 85.8%\, cut to the 35% of 
- an edge that graded props have borne out)\, the price implies 51.7%\, EV +
- 20.9% per unit. Grade: High.\nWon +0.93u: finished on 0 receiving yards\, 
- graded on the box score.\nRecord and every graded lean: https://ajur21.git
- hub.io/edgeline-ai/performance.html
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NFL,Prop
-LAST-MODIFIED:20261123T013336Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a16abf7d5a-h2h-Charlotte-FC@edgeline
-DTSTAMP:20261123T064058Z
-DTSTART:20261122T233000Z
-DTEND:20261123T023000Z
-SUMMARY:Charlotte FC ML +390 at BetOnline.ag · Won +3.90u
-DESCRIPTION:Soccer · Chicago Fire vs. Charlotte FC · Sun Nov 22\, 6:30 PM
-  ET\nMoneyline: Charlotte FC ML at +390 (BetOnline.ag). Won +3.90u.\nFinal
- : 2-1\nClosing line value: -1.9 pts (closed +400\, DraftKings close (ESPN)
- ).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/per
- formance.html
-LOCATION:SeatGeek Stadium\, Bridgeview\, Illinois
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261123T064058Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d58a81d96d-spreads-Pittsburgh-Penguins@edgeline
-DTSTAMP:20261123T064058Z
-DTSTART:20261123T001000Z
-DTEND:20261123T031000Z
-SUMMARY:Pittsburgh Penguins +1.5 -120 at DraftKings · Won +0.83u
-DESCRIPTION:NHL · Pittsburgh Penguins @ Dallas Stars · Sun Nov 22\, 7:10 
- PM ET\nPuck line: Pittsburgh Penguins +1.5 at -120 (DraftKings). Won +0.83
- u.\nFinal: 0-1\nClosing line value: -0.3 pts (closed -130\, DraftKings clo
- se (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeli
- ne-ai/performance.html
-LOCATION:American Airlines Center\, Dallas
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261123T064058Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7472170e7d-totals-Over@edgeline
-DTSTAMP:20261123T064058Z
-DTSTART:20261123T001000Z
-DTEND:20261123T031000Z
-SUMMARY:Over 6 -110 at BetMGM · Won +0.91u
-DESCRIPTION:NHL · Edmonton Oilers @ St Louis Blues · Sun Nov 22\, 7:10 PM
-  ET\nTotal: Over 6 at -110 (BetMGM). Won +0.91u.\nFinal: 4-5\nThe line mov
- ed away the lean before close.\nRecord and every graded lean: https://ajur
- 21.github.io/edgeline-ai/performance.html
-LOCATION:Enterprise Center\, St. Louis
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261123T064058Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:78c0145b05-totals-Under@edgeline
 DTSTAMP:20261123T064058Z
 DTSTART:20261123T013000Z
@@ -2665,7 +2592,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-22@edgeline
-DTSTAMP:20261222T204435Z
+DTSTAMP:20261223T011013Z
 DTSTART:20261223T000000Z
 DTEND:20261223T054000Z
 SUMMARY:Parlay lean of the day: 2 legs +287 at Bovada
@@ -2676,7 +2603,7 @@ DESCRIPTION:All legs priced at Bovada. Fair 34.2%\, implied 25.8%\, EV +32.
  -ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261222T204435Z
+LAST-MODIFIED:20261223T011013Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2690,7 +2617,7 @@ UID:afc1846227-totals-Under@edgeline
 DTSTAMP:20261222T204435Z
 DTSTART:20261223T001000Z
 DTEND:20261223T031000Z
-SUMMARY:Under 6.5 +108 at BetOnline.ag · Low
+SUMMARY:Under 6.5 +108 at BetOnline.ag · in play
 DESCRIPTION:NHL · Buffalo Sabres @ Pittsburgh Penguins · Tue Dec 22\, 7:1
  0 PM ET\nTotal: Under 6.5 at +108 (BetOnline.ag). Our probability 51.4% fr
  om game data\, the price implies 48.1%\, edge +3.3 pts\, EV +6.9% per unit
@@ -2716,18 +2643,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261222T204435Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Under 6.5 +108 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ef50e8971b-h2h-Columbus-Blue-Jackets@edgeline
 DTSTAMP:20261222T204435Z
 DTSTART:20261223T001100Z
 DTEND:20261223T031100Z
-SUMMARY:Columbus Blue Jackets ML +142 at FanDuel · Medium
+SUMMARY:Columbus Blue Jackets ML +142 at FanDuel · in play
 DESCRIPTION:NHL · Montréal Canadiens @ Columbus Blue Jackets · Tue Dec 2
  2\, 7:11 PM ET\nMoneyline: Columbus Blue Jackets ML at +142 (FanDuel). Our
   probability 50.8% from game data\, the price implies 41.3%\, edge +9.5 pt
@@ -2759,18 +2681,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261222T204435Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Columbus Blue Jackets ML +142 at FanDuel · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a535413087-h2h-St-Louis-Blues@edgeline
 DTSTAMP:20261222T204435Z
 DTSTART:20261223T001200Z
 DTEND:20261223T031200Z
-SUMMARY:St Louis Blues ML +210 at BetRivers · High
+SUMMARY:St Louis Blues ML +210 at BetRivers · in play
 DESCRIPTION:NHL · St Louis Blues @ Tampa Bay Lightning · Tue Dec 22\, 7:1
  2 PM ET\nMoneyline: St Louis Blues ML at +210 (BetRivers). Our probability
   50.7% from game data\, the price implies 32.3%\, edge +18.5 pts\, EV +57.
@@ -2799,18 +2716,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261222T204435Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:St Louis Blues ML +210 at BetRivers · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ce4a9543-totals-Over@edgeline
 DTSTAMP:20261222T204435Z
 DTSTART:20261223T011000Z
 DTEND:20261223T041000Z
-SUMMARY:Over 5.5 -110 at FanDuel · Low
+SUMMARY:Over 5.5 -110 at FanDuel · in play
 DESCRIPTION:NHL · Calgary Flames @ Dallas Stars · Tue Dec 22\, 8:10 PM ET
  \nTotal: Over 5.5 at -110 (FanDuel). Our probability 56.4% from game data\
  , the price implies 52.4%\, edge +4.0 pts\, EV +7.7% per unit. Confidence:
@@ -2836,15 +2748,10 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261222T204435Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 5.5 -110 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:98ab16981c-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261222T204435Z
+DTSTAMP:20261223T011013Z
 DTSTART:20261223T024000Z
 DTEND:20261223T054000Z
 SUMMARY:Lean of the day: Seattle Kraken ML +107 at BetOnline.ag · High
@@ -2863,19 +2770,19 @@ DESCRIPTION:NHL · San Jose Sharks @ Seattle Kraken · Tue Dec 22\, 9:40 PM
   trending: last five +0.4 vs -0.2 on the season.\n- Home edge +0.2 for Sea
  ttle Kraken.\n- San Jose Sharks without Yaroslav Askarov (G)\, Igor Cherny
  shov (LW)\, Quentin Musty (LW) (+0.4).\n- Projected margin +0.7 for Seattl
- e Kraken.\n- A better price is now available: +110 at BetOnline.ag.\nWhat 
- could go wrong:\n- San Jose Sharks trending: last five +1 vs -0.9 on the s
- eason.\n- San Jose Sharks are rested (3 days).\n- Seattle Kraken without M
- ackie Samoskevich (RW)\, Berkly Catton (C) (-0.2).\nVerdict: The game data
-  lines up behind this side at this price.\nPrices: BetOnline.ag +107\, Bov
- ada +107\, BetMGM +105\, theScore Bet +105\, PointsBet +105 and 5 more.\nF
- ull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#98ab16981c-
- h2h-Seattle-Kraken
+ e Kraken.\n- A better price is now available: +110 at BetOnline.ag.\n- A b
+ etter price is available now: +110 at Caesars.\nWhat could go wrong:\n- Sa
+ n Jose Sharks trending: last five +1 vs -0.9 on the season.\n- San Jose Sh
+ arks are rested (3 days).\n- Seattle Kraken without Mackie Samoskevich (RW
+ )\, Berkly Catton (C) (-0.2).\nVerdict: The game data lines up behind this
+  side at this price.\nPrices: Caesars +110\, PointsBet +110\, BetOnline.ag
+  +107\, BetMGM +105\, theScore Bet +105 and 5 more.\nFull breakdown: https
+ ://ajur21.github.io/edgeline-ai/picks.html#98ab16981c-h2h-Seattle-Kraken
 LOCATION:Climate Pledge Arena\, Seattle
 URL:https://ajur21.github.io/edgeline-ai/picks.html#98ab16981c-h2h-Seattle-
  Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261222T204435Z
+LAST-MODIFIED:20261223T011013Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

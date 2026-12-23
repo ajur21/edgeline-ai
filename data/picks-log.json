@@ -95085,10 +95085,10 @@
    "BetMGM": 105,
    "theScore Bet": 105,
    "BetRivers": 104,
-   "Caesars": 100,
+   "Caesars": 110,
    "ESPN BET": 100,
-   "Bovada": 107,
-   "PointsBet": 105
+   "Bovada": 105,
+   "PointsBet": 110
   },
   "books": 7,
   "anchor": "Pinnacle",
@@ -95370,7 +95370,8 @@
     "Home edge +0.2 for Seattle Kraken.",
     "San Jose Sharks without Yaroslav Askarov (G), Igor Chernyshov (LW), Quentin Musty (LW) (+0.4).",
     "Projected margin +0.7 for Seattle Kraken.",
-    "A better price is now available: +110 at BetOnline.ag."
+    "A better price is now available: +110 at BetOnline.ag.",
+    "A better price is available now: +110 at Caesars."
    ],
    "risks": [
     "San Jose Sharks trending: last five +1 vs -0.9 on the season.",
@@ -95392,22 +95393,22 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "vjyU0f7GzNzvji5PTr09",
-   "at": "2026-12-22T20:44:35.526Z",
+   "at": "2026-12-23T01:10:13.598Z",
    "books": {
     "FanDuel": 104,
-    "Caesars": 100,
+    "Caesars": 110,
     "DraftKings": 102,
     "BetMGM": 105,
     "ESPN BET": 100,
-    "Bovada": 107,
-    "PointsBet": 105
+    "Bovada": 105,
+    "PointsBet": 110
    },
    "n": 7,
    "best": {
-    "book": "Bovada",
-    "odds": 107
+    "book": "Caesars",
+    "odds": 110
    },
-   "fair": 0.4703,
+   "fair": 0.4663,
    "fairBooks": 7,
    "vendor": {
     "line": null,
@@ -95426,7 +95427,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-22T20:44:35.526Z",
+  "pricesAt": "2026-12-23T01:10:13.598Z",
   "sgoHistory": [
    {
     "at": "2026-12-21T20:30:56.155Z",
@@ -95453,6 +95454,15 @@
     "line": null,
     "odds": 114,
     "best": 107,
+    "n": 7
+   },
+   {
+    "at": "2026-12-23T01:10:13.598Z",
+    "fair": 0.4663,
+    "vendorFair": 0.4673,
+    "line": null,
+    "odds": 114,
+    "best": 110,
     "n": 7
    }
   ],
