@@ -13,24 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:78c0145b05-totals-Under@edgeline
-DTSTAMP:20261123T064058Z
-DTSTART:20261123T013000Z
-DTEND:20261123T043000Z
-SUMMARY:Under 3.5 goals -128 at BetOnline.ag · Won +0.78u
-DESCRIPTION:Soccer · Vancouver Whitecaps FC vs. Real Salt Lake · Sun Nov 
- 22\, 8:30 PM ET\nTotal: Under 3.5 goals at -128 (BetOnline.ag). Won +0.78u
- .\nFinal: 0-2\nClosing line value: -3.5 pts (closed -125\, DraftKings clos
- e (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgelin
- e-ai/performance.html
-LOCATION:BC Place\, Vancouver
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261123T064058Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e9429c68a4-totals-Over@edgeline
 DTSTAMP:20261124T090846Z
 DTSTART:20261124T001000Z
@@ -2591,204 +2573,92 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-12-22@edgeline
-DTSTAMP:20261223T011013Z
-DTSTART:20261223T000000Z
-DTEND:20261223T054000Z
-SUMMARY:Parlay lean of the day: 2 legs +287 at Bovada
-DESCRIPTION:All legs priced at Bovada. Fair 34.2%\, implied 25.8%\, EV +32.
- 3% per unit.\n- NHL: Seattle Kraken ML +107 · San Jose Sharks @ Seattle K
- raken\n- NBA: Jamal Shead under 18.5 pts + reb + ast -115 · Toronto Rapto
- rs @ Washington Wizards\n\nEvery parlay: https://ajur21.github.io/edgeline
- -ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261223T011013Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +287 at Bovada
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:afc1846227-totals-Under@edgeline
-DTSTAMP:20261222T204435Z
+DTSTAMP:20261223T052522Z
 DTSTART:20261223T001000Z
 DTEND:20261223T031000Z
-SUMMARY:Under 6.5 +108 at BetOnline.ag · in play
+SUMMARY:Under 6.5 +108 at BetOnline.ag · Lost -1.00u
 DESCRIPTION:NHL · Buffalo Sabres @ Pittsburgh Penguins · Tue Dec 22\, 7:1
- 0 PM ET\nTotal: Under 6.5 at +108 (BetOnline.ag). Our probability 51.4% fr
- om game data\, the price implies 48.1%\, edge +3.3 pts\, EV +6.9% per unit
- . Confidence: Lean.\nOur probability at 6.5 is 51.4%\, from the game data:
-  this season's results and margins\, recent form\, rest\, the injury repor
- t and home edge (projected total 6.4). BetOnline.ag offers +108\, which im
- plies only 48.1%. Its bar is 3.0 points (the floor: the model's own margin
-  of error here is smaller). It clears it by 0.3. Not graded against other 
- books' prices\; for reference the market makes it 47.0%.\nWhat supports it
- :\n- Combined scoring 6.5 a game in Pittsburgh Penguins's games\, 6.5 in B
- uffalo Sabres's (league average 6.3).\n- Projected total 6.4 against 6.5.\
- n- A better price is now available: +109 at BetOnline.ag.\n- A better pric
- e is available now: +110 at PointsBet.\n- Scorers out: Samuel Girard (D)\,
-  lower body\; Evgeni Malkin (C)\, upper body\; Rickard Rakell (RW)\, upper
-  body and 9 more. Fewer healthy scorers leans under.\nVerdict: The game da
- ta lines up behind this side at this price.\nPrices: PointsBet +110\, BetO
- nline.ag +108\, Bovada +107\, Caesars +106\, DraftKings +105 and 6 more.\n
- Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#afc1846227
- -totals-Under
+ 0 PM ET\nTotal: Under 6.5 at +108 (BetOnline.ag). Lost -1.00u.\nFinal: 4-3
+ \nClosing line value: -2.4 pts (closed +110\, DraftKings close (ESPN)).\nR
+ ecord and every graded lean: https://ajur21.github.io/edgeline-ai/performa
+ nce.html
 LOCATION:PPG Paints Arena\, Pittsburgh
-URL:https://ajur21.github.io/edgeline-ai/picks.html#afc1846227-totals-Under
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261222T204435Z
+LAST-MODIFIED:20261223T052522Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef50e8971b-h2h-Columbus-Blue-Jackets@edgeline
-DTSTAMP:20261222T204435Z
+DTSTAMP:20261223T052522Z
 DTSTART:20261223T001100Z
 DTEND:20261223T031100Z
-SUMMARY:Columbus Blue Jackets ML +142 at FanDuel · in play
+SUMMARY:Columbus Blue Jackets ML +142 at FanDuel · Won +1.42u
 DESCRIPTION:NHL · Montréal Canadiens @ Columbus Blue Jackets · Tue Dec 2
- 2\, 7:11 PM ET\nMoneyline: Columbus Blue Jackets ML at +142 (FanDuel). Our
-  probability 50.8% from game data\, the price implies 41.3%\, edge +9.5 pt
- s\, EV +22.9% per unit. Confidence: Medium.\nOur probability is 50.8%\, fr
- om the game data: this season's results and margins\, recent form\, rest\,
-  the injury report and home edge (projected margin 0 for the home side). F
- anDuel offers +142\, which implies only 41.3%. Its bar is 6.5 points: the 
- model's own margin of error on this side\, with 34 games behind the thinne
- r team (±0.39 goals on the margin). It clears it by 3.0. Not graded again
- st other books' prices\; for reference the market makes it 40.1%.\nWhat su
- pports it:\n- Home edge +0.2 for Columbus Blue Jackets.\n- Columbus Blue J
- ackets are rested (3 days).\n- Montréal Canadiens without Kaiden Guhle (D
- )\, Chris Kreider (LW) (+0.2).\n- Projected margin +0.05 for Columbus Blue
-  Jackets.\nWhat could go wrong:\n- Columbus Blue Jackets rate -0.3 a game 
- over 34 (16-18)\, Montréal Canadiens +0.1 over 37 (18-19)\; last season 0
-  and +0.3 a game.\n- Columbus Blue Jackets trending: last five -1.6 vs -0.
- 5 on the season.\n- Montréal Canadiens trending: last five +1 vs -0.1 on 
- the season.\n- Montréal Canadiens are rested (3 days).\n- At current pric
- es our edge is 4.3 points\, under its bar of 6.4 points\; the pick stays p
- osted and is graded at the price it was posted at.\nVerdict: More working 
- against this one than for it\; size down.\nPrices: Bovada +142\, BetMGM +1
- 40\, theScore Bet +140\, ESPN BET +140\, PointsBet +140 and 4 more.\nFull 
- breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ef50e8971b-h2h-
- Columbus-Blue-Jackets
+ 2\, 7:11 PM ET\nMoneyline: Columbus Blue Jackets ML at +142 (FanDuel). Won
+  +1.42u.\nFinal: 3-4\nClosing line value: -0.7 pts (closed +136\, DraftKin
+ gs close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/
+ edgeline-ai/performance.html
 LOCATION:Nationwide Arena\, Columbus
-URL:https://ajur21.github.io/edgeline-ai/picks.html#ef50e8971b-h2h-Columbus
- -Blue-Jackets
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261222T204435Z
+LAST-MODIFIED:20261223T052522Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a535413087-h2h-St-Louis-Blues@edgeline
-DTSTAMP:20261222T204435Z
+DTSTAMP:20261223T052522Z
 DTSTART:20261223T001200Z
 DTEND:20261223T031200Z
-SUMMARY:St Louis Blues ML +210 at BetRivers · in play
+SUMMARY:St Louis Blues ML +210 at BetRivers · Won +2.10u
 DESCRIPTION:NHL · St Louis Blues @ Tampa Bay Lightning · Tue Dec 22\, 7:1
- 2 PM ET\nMoneyline: St Louis Blues ML at +210 (BetRivers). Our probability
-  50.7% from game data\, the price implies 32.3%\, edge +18.5 pts\, EV +57.
- 3% per unit. Confidence: High.\nOur probability is 50.7%\, from the game d
- ata: this season's results and margins\, recent form\, rest\, the injury r
- eport and home edge (projected margin 0 for the home side). BetRivers offe
- rs +210\, which implies only 32.3%. Its bar is 6.4 points: the model's own
-  margin of error on this side\, with 36 games behind the thinner team (±0
- .39 goals on the margin). It clears it by 12.0. Not graded against other b
- ooks' prices\; for reference the market makes it 32.3%.\nWhat supports it:
- \n- St Louis Blues are rested (3 days).\n- Tampa Bay Lightning without Yan
- ni Gourde (C)\, Emil Lilleberg (D)\, Brandon Hagel (LW) and 2 more (-0.5).
- \n- Tampa Bay Lightning have Andrei Vasilevskiy (G) listed day-to-day or q
- uestionable.\n- Projected margin +0.04 for St Louis Blues.\nWhat could go 
- wrong:\n- Tampa Bay Lightning rate +0.2 a game over 36 (20-16)\, St Louis 
- Blues -0.1 over 37 (19-18)\; last season +0.7 and -0.3 a game.\n- St Louis
-  Blues trending: last five -1 vs +0.1 on the season.\n- Home edge +0.2 for
-  Tampa Bay Lightning.\nVerdict: The game data lines up behind this side at
-  this price.\nPrices: BetRivers +210\, theScore Bet +200\, DraftKings +195
- \, BetOnline.ag +195\, ESPN BET +190 and 5 more.\nFull breakdown: https://
- ajur21.github.io/edgeline-ai/picks.html#a535413087-h2h-St-Louis-Blues
+ 2 PM ET\nMoneyline: St Louis Blues ML at +210 (BetRivers). Won +2.10u.\nFi
+ nal: 2-1\nClosing line value: +0.2 pts (closed +195\, DraftKings close (ES
+ PN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/
+ performance.html
 LOCATION:Benchmark International Arena\, Tampa
-URL:https://ajur21.github.io/edgeline-ai/picks.html#a535413087-h2h-St-Louis
- -Blues
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261222T204435Z
+LAST-MODIFIED:20261223T052522Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ce4a9543-totals-Over@edgeline
-DTSTAMP:20261222T204435Z
+DTSTAMP:20261223T052522Z
 DTSTART:20261223T011000Z
 DTEND:20261223T041000Z
-SUMMARY:Over 5.5 -110 at FanDuel · in play
+SUMMARY:Over 5.5 -110 at FanDuel · Won +0.91u
 DESCRIPTION:NHL · Calgary Flames @ Dallas Stars · Tue Dec 22\, 8:10 PM ET
- \nTotal: Over 5.5 at -110 (FanDuel). Our probability 56.4% from game data\
- , the price implies 52.4%\, edge +4.0 pts\, EV +7.7% per unit. Confidence:
-  Lean.\nOur probability at 5.5 is 56.4%\, from the game data: this season'
- s results and margins\, recent form\, rest\, the injury report and home ed
- ge (projected total 6.2). FanDuel offers -110\, which implies only 52.4%. 
- Its bar is 3.0 points (the floor: the model's own margin of error here is 
- smaller). It clears it by 1.0. Not graded against other books' prices\; fo
- r reference the market makes it 51.0%.\nWhat supports it:\n- Combined scor
- ing 5.8 a game in Dallas Stars's games\, 6.1 in Calgary Flames's (league a
- verage 6.3).\n- Projected total 6.2 against 5.5.\nWhat could go wrong:\n- 
- At current prices our edge is 2.9 points\, under its bar of 3.0 points\; t
- he pick stays posted and is graded at the price it was posted at.\n- Score
- rs out: Tyler Seguin (C)\, lower body\; Mikko Rantanen (RW)\, hand\; Radek
-  Faksa (C)\, lower body and 4 more. Fewer healthy scorers leans under.\nVe
- rdict: The game data lines up behind this side at this price.\nPrices: Cae
- sars -113\, DraftKings -115\, BetMGM -115\, BetRivers -115\, theScore Bet 
- -115 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pic
- ks.html#e9ce4a9543-totals-Over
+ \nTotal: Over 5.5 at -110 (FanDuel). Won +0.91u.\nFinal: 2-5\nClosing line
+  value: -0.6 pts (closed -118\, DraftKings close (ESPN)).\nRecord and ever
+ y graded lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:American Airlines Center\, Dallas
-URL:https://ajur21.github.io/edgeline-ai/picks.html#e9ce4a9543-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261222T204435Z
+LAST-MODIFIED:20261223T052522Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:98ab16981c-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261223T011013Z
+DTSTAMP:20261223T052522Z
 DTSTART:20261223T024000Z
 DTEND:20261223T054000Z
-SUMMARY:Lean of the day: Seattle Kraken ML +107 at BetOnline.ag · High
+SUMMARY:Seattle Kraken ML +107 at BetOnline.ag · Lost -1.00u
 DESCRIPTION:NHL · San Jose Sharks @ Seattle Kraken · Tue Dec 22\, 9:40 PM
-  ET\nMoneyline: Seattle Kraken ML at +107 (BetOnline.ag). Our probability 
- 61.9% from game data\, the price implies 48.3%\, edge +13.6 pts\, EV +28.1
- % per unit. Confidence: High.\nOur probability is 61.9%\, from the game da
- ta: this season's results and margins\, recent form\, rest\, the injury re
- port and home edge (projected margin +0.7 for the home side). BetOnline.ag
-  offers +107\, which implies only 48.3%. Its bar is 6.2 points: the model'
- s own margin of error on this side\, with 35 games behind the thinner team
-  (±0.39 goals on the margin). It clears it by 7.4. Not graded against oth
- er books' prices\; for reference the market makes it 47.2%.\nWhat supports
-  it:\n- Seattle Kraken rate -0.1 a game over 35 (15-20)\, San Jose Sharks 
- -0.4 over 39 (18-21)\; last season -0.5 and -0.5 a game.\n- Seattle Kraken
-  trending: last five +0.4 vs -0.2 on the season.\n- Home edge +0.2 for Sea
- ttle Kraken.\n- San Jose Sharks without Yaroslav Askarov (G)\, Igor Cherny
- shov (LW)\, Quentin Musty (LW) (+0.4).\n- Projected margin +0.7 for Seattl
- e Kraken.\n- A better price is now available: +110 at BetOnline.ag.\n- A b
- etter price is available now: +110 at Caesars.\nWhat could go wrong:\n- Sa
- n Jose Sharks trending: last five +1 vs -0.9 on the season.\n- San Jose Sh
- arks are rested (3 days).\n- Seattle Kraken without Mackie Samoskevich (RW
- )\, Berkly Catton (C) (-0.2).\nVerdict: The game data lines up behind this
-  side at this price.\nPrices: Caesars +110\, PointsBet +110\, BetOnline.ag
-  +107\, BetMGM +105\, theScore Bet +105 and 5 more.\nFull breakdown: https
- ://ajur21.github.io/edgeline-ai/picks.html#98ab16981c-h2h-Seattle-Kraken
+  ET\nMoneyline: Seattle Kraken ML at +107 (BetOnline.ag). Lost -1.00u.\nFi
+ nal: 5-2\nClosing line value: -0.9 pts (closed +102\, DraftKings close (ES
+ PN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/
+ performance.html
 LOCATION:Climate Pledge Arena\, Seattle
-URL:https://ajur21.github.io/edgeline-ai/picks.html#98ab16981c-h2h-Seattle-
- Kraken
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261223T011013Z
+LAST-MODIFIED:20261223T052522Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Seattle Kraken ML +107 at BetOnline.ag · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 END:VCALENDAR
