@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-22T20:31:15.986Z",
-  "trackedAt": "2026-12-23T05:25:22.132Z",
+  "trackedAt": "2026-12-23T13:23:29.752Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
