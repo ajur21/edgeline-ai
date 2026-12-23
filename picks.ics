@@ -2574,7 +2574,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:slate-2026-12-23@edgeline
-DTSTAMP:20261223T141646Z
+DTSTAMP:20261223T202950Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:No lean tonight: 36 sides priced in 6 games\, none clears its bar
@@ -2592,7 +2592,7 @@ DESCRIPTION:Every main-line side was given our probability from the game da
  nThe market board: https://ajur21.github.io/edgeline-ai/picks.html#market
 URL:https://ajur21.github.io/edgeline-ai/picks.html#market
 CATEGORIES:Slate
-LAST-MODIFIED:20261223T141646Z
+LAST-MODIFIED:20261223T202950Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

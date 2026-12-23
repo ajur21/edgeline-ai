@@ -5,7 +5,7 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 14:16:46 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:29:50 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -17,20 +17,12 @@
 <description>&lt;p&gt;Every main-line side was given our probability from the game data. None sits above what its best price implies by its own bar (3 points or more: the model's margin of error on that side), so there is no bet.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NCAAF: UTSA Roadrunners ML +300 at FanDuel (+34.5 pts against a bar of +13.7 pts) · UTSA Roadrunners @ Air Force Falcons&lt;/li&gt;&lt;li&gt;NCAAF: Oregon State Beavers ML -115 at FanDuel (+12.2 pts against a bar of +13.2 pts) · Stanford Cardinal @ Oregon State Beavers&lt;/li&gt;&lt;li&gt;NCAAF: New Mexico Lobos ML +151 at BetOnline.ag (+11.4 pts against a bar of +13.8 pts) · Liberty Flames @ New Mexico Lobos&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
 </item>
 <item>
-<title>Graded: Under 6.5 +108 · Lost -1.00u</title>
+<title>Graded: Seattle Kraken ML +107 · Lost -1.00u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">afc1846227-totals-Under#graded</guid>
+<guid isPermaLink="false">98ab16981c-h2h-Seattle-Kraken#graded</guid>
 <pubDate>Wed, 23 Dec 2026 05:25:22 GMT</pubDate>
 <category>NHL</category>
-<description>&lt;p&gt;NHL · Buffalo Sabres @ Pittsburgh Penguins · Tue Dec 22, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Under 6.5 at +108 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 4-3&lt;/p&gt;&lt;p&gt;Closing line value: -2.4 pts (closed +110, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Columbus Blue Jackets ML +142 · Won +1.42u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">ef50e8971b-h2h-Columbus-Blue-Jackets#graded</guid>
-<pubDate>Wed, 23 Dec 2026 05:25:22 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Montréal Canadiens @ Columbus Blue Jackets · Tue Dec 22, 7:11 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +142 (FanDuel). Won +1.42u.&lt;/p&gt;&lt;p&gt;Final: 3-4&lt;/p&gt;&lt;p&gt;Closing line value: -0.7 pts (closed +136, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+<description>&lt;p&gt;NHL · San Jose Sharks @ Seattle Kraken · Tue Dec 22, 9:40 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Seattle Kraken ML at +107 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 5-2&lt;/p&gt;&lt;p&gt;Closing line value: -0.9 pts (closed +102, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: St Louis Blues ML +210 · Won +2.10u</title>
@@ -41,6 +33,14 @@
 <description>&lt;p&gt;NHL · St Louis Blues @ Tampa Bay Lightning · Tue Dec 22, 7:12 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: St Louis Blues ML at +210 (BetRivers). Won +2.10u.&lt;/p&gt;&lt;p&gt;Final: 2-1&lt;/p&gt;&lt;p&gt;Closing line value: +0.2 pts (closed +195, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
+<title>Graded: Columbus Blue Jackets ML +142 · Won +1.42u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">ef50e8971b-h2h-Columbus-Blue-Jackets#graded</guid>
+<pubDate>Wed, 23 Dec 2026 05:25:22 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · Montréal Canadiens @ Columbus Blue Jackets · Tue Dec 22, 7:11 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +142 (FanDuel). Won +1.42u.&lt;/p&gt;&lt;p&gt;Final: 3-4&lt;/p&gt;&lt;p&gt;Closing line value: -0.7 pts (closed +136, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
 <title>Graded: Over 5.5 -110 · Won +0.91u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
 <guid isPermaLink="false">e9ce4a9543-totals-Over#graded</guid>
@@ -49,12 +49,12 @@
 <description>&lt;p&gt;NHL · Calgary Flames @ Dallas Stars · Tue Dec 22, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -110 (FanDuel). Won +0.91u.&lt;/p&gt;&lt;p&gt;Final: 2-5&lt;/p&gt;&lt;p&gt;Closing line value: -0.6 pts (closed -118, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
-<title>Graded: Seattle Kraken ML +107 · Lost -1.00u</title>
+<title>Graded: Under 6.5 +108 · Lost -1.00u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">98ab16981c-h2h-Seattle-Kraken#graded</guid>
+<guid isPermaLink="false">afc1846227-totals-Under#graded</guid>
 <pubDate>Wed, 23 Dec 2026 05:25:22 GMT</pubDate>
 <category>NHL</category>
-<description>&lt;p&gt;NHL · San Jose Sharks @ Seattle Kraken · Tue Dec 22, 9:40 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Seattle Kraken ML at +107 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 5-2&lt;/p&gt;&lt;p&gt;Closing line value: -0.9 pts (closed +102, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+<description>&lt;p&gt;NHL · Buffalo Sabres @ Pittsburgh Penguins · Tue Dec 22, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Under 6.5 at +108 (BetOnline.ag). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 4-3&lt;/p&gt;&lt;p&gt;Closing line value: -2.4 pts (closed +110, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: San Antonio Spurs ML -467 · Won +0.21u</title>
