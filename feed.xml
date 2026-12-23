@@ -5,16 +5,40 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 20:29:50 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:31:00 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Wed Dec 23 slate: No lean tonight: 36 sides priced in 6 games, none clears its bar</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#market</link>
-<guid isPermaLink="false">slate-2026-12-23T14:16:46.451Z</guid>
-<pubDate>Wed, 23 Dec 2026 14:16:46 GMT</pubDate>
+<title>Parlay lean of the day: 2 legs +220 at FanDuel</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
+<guid isPermaLink="false">parlay-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 20:34:56 GMT</pubDate>
+<category>Parlay</category>
+<description>&lt;p&gt;All legs priced at FanDuel. Fair 38.8%, implied 31.3%, EV +24.2% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NBA: Oklahoma City Thunder ML -142 · Oklahoma City Thunder @ New Orleans Pelicans&lt;/li&gt;&lt;li&gt;NBA: Aaron Gordon under 13.5 points -114 · Golden State Warriors @ LA Clippers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
+</item>
+<item>
+<title>Wed Dec 23 slate: 2 leans tonight from 126 priced sides</title>
+<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
+<guid isPermaLink="false">slate-2026-12-23T20:31:00.534Z</guid>
+<pubDate>Wed, 23 Dec 2026 20:31:00 GMT</pubDate>
 <category>Slate</category>
-<description>&lt;p&gt;Every main-line side was given our probability from the game data. None sits above what its best price implies by its own bar (3 points or more: the model's margin of error on that side), so there is no bet.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NCAAF: UTSA Roadrunners ML +300 at FanDuel (+34.5 pts against a bar of +13.7 pts) · UTSA Roadrunners @ Air Force Falcons&lt;/li&gt;&lt;li&gt;NCAAF: Oregon State Beavers ML -115 at FanDuel (+12.2 pts against a bar of +13.2 pts) · Stanford Cardinal @ Oregon State Beavers&lt;/li&gt;&lt;li&gt;NCAAF: New Mexico Lobos ML +151 at BetOnline.ag (+11.4 pts against a bar of +13.8 pts) · Liberty Flames @ New Mexico Lobos&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
+<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NCAAF: UTSA Roadrunners ML +300 at FanDuel (+34.5 pts against a bar of +13.7 pts) · UTSA Roadrunners @ Air Force Falcons&lt;/li&gt;&lt;li&gt;NBA: Minnesota Timberwolves ML -465 at DraftKings (+5.1 pts against a bar of +5.2 pts) · Minnesota Timberwolves @ Milwaukee Bucks&lt;/li&gt;&lt;li&gt;NBA: Houston Rockets ML -210 at FanDuel (+7.7 pts against a bar of +8.1 pts) · Houston Rockets @ Philadelphia 76ers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
+</item>
+<item>
+<title>NFL: Philadelphia Eagles ML +300 at FanDuel (Medium, +14.6 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadelphia-Eagles</link>
+<guid isPermaLink="false">3f226ec540-h2h-Philadelphia-Eagles</guid>
+<pubDate>Wed, 23 Dec 2026 20:31:00 GMT</pubDate>
+<category>NFL</category>
+<description>&lt;p&gt;NFL · Houston Texans @ Philadelphia Eagles · Thu Dec 24, 8:15 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Philadelphia Eagles ML at +300 (FanDuel). Our probability 39.6% from game data, the price implies 25.0%, edge +14.6 pts, EV +58.4% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 39.6%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -3.8 for the home side). FanDuel offers +300, which implies only 25.0%. Its bar is 9.7 points: the model's own margin of error on this side, with 14 games behind the thinner team (±3.67 points on the margin). It clears it by 4.9. Not graded against other books' prices; for reference the market makes it 25.1%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Jalen Hurts starts for Philadelphia Eagles (Joe Milton III is listed out): +0.05 EPA a dropback against -0.01 behind their numbers (+1.5 points).&lt;/li&gt;&lt;li&gt;Home edge +2.1 for Philadelphia Eagles.&lt;/li&gt;&lt;li&gt;Houston Texans without Ed Ingram (G), Dominique Robinson (DE) (+1.9).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Philadelphia Eagles rate -3.1 and Houston Texans +2 points a game against their schedules (this season's results, last season carried over); EPA a play -0.09 and +0 net of defence (nflverse).&lt;/li&gt;&lt;li&gt;Philadelphia Eagles without Byron Young (DT) (-2.9).&lt;/li&gt;&lt;li&gt;Projected margin -3.8 for Philadelphia Eagles.&lt;/li&gt;&lt;li&gt;Weather at kickoff: Light rain, 57°F, wind 10 mph, 88% rain. Rough conditions add variance.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: FanDuel +300, DraftKings +290, Caesars +285, theScore Bet +280, BetMGM +280 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadelphia-Eagles&lt;/p&gt;</description>
+</item>
+<item>
+<title>Lean of the day: Oklahoma City Thunder ML -134 at DraftKings (Medium, +11.2 pts)</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#2e586aeb4e-h2h-Oklahoma-City-Thunder</link>
+<guid isPermaLink="false">2e586aeb4e-h2h-Oklahoma-City-Thunder</guid>
+<pubDate>Wed, 23 Dec 2026 20:31:00 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Oklahoma City Thunder @ New Orleans Pelicans · Wed Dec 23, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Oklahoma City Thunder ML at -134 (DraftKings). Our probability 68.5% from game data, the price implies 57.3%, edge +11.2 pts, EV +19.6% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 68.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -5.7 for the home side). DraftKings offers -134, which implies only 57.3%. Its bar is 9.1 points: the model's own margin of error on this side, with 29 games behind the thinner team (±3.2 points on the margin). It clears it by 2.1. Not graded against other books' prices; for reference the market makes it 55.4%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;New Orleans Pelicans rate -5.5 a game over 31 (8-23), Oklahoma City Thunder +3.2 over 29 (15-14); last season -4.5 and +11.1 a game.&lt;/li&gt;&lt;li&gt;New Orleans Pelicans without AJ Johnson (G), Bennedict Mathurin (G), Karlo Matkovic (F) and 2 more (-3.4), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Projected margin +5.7 for Oklahoma City Thunder.&lt;/li&gt;&lt;li&gt;A better price is available now: -130 at PointsBet.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Home edge +1.9 for New Orleans Pelicans.&lt;/li&gt;&lt;li&gt;Oklahoma City Thunder are on the second night of a back-to-back.&lt;/li&gt;&lt;li&gt;Oklahoma City Thunder without Alex Caruso (G), Ajay Mitchell (G), Jaylin Williams (F) (+3), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: PointsBet -130, Unibet -133, DraftKings -134, theScore Bet -135, BetOnline.ag -135 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#2e586aeb4e-h2h-Oklahoma-City-Thunder&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Seattle Kraken ML +107 · Lost -1.00u</title>
@@ -623,30 +647,6 @@
 <pubDate>Tue, 08 Dec 2026 10:24:42 GMT</pubDate>
 <category>NFL</category>
 <description>&lt;p&gt;NFL · Dallas Cowboys @ Seattle Seahawks · Mon Dec 7, 8:15 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Emanuel Wilson over 5.5 carries at -123 (DraftKings). Our chance 60.9% (the model's own 83.7%, cut to the 32% of an edge that graded props have borne out), the price implies 55.2%, EV +10.5% per unit. Grade: High.&lt;/p&gt;&lt;p&gt;Won +0.81u: finished on 14 carries, graded on the box score.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Columbus Blue Jackets ML +136 · Won +1.36u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">ff0a8c2b49-h2h-Columbus-Blue-Jackets#graded</guid>
-<pubDate>Tue, 08 Dec 2026 04:09:17 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Columbus Blue Jackets @ Tampa Bay Lightning · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Columbus Blue Jackets ML at +136 (DraftKings). Won +1.36u.&lt;/p&gt;&lt;p&gt;Final: 3-2&lt;/p&gt;&lt;p&gt;Closing line value: +2.5 pts (closed +114, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Miami Heat ML +114 · Lost -1.00u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">940d19d7ba-h2h-Miami-Heat#graded</guid>
-<pubDate>Tue, 08 Dec 2026 04:09:17 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · Miami Heat @ Indiana Pacers · Mon Dec 7, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Miami Heat ML at +114 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 110-138&lt;/p&gt;&lt;p&gt;Closing line value: -6.0 pts (closed +136, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Ottawa Senators ML +102 · Won +1.02u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">e3fc566649-h2h-Ottawa-Senators#graded</guid>
-<pubDate>Mon, 07 Dec 2026 04:07:22 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · Ottawa Senators @ Montréal Canadiens · Sun Dec 6, 7:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Ottawa Senators ML at +102 (FanDuel). Won +1.02u.&lt;/p&gt;&lt;p&gt;Final: 2-1&lt;/p&gt;&lt;p&gt;Closing line value: -2.1 pts (closed +102, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
