@@ -98533,8 +98533,8 @@
     "now": {
      "spread": 7,
      "spreadOdds": {
-      "home": -106,
-      "away": -113
+      "home": -112,
+      "away": -107
      },
      "total": 35.5,
      "totalOdds": {
@@ -98542,8 +98542,8 @@
       "under": -107
      },
      "ml": {
-      "home": 286,
-      "away": -357
+      "home": 262,
+      "away": -325
      },
      "draw": null
     },
@@ -98578,6 +98578,12 @@
     "line": null,
     "odds": 286,
     "fair": 0.249
+   },
+   {
+    "at": "2026-12-24T05:29:10.930Z",
+    "line": null,
+    "odds": 262,
+    "fair": 0.2654
    }
   ],
   "dk": {
@@ -98589,11 +98595,11 @@
    },
    "now": {
     "line": null,
-    "odds": 286,
-    "fair": 0.24904360715414545
+    "odds": 262,
+    "fair": 0.26537620980330945
    },
    "moved": "away",
-   "label": "DraftKings opened -135, now +286"
+   "label": "DraftKings opened -135, now +262"
   },
   "mkt": {
    "book": "Market consensus",
@@ -98626,7 +98632,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
-    "Market: DraftKings opened -135, now +286, moving against this side since the open.",
+    "Market: DraftKings opened -135, now +262, moving against this side since the open.",
     "Market: The market (8 books) opened -114, now +297, the consensus moving against this side since the open.",
     "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
    ],
@@ -98780,8 +98786,8 @@
    "Edge 11.2 points over the price, 2.1 past its bar of 9.1",
    "Market reference 55.4%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.75,
   "loggedAt": "2026-12-23T20:31:00.534Z",
   "availability": {
    "posted": {
@@ -99329,7 +99335,30 @@
    }
   ],
   "potd": "2026-12-23",
-  "potdAt": "2026-12-23T20:34:56.620Z"
+  "potdAt": "2026-12-23T20:34:56.620Z",
+  "result": "Win",
+  "score": "108-98",
+  "finalScore": {
+   "home": 98,
+   "away": 108
+  },
+  "gradedAt": "2026-12-24T05:29:10.930Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401910182",
+   "line": null,
+   "odds": -136,
+   "fair": 0.5522,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -105,
+    "fair": 0.4912
+   },
+   "samples": 1
+  },
+  "clv": -0.0204,
+  "lineMove": null
  },
  {
   "type": "prop",

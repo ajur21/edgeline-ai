@@ -2,162 +2,177 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "windowDays": 30,
   "record": {
-    "wins": 74,
-    "losses": 64,
+    "wins": 73,
+    "losses": 62,
     "pushes": 2
   },
-  "units": 25.34,
-  "roi": 18.1,
+  "units": 24.91,
+  "roi": 18.2,
   "avgEdge": 8.5,
-  "graded": 140,
+  "graded": 137,
   "daily": [
     {
-      "date": "2026-11-23",
-      "units": 1.18
-    },
-    {
       "date": "2026-11-24",
-      "units": 0.18
+      "units": -1
     },
     {
       "date": "2026-11-25",
-      "units": -0.1
+      "units": -1.28
     },
     {
       "date": "2026-11-26",
-      "units": -1.1
+      "units": -2.28
     },
     {
       "date": "2026-11-27",
-      "units": 1.93
+      "units": 0.75
     },
     {
       "date": "2026-11-28",
-      "units": 6.99
+      "units": 5.81
     },
     {
       "date": "2026-11-29",
-      "units": 8.25
+      "units": 7.07
     },
     {
       "date": "2026-11-30",
-      "units": 10.75
+      "units": 9.57
     },
     {
       "date": "2026-12-01",
-      "units": 11.47
+      "units": 10.29
     },
     {
       "date": "2026-12-02",
-      "units": 9.16
+      "units": 7.98
     },
     {
       "date": "2026-12-03",
-      "units": 8.95
+      "units": 7.77
     },
     {
       "date": "2026-12-04",
-      "units": 7.99
+      "units": 6.81
     },
     {
       "date": "2026-12-05",
-      "units": 15.18
+      "units": 14
     },
     {
       "date": "2026-12-06",
-      "units": 17.81
+      "units": 16.63
     },
     {
       "date": "2026-12-07",
-      "units": 18.17
+      "units": 16.99
     },
     {
       "date": "2026-12-08",
-      "units": 19
+      "units": 17.82
     },
     {
       "date": "2026-12-09",
-      "units": 20.07
+      "units": 18.89
     },
     {
       "date": "2026-12-10",
-      "units": 21.35
+      "units": 20.17
     },
     {
       "date": "2026-12-11",
-      "units": 20.35
+      "units": 19.17
     },
     {
       "date": "2026-12-12",
-      "units": 19.05
+      "units": 17.87
     },
     {
       "date": "2026-12-13",
-      "units": 14.81
+      "units": 13.63
     },
     {
       "date": "2026-12-14",
-      "units": 16.78
+      "units": 15.6
     },
     {
       "date": "2026-12-15",
-      "units": 15.93
+      "units": 14.75
     },
     {
       "date": "2026-12-16",
-      "units": 15.57
+      "units": 14.39
     },
     {
       "date": "2026-12-17",
-      "units": 14.3
+      "units": 13.12
     },
     {
       "date": "2026-12-18",
-      "units": 16.82
+      "units": 15.64
     },
     {
       "date": "2026-12-19",
-      "units": 19.32
+      "units": 18.14
     },
     {
       "date": "2026-12-20",
-      "units": 21.9
+      "units": 20.72
     },
     {
       "date": "2026-12-21",
-      "units": 22.91
+      "units": 21.73
     },
     {
       "date": "2026-12-22",
-      "units": 25.34
+      "units": 24.16
+    },
+    {
+      "date": "2026-12-23",
+      "units": 24.91
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 11.56,
-      "record": "44-36"
-    },
-    {
-      "sport": "NBA",
-      "units": 3.5,
-      "record": "10-3"
+      "units": 13.56,
+      "record": "44-34"
     },
     {
       "sport": "NFL",
-      "units": -2.56,
-      "record": "4-9"
+      "units": -5.06,
+      "record": "3-9"
     },
     {
       "sport": "Soccer",
       "units": 12.84,
       "record": "16-16"
+    },
+    {
+      "sport": "NBA",
+      "units": 3.57,
+      "record": "10-3"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-23",
+      "sport": "NBA",
+      "event": "Oklahoma City Thunder @ New Orleans Pelicans",
+      "pick": "Oklahoma City Thunder ML",
+      "odds": -134,
+      "result": "Win",
+      "units": 0.75,
+      "clv": -0.0204,
+      "closeOdds": -136,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-22",
       "sport": "NHL",
@@ -318,21 +333,6 @@ window.PERF_DATA = {
       "units": 1.16,
       "clv": 0.0478,
       "closeOdds": -115,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "NFL",
-      "event": "New York Jets @ Arizona Cardinals",
-      "pick": "Arizona Cardinals ML",
-      "odds": 210,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0183,
-      "closeOdds": 182,
       "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
@@ -661,16 +661,33 @@ window.PERF_DATA = {
       "wins": 3,
       "losses": 2,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-23",
+      "units": 0.75,
+      "wins": 1,
+      "losses": 0,
+      "pushes": 0
     }
   ],
   "potd": {
     "wins": 16,
     "losses": 12,
     "pushes": 0,
-    "units": -1.34,
+    "units": -1.27,
     "n": 28,
     "props": 8,
     "recent": [
+      {
+        "date": "2026-12-23",
+        "kind": "lean",
+        "sport": "NBA",
+        "event": "Oklahoma City Thunder @ New Orleans Pelicans",
+        "pick": "Oklahoma City Thunder ML",
+        "odds": -134,
+        "result": "Win",
+        "units": 0.75
+      },
       {
         "date": "2026-12-22",
         "kind": "lean",
@@ -760,46 +777,36 @@ window.PERF_DATA = {
         "odds": -270,
         "result": "Win",
         "units": 0.37
-      },
-      {
-        "date": "2026-12-13",
-        "kind": "prop",
-        "sport": "NFL",
-        "event": "Atlanta Falcons @ Cleveland Browns",
-        "pick": "Raheim Sanders under 8.5 carries",
-        "odds": -119,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
   "parlays": {
     "wins": 10,
-    "losses": 17,
+    "losses": 16,
     "pushes": 0,
-    "units": 6.83,
-    "n": 27
+    "units": 7.83,
+    "n": 26
   },
   "clv": {
-    "n": 121,
-    "avg": -0.99,
-    "beat": 40,
+    "n": 118,
+    "avg": -1.01,
+    "beat": 39,
     "beatPct": 33.1,
-    "graded": 140,
+    "graded": 137,
     "lineToward": 5,
     "lineAway": 14,
-    "espnCloses": 140,
+    "espnCloses": 137,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 74,
-      "losses": 64,
+      "wins": 73,
+      "losses": 62,
       "pushes": 2,
-      "units": 25.34,
-      "n": 140,
-      "roi": 18.1,
-      "pending": 2,
+      "units": 24.91,
+      "n": 137,
+      "roi": 18.2,
+      "pending": 1,
       "since": "2026-11-05"
     },
     "price": {
