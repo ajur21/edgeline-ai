@@ -2,16 +2,80 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-24T14:06:57.761Z",
-  "playOfDay": null,
+  "generatedAt": "2026-12-24T20:30:53.300Z",
+  "playOfDay": {
+    "kind": "prop",
+    "id": "prop-NFL-401873140-4429013-rec-under-2.5",
+    "sport": "NFL",
+    "league": "NFL",
+    "sportKey": "americanfootball_nfl",
+    "event": "Houston Texans @ Philadelphia Eagles",
+    "home": "Philadelphia Eagles",
+    "away": "Houston Texans",
+    "gameId": "401873140",
+    "commence": "2026-12-25T01:15:00.000Z",
+    "start": "Today 8:15 PM ET",
+    "market": "Receptions",
+    "pick": "Tank Bigsby under 2.5 receptions",
+    "odds": -170,
+    "book": "Bovada",
+    "prices": {
+      "FanDuel": -200,
+      "DraftKings": -171,
+      "ESPN BET": -190,
+      "Caesars": -190,
+      "Bovada": -170
+    },
+    "pricesAt": "2026-12-24T20:32:55.664Z",
+    "modelProb": 0.6301,
+    "statedProb": 0.8635,
+    "keep": 0.3579,
+    "checkedOn": 1339,
+    "ev": 0.0007,
+    "confidence": "High",
+    "basis": "game",
+    "player": {
+      "id": "4429013",
+      "name": "Tank Bigsby",
+      "pos": "RB",
+      "teamId": "21",
+      "teamAbbr": "PHI",
+      "oppAbbr": "HOU",
+      "home": true,
+      "headshot": null
+    },
+    "stat": "rec",
+    "statLabel": "Receptions",
+    "statShort": "REC",
+    "side": "under",
+    "line": 2.5,
+    "l10": [
+      6,
+      6
+    ],
+    "proj": 0.5,
+    "reasons": [
+      "Stayed under 2.5 in 6 of the last 6",
+      "Projects 0.5 (0.8 targets a game, 69% caught, +3% at home; season 0.5)"
+    ],
+    "status": "pending",
+    "started": false,
+    "result": null,
+    "units": null,
+    "actual": null,
+    "voidReason": null,
+    "score": null,
+    "loggedAt": "2026-12-24T20:33:39.621Z",
+    "lockedAt": "2026-12-24T20:33:39.621Z"
+  },
   "parlayOfDay": null,
   "ofDay": {
     "date": "2026-12-24",
     "lockAt": "2026-12-24T20:30:00.000Z",
-    "playLocked": false,
+    "playLocked": true,
     "parlayLocked": false,
-    "closed": false,
-    "checkedAt": "2026-12-24T14:09:24.444Z",
+    "closed": true,
+    "checkedAt": "2026-12-24T20:33:39.621Z",
     "last": {
       "play": {
         "date": "2026-12-23",
@@ -55,19 +119,19 @@ window.PICKS_DATA = {
       "odds": 300,
       "book": "FanDuel",
       "prices": {
-        "DraftKings": 270,
-        "FanDuel": 290,
+        "DraftKings": 243,
+        "FanDuel": 260,
         "theScore Bet": 280,
-        "BetMGM": 275,
+        "BetMGM": 240,
         "BetOnline.ag": 280,
         "BetRivers": 265,
-        "Bovada": 275,
-        "ESPN BET": 280,
-        "Caesars": 270,
-        "Unibet": 265,
-        "PointsBet": 260
+        "Bovada": 250,
+        "ESPN BET": 260,
+        "Caesars": 240,
+        "Unibet": 255,
+        "PointsBet": 240
       },
-      "pricesAt": "2026-12-24T14:06:57.761Z",
+      "pricesAt": "2026-12-24T20:30:53.300Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.3961,
@@ -138,12 +202,13 @@ window.PICKS_DATA = {
           "Philadelphia Eagles rate -3.1 and Houston Texans +2 points a game against their schedules (this season's results, last season carried over); EPA a play -0.09 and +0 net of defence (nflverse).",
           "Philadelphia Eagles without Byron Young (DT) (-2.9).",
           "Projected margin -3.8 for Philadelphia Eagles.",
-          "Weather at kickoff: Rain, 56°F, wind 13 mph, 96% rain. Rough conditions add variance."
+          "Weather at kickoff: Light rain, 64°F, wind 10 mph, 100% rain. Rough conditions add variance."
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
-          "Market: DraftKings opened -135, now +270, moving against this side since the open.",
-          "Market: The market (8 books) opened -114, now +287, the consensus moving against this side since the open.",
+          "Market: the sharp line has moved toward this side since it was logged (25.1% → 27.9%).",
+          "Market: DraftKings opened -135, now +239, moving against this side since the open.",
+          "Market: The market (8 books) opened -114, now +256, the consensus moving against this side since the open.",
           "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
         ],
         "verdict": "More working against this one than for it; size down."
@@ -237,7 +302,7 @@ window.PICKS_DATA = {
               "detail": "Stinger",
               "returnDate": "2027-02-15",
               "date": "2026-12-23T21:08Z",
-              "note": "The Eagles are placing Barkley (neck) on injured reserve, Adam Schefter of ESPN reports."
+              "note": "The Eagles placed Barkley (neck) on injured reserve Wednesday."
             },
             {
               "name": "Will Shipley",
@@ -311,7 +376,7 @@ window.PICKS_DATA = {
               "detail": "Not Specified",
               "returnDate": "2027-01-04",
               "date": "2026-12-24T00:14Z",
-              "note": "To'oTo'o (hand) has been ruled out ahead of Thursday night's game against the Eagles."
+              "note": "To'oTo'o (hand/shoulder) has been ruled out ahead of Thursday night's game against the Eagles."
             },
             {
               "name": "Marlin Klein",
@@ -335,7 +400,7 @@ window.PICKS_DATA = {
               "detail": "Not Specified",
               "returnDate": "2026-12-24",
               "date": "2026-12-23T22:27Z",
-              "note": "The Texans list Dell (abdomen) as questionable for Thursday's game against the Eagles."
+              "note": "The Texans list Dell (abdomen) as questionable for Thursday's game against the Eagles, but the wideout is expected to be available to play, Aaron Wilson of KPRC"
             },
             {
               "name": "Dylan Horton",
@@ -378,30 +443,30 @@ window.PICKS_DATA = {
           }
         },
         "weather": {
-          "summary": "Rain",
-          "tempF": 56,
+          "summary": "Light rain",
+          "tempF": 64,
           "source": "Open-Meteo",
           "city": "Philadelphia, PA, USA",
-          "windMph": 13,
-          "precipPct": 96
+          "windMph": 10,
+          "precipPct": 100
         },
         "broadcast": "Prime Video",
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": 7,
+            "spread": 6.5,
             "spreadOdds": {
-              "home": -112,
-              "away": -107
+              "home": -111,
+              "away": -108
             },
             "total": 35.5,
             "totalOdds": {
-              "over": -114,
-              "under": -105
+              "over": -115,
+              "under": -104
             },
             "ml": {
-              "home": 270,
-              "away": -335
+              "home": 239,
+              "away": -293
             },
             "draw": null
           },
@@ -424,7 +489,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 300,
+        "loggedFair": 0.3961,
+        "currentOdds": 260,
+        "currentBook": "FanDuel",
+        "currentFair": 0.2793,
+        "currentEdge": 0.1312,
+        "checkedAt": "2026-12-24T20:30:53.300Z",
+        "history": [
+          {
+            "at": "2026-12-23T20:31:00.534Z",
+            "odds": 300,
+            "fair": 0.2514
+          },
+          {
+            "at": "2026-12-24T20:30:53.300Z",
+            "odds": 260,
+            "fair": 0.2793
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -434,11 +519,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 270,
-          "fair": 0.2597790385189609
+          "odds": 239,
+          "fair": 0.28349455733731527
         },
         "moved": "away",
-        "label": "DraftKings opened -135, now +270"
+        "label": "DraftKings opened -135, now +239"
       },
       "dkHistory": [
         {
@@ -470,6 +555,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 270,
           "fair": 0.2598
+        },
+        {
+          "at": "2026-12-24T20:30:53.300Z",
+          "line": null,
+          "odds": 239,
+          "fair": 0.2835
         }
       ],
       "mkt": {
@@ -481,27 +572,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 287
+          "odds": 256
         },
         "moved": "away",
-        "label": "The market (8 books) opened -114, now +287"
+        "label": "The market (8 books) opened -114, now +256"
       },
       "sgo": {
-        "at": "2026-12-24T14:06:57.761Z",
+        "at": "2026-12-24T20:30:53.300Z",
         "n": 8,
         "best": {
-          "book": "FanDuel",
-          "odds": 290
+          "book": "ESPN BET",
+          "odds": 260
         },
-        "fair": 0.2567,
-        "vendorFair": 0.2584,
+        "fair": 0.2756,
+        "vendorFair": 0.2809,
         "open": {
           "line": null,
           "odds": -114
         },
         "now": {
           "line": null,
-          "odds": 287
+          "odds": 256
         }
       },
       "sgoHistory": [
@@ -531,6 +622,15 @@ window.PICKS_DATA = {
           "odds": 287,
           "best": 290,
           "n": 8
+        },
+        {
+          "at": "2026-12-24T20:30:53.300Z",
+          "fair": 0.2756,
+          "vendorFair": 0.2809,
+          "line": null,
+          "odds": 256,
+          "best": 260,
+          "n": 8
         }
       ],
       "status": "pending",
@@ -549,517 +649,16 @@ window.PICKS_DATA = {
         "gp": 14,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-24T20:30:53.300Z",
+        "odds": 260,
+        "book": "FanDuel",
+        "modelProb": 0.409,
+        "edge": 0.1312,
+        "bar": 0.0979
+      },
+      "standing": "clears",
       "availability": null
-    },
-    {
-      "id": "2e586aeb4e-h2h-Oklahoma-City-Thunder",
-      "sport": "NBA",
-      "league": "NBA",
-      "sportKey": "basketball_nba",
-      "event": "Oklahoma City Thunder @ New Orleans Pelicans",
-      "home": "New Orleans Pelicans",
-      "away": "Oklahoma City Thunder",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Oklahoma City Thunder",
-        "point": null
-      },
-      "commence": "2026-12-24T01:10:00Z",
-      "start": "Yesterday 8:10 PM ET",
-      "market": "Moneyline",
-      "pick": "Oklahoma City Thunder ML",
-      "odds": -134,
-      "book": "DraftKings",
-      "prices": {
-        "FanDuel": -142,
-        "DraftKings": -134,
-        "theScore Bet": -135,
-        "BetOnline.ag": -135,
-        "BetMGM": -140,
-        "BetRivers": -136,
-        "Bovada": -135,
-        "Unibet": -133,
-        "Caesars": -143,
-        "PointsBet": -130,
-        "ESPN BET": -135
-      },
-      "pricesAt": "2026-12-23T20:31:00.534Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.6847,
-      "ev": 0.1957,
-      "confidence": "Medium",
-      "basis": "game",
-      "model": {
-        "margin": -5.7,
-        "total": 228.2,
-        "sd": 14.3,
-        "sdTotal": 19,
-        "gp": 29,
-        "gpHome": 31,
-        "gpAway": 29,
-        "thin": false,
-        "parts": {
-          "ratingHome": -5.5,
-          "ratingAway": 3.2,
-          "lastHome": -4.5,
-          "lastAway": 11.1,
-          "homeEdge": 1.9,
-          "rest": 1.5,
-          "injuriesHome": -3.4,
-          "injuriesAway": 3,
-          "scoringOut": 0,
-          "pace": 228.2
-        },
-        "reasons": {
-          "for": [
-            "New Orleans Pelicans rate -5.5 a game over 31 (8-23), Oklahoma City Thunder +3.2 over 29 (15-14); last season -4.5 and +11.1 a game",
-            "New Orleans Pelicans without AJ Johnson (G), Bennedict Mathurin (G), Karlo Matkovic (F) and 2 more (-3.4), out per the 3:30 PM ET official report",
-            "Projected margin +5.7 for Oklahoma City Thunder"
-          ],
-          "against": [
-            "Home edge +1.9 for New Orleans Pelicans",
-            "Oklahoma City Thunder are on the second night of a back-to-back",
-            "Oklahoma City Thunder without Alex Caruso (G), Ajay Mitchell (G), Jaylin Williams (F) (+3), out per the 3:30 PM ET official report"
-          ]
-        }
-      },
-      "marketFair": 0.554,
-      "marketEdge": -0.0187,
-      "rationale": "Our probability is 68.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -5.7 for the home side). DraftKings offers -134, which implies only 57.3%. Its bar is 9.1 points: the model's own margin of error on this side, with 29 games behind the thinner team (±3.2 points on the margin). It clears it by 2.1. Not graded against other books' prices; for reference the market makes it 55.4%.",
-      "factors": [
-        "Best price -134 at DraftKings",
-        "Probability 68.5% from game data, not other books",
-        "Edge 11.2 points over the price, 2.1 past its bar of 9.1",
-        "Market reference 55.4%"
-      ],
-      "breakdown": {
-        "tier": "Medium",
-        "tierWhy": "Our probability for this side is 68.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at DraftKings implies 57.3%, so the edge is 11.2 points. Its bar is 9.1 points: the model's own margin of error on this side, with 29 games behind the thinner team (±3.2 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 2.1 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 68.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -5.7 for the home side). DraftKings offers -134, which implies only 57.3%. Its bar is 9.1 points: the model's own margin of error on this side, with 29 games behind the thinner team (±3.2 points on the margin). It clears it by 2.1. Not graded against other books' prices; for reference the market makes it 55.4%.",
-        "support": [
-          "New Orleans Pelicans rate -5.5 a game over 31 (8-23), Oklahoma City Thunder +3.2 over 29 (15-14); last season -4.5 and +11.1 a game.",
-          "New Orleans Pelicans without AJ Johnson (G), Bennedict Mathurin (G), Karlo Matkovic (F) and 2 more (-3.4), out per the 3:30 PM ET official report.",
-          "Projected margin +5.7 for Oklahoma City Thunder.",
-          "A better price is available now: -130 at PointsBet."
-        ],
-        "risks": [
-          "Home edge +1.9 for New Orleans Pelicans.",
-          "Oklahoma City Thunder are on the second night of a back-to-back.",
-          "Oklahoma City Thunder without Alex Caruso (G), Ajay Mitchell (G), Jaylin Williams (F) (+3), out per the 3:30 PM ET official report."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 55.4% (-1.9 points against the best price). For reference only.",
-          "Market: DraftKings opened -105, now -134, moving toward this side since the open.",
-          "Market: The market (8 books) opened -154, now -124, the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Records: Oklahoma City Thunder 15-14 · New Orleans Pelicans 8-23 · Smoothie King Center, New Orleans."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401910182",
-        "venue": "Smoothie King Center, New Orleans",
-        "indoor": true,
-        "records": {
-          "New Orleans Pelicans": {
-            "overall": "8-23",
-            "home": "4-14",
-            "away": "4-9"
-          },
-          "Oklahoma City Thunder": {
-            "overall": "15-14",
-            "home": "8-5",
-            "away": "7-9"
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "New Orleans Pelicans": [
-            {
-              "name": "Zion Williamson",
-              "pos": "F",
-              "athleteId": "4395628",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png",
-              "status": "Out",
-              "type": "Personal",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-12-23T17:51Z",
-              "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
-            },
-            {
-              "name": "Karlo Matkovic",
-              "pos": "F",
-              "athleteId": "4997538",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997538.png",
-              "status": "Out",
-              "type": "Achilles",
-              "detail": "Soreness",
-              "returnDate": "2026-12-26",
-              "date": "2026-12-23T17:46Z",
-              "note": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder."
-            },
-            {
-              "name": "Bennedict Mathurin",
-              "pos": "G",
-              "athleteId": "4683634",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683634.png",
-              "status": "Out",
-              "type": "Foot",
-              "detail": "Plantar Fasciitis",
-              "returnDate": "2026-12-28",
-              "date": "2026-12-19T22:31Z",
-              "note": "Mathurin (foot) won't play in Sunday's game versus San Antonio."
-            }
-          ],
-          "Oklahoma City Thunder": [
-            {
-              "name": "Jaylin Williams",
-              "pos": "F",
-              "athleteId": "4432823",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432823.png",
-              "status": "Out",
-              "type": "Illness",
-              "detail": "",
-              "returnDate": "2026-12-25",
-              "date": "2026-12-23T19:35Z",
-              "note": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com."
-            },
-            {
-              "name": "Alex Caruso",
-              "pos": "G",
-              "athleteId": "2991350",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991350.png",
-              "status": "Out",
-              "type": "Ankle",
-              "detail": "Sprain",
-              "returnDate": "2026-12-25",
-              "date": "2026-12-23T19:33Z",
-              "note": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
-            },
-            {
-              "name": "Ajay Mitchell",
-              "pos": "G",
-              "athleteId": "4900671",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4900671.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "",
-              "returnDate": "2027-10-01",
-              "date": "2026-12-19T19:23Z",
-              "note": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
-            },
-            {
-              "name": "Jalen Williams",
-              "pos": "G",
-              "athleteId": "4593803",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593803.png",
-              "status": "Out",
-              "type": "Leg",
-              "detail": "Fracture",
-              "returnDate": "2027-03-02",
-              "date": "2026-11-23T18:43Z",
-              "note": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
-            },
-            {
-              "name": "Thomas Sorber",
-              "pos": "C",
-              "athleteId": "5061603",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061603.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "",
-              "returnDate": "2027-01-31",
-              "date": "2026-11-18T00:01Z",
-              "note": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on"
-            },
-            {
-              "name": "Cason Wallace",
-              "pos": "G",
-              "athleteId": "4683692",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683692.png",
-              "status": "Out",
-              "type": "Shoulder",
-              "detail": "Surgery",
-              "returnDate": "2027-03-02",
-              "date": "2026-10-31T01:16Z",
-              "note": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of"
-            },
-            {
-              "name": "Chet Holmgren",
-              "pos": "C",
-              "athleteId": "4433255",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433255.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2026-10-31T01:02Z",
-              "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
-            }
-          ]
-        },
-        "rest": {
-          "New Orleans Pelicans": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-22",
-            "gamesLast7": 3
-          },
-          "Oklahoma City Thunder": {
-            "restDays": 1,
-            "b2b": true,
-            "lastGame": "2026-12-23",
-            "gamesLast7": 3
-          }
-        },
-        "weather": null,
-        "broadcast": "NBA League Pass, KSBI, Thunder App",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 2.5,
-            "spreadOdds": {
-              "home": -116,
-              "away": -104
-            },
-            "total": 226.5,
-            "totalOdds": {
-              "over": -106,
-              "under": -114
-            },
-            "ml": {
-              "home": 113,
-              "away": -134
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": -103,
-              "away": -117
-            },
-            "total": 225.5,
-            "totalOdds": {
-              "over": -107,
-              "under": -113
-            },
-            "ml": {
-              "home": -113,
-              "away": -105
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": -105,
-          "fair": 0.49121458379090716
-        },
-        "now": {
-          "line": null,
-          "odds": -134,
-          "fair": 0.5494975164606677
-        },
-        "moved": "toward",
-        "label": "DraftKings opened -105, now -134"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-23T20:31:00.534Z",
-          "line": null,
-          "odds": -134,
-          "fair": 0.5495
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 8,
-        "open": {
-          "line": null,
-          "odds": -154
-        },
-        "now": {
-          "line": null,
-          "odds": -124
-        },
-        "moved": "away",
-        "label": "The market (8 books) opened -154, now -124"
-      },
-      "sgo": {
-        "at": "2026-12-23T20:31:00.534Z",
-        "n": 8,
-        "best": {
-          "book": "PointsBet",
-          "odds": -130
-        },
-        "fair": 0.5529,
-        "vendorFair": 0.5536,
-        "open": {
-          "line": null,
-          "odds": -154
-        },
-        "now": {
-          "line": null,
-          "odds": -124
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-23T20:31:00.534Z",
-          "fair": 0.5529,
-          "vendorFair": 0.5536,
-          "line": null,
-          "odds": -124,
-          "best": -130,
-          "n": 8
-        }
-      ],
-      "status": "graded",
-      "started": true,
-      "result": "Win",
-      "units": 0.75,
-      "score": {
-        "home": 98,
-        "away": 108
-      },
-      "loggedAt": "2026-12-23T20:31:00.534Z",
-      "valueTo": -145,
-      "bar": 0.0913,
-      "past": 0.0208,
-      "barParts": {
-        "error": 0.0913,
-        "units": 3.2,
-        "unit": "points",
-        "gp": 29,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": {
-        "changed": false,
-        "note": null,
-        "swing": null,
-        "changes": [],
-        "checkedAt": null,
-        "posted": {
-          "read": "2026-12-23T20:31:00.534Z",
-          "report": {
-            "source": "NBA official injury report",
-            "label": "3:30 PM ET",
-            "at": "2026-12-23T20:30:00.000Z",
-            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_03_30PM.pdf"
-          },
-          "players": [
-            {
-              "side": "home",
-              "name": "Malik Dia",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "AJ Johnson",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Bennedict Mathurin",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Karlo Matkovic",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Jaron Pierre Jr.",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Julian Reese",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Zion Williamson",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Alex Caruso",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Chet Holmgren",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Ajay Mitchell",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Thomas Sorber",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Cason Wallace",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Jalen Williams",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Jaylin Williams",
-              "status": "Out",
-              "source": "official",
-              "at": "2026-12-23T20:30:00.000Z"
-            }
-          ]
-        }
-      }
     }
   ]
 };

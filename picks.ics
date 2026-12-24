@@ -2609,7 +2609,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f226ec540-h2h-Philadelphia-Eagles@edgeline
-DTSTAMP:20261224T140657Z
+DTSTAMP:20261224T203053Z
 DTSTART:20261225T011500Z
 DTEND:20261225T041500Z
 SUMMARY:Philadelphia Eagles ML +300 at FanDuel · Medium
@@ -2631,21 +2631,48 @@ DESCRIPTION:NFL · Houston Texans @ Philadelphia Eagles · Thu Dec 24\, 8:1
  t their schedules (this season's results\, last season carried over)\; EPA
   a play -0.09 and +0 net of defence (nflverse).\n- Philadelphia Eagles wit
  hout Byron Young (DT) (-2.9).\n- Projected margin -3.8 for Philadelphia Ea
- gles.\n- Weather at kickoff: Rain\, 56°F\, wind 13 mph\, 96% rain. Rough 
- conditions add variance.\nVerdict: More working against this one than for 
- it\; size down.\nPrices: FanDuel +290\, theScore Bet +280\, BetOnline.ag +
- 280\, ESPN BET +280\, BetMGM +275 and 6 more.\nFull breakdown: https://aju
- r21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadelphia-Eagles
+ gles.\n- Weather at kickoff: Light rain\, 64°F\, wind 10 mph\, 100% rain.
+  Rough conditions add variance.\nVerdict: More working against this one th
+ an for it\; size down.\nPrices: theScore Bet +280\, BetOnline.ag +280\, Be
+ tRivers +265\, FanDuel +260\, ESPN BET +260 and 6 more.\nFull breakdown: h
+ ttps://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadelphia
+ -Eagles
 LOCATION:Lincoln Financial Field\, Philadelphia
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadel
  phia-Eagles
 CATEGORIES:NFL
-LAST-MODIFIED:20261224T140657Z
+LAST-MODIFIED:20261224T203053Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Philadelphia Eagles ML +300 at FanDuel · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prop-NFL-401873140-4429013-rec-under-2.5@edgeline
+DTSTAMP:20261224T203339Z
+DTSTART:20261225T011500Z
+DTEND:20261225T041500Z
+SUMMARY:Lean of the day: Tank Bigsby under 2.5 receptions -170 at Bovada ·
+  High
+DESCRIPTION:NFL · Houston Texans @ Philadelphia Eagles · Thu Dec 24\, 8:1
+ 5 PM ET\nPlayer prop: Tank Bigsby under 2.5 receptions at -170 (Bovada). O
+ ur chance 63.0% (the model's own 86.4%\, cut to the 36% of an edge that gr
+ aded props have borne out)\, the price implies 63.0%\, EV +0.1% per unit. 
+ Grade: High.\n- Stayed under 2.5 in 6 of the last 6\n- Projects 0.5 (0.8 t
+ argets a game\, 69% caught\, +3% at home\; season 0.5)\nEvery prop\, ranke
+ d: https://ajur21.github.io/edgeline-ai/props.html
+URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+CATEGORIES:NFL,Prop
+LAST-MODIFIED:20261224T203339Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Tank Bigsby under 2.5 receptions -170 at Bovad
+ a · High
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

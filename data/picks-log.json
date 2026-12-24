@@ -98117,17 +98117,17 @@
   "odds": 300,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 270,
-   "FanDuel": 290,
+   "DraftKings": 243,
+   "FanDuel": 260,
    "theScore Bet": 280,
-   "BetMGM": 275,
+   "BetMGM": 240,
    "BetOnline.ag": 280,
    "BetRivers": 265,
-   "Bovada": 275,
-   "ESPN BET": 280,
-   "Caesars": 270,
-   "Unibet": 265,
-   "PointsBet": 260
+   "Bovada": 250,
+   "ESPN BET": 260,
+   "Caesars": 240,
+   "Unibet": 255,
+   "PointsBet": 240
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -98203,19 +98203,24 @@
   "loggedAt": "2026-12-23T20:31:00.534Z",
   "availability": null,
   "current": {
-   "at": "2026-12-23T20:31:00.534Z",
-   "odds": 300,
+   "at": "2026-12-24T20:30:53.300Z",
+   "odds": 260,
    "book": "FanDuel",
-   "fair": 0.2514,
-   "edge": 0.1461,
-   "modelProb": 0.3961,
-   "bar": 0.097
+   "fair": 0.2793,
+   "edge": 0.1312,
+   "modelProb": 0.409,
+   "bar": 0.0979
   },
   "history": [
    {
     "at": "2026-12-23T20:31:00.534Z",
     "odds": 300,
     "fair": 0.2514
+   },
+   {
+    "at": "2026-12-24T20:30:53.300Z",
+    "odds": 260,
+    "fair": 0.2793
    }
   ],
   "context": {
@@ -98307,7 +98312,7 @@
       "detail": "Stinger",
       "returnDate": "2027-02-15",
       "date": "2026-12-23T21:08Z",
-      "note": "The Eagles are placing Barkley (neck) on injured reserve, Adam Schefter of ESPN reports."
+      "note": "The Eagles placed Barkley (neck) on injured reserve Wednesday."
      },
      {
       "name": "Will Shipley",
@@ -98381,7 +98386,7 @@
       "detail": "Not Specified",
       "returnDate": "2027-01-04",
       "date": "2026-12-24T00:14Z",
-      "note": "To'oTo'o (hand) has been ruled out ahead of Thursday night's game against the Eagles."
+      "note": "To'oTo'o (hand/shoulder) has been ruled out ahead of Thursday night's game against the Eagles."
      },
      {
       "name": "Marlin Klein",
@@ -98405,7 +98410,7 @@
       "detail": "Not Specified",
       "returnDate": "2026-12-24",
       "date": "2026-12-23T22:27Z",
-      "note": "The Texans list Dell (abdomen) as questionable for Thursday's game against the Eagles."
+      "note": "The Texans list Dell (abdomen) as questionable for Thursday's game against the Eagles, but the wideout is expected to be available to play, Aaron Wilson of KPRC"
      },
      {
       "name": "Dylan Horton",
@@ -98448,30 +98453,30 @@
     }
    },
    "weather": {
-    "summary": "Rain",
-    "tempF": 56,
+    "summary": "Light rain",
+    "tempF": 64,
     "source": "Open-Meteo",
     "city": "Philadelphia, PA, USA",
-    "windMph": 13,
-    "precipPct": 96
+    "windMph": 10,
+    "precipPct": 100
    },
    "broadcast": "Prime Video",
    "odds": {
     "provider": "DraftKings",
     "now": {
-     "spread": 7,
+     "spread": 6.5,
      "spreadOdds": {
-      "home": -112,
-      "away": -107
+      "home": -111,
+      "away": -108
      },
      "total": 35.5,
      "totalOdds": {
-      "over": -114,
-      "under": -105
+      "over": -115,
+      "under": -104
      },
      "ml": {
-      "home": 270,
-      "away": -335
+      "home": 239,
+      "away": -293
      },
      "draw": null
     },
@@ -98524,6 +98529,12 @@
     "line": null,
     "odds": 270,
     "fair": 0.2598
+   },
+   {
+    "at": "2026-12-24T20:30:53.300Z",
+    "line": null,
+    "odds": 239,
+    "fair": 0.2835
    }
   ],
   "dk": {
@@ -98535,11 +98546,11 @@
    },
    "now": {
     "line": null,
-    "odds": 270,
-    "fair": 0.2597790385189609
+    "odds": 239,
+    "fair": 0.28349455733731527
    },
    "moved": "away",
-   "label": "DraftKings opened -135, now +270"
+   "label": "DraftKings opened -135, now +239"
   },
   "mkt": {
    "book": "Market consensus",
@@ -98550,10 +98561,10 @@
    },
    "now": {
     "line": null,
-    "odds": 287
+    "odds": 256
    },
    "moved": "away",
-   "label": "The market (8 books) opened -114, now +287"
+   "label": "The market (8 books) opened -114, now +256"
   },
   "breakdown": {
    "tier": "Medium",
@@ -98568,12 +98579,13 @@
     "Philadelphia Eagles rate -3.1 and Houston Texans +2 points a game against their schedules (this season's results, last season carried over); EPA a play -0.09 and +0 net of defence (nflverse).",
     "Philadelphia Eagles without Byron Young (DT) (-2.9).",
     "Projected margin -3.8 for Philadelphia Eagles.",
-    "Weather at kickoff: Rain, 56°F, wind 13 mph, 96% rain. Rough conditions add variance."
+    "Weather at kickoff: Light rain, 64°F, wind 10 mph, 100% rain. Rough conditions add variance."
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
-    "Market: DraftKings opened -135, now +270, moving against this side since the open.",
-    "Market: The market (8 books) opened -114, now +287, the consensus moving against this side since the open.",
+    "Market: the sharp line has moved toward this side since it was logged (25.1% → 27.9%).",
+    "Market: DraftKings opened -135, now +239, moving against this side since the open.",
+    "Market: The market (8 books) opened -114, now +256, the consensus moving against this side since the open.",
     "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
    ],
    "verdict": "More working against this one than for it; size down."
@@ -98582,28 +98594,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "5eWeJxohblmKFYHoNMcl",
-   "at": "2026-12-24T14:06:57.761Z",
+   "at": "2026-12-24T20:30:53.300Z",
    "books": {
-    "DraftKings": 270,
-    "ESPN BET": 280,
-    "BetMGM": 275,
-    "FanDuel": 290,
-    "Caesars": 270,
-    "Unibet": 265,
-    "PointsBet": 260,
-    "Bovada": 275
+    "DraftKings": 243,
+    "ESPN BET": 260,
+    "BetMGM": 240,
+    "FanDuel": 260,
+    "Caesars": 240,
+    "Unibet": 255,
+    "PointsBet": 240,
+    "Bovada": 250
    },
    "n": 8,
    "best": {
-    "book": "FanDuel",
-    "odds": 290
+    "book": "ESPN BET",
+    "odds": 260
    },
-   "fair": 0.2567,
+   "fair": 0.2756,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": 287,
-    "fair": 0.2584,
+    "odds": 256,
+    "fair": 0.2809,
     "sameLine": true
    },
    "open": {
@@ -98612,12 +98624,12 @@
    },
    "now": {
     "line": null,
-    "odds": 287
+    "odds": 256
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-24T14:06:57.761Z",
+  "pricesAt": "2026-12-24T20:30:53.300Z",
   "sgoHistory": [
    {
     "at": "2026-12-23T20:31:00.534Z",
@@ -98645,8 +98657,38 @@
     "odds": 287,
     "best": 290,
     "n": 8
+   },
+   {
+    "at": "2026-12-24T20:30:53.300Z",
+    "fair": 0.2756,
+    "vendorFair": 0.2809,
+    "line": null,
+    "odds": 256,
+    "best": 260,
+    "n": 8
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": 300,
+   "loggedFair": 0.3961,
+   "currentOdds": 260,
+   "currentBook": "FanDuel",
+   "currentFair": 0.2793,
+   "currentEdge": 0.1312,
+   "checkedAt": "2026-12-24T20:30:53.300Z",
+   "history": [
+    {
+     "at": "2026-12-23T20:31:00.534Z",
+     "odds": 300,
+     "fair": 0.2514
+    },
+    {
+     "at": "2026-12-24T20:30:53.300Z",
+     "odds": 260,
+     "fair": 0.2793
+    }
+   ]
+  }
  },
  {
   "key": "2e586aeb4e336bdecc29a43d15e1d1e4|h2h|Oklahoma City Thunder|null",
@@ -99407,10 +99449,72 @@
   "type": "day",
   "id": "day-2026-12-24",
   "date": "2026-12-24",
-  "checkedAt": "2026-12-24T14:09:24.444Z",
-  "closedAt": null,
-  "candidates": 12,
+  "checkedAt": "2026-12-24T20:33:39.621Z",
+  "closedAt": "2026-12-24T20:33:39.621Z",
+  "candidates": 13,
   "leans": 1,
-  "props": 11
+  "props": 12
+ },
+ {
+  "type": "prop",
+  "id": "prop-NFL-401873140-4429013-rec-under-2.5",
+  "date": "2026-12-24",
+  "sport": "NFL",
+  "league": "NFL",
+  "sportKey": "americanfootball_nfl",
+  "event": "Houston Texans @ Philadelphia Eagles",
+  "home": "Philadelphia Eagles",
+  "away": "Houston Texans",
+  "gameId": "401873140",
+  "commence": "2026-12-25T01:15:00.000Z",
+  "pick": "Tank Bigsby under 2.5 receptions",
+  "market": "Receptions",
+  "player": {
+   "id": "4429013",
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "teamId": "21",
+   "teamAbbr": "PHI",
+   "oppAbbr": "HOU",
+   "home": true,
+   "headshot": null
+  },
+  "stat": "rec",
+  "statLabel": "Receptions",
+  "statShort": "REC",
+  "side": "under",
+  "line": 2.5,
+  "prob": 0.6301,
+  "stated": 0.8635,
+  "keep": 0.3579,
+  "checkedOn": 1339,
+  "tier": "High",
+  "odds": -170,
+  "book": "Bovada",
+  "prices": {
+   "FanDuel": -200,
+   "DraftKings": -171,
+   "ESPN BET": -190,
+   "Caesars": -190,
+   "Bovada": -170
+  },
+  "ev": 0.0007,
+  "reasons": [
+   "Stayed under 2.5 in 6 of the last 6",
+   "Projects 0.5 (0.8 targets a game, 69% caught, +3% at home; season 0.5)"
+  ],
+  "l10": [
+   6,
+   6
+  ],
+  "proj": 0.5,
+  "linesAt": "2026-12-24T20:32:55.664Z",
+  "status": "pending",
+  "actual": null,
+  "result": null,
+  "units": 0,
+  "lockedAt": "2026-12-24T20:33:39.621Z",
+  "potd": "2026-12-24",
+  "potdAt": "2026-12-24T20:33:39.621Z"
  }
 ]
