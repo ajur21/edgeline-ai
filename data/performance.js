@@ -782,10 +782,10 @@ window.PERF_DATA = {
   },
   "parlays": {
     "wins": 10,
-    "losses": 16,
+    "losses": 17,
     "pushes": 0,
-    "units": 7.83,
-    "n": 26
+    "units": 6.83,
+    "n": 27
   },
   "clv": {
     "n": 118,

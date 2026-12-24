@@ -98117,17 +98117,17 @@
   "odds": 300,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 290,
-   "FanDuel": 300,
+   "DraftKings": 273,
+   "FanDuel": 290,
    "theScore Bet": 280,
-   "BetMGM": 280,
+   "BetMGM": 275,
    "BetOnline.ag": 280,
    "BetRivers": 265,
-   "Bovada": 280,
+   "Bovada": 275,
    "ESPN BET": 280,
-   "Caesars": 285,
+   "Caesars": 270,
    "Unibet": 265,
-   "PointsBet": 280
+   "PointsBet": 260
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -98542,8 +98542,8 @@
       "under": -107
      },
      "ml": {
-      "home": 262,
-      "away": -325
+      "home": 272,
+      "away": -338
      },
      "draw": null
     },
@@ -98584,6 +98584,12 @@
     "line": null,
     "odds": 262,
     "fair": 0.2654
+   },
+   {
+    "at": "2026-12-24T13:31:10.057Z",
+    "line": null,
+    "odds": 272,
+    "fair": 0.2584
    }
   ],
   "dk": {
@@ -98595,11 +98601,11 @@
    },
    "now": {
     "line": null,
-    "odds": 262,
-    "fair": 0.26537620980330945
+    "odds": 272,
+    "fair": 0.258352208380521
    },
    "moved": "away",
-   "label": "DraftKings opened -135, now +262"
+   "label": "DraftKings opened -135, now +272"
   },
   "mkt": {
    "book": "Market consensus",
@@ -98610,10 +98616,10 @@
    },
    "now": {
     "line": null,
-    "odds": 297
+    "odds": 289
    },
    "moved": "away",
-   "label": "The market (8 books) opened -114, now +297"
+   "label": "The market (8 books) opened -114, now +289"
   },
   "breakdown": {
    "tier": "Medium",
@@ -98632,8 +98638,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
-    "Market: DraftKings opened -135, now +262, moving against this side since the open.",
-    "Market: The market (8 books) opened -114, now +297, the consensus moving against this side since the open.",
+    "Market: DraftKings opened -135, now +272, moving against this side since the open.",
+    "Market: The market (8 books) opened -114, now +289, the consensus moving against this side since the open.",
     "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
    ],
    "verdict": "More working against this one than for it; size down."
@@ -98642,28 +98648,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "5eWeJxohblmKFYHoNMcl",
-   "at": "2026-12-23T20:31:00.534Z",
+   "at": "2026-12-24T13:31:10.057Z",
    "books": {
-    "DraftKings": 290,
+    "DraftKings": 273,
     "ESPN BET": 280,
-    "BetMGM": 280,
-    "FanDuel": 300,
-    "Caesars": 285,
+    "BetMGM": 275,
+    "FanDuel": 290,
+    "Caesars": 270,
     "Unibet": 265,
-    "PointsBet": 280,
-    "Bovada": 280
+    "PointsBet": 260,
+    "Bovada": 275
    },
    "n": 8,
    "best": {
     "book": "FanDuel",
-    "odds": 300
+    "odds": 290
    },
-   "fair": 0.2509,
+   "fair": 0.2564,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": 297,
-    "fair": 0.2519,
+    "odds": 289,
+    "fair": 0.2571,
     "sameLine": true
    },
    "open": {
@@ -98672,12 +98678,12 @@
    },
    "now": {
     "line": null,
-    "odds": 297
+    "odds": 289
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-23T20:31:00.534Z",
+  "pricesAt": "2026-12-24T13:31:10.057Z",
   "sgoHistory": [
    {
     "at": "2026-12-23T20:31:00.534Z",
@@ -98686,6 +98692,15 @@
     "line": null,
     "odds": 297,
     "best": 300,
+    "n": 8
+   },
+   {
+    "at": "2026-12-24T13:31:10.057Z",
+    "fair": 0.2564,
+    "vendorFair": 0.2571,
+    "line": null,
+    "odds": 289,
+    "best": 290,
     "n": 8
    }
   ]
@@ -99415,18 +99430,19 @@
   ],
   "proj": 8.1,
   "linesAt": "2026-12-23T20:33:28.170Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-12-23T20:34:56.620Z"
+  "status": "graded",
+  "actual": 19,
+  "result": "Loss",
+  "units": -1,
+  "lockedAt": "2026-12-23T20:34:56.620Z",
+  "gradedAt": "2026-12-24T13:31:10.057Z"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-23",
   "date": "2026-12-23",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-23T20:34:56.620Z",
   "book": "FanDuel",
   "legs": [
@@ -99440,6 +99456,8 @@
   "decimal": 3.1992,
   "odds": 220,
   "fairProb": 0.3881,
-  "ev": 0.2416
+  "ev": 0.2416,
+  "gradedAt": "2026-12-24T13:31:10.057Z",
+  "result": "Loss"
  }
 ]
