@@ -98533,17 +98533,17 @@
     "now": {
      "spread": 7,
      "spreadOdds": {
-      "home": -108,
-      "away": -111
+      "home": -106,
+      "away": -113
      },
      "total": 35.5,
      "totalOdds": {
-      "over": -117,
-      "under": -102
+      "over": -112,
+      "under": -107
      },
      "ml": {
-      "home": 290,
-      "away": -363
+      "home": 286,
+      "away": -357
      },
      "draw": null
     },
@@ -98572,6 +98572,12 @@
     "line": null,
     "odds": 290,
     "fair": 0.2464
+   },
+   {
+    "at": "2026-12-24T01:16:04.777Z",
+    "line": null,
+    "odds": 286,
+    "fair": 0.249
    }
   ],
   "dk": {
@@ -98583,11 +98589,11 @@
    },
    "now": {
     "line": null,
-    "odds": 290,
-    "fair": 0.24644701123117047
+    "odds": 286,
+    "fair": 0.24904360715414545
    },
    "moved": "away",
-   "label": "DraftKings opened -135, now +290"
+   "label": "DraftKings opened -135, now +286"
   },
   "mkt": {
    "book": "Market consensus",
@@ -98620,7 +98626,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
-    "Market: DraftKings opened -135, now +290, moving against this side since the open.",
+    "Market: DraftKings opened -135, now +286, moving against this side since the open.",
     "Market: The market (8 books) opened -114, now +297, the consensus moving against this side since the open.",
     "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
    ],

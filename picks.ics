@@ -13,78 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:e9429c68a4-totals-Over@edgeline
-DTSTAMP:20261124T090846Z
-DTSTART:20261124T001000Z
-DTEND:20261124T031000Z
-SUMMARY:Over 6.5 +120 at theScore Bet · Lost -1.00u
-DESCRIPTION:NHL · Columbus Blue Jackets @ New Jersey Devils · Mon Nov 23\
- , 7:10 PM ET\nTotal: Over 6.5 at +120 (theScore Bet). Lost -1.00u.\nFinal:
-  2-3\nClosing line value: +2.4 pts (closed +100\, DraftKings close (ESPN))
- .\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/perf
- ormance.html
-LOCATION:Prudential Center\, Newark
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261124T090846Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d127e1e72a-totals-Over@edgeline
-DTSTAMP:20261124T090846Z
-DTSTART:20261124T004000Z
-DTEND:20261124T034000Z
-SUMMARY:Over 5.5 -122 at DraftKings · Lost -1.00u
-DESCRIPTION:NHL · Calgary Flames @ Ottawa Senators · Mon Nov 23\, 7:40 PM
-  ET\nTotal: Over 5.5 at -122 (DraftKings). Lost -1.00u.\nFinal: 1-2\nClosi
- ng line value: -3.9 pts (closed -115\, DraftKings close (ESPN)).\nRecord a
- nd every graded lean: https://ajur21.github.io/edgeline-ai/performance.htm
- l
-LOCATION:Canadian Tire Centre\, Ottawa
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261124T090846Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6caeb7cce7-h2h-Phoenix-Suns@edgeline
-DTSTAMP:20261124T090846Z
-DTSTART:20261124T011000Z
-DTEND:20261124T041000Z
-SUMMARY:Phoenix Suns ML -146 at FanDuel · Won +0.68u
-DESCRIPTION:NBA · Phoenix Suns @ New Orleans Pelicans · Mon Nov 23\, 8:10
-  PM ET\nMoneyline: Phoenix Suns ML at -146 (FanDuel). Won +0.68u.\nFinal: 
- 123-119\nClosing line value: -0.9 pts (closed -155\, DraftKings close (ESP
- N)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/p
- erformance.html
-LOCATION:Smoothie King Center\, New Orleans
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NBA
-LAST-MODIFIED:20261124T090846Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3a60ed1d20-h2h-Washington-Commanders@edgeline
-DTSTAMP:20261124T090846Z
-DTSTART:20261124T011500Z
-DTEND:20261124T041500Z
-SUMMARY:Washington Commanders ML +250 at BetOnline.ag · Won +2.50u
-DESCRIPTION:NFL · Cincinnati Bengals @ Washington Commanders · Mon Nov 23
- \, 8:15 PM ET\nMoneyline: Washington Commanders ML at +250 (BetOnline.ag).
-  Won +2.50u.\nFinal: 20-22\nClosing line value: -0.1 pts (closed +237\, Dr
- aftKings close (ESPN)).\nRecord and every graded lean: https://ajur21.gith
- ub.io/edgeline-ai/performance.html
-LOCATION:Northwest Stadium\, Landover
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NFL
-LAST-MODIFIED:20261124T090846Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:155fbdda10-h2h-Edmonton-Oilers@edgeline
 DTSTAMP:20261125T074451Z
 DTSTART:20261125T011000Z
@@ -2662,12 +2590,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:parlay-2026-12-23@edgeline
+DTSTAMP:20261224T011604Z
+DTSTART:20261224T011000Z
+DTEND:20261224T063000Z
+SUMMARY:Parlay lean of the day: 2 legs +220 at FanDuel
+DESCRIPTION:All legs priced at FanDuel. Fair 38.8%\, implied 31.3%\, EV +24
+ .2% per unit.\n- NBA: Oklahoma City Thunder ML -142 · Oklahoma City Thund
+ er @ New Orleans Pelicans\n- NBA: Aaron Gordon under 13.5 points -114 · G
+ olden State Warriors @ LA Clippers\n\nEvery parlay: https://ajur21.github.
+ io/edgeline-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261224T011604Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +220 at FanDuel
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:2e586aeb4e-h2h-Oklahoma-City-Thunder@edgeline
 DTSTAMP:20261223T203100Z
 DTSTART:20261224T011000Z
 DTEND:20261224T041000Z
-SUMMARY:Lean of the day: Oklahoma City Thunder ML -134 at DraftKings · Med
- ium
+SUMMARY:Oklahoma City Thunder ML -134 at DraftKings · in play
 DESCRIPTION:NBA · Oklahoma City Thunder @ New Orleans Pelicans · Wed Dec 
  23\, 8:10 PM ET\nMoneyline: Oklahoma City Thunder ML at -134 (DraftKings).
   Our probability 68.5% from game data\, the price implies 57.3%\, edge +11
@@ -2699,34 +2648,6 @@ CATEGORIES:NBA
 LAST-MODIFIED:20261223T203100Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Oklahoma City Thunder ML -134 at DraftKings ·
-  Medium
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-12-23@edgeline
-DTSTAMP:20261223T203100Z
-DTSTART:20261224T011000Z
-DTEND:20261224T063000Z
-SUMMARY:Parlay lean of the day: 2 legs +220 at FanDuel
-DESCRIPTION:All legs priced at FanDuel. Fair 38.8%\, implied 31.3%\, EV +24
- .2% per unit.\n- NBA: Oklahoma City Thunder ML -142 · Oklahoma City Thund
- er @ New Orleans Pelicans\n- NBA: Aaron Gordon under 13.5 points -114 · G
- olden State Warriors @ LA Clippers\n\nEvery parlay: https://ajur21.github.
- io/edgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261223T203100Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +220 at FanDuel
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f226ec540-h2h-Philadelphia-Eagles@edgeline

@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-23T20:31:00.534Z",
+  "trackedAt": "2026-12-24T01:16:04.777Z",
   "playOfDay": {
     "id": "2e586aeb4e-h2h-Oklahoma-City-Thunder",
     "sport": "NBA",
@@ -374,7 +375,7 @@ window.PICKS_DATA = {
       }
     ],
     "status": "pending",
-    "started": false,
+    "started": true,
     "result": null,
     "units": null,
     "score": null,
@@ -531,7 +532,7 @@ window.PICKS_DATA = {
         "sport": "NBA",
         "price": -142,
         "commence": "2026-12-24T01:10:00Z",
-        "started": false,
+        "started": true,
         "result": null,
         "void": false
       },
@@ -707,7 +708,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
-          "Market: DraftKings opened -135, now +290, moving against this side since the open.",
+          "Market: DraftKings opened -135, now +286, moving against this side since the open.",
           "Market: The market (8 books) opened -114, now +297, the consensus moving against this side since the open.",
           "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
         ],
@@ -1028,17 +1029,17 @@ window.PICKS_DATA = {
           "now": {
             "spread": 7,
             "spreadOdds": {
-              "home": -108,
-              "away": -111
+              "home": -106,
+              "away": -113
             },
             "total": 35.5,
             "totalOdds": {
-              "over": -117,
-              "under": -102
+              "over": -112,
+              "under": -107
             },
             "ml": {
-              "home": 290,
-              "away": -363
+              "home": 286,
+              "away": -357
             },
             "draw": null
           },
@@ -1071,11 +1072,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 290,
-          "fair": 0.24644701123117047
+          "odds": 286,
+          "fair": 0.24904360715414545
         },
         "moved": "away",
-        "label": "DraftKings opened -135, now +290"
+        "label": "DraftKings opened -135, now +286"
       },
       "dkHistory": [
         {
@@ -1083,6 +1084,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 290,
           "fair": 0.2464
+        },
+        {
+          "at": "2026-12-24T01:16:04.777Z",
+          "line": null,
+          "odds": 286,
+          "fair": 0.249
         }
       ],
       "mkt": {
@@ -1519,7 +1526,7 @@ window.PICKS_DATA = {
         }
       ],
       "status": "pending",
-      "started": false,
+      "started": true,
       "result": null,
       "units": null,
       "score": null,
@@ -1652,407 +1659,6 @@ window.PICKS_DATA = {
           ]
         }
       }
-    },
-    {
-      "id": "98ab16981c-h2h-Seattle-Kraken",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "San Jose Sharks @ Seattle Kraken",
-      "home": "Seattle Kraken",
-      "away": "San Jose Sharks",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Seattle Kraken",
-        "point": null
-      },
-      "commence": "2026-12-23T02:40:00Z",
-      "start": "Yesterday 9:40 PM ET",
-      "market": "Moneyline",
-      "pick": "Seattle Kraken ML",
-      "odds": 107,
-      "book": "BetOnline.ag",
-      "prices": {
-        "FanDuel": 104,
-        "BetOnline.ag": 107,
-        "DraftKings": 102,
-        "BetMGM": 105,
-        "theScore Bet": 105,
-        "BetRivers": 104,
-        "Caesars": 110,
-        "ESPN BET": 100,
-        "Bovada": 105,
-        "PointsBet": 110
-      },
-      "pricesAt": "2026-12-23T01:10:13.598Z",
-      "books": 7,
-      "anchor": "Pinnacle",
-      "modelProb": 0.6189,
-      "ev": 0.2811,
-      "confidence": "High",
-      "basis": "game",
-      "model": {
-        "margin": 0.7,
-        "total": 6.5,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 35,
-        "gpHome": 35,
-        "gpAway": 39,
-        "thin": false,
-        "parts": {
-          "ratingHome": -0.1,
-          "ratingAway": -0.4,
-          "lastHome": -0.5,
-          "lastAway": -0.5,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": -0.2,
-          "injuriesAway": 0.4,
-          "scoringOut": 0,
-          "pace": 6.9
-        },
-        "reasons": {
-          "for": [
-            "Seattle Kraken rate -0.1 a game over 35 (15-20), San Jose Sharks -0.4 over 39 (18-21); last season -0.5 and -0.5 a game",
-            "Seattle Kraken trending: last five +0.4 vs -0.2 on the season",
-            "Home edge +0.2 for Seattle Kraken",
-            "San Jose Sharks without Yaroslav Askarov (G), Igor Chernyshov (LW), Quentin Musty (LW) (+0.4)",
-            "Projected margin +0.7 for Seattle Kraken"
-          ],
-          "against": [
-            "San Jose Sharks trending: last five +1 vs -0.9 on the season",
-            "San Jose Sharks are rested (3 days)",
-            "Seattle Kraken without Mackie Samoskevich (RW), Berkly Catton (C) (-0.2)"
-          ]
-        }
-      },
-      "marketFair": 0.4716,
-      "marketEdge": -0.0115,
-      "rationale": "Our probability is 61.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.7 for the home side). BetOnline.ag offers +107, which implies only 48.3%. Its bar is 6.2 points: the model's own margin of error on this side, with 35 games behind the thinner team (±0.39 goals on the margin). It clears it by 7.4. Not graded against other books' prices; for reference the market makes it 47.2%.",
-      "factors": [
-        "Best price +107 at BetOnline.ag",
-        "Probability 61.9% from game data, not other books",
-        "Edge 13.6 points over the price, 7.4 past its bar of 6.2",
-        "Market reference 47.2%"
-      ],
-      "breakdown": {
-        "tier": "High",
-        "tierWhy": "Our probability for this side is 61.9%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 48.3%, so the edge is 13.6 points. Its bar is 6.2 points: the model's own margin of error on this side, with 35 games behind the thinner team (±0.39 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 7.3 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 61.9%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.7 for the home side). BetOnline.ag offers +107, which implies only 48.3%. Its bar is 6.2 points: the model's own margin of error on this side, with 35 games behind the thinner team (±0.39 goals on the margin). It clears it by 7.4. Not graded against other books' prices; for reference the market makes it 47.2%.",
-        "support": [
-          "Seattle Kraken rate -0.1 a game over 35 (15-20), San Jose Sharks -0.4 over 39 (18-21); last season -0.5 and -0.5 a game.",
-          "Seattle Kraken trending: last five +0.4 vs -0.2 on the season.",
-          "Home edge +0.2 for Seattle Kraken.",
-          "San Jose Sharks without Yaroslav Askarov (G), Igor Chernyshov (LW), Quentin Musty (LW) (+0.4).",
-          "Projected margin +0.7 for Seattle Kraken.",
-          "A better price is now available: +110 at BetOnline.ag.",
-          "A better price is available now: +110 at Caesars."
-        ],
-        "risks": [
-          "San Jose Sharks trending: last five +1 vs -0.9 on the season.",
-          "San Jose Sharks are rested (3 days).",
-          "Seattle Kraken without Mackie Samoskevich (RW), Berkly Catton (C) (-0.2)."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 47.2% (-1.1 points against the best price). For reference only.",
-          "Market: the sharp line has moved away since it was logged (47.2% → 46.0%).",
-          "Market: DraftKings opened -108, now +102, moving against this side since the open.",
-          "Market: The market (7 books) opened +106, now +114, the consensus moving against this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Kraken Philipp Grubauer · Sharks Alex Nedeljkovic.",
-          "Records: San Jose Sharks 18-18-3 · Seattle Kraken 15-13-7 · Climate Pledge Arena, Seattle."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401892992",
-        "venue": "Climate Pledge Arena, Seattle",
-        "indoor": true,
-        "records": {
-          "Seattle Kraken": {
-            "overall": "15-13-7",
-            "home": "9-7-2",
-            "away": "6-6-5"
-          },
-          "San Jose Sharks": {
-            "overall": "18-18-3",
-            "home": "10-7-1",
-            "away": "8-11-2"
-          }
-        },
-        "probables": {
-          "Seattle Kraken": "Philipp Grubauer",
-          "San Jose Sharks": "Alex Nedeljkovic"
-        },
-        "injuries": {
-          "Seattle Kraken": [
-            {
-              "name": "Mackie Samoskevich",
-              "pos": "RW",
-              "athleteId": "4874741",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4874741.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2026-12-10T17:02Z",
-              "note": "ir"
-            },
-            {
-              "name": "Berkly Catton",
-              "pos": "C",
-              "athleteId": "5216877",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216877.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Surgery",
-              "returnDate": "2027-05-01",
-              "date": "2026-12-02T19:01Z",
-              "note": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months."
-            }
-          ],
-          "San Jose Sharks": [
-            {
-              "name": "Yaroslav Askarov",
-              "pos": "G",
-              "athleteId": "4697394",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4697394.png",
-              "status": "Injured Reserve",
-              "type": "Hand",
-              "detail": "",
-              "returnDate": "2026-12-28",
-              "date": "2026-12-20T17:52Z",
-              "note": "Askarov (hand) was placed on injured reserve Sunday, per Curtis Pashelka of The San Jose Mercury News."
-            },
-            {
-              "name": "Igor Chernyshov",
-              "pos": "LW",
-              "athleteId": "5216907",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5216907.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2026-12-26",
-              "date": "2026-12-14T19:55Z",
-              "note": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road tri"
-            },
-            {
-              "name": "Quentin Musty",
-              "pos": "LW",
-              "athleteId": "5149209",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5149209.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2027-01-01",
-              "date": "2026-11-15T23:51Z",
-              "note": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports."
-            }
-          ]
-        },
-        "rest": {
-          "Seattle Kraken": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-21",
-            "gamesLast7": 3
-          },
-          "San Jose Sharks": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-20",
-            "gamesLast7": 2
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 1.5,
-            "spreadOdds": {
-              "home": -218,
-              "away": 180
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -142,
-              "under": 120
-            },
-            "ml": {
-              "home": 102,
-              "away": -122
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": 1.5,
-            "spreadOdds": {
-              "home": -250,
-              "away": 205
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -130,
-              "under": 110
-            },
-            "ml": {
-              "home": -108,
-              "away": -112
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": 107,
-        "loggedFair": 0.6189,
-        "currentOdds": 110,
-        "currentBook": "BetOnline.ag",
-        "currentFair": 0.4601,
-        "currentEdge": 0.1427,
-        "checkedAt": "2026-12-22T20:31:15.986Z",
-        "history": [
-          {
-            "at": "2026-12-21T20:30:56.155Z",
-            "odds": 107,
-            "fair": 0.4716
-          },
-          {
-            "at": "2026-12-22T14:06:47.322Z",
-            "odds": 110,
-            "fair": 0.4601
-          },
-          {
-            "at": "2026-12-22T20:31:15.986Z",
-            "odds": 110,
-            "fair": 0.4601
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": -108,
-          "fair": 0.4956702459300312
-        },
-        "now": {
-          "line": null,
-          "odds": 102,
-          "fair": 0.4739134147382802
-        },
-        "moved": "away",
-        "label": "DraftKings opened -108, now +102"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-21T20:30:56.155Z",
-          "line": null,
-          "odds": 102,
-          "fair": 0.4739
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 7,
-        "open": {
-          "line": null,
-          "odds": 106
-        },
-        "now": {
-          "line": null,
-          "odds": 114
-        },
-        "moved": "away",
-        "label": "The market (7 books) opened +106, now +114"
-      },
-      "sgo": {
-        "at": "2026-12-23T01:10:13.598Z",
-        "n": 7,
-        "best": {
-          "book": "Caesars",
-          "odds": 110
-        },
-        "fair": 0.4663,
-        "vendorFair": 0.4673,
-        "open": {
-          "line": null,
-          "odds": 106
-        },
-        "now": {
-          "line": null,
-          "odds": 114
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-21T20:30:56.155Z",
-          "fair": 0.4703,
-          "vendorFair": 0.4695,
-          "line": null,
-          "odds": 113,
-          "best": 105,
-          "n": 5
-        },
-        {
-          "at": "2026-12-22T14:06:47.322Z",
-          "fair": 0.4696,
-          "vendorFair": 0.4673,
-          "line": null,
-          "odds": 114,
-          "best": 110,
-          "n": 7
-        },
-        {
-          "at": "2026-12-22T20:31:15.986Z",
-          "fair": 0.4703,
-          "vendorFair": 0.4673,
-          "line": null,
-          "odds": 114,
-          "best": 107,
-          "n": 7
-        },
-        {
-          "at": "2026-12-23T01:10:13.598Z",
-          "fair": 0.4663,
-          "vendorFair": 0.4673,
-          "line": null,
-          "odds": 114,
-          "best": 110,
-          "n": 7
-        }
-      ],
-      "status": "graded",
-      "started": true,
-      "result": "Loss",
-      "units": -1,
-      "score": {
-        "home": 2,
-        "away": 5
-      },
-      "loggedAt": "2026-12-21T20:30:56.155Z",
-      "valueTo": -125,
-      "bar": 0.0623,
-      "past": 0.0735,
-      "barParts": {
-        "error": 0.0623,
-        "units": 0.39,
-        "unit": "goals",
-        "gp": 35,
-        "floor": 0.03
-      },
-      "now": {
-        "at": "2026-12-22T20:31:15.986Z",
-        "odds": 110,
-        "book": "BetOnline.ag",
-        "modelProb": 0.6189,
-        "edge": 0.1427,
-        "bar": 0.0623
-      },
-      "standing": "clears",
-      "availability": null
     }
   ]
 };
