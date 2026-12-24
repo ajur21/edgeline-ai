@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-23T20:31:00.534Z",
-  "trackedAt": "2026-12-24T13:31:10.057Z",
+  "generatedAt": "2026-12-24T14:06:57.761Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-24T14:09:24.444Z",
     "last": {
       "play": {
         "date": "2026-12-23",
@@ -56,7 +55,7 @@ window.PICKS_DATA = {
       "odds": 300,
       "book": "FanDuel",
       "prices": {
-        "DraftKings": 273,
+        "DraftKings": 270,
         "FanDuel": 290,
         "theScore Bet": 280,
         "BetMGM": 275,
@@ -68,7 +67,7 @@ window.PICKS_DATA = {
         "Unibet": 265,
         "PointsBet": 260
       },
-      "pricesAt": "2026-12-24T13:31:10.057Z",
+      "pricesAt": "2026-12-24T14:06:57.761Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.3961,
@@ -139,12 +138,12 @@ window.PICKS_DATA = {
           "Philadelphia Eagles rate -3.1 and Houston Texans +2 points a game against their schedules (this season's results, last season carried over); EPA a play -0.09 and +0 net of defence (nflverse).",
           "Philadelphia Eagles without Byron Young (DT) (-2.9).",
           "Projected margin -3.8 for Philadelphia Eagles.",
-          "Weather at kickoff: Light rain, 57°F, wind 10 mph, 88% rain. Rough conditions add variance."
+          "Weather at kickoff: Rain, 56°F, wind 13 mph, 96% rain. Rough conditions add variance."
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
-          "Market: DraftKings opened -135, now +272, moving against this side since the open.",
-          "Market: The market (8 books) opened -114, now +289, the consensus moving against this side since the open.",
+          "Market: DraftKings opened -135, now +270, moving against this side since the open.",
+          "Market: The market (8 books) opened -114, now +287, the consensus moving against this side since the open.",
           "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
         ],
         "verdict": "More working against this one than for it; size down."
@@ -169,88 +168,88 @@ window.PICKS_DATA = {
         "injuries": {
           "Philadelphia Eagles": [
             {
+              "name": "Riq Woolen",
+              "pos": "CB",
+              "athleteId": "4245185",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4245185.png",
+              "status": "Out",
+              "type": "Quadriceps",
+              "detail": "Not Specified",
+              "returnDate": "2027-01-03",
+              "date": "2026-12-23T23:06Z",
+              "note": "Woolen (quadriceps) won't play in Thursday's game versus Houston."
+            },
+            {
+              "name": "Jalen Carter",
+              "pos": "DT",
+              "athleteId": "4685759",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685759.png",
+              "status": "Questionable",
+              "type": "Neck",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-24",
+              "date": "2026-12-23T22:54Z",
+              "note": "Carter (neck) is listed as questionable for Thursday's game against Houston."
+            },
+            {
               "name": "Byron Young",
               "pos": "DT",
               "athleteId": "4567123",
               "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567123.png",
-              "status": "Out",
+              "status": "Injured Reserve",
               "type": "Pectoral",
               "detail": "Not Specified",
               "returnDate": "2027-02-15",
-              "date": "2026-12-23T19:11Z",
-              "note": "Young is expected to miss the rest of the 2026 season with a pectoral injury, Jeremy Fowler of ESPN.com reports."
+              "date": "2026-12-23T22:39Z",
+              "note": "The Eagles placed Young (pectoral) on injured reserve Wednesday."
             },
             {
               "name": "Joe Milton III",
               "pos": "QB",
               "athleteId": "4360698",
               "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png",
-              "status": "Doubtful",
+              "status": "Injured Reserve",
               "type": "Ankle",
               "detail": "Sprain",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-23T16:29Z",
-              "note": "Milton will likely avoid surgery to address his high-ankle sprain but is expected to miss the remainder of the season, Ian Rapoport of NFL Network reports."
+              "returnDate": "2027-02-15",
+              "date": "2026-12-23T21:47Z",
+              "note": "The Eagles placed Milton (ankle) on injured reserve Wednesday."
             },
             {
               "name": "Darius Cooper",
               "pos": "WR",
               "athleteId": "4715355",
               "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4715355.png",
-              "status": "Questionable",
+              "status": "Out",
               "type": "Knee",
               "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-23T00:55Z",
-              "note": "Cooper (knee) was estimated as a nonparticipant on the Eagles' injury report Tuesday."
-            },
-            {
-              "name": "Eli Stowers",
-              "pos": "TE",
-              "athleteId": "4431574",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431574.png",
-              "status": "Questionable",
-              "type": "Ankle",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-23T00:54Z",
-              "note": "Stowers (ankle) was a limited participant in Tuesday's walkthrough practice."
-            },
-            {
-              "name": "Will Shipley",
-              "pos": "RB",
-              "athleteId": "4431545",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
-              "status": "Questionable",
-              "type": "Oblique",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-23T00:17Z",
-              "note": "Shipley (oblique) was estimated as a non-participant on the Eagles' injury report Tuesday."
+              "returnDate": "2027-01-03",
+              "date": "2026-12-23T21:19Z",
+              "note": "Cooper (knee) has been ruled out for Thursday's game against the Texans."
             },
             {
               "name": "Saquon Barkley",
               "pos": "RB",
               "athleteId": "3929630",
               "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
-              "status": "Questionable",
+              "status": "Injured Reserve",
               "type": "Neck",
               "detail": "Stinger",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-22T23:29Z",
-              "note": "Barkley (neck) was estimated as a non-participant on Tuesday's injury report."
+              "returnDate": "2027-02-15",
+              "date": "2026-12-23T21:08Z",
+              "note": "The Eagles are placing Barkley (neck) on injured reserve, Adam Schefter of ESPN reports."
             },
             {
-              "name": "Riq Woolen",
-              "pos": "CB",
-              "athleteId": "4245185",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4245185.png",
-              "status": "Questionable",
-              "type": "Quadriceps",
+              "name": "Will Shipley",
+              "pos": "RB",
+              "athleteId": "4431545",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
+              "status": "Out",
+              "type": "Oblique",
               "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-22T12:23Z",
-              "note": "questionable"
+              "returnDate": "2027-01-03",
+              "date": "2026-12-23T21:06Z",
+              "note": "Shipley (abdomen) has been ruled out for Thursday's game against the Texans."
             },
             {
               "name": "Kelee Ringo",
@@ -265,30 +264,6 @@ window.PICKS_DATA = {
               "note": "questionable"
             },
             {
-              "name": "Jihaad Campbell",
-              "pos": "LB",
-              "athleteId": "4685287",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685287.png",
-              "status": "Questionable",
-              "type": "Hip",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-22T00:54Z",
-              "note": "Campbell (hip) was estimated as a limited participant on the Eagles' official injury report Monday."
-            },
-            {
-              "name": "Drew Kendall",
-              "pos": "C",
-              "athleteId": "4567802",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567802.png",
-              "status": "Questionable",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-22T00:27Z",
-              "note": "questionable"
-            },
-            {
               "name": "Jonathan Jones",
               "pos": "CB",
               "athleteId": "2971027",
@@ -299,56 +274,56 @@ window.PICKS_DATA = {
               "returnDate": "2026-12-24",
               "date": "2026-12-22T00:26Z",
               "note": "questionable"
-            },
-            {
-              "name": "Jalen Carter",
-              "pos": "DT",
-              "athleteId": "4685759",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685759.png",
-              "status": "Questionable",
-              "type": "Neck",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-22T00:25Z",
-              "note": "questionable"
-            },
-            {
-              "name": "Landon Dickerson",
-              "pos": "G",
-              "athleteId": "4035624",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035624.png",
-              "status": "Questionable",
-              "type": "Ankle",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-22T00:25Z",
-              "note": "questionable"
-            },
-            {
-              "name": "Nolan Smith Jr.",
-              "pos": "LB",
-              "athleteId": "4426331",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426331.png",
-              "status": "Questionable",
-              "type": "Elbow",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-19T22:47Z",
-              "note": "Smith (elbow) is questionable to return to Saturday's matchup against Seattle."
             }
           ],
           "Houston Texans": [
+            {
+              "name": "Ed Ingram",
+              "pos": "G",
+              "athleteId": "4242227",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242227.png",
+              "status": "Out",
+              "type": "Ankle",
+              "detail": "Not Specified",
+              "returnDate": "2027-01-04",
+              "date": "2026-12-24T01:03Z",
+              "note": "Ingram (ankle) is officially listed as out for Thursday's game at Philadelphia."
+            },
+            {
+              "name": "Tommy Togiai",
+              "pos": "DT",
+              "athleteId": "4361366",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361366.png",
+              "status": "Out",
+              "type": "Hip",
+              "detail": "Not Specified",
+              "returnDate": "2027-01-04",
+              "date": "2026-12-24T00:21Z",
+              "note": "Togiai (hip) has been ruled out ahead of Thursday night's game against the Eagles."
+            },
+            {
+              "name": "Henry To'oTo'o",
+              "pos": "LB",
+              "athleteId": "4426350",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426350.png",
+              "status": "Out",
+              "type": "Hand",
+              "detail": "Not Specified",
+              "returnDate": "2027-01-04",
+              "date": "2026-12-24T00:14Z",
+              "note": "To'oTo'o (hand) has been ruled out ahead of Thursday night's game against the Eagles."
+            },
             {
               "name": "Marlin Klein",
               "pos": "TE",
               "athleteId": "4695705",
               "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695705.png",
-              "status": "Questionable",
+              "status": "Out",
               "type": "Concussion",
               "detail": "Concussion",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-23T01:09Z",
-              "note": "Klein (concussion) did not participate at practice Tuesday."
+              "returnDate": "2027-01-04",
+              "date": "2026-12-24T00:11Z",
+              "note": "Klein (concussion) is officially listed as out for Thursday's game at Philadelphia."
             },
             {
               "name": "Tank Dell",
@@ -359,8 +334,8 @@ window.PICKS_DATA = {
               "type": "Abdomen",
               "detail": "Not Specified",
               "returnDate": "2026-12-24",
-              "date": "2026-12-23T00:47Z",
-              "note": "Dell (abdomen) was limited in Tuesday's practice."
+              "date": "2026-12-23T22:27Z",
+              "note": "The Texans list Dell (abdomen) as questionable for Thursday's game against the Eagles."
             },
             {
               "name": "Dylan Horton",
@@ -375,30 +350,6 @@ window.PICKS_DATA = {
               "note": "Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports."
             },
             {
-              "name": "Ed Ingram",
-              "pos": "G",
-              "athleteId": "4242227",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242227.png",
-              "status": "Doubtful",
-              "type": "Ankle",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-22T20:05Z",
-              "note": "doubtful"
-            },
-            {
-              "name": "Logan Hall",
-              "pos": "DE",
-              "athleteId": "4360189",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360189.png",
-              "status": "Questionable",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-22T12:23Z",
-              "note": "questionable"
-            },
-            {
               "name": "Dominique Robinson",
               "pos": "DE",
               "athleteId": "4244300",
@@ -409,30 +360,6 @@ window.PICKS_DATA = {
               "returnDate": "2027-02-15",
               "date": "2026-12-22T00:59Z",
               "note": "Robinson (knee) was placed on injured reserve by the Texans on Monday."
-            },
-            {
-              "name": "Tommy Togiai",
-              "pos": "DT",
-              "athleteId": "4361366",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361366.png",
-              "status": "Questionable",
-              "type": "Hip",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-22T00:52Z",
-              "note": "questionable"
-            },
-            {
-              "name": "Henry To'oTo'o",
-              "pos": "LB",
-              "athleteId": "4426350",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426350.png",
-              "status": "Questionable",
-              "type": "Shoulder",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-24",
-              "date": "2026-12-20T20:49Z",
-              "note": "To'oTo'o (shoulder) is questionable to return to Sunday's matchup against the Jaguars."
             }
           ]
         },
@@ -451,12 +378,12 @@ window.PICKS_DATA = {
           }
         },
         "weather": {
-          "summary": "Light rain",
-          "tempF": 57,
+          "summary": "Rain",
+          "tempF": 56,
           "source": "Open-Meteo",
           "city": "Philadelphia, PA, USA",
-          "windMph": 10,
-          "precipPct": 88
+          "windMph": 13,
+          "precipPct": 96
         },
         "broadcast": "Prime Video",
         "odds": {
@@ -469,12 +396,12 @@ window.PICKS_DATA = {
             },
             "total": 35.5,
             "totalOdds": {
-              "over": -112,
-              "under": -107
+              "over": -114,
+              "under": -105
             },
             "ml": {
-              "home": 272,
-              "away": -338
+              "home": 270,
+              "away": -335
             },
             "draw": null
           },
@@ -507,11 +434,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 272,
-          "fair": 0.258352208380521
+          "odds": 270,
+          "fair": 0.2597790385189609
         },
         "moved": "away",
-        "label": "DraftKings opened -135, now +272"
+        "label": "DraftKings opened -135, now +270"
       },
       "dkHistory": [
         {
@@ -537,6 +464,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 272,
           "fair": 0.2584
+        },
+        {
+          "at": "2026-12-24T14:06:57.761Z",
+          "line": null,
+          "odds": 270,
+          "fair": 0.2598
         }
       ],
       "mkt": {
@@ -548,27 +481,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 289
+          "odds": 287
         },
         "moved": "away",
-        "label": "The market (8 books) opened -114, now +289"
+        "label": "The market (8 books) opened -114, now +287"
       },
       "sgo": {
-        "at": "2026-12-24T13:31:10.057Z",
+        "at": "2026-12-24T14:06:57.761Z",
         "n": 8,
         "best": {
           "book": "FanDuel",
           "odds": 290
         },
-        "fair": 0.2564,
-        "vendorFair": 0.2571,
+        "fair": 0.2567,
+        "vendorFair": 0.2584,
         "open": {
           "line": null,
           "odds": -114
         },
         "now": {
           "line": null,
-          "odds": 289
+          "odds": 287
         }
       },
       "sgoHistory": [
@@ -587,6 +520,15 @@ window.PICKS_DATA = {
           "vendorFair": 0.2571,
           "line": null,
           "odds": 289,
+          "best": 290,
+          "n": 8
+        },
+        {
+          "at": "2026-12-24T14:06:57.761Z",
+          "fair": 0.2567,
+          "vendorFair": 0.2584,
+          "line": null,
+          "odds": 287,
           "best": 290,
           "n": 8
         }

@@ -2609,7 +2609,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f226ec540-h2h-Philadelphia-Eagles@edgeline
-DTSTAMP:20261224T133110Z
+DTSTAMP:20261224T140657Z
 DTSTART:20261225T011500Z
 DTEND:20261225T041500Z
 SUMMARY:Philadelphia Eagles ML +300 at FanDuel · Medium
@@ -2631,17 +2631,16 @@ DESCRIPTION:NFL · Houston Texans @ Philadelphia Eagles · Thu Dec 24\, 8:1
  t their schedules (this season's results\, last season carried over)\; EPA
   a play -0.09 and +0 net of defence (nflverse).\n- Philadelphia Eagles wit
  hout Byron Young (DT) (-2.9).\n- Projected margin -3.8 for Philadelphia Ea
- gles.\n- Weather at kickoff: Light rain\, 57°F\, wind 10 mph\, 88% rain. 
- Rough conditions add variance.\nVerdict: More working against this one tha
- n for it\; size down.\nPrices: FanDuel +290\, theScore Bet +280\, BetOnlin
- e.ag +280\, ESPN BET +280\, BetMGM +275 and 6 more.\nFull breakdown: https
- ://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadelphia-Eag
- les
+ gles.\n- Weather at kickoff: Rain\, 56°F\, wind 13 mph\, 96% rain. Rough 
+ conditions add variance.\nVerdict: More working against this one than for 
+ it\; size down.\nPrices: FanDuel +290\, theScore Bet +280\, BetOnline.ag +
+ 280\, ESPN BET +280\, BetMGM +275 and 6 more.\nFull breakdown: https://aju
+ r21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadelphia-Eagles
 LOCATION:Lincoln Financial Field\, Philadelphia
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadel
  phia-Eagles
 CATEGORIES:NFL
-LAST-MODIFIED:20261224T133110Z
+LAST-MODIFIED:20261224T140657Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
