@@ -98117,7 +98117,7 @@
   "odds": 300,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 243,
+   "DraftKings": 244,
    "FanDuel": 260,
    "theScore Bet": 280,
    "BetMGM": 240,
@@ -98475,8 +98475,8 @@
       "under": -104
      },
      "ml": {
-      "home": 239,
-      "away": -293
+      "home": 240,
+      "away": -294
      },
      "draw": null
     },
@@ -98535,6 +98535,12 @@
     "line": null,
     "odds": 239,
     "fair": 0.2835
+   },
+   {
+    "at": "2026-12-24T20:34:15.689Z",
+    "line": null,
+    "odds": 240,
+    "fair": 0.2827
    }
   ],
   "dk": {
@@ -98546,11 +98552,11 @@
    },
    "now": {
     "line": null,
-    "odds": 239,
-    "fair": 0.28349455733731527
+    "odds": 240,
+    "fair": 0.28272101033295066
    },
    "moved": "away",
-   "label": "DraftKings opened -135, now +239"
+   "label": "DraftKings opened -135, now +240"
   },
   "mkt": {
    "book": "Market consensus",
@@ -98584,7 +98590,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
     "Market: the sharp line has moved toward this side since it was logged (25.1% → 27.9%).",
-    "Market: DraftKings opened -135, now +239, moving against this side since the open.",
+    "Market: DraftKings opened -135, now +240, moving against this side since the open.",
     "Market: The market (8 books) opened -114, now +256, the consensus moving against this side since the open.",
     "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
    ],
@@ -98594,9 +98600,9 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "5eWeJxohblmKFYHoNMcl",
-   "at": "2026-12-24T20:30:53.300Z",
+   "at": "2026-12-24T20:34:15.689Z",
    "books": {
-    "DraftKings": 243,
+    "DraftKings": 244,
     "ESPN BET": 260,
     "BetMGM": 240,
     "FanDuel": 260,
@@ -98610,7 +98616,7 @@
     "book": "ESPN BET",
     "odds": 260
    },
-   "fair": 0.2756,
+   "fair": 0.2755,
    "fairBooks": 8,
    "vendor": {
     "line": null,
@@ -98629,7 +98635,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-24T20:30:53.300Z",
+  "pricesAt": "2026-12-24T20:34:15.689Z",
   "sgoHistory": [
    {
     "at": "2026-12-23T20:31:00.534Z",
@@ -98661,6 +98667,15 @@
    {
     "at": "2026-12-24T20:30:53.300Z",
     "fair": 0.2756,
+    "vendorFair": 0.2809,
+    "line": null,
+    "odds": 256,
+    "best": 260,
+    "n": 8
+   },
+   {
+    "at": "2026-12-24T20:34:15.689Z",
+    "fair": 0.2755,
     "vendorFair": 0.2809,
     "line": null,
     "odds": 256,

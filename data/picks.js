@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-24T20:30:53.300Z",
+  "trackedAt": "2026-12-24T20:34:15.689Z",
   "playOfDay": {
     "kind": "prop",
     "id": "prop-NFL-401873140-4429013-rec-under-2.5",
@@ -119,7 +120,7 @@ window.PICKS_DATA = {
       "odds": 300,
       "book": "FanDuel",
       "prices": {
-        "DraftKings": 243,
+        "DraftKings": 244,
         "FanDuel": 260,
         "theScore Bet": 280,
         "BetMGM": 240,
@@ -131,7 +132,7 @@ window.PICKS_DATA = {
         "Unibet": 255,
         "PointsBet": 240
       },
-      "pricesAt": "2026-12-24T20:30:53.300Z",
+      "pricesAt": "2026-12-24T20:34:15.689Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.3961,
@@ -207,7 +208,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
           "Market: the sharp line has moved toward this side since it was logged (25.1% → 27.9%).",
-          "Market: DraftKings opened -135, now +239, moving against this side since the open.",
+          "Market: DraftKings opened -135, now +240, moving against this side since the open.",
           "Market: The market (8 books) opened -114, now +256, the consensus moving against this side since the open.",
           "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
         ],
@@ -465,8 +466,8 @@ window.PICKS_DATA = {
               "under": -104
             },
             "ml": {
-              "home": 239,
-              "away": -293
+              "home": 240,
+              "away": -294
             },
             "draw": null
           },
@@ -519,11 +520,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 239,
-          "fair": 0.28349455733731527
+          "odds": 240,
+          "fair": 0.28272101033295066
         },
         "moved": "away",
-        "label": "DraftKings opened -135, now +239"
+        "label": "DraftKings opened -135, now +240"
       },
       "dkHistory": [
         {
@@ -561,6 +562,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 239,
           "fair": 0.2835
+        },
+        {
+          "at": "2026-12-24T20:34:15.689Z",
+          "line": null,
+          "odds": 240,
+          "fair": 0.2827
         }
       ],
       "mkt": {
@@ -578,13 +585,13 @@ window.PICKS_DATA = {
         "label": "The market (8 books) opened -114, now +256"
       },
       "sgo": {
-        "at": "2026-12-24T20:30:53.300Z",
+        "at": "2026-12-24T20:34:15.689Z",
         "n": 8,
         "best": {
           "book": "ESPN BET",
           "odds": 260
         },
-        "fair": 0.2756,
+        "fair": 0.2755,
         "vendorFair": 0.2809,
         "open": {
           "line": null,
@@ -626,6 +633,15 @@ window.PICKS_DATA = {
         {
           "at": "2026-12-24T20:30:53.300Z",
           "fair": 0.2756,
+          "vendorFair": 0.2809,
+          "line": null,
+          "odds": 256,
+          "best": 260,
+          "n": 8
+        },
+        {
+          "at": "2026-12-24T20:34:15.689Z",
+          "fair": 0.2755,
           "vendorFair": 0.2809,
           "line": null,
           "odds": 256,
