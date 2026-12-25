@@ -5,9 +5,25 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 13:21:12 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 14:06:40 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Parlay lean of the day: 2 legs +232 at Caesars</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
+<guid isPermaLink="false">parlay-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 14:08:40 GMT</pubDate>
+<category>Parlay</category>
+<description>&lt;p&gt;All legs priced at Caesars. Fair 34.8%, implied 30.1%, EV +15.5% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NFL: Kyren Williams over 5.5 carries -114 · Los Angeles Rams @ Seattle Seahawks&lt;/li&gt;&lt;li&gt;NFL: Jonah Coleman over 1.5 receptions -130 · Buffalo Bills @ Denver Broncos&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
+</item>
+<item>
+<title>Fri Dec 25 slate: No lean tonight: 96 sides priced in 16 games, none clears its bar</title>
+<link>https://ajur21.github.io/edgeline-ai/picks.html#market</link>
+<guid isPermaLink="false">slate-2026-12-25T14:06:40.678Z</guid>
+<pubDate>Fri, 25 Dec 2026 14:06:40 GMT</pubDate>
+<category>Slate</category>
+<description>&lt;p&gt;Every main-line side was given our probability from the game data. None sits above what its best price implies by its own bar (3 points or more: the model's margin of error on that side), so there is no bet.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NBA: Los Angeles Lakers ML -149 at DraftKings (+16.1 pts against a bar of +8.0 pts) · Philadelphia 76ers @ Los Angeles Lakers&lt;/li&gt;&lt;li&gt;NHL: Florida Panthers -1.5 +210 at Bovada (+5.6 pts against a bar of +5.8 pts) · Tampa Bay Lightning @ Florida Panthers&lt;/li&gt;&lt;li&gt;NHL: Over 5.5 -125 at DraftKings (+2.3 pts against a bar of +3.0 pts) · Tampa Bay Lightning @ Florida Panthers&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Tank Bigsby under 2.5 receptions -170 · Won +0.59u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -23,14 +39,6 @@
 <pubDate>Fri, 25 Dec 2026 05:14:10 GMT</pubDate>
 <category>NFL</category>
 <description>&lt;p&gt;NFL · Houston Texans @ Philadelphia Eagles · Thu Dec 24, 8:15 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Philadelphia Eagles ML at +300 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 17-13&lt;/p&gt;&lt;p&gt;Closing line value: +2.9 pts (closed +244, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Thu Dec 24 slate: 1 lean tonight from 60 priced sides</title>
-<link>https://ajur21.github.io/edgeline-ai/digest.html</link>
-<guid isPermaLink="false">slate-2026-12-24T20:30:53.300Z</guid>
-<pubDate>Thu, 24 Dec 2026 20:30:53 GMT</pubDate>
-<category>Slate</category>
-<description>&lt;p&gt;Leans are the sides where our probability from the game data sits above what the best price implies by its own bar (3 points or more: the model's margin of error on that side), one lean a game at most; the price is only the number to clear. Each one is above, with its price, book and breakdown.&lt;/p&gt;&lt;p&gt;In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close.&lt;/p&gt;&lt;p&gt;Closest to the bar:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NBA: Los Angeles Lakers ML -149 at DraftKings (+16.1 pts against a bar of +8.0 pts) · Philadelphia 76ers @ Los Angeles Lakers&lt;/li&gt;&lt;li&gt;NBA: Boston Celtics ML -220 at BetOnline.ag (+6.9 pts against a bar of +8.0 pts) · Miami Heat @ Boston Celtics&lt;/li&gt;&lt;li&gt;NFL: Denver Broncos +3 +100 at BetMGM (+0.2 pts against a bar of +3.0 pts) · Buffalo Bills @ Denver Broncos&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The market board: https://ajur21.github.io/edgeline-ai/picks.html#market&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Oklahoma City Thunder ML -134 · Won +0.75u</title>
@@ -639,14 +647,6 @@
 <pubDate>Wed, 09 Dec 2026 10:30:19 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Boston Bruins @ Florida Panthers · Tue Dec 8, 7:00 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -120 (BetOnline.ag). Won +0.83u.&lt;/p&gt;&lt;p&gt;Final: 3-7&lt;/p&gt;&lt;p&gt;The line moved toward the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Graded: Emanuel Wilson over 5.5 carries -123 · Won +0.81u</title>
-<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
-<guid isPermaLink="false">prop-NFL-401873108-4887558-car-over-5.5#graded</guid>
-<pubDate>Tue, 08 Dec 2026 10:24:42 GMT</pubDate>
-<category>NFL</category>
-<description>&lt;p&gt;NFL · Dallas Cowboys @ Seattle Seahawks · Mon Dec 7, 8:15 PM ET&lt;/p&gt;&lt;p&gt;Player prop: Emanuel Wilson over 5.5 carries at -123 (DraftKings). Our chance 60.9% (the model's own 83.7%, cut to the 32% of an edge that graded props have borne out), the price implies 55.2%, EV +10.5% per unit. Grade: High.&lt;/p&gt;&lt;p&gt;Won +0.81u: finished on 14 carries, graded on the box score.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -99570,5 +99570,160 @@
   "potd": "2026-12-24",
   "potdAt": "2026-12-24T20:33:39.621Z",
   "gradedAt": "2026-12-25T05:14:10.849Z"
+ },
+ {
+  "type": "prop",
+  "id": "prop-NFL-401873143-4430737-car-over-5.5",
+  "date": "2026-12-25",
+  "sport": "NFL",
+  "league": "NFL",
+  "sportKey": "americanfootball_nfl",
+  "event": "Los Angeles Rams @ Seattle Seahawks",
+  "home": "Seattle Seahawks",
+  "away": "Los Angeles Rams",
+  "gameId": "401873143",
+  "commence": "2026-12-26T01:15:00.000Z",
+  "pick": "Kyren Williams over 5.5 carries",
+  "market": "Carries",
+  "player": {
+   "id": "4430737",
+   "name": "Kyren Williams",
+   "pos": "RB",
+   "teamId": "14",
+   "teamAbbr": "LAR",
+   "oppAbbr": "SEA",
+   "home": false,
+   "headshot": null
+  },
+  "stat": "car",
+  "statLabel": "Carries",
+  "statShort": "CAR",
+  "side": "over",
+  "line": 5.5,
+  "prob": 0.5977,
+  "stated": 0.7801,
+  "keep": 0.349,
+  "checkedOn": 1353,
+  "tier": "High",
+  "odds": -111,
+  "book": "DraftKings",
+  "prices": {
+   "DraftKings": -111,
+   "Caesars": -114,
+   "FanDuel": -114,
+   "Bovada": -115,
+   "ESPN BET": -115,
+   "BetMGM": -111
+  },
+  "ev": 0.1362,
+  "reasons": [
+   "Cleared 5.5 in 9 of the last 10",
+   "Projects 10.6 (11.3 carries a game, -3% on the road; season 11.9)",
+   "On the road: 61.7 vs 46.9 rushing yards"
+  ],
+  "l10": [
+   9,
+   10
+  ],
+  "proj": 10.6,
+  "linesAt": "2026-12-25T14:08:06.096Z",
+  "status": "pending",
+  "actual": null,
+  "result": null,
+  "units": 0,
+  "lockedAt": "2026-12-25T14:08:40.339Z"
+ },
+ {
+  "type": "prop",
+  "id": "prop-NFL-401873142-4702555-rec-over-1.5",
+  "date": "2026-12-25",
+  "sport": "NFL",
+  "league": "NFL",
+  "sportKey": "americanfootball_nfl",
+  "event": "Buffalo Bills @ Denver Broncos",
+  "home": "Denver Broncos",
+  "away": "Buffalo Bills",
+  "gameId": "401873142",
+  "commence": "2026-12-25T21:30:00.000Z",
+  "pick": "Jonah Coleman over 1.5 receptions",
+  "market": "Receptions",
+  "player": {
+   "id": "4702555",
+   "name": "Jonah Coleman",
+   "pos": "RB",
+   "teamId": "7",
+   "teamAbbr": "DEN",
+   "oppAbbr": "BUF",
+   "home": true,
+   "headshot": null
+  },
+  "stat": "rec",
+  "statLabel": "Receptions",
+  "statShort": "REC",
+  "side": "over",
+  "line": 1.5,
+  "prob": 0.5817,
+  "stated": 0.7341,
+  "keep": 0.349,
+  "checkedOn": 1353,
+  "tier": "High",
+  "odds": -130,
+  "book": "Caesars",
+  "prices": {
+   "DraftKings": -142,
+   "Caesars": -130,
+   "FanDuel": -130,
+   "ESPN BET": -130,
+   "Bovada": -130,
+   "BetMGM": -145
+  },
+  "ev": 0.0292,
+  "reasons": [
+   "Cleared 1.5 in 7 of the last 9",
+   "Projects 3.3 (3.7 targets a game, 87% caught, +3% at home; season 3.4)",
+   "BUF allows 5.2 catches to running backs a game, 3rd most (+7%)"
+  ],
+  "l10": [
+   7,
+   9
+  ],
+  "proj": 3.3,
+  "linesAt": "2026-12-25T14:08:06.096Z",
+  "status": "pending",
+  "actual": null,
+  "result": null,
+  "units": 0,
+  "lockedAt": "2026-12-25T14:08:40.339Z"
+ },
+ {
+  "type": "parlay",
+  "id": "parlay-2026-12-25",
+  "date": "2026-12-25",
+  "status": "pending",
+  "units": 0,
+  "loggedAt": "2026-12-25T14:08:40.339Z",
+  "book": "Caesars",
+  "legs": [
+   "prop-NFL-401873143-4430737-car-over-5.5",
+   "prop-NFL-401873142-4702555-rec-over-1.5"
+  ],
+  "legPrices": [
+   -114,
+   -130
+  ],
+  "decimal": 3.3212,
+  "odds": 232,
+  "fairProb": 0.3477,
+  "ev": 0.1547
+ },
+ {
+  "type": "day",
+  "id": "day-2026-12-25",
+  "date": "2026-12-25",
+  "checkedAt": "2026-12-25T14:08:40.339Z",
+  "closedAt": null,
+  "candidates": 71,
+  "leans": 0,
+  "props": 71
  }
 ]

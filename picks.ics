@@ -2590,6 +2590,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:slate-2026-12-25@edgeline
+DTSTAMP:20261225T140640Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:No lean tonight: 96 sides priced in 16 games\, none clears its bar
+DESCRIPTION:Every main-line side was given our probability from the game da
+ ta. None sits above what its best price implies by its own bar (3 points o
+ r more: the model's margin of error on that side)\, so there is no bet.\nI
+ n a replay of past seasons these leans did not beat the closing price (NHL
+  −4.8%\, NBA −7.9%\, NFL −9.5% ROI at the close). They become picks 
+ when the live record beats the close.\nClosest to the bar:\n- NBA: Los Ang
+ eles Lakers ML -149 at DraftKings (+16.1 pts against a bar of +8.0 pts) ·
+  Philadelphia 76ers @ Los Angeles Lakers\n- NHL: Florida Panthers -1.5 +21
+ 0 at Bovada (+5.6 pts against a bar of +5.8 pts) · Tampa Bay Lightning @ 
+ Florida Panthers\n- NHL: Over 5.5 -125 at DraftKings (+2.3 pts against a b
+ ar of +3.0 pts) · Tampa Bay Lightning @ Florida Panthers\nThe market boar
+ d: https://ajur21.github.io/edgeline-ai/picks.html#market
+URL:https://ajur21.github.io/edgeline-ai/picks.html#market
+CATEGORIES:Slate
+LAST-MODIFIED:20261225T140640Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:prop-NFL-401873140-4429013-rec-under-2.5@edgeline
 DTSTAMP:20261225T051410Z
 DTSTART:20261225T011500Z
@@ -2626,5 +2650,27 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261225T051410Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-25@edgeline
+DTSTAMP:20261225T140640Z
+DTSTART:20261225T213000Z
+DTEND:20261226T041500Z
+SUMMARY:Parlay lean of the day: 2 legs +232 at Caesars
+DESCRIPTION:All legs priced at Caesars. Fair 34.8%\, implied 30.1%\, EV +15
+ .5% per unit.\n- NFL: Kyren Williams over 5.5 carries -114 · Los Angeles 
+ Rams @ Seattle Seahawks\n- NFL: Jonah Coleman over 1.5 receptions -130 · 
+ Buffalo Bills @ Denver Broncos\n\nEvery parlay: https://ajur21.github.io/e
+ dgeline-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261225T140640Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +232 at Caesars
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
