@@ -2590,30 +2590,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:slate-2026-12-25@edgeline
-DTSTAMP:20261225T202757Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:No lean tonight: 96 sides priced in 16 games\, none clears its bar
-DESCRIPTION:Every main-line side was given our probability from the game da
- ta. None sits above what its best price implies by its own bar (3 points o
- r more: the model's margin of error on that side)\, so there is no bet.\nI
- n a replay of past seasons these leans did not beat the closing price (NHL
-  −4.8%\, NBA −7.9%\, NFL −9.5% ROI at the close). They become picks 
- when the live record beats the close.\nClosest to the bar:\n- NBA: Los Ang
- eles Lakers ML -149 at DraftKings (+16.1 pts against a bar of +8.0 pts) ·
-  Philadelphia 76ers @ Los Angeles Lakers\n- NHL: Florida Panthers -1.5 +21
- 0 at Bovada (+5.6 pts against a bar of +5.8 pts) · Tampa Bay Lightning @ 
- Florida Panthers\n- NHL: Over 5.5 -125 at DraftKings (+2.3 pts against a b
- ar of +3.0 pts) · Tampa Bay Lightning @ Florida Panthers\nThe market boar
- d: https://ajur21.github.io/edgeline-ai/picks.html#market
-URL:https://ajur21.github.io/edgeline-ai/picks.html#market
-CATEGORIES:Slate
-LAST-MODIFIED:20261225T202757Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:prop-NFL-401873140-4429013-rec-under-2.5@edgeline
 DTSTAMP:20261225T051410Z
 DTSTART:20261225T011500Z
@@ -2653,7 +2629,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-25@edgeline
-DTSTAMP:20261225T202757Z
+DTSTAMP:20261225T203056Z
 DTSTART:20261225T213000Z
 DTEND:20261226T041500Z
 SUMMARY:Parlay lean of the day: 2 legs +232 at Caesars
@@ -2664,12 +2640,173 @@ DESCRIPTION:All legs priced at Caesars. Fair 34.8%\, implied 30.1%\, EV +15
  dgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261225T202757Z
+LAST-MODIFIED:20261225T203056Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Parlay lean of the day: 2 legs +232 at Caesars
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dfd908bad3-h2h-Los-Angeles-Lakers@edgeline
+DTSTAMP:20261225T203056Z
+DTSTART:20261225T220000Z
+DTEND:20261226T010000Z
+SUMMARY:Lean of the day: Los Angeles Lakers ML -115 at BetMGM · High
+DESCRIPTION:NBA · Philadelphia 76ers @ Los Angeles Lakers · Fri Dec 25\, 
+ 5:00 PM ET\nMoneyline: Los Angeles Lakers ML at -115 (BetMGM). Our probabi
+ lity 68.8% from game data\, the price implies 53.5%\, edge +15.3 pts\, EV 
+ +28.7% per unit. Confidence: High.\nOur probability is 68.8%\, from the ga
+ me data: this season's results and margins\, recent form\, rest\, the inju
+ ry report and home edge (projected margin +6.2 for the home side). BetMGM 
+ offers -115\, which implies only 53.5%. Its bar is 9.1 points: the model's
+  own margin of error on this side\, with 30 games behind the thinner team 
+ (±3.2 points on the margin). It clears it by 6.2. Not graded against othe
+ r books' prices\; for reference the market makes it 52.9%.\nWhat supports 
+ it:\n- Los Angeles Lakers rate +3.5 a game over 30 (23-7)\, Philadelphia 7
+ 6ers -2.7 over 30 (19-11)\; last season +1.8 and -0.2 a game.\n- Philadelp
+ hia 76ers trending: last five -17 vs -2.1 on the season.\n- Home edge +1.9
+  for Los Angeles Lakers.\n- Philadelphia 76ers without Joel Embiid (C) (+1
+ .7)\, out per the 3:30 PM ET official report.\n- Projected margin +6.2 for
+  Los Angeles Lakers.\nWhat could go wrong:\n- Los Angeles Lakers trending:
+  last five +1 vs +4.7 on the season.\n- Los Angeles Lakers without Luka Do
+ ncic (G) (-3.6)\, out per the 3:30 PM ET official report.\n- Philadelphia 
+ 76ers have LeBron James (F) probable per the 3:30 PM ET official report (E
+ SPN still lists him day-to-day).\nVerdict: The game data lines up behind t
+ his side at this price.\nPrices: BetMGM -115\, Caesars -115\, PointsBet -1
+ 15\, FanDuel -116\, BetOnline.ag -116 and 6 more.\nFull breakdown: https:/
+ /ajur21.github.io/edgeline-ai/picks.html#dfd908bad3-h2h-Los-Angeles-Lakers
+LOCATION:crypto.com Arena\, Los Angeles
+URL:https://ajur21.github.io/edgeline-ai/picks.html#dfd908bad3-h2h-Los-Ange
+ les-Lakers
+CATEGORIES:NBA
+LAST-MODIFIED:20261225T203056Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Los Angeles Lakers ML -115 at BetMGM · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7064340b12-totals-Over@edgeline
+DTSTAMP:20261225T203056Z
+DTSTART:20261226T150000Z
+DTEND:20261226T180000Z
+SUMMARY:Over 2.5 goals +114 at Bovada · Low
+DESCRIPTION:Soccer · Everton vs. Sunderland · Sat Dec 26\, 10:00 AM ET\nT
+ otal: Over 2.5 goals at +114 (Bovada). Our probability 53.0% from game dat
+ a\, the price implies 46.7%\, edge +6.3 pts\, EV +13.4% per unit. Confiden
+ ce: Lean.\nOur probability at 2.5 is 53.0%\, from the game data: this seas
+ on's results and margins\, recent form\, rest\, the injury report and home
+  edge (projected total 2.7). Bovada offers +114\, which implies only 46.7%
+ . Its bar is 4.3 points: the model's own margin of error on this side\, wi
+ th 16 games behind the thinner team (±0.17 goals on the total). It clears
+  it by 1.9. Not graded against other books' prices\; for reference the mar
+ ket makes it 44.6%.\nWhat supports it:\n- Combined scoring 2.6 a game in E
+ verton's games\, 2.4 in Sunderland's (league average 2.8).\n- Projected to
+ tal 2.7 against 2.5.\nWhat could go wrong:\n- Weather at kickoff: Drizzle\
+ , 45°F\, wind 12 mph\, 100% rain. Wind\, rain or cold suppresses scoring.
+ \nVerdict: The game data lines up behind this side at this price.\nPrices:
+  Bovada +114\, BetOnline.ag +113\, BetMGM +110\, BetRivers +110.\nFull bre
+ akdown: https://ajur21.github.io/edgeline-ai/picks.html#7064340b12-totals-
+ Over
+LOCATION:Hill Dickinson Stadium\, Liverpool
+URL:https://ajur21.github.io/edgeline-ai/picks.html#7064340b12-totals-Over
+CATEGORIES:Soccer
+LAST-MODIFIED:20261225T203056Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 2.5 goals +114 at Bovada · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:680ffa7384-h2h-Hull-City@edgeline
+DTSTAMP:20261225T203056Z
+DTSTART:20261226T173000Z
+DTEND:20261226T203000Z
+SUMMARY:Hull City ML +575 at BetOnline.ag · High
+DESCRIPTION:Soccer · Hull City vs. Liverpool · Sat Dec 26\, 12:30 PM ET\n
+ Moneyline: Hull City ML at +575 (BetOnline.ag). Our probability 43.0% from
+  game data\, the price implies 14.8%\, edge +28.2 pts\, EV +190.6% per uni
+ t. Confidence: High.\nOur probability is 43.0%\, from the game data: this 
+ season's results and margins\, recent form\, rest\, the injury report and 
+ home edge (projected margin +0.2 for the home side). BetOnline.ag offers +
+ 575\, which implies only 14.8%. Its bar is 10.0 points: the model's own ma
+ rgin of error on this side\, with 16 games behind the thinner team (±0.46
+  goals on the margin). It clears it by 18.2. Not graded against other book
+ s' prices\; for reference the market makes it 15.1%.\nWhat supports it:\n-
+  Hull City trending: last five +0.8 vs +0.4 on the season.\n- Liverpool tr
+ ending: last five -0.2 vs +0.4 on the season.\n- Home edge +0.2 for Hull C
+ ity.\n- Hull City are rested (7 days).\n- Projected margin +0.2 for Hull C
+ ity.\nWhat could go wrong:\n- Hull City rate +0.3 a game over 16 (6-4)\, L
+ iverpool +0.3 over 16 (8-3)\; last season none and +0.3 a game.\n- Liverpo
+ ol are rested (7 days).\n- Weather at kickoff: Overcast\, 44°F\, wind 11 
+ mph\, 100% rain. Rough conditions add variance.\nVerdict: The game data li
+ nes up behind this side at this price.\nPrices: BetOnline.ag +575\, BetRiv
+ ers +525\, FanDuel +500\, DraftKings +500\, theScore Bet +500 and 2 more.\
+ nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#680ffa738
+ 4-h2h-Hull-City
+LOCATION:The MKM Stadium\, Hull
+URL:https://ajur21.github.io/edgeline-ai/picks.html#680ffa7384-h2h-Hull-Cit
+ y
+CATEGORIES:Soccer
+LAST-MODIFIED:20261225T203056Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hull City ML +575 at BetOnline.ag · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca8982dccb-h2h-Indianapolis-Colts@edgeline
+DTSTAMP:20261225T203056Z
+DTSTART:20261226T213000Z
+DTEND:20261227T003000Z
+SUMMARY:Indianapolis Colts ML +333 at BetMGM · High
+DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\, 
+ 4:30 PM ET\nMoneyline: Indianapolis Colts ML at +333 (BetMGM). Our probabi
+ lity 38.2% from game data\, the price implies 23.1%\, edge +15.1 pts\, EV 
+ +65.3% per unit. Confidence: High.\nOur probability is 38.2%\, from the ga
+ me data: this season's results and margins\, recent form\, rest\, the inju
+ ry report and home edge (projected margin -4.3 for the home side). BetMGM 
+ offers +333\, which implies only 23.1%. Its bar is 9.6 points: the model's
+  own margin of error on this side\, with 14 games behind the thinner team 
+ (±3.67 points on the margin). It clears it by 5.5. Not graded against oth
+ er books' prices\; for reference the market makes it 23.0%.\nWhat supports
+  it:\n- Home edge +2.1 for Indianapolis Colts.\n- Cincinnati Bengals witho
+ ut Kyle Dugger (S)\, Cedric Johnson (DE)\, Swayze Bozeman (LB) and 1 more 
+ (+2.1).\nWhat could go wrong:\n- Indianapolis Colts rate -2.4 and Cincinna
+ ti Bengals +1.2 points a game against their schedules (this season's resul
+ ts\, last season carried over)\; EPA a play -0.06 and +0.05 net of defence
+  (nflverse).\n- Anthony Richardson starts for Indianapolis Colts: -0.09 EP
+ A a dropback against -0.06 behind their numbers (-0.8 points).\n- Joe Burr
+ ow starts for Cincinnati Bengals: +0.1 EPA a dropback against +0.06 behind
+  their numbers (+1.2 points).\n- Indianapolis Colts without Justin Walley 
+ (CB)\, Akeem Davis-Gaither (LB)\, CJ Allen (LB) and 2 more (-1.8).\n- Proj
+ ected margin -4.3 for Indianapolis Colts.\nVerdict: More working against t
+ his one than for it\; size down.\nPrices: BetMGM +333\, FanDuel +330\, the
+ Score Bet +320\, ESPN BET +320\, DraftKings +319 and 6 more.\nFull breakdo
+ wn: https://ajur21.github.io/edgeline-ai/picks.html#ca8982dccb-h2h-Indiana
+ polis-Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis
+URL:https://ajur21.github.io/edgeline-ai/picks.html#ca8982dccb-h2h-Indianap
+ olis-Colts
+CATEGORIES:NFL
+LAST-MODIFIED:20261225T203056Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indianapolis Colts ML +333 at BetMGM · High
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
