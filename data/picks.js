@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-24T20:30:53.300Z",
-  "trackedAt": "2026-12-24T20:34:15.689Z",
+  "trackedAt": "2026-12-25T01:10:49.424Z",
   "playOfDay": {
     "kind": "prop",
     "id": "prop-NFL-401873140-4429013-rec-under-2.5",
@@ -120,19 +120,19 @@ window.PICKS_DATA = {
       "odds": 300,
       "book": "FanDuel",
       "prices": {
-        "DraftKings": 244,
-        "FanDuel": 260,
+        "DraftKings": 235,
+        "FanDuel": 245,
         "theScore Bet": 280,
         "BetMGM": 240,
         "BetOnline.ag": 280,
         "BetRivers": 265,
-        "Bovada": 250,
-        "ESPN BET": 260,
-        "Caesars": 240,
+        "Bovada": 240,
+        "ESPN BET": 240,
+        "Caesars": 235,
         "Unibet": 255,
         "PointsBet": 240
       },
-      "pricesAt": "2026-12-24T20:34:15.689Z",
+      "pricesAt": "2026-12-25T01:10:49.424Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.3961,
@@ -208,8 +208,8 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 25.1% (+0.1 points against the best price). For reference only.",
           "Market: the sharp line has moved toward this side since it was logged (25.1% → 27.9%).",
-          "Market: DraftKings opened -135, now +240, moving against this side since the open.",
-          "Market: The market (8 books) opened -114, now +256, the consensus moving against this side since the open.",
+          "Market: DraftKings opened -135, now +235, moving against this side since the open.",
+          "Market: The market (8 books) opened -114, now +255, the consensus moving against this side since the open.",
           "Records: Houston Texans 5-9 · Philadelphia Eagles 4-10 · Lincoln Financial Field, Philadelphia."
         ],
         "verdict": "More working against this one than for it; size down."
@@ -457,17 +457,17 @@ window.PICKS_DATA = {
           "now": {
             "spread": 6.5,
             "spreadOdds": {
-              "home": -111,
-              "away": -108
+              "home": -114,
+              "away": -105
             },
             "total": 35.5,
             "totalOdds": {
-              "over": -115,
-              "under": -104
+              "over": -106,
+              "under": -113
             },
             "ml": {
-              "home": 240,
-              "away": -294
+              "home": 235,
+              "away": -287
             },
             "draw": null
           },
@@ -520,11 +520,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 240,
-          "fair": 0.28272101033295066
+          "odds": 235,
+          "fair": 0.2869961808001779
         },
         "moved": "away",
-        "label": "DraftKings opened -135, now +240"
+        "label": "DraftKings opened -135, now +235"
       },
       "dkHistory": [
         {
@@ -568,6 +568,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 240,
           "fair": 0.2827
+        },
+        {
+          "at": "2026-12-25T01:10:49.424Z",
+          "line": null,
+          "odds": 235,
+          "fair": 0.287
         }
       ],
       "mkt": {
@@ -579,27 +585,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 256
+          "odds": 255
         },
         "moved": "away",
-        "label": "The market (8 books) opened -114, now +256"
+        "label": "The market (8 books) opened -114, now +255"
       },
       "sgo": {
-        "at": "2026-12-24T20:34:15.689Z",
+        "at": "2026-12-25T01:10:49.424Z",
         "n": 8,
         "best": {
-          "book": "ESPN BET",
-          "odds": 260
+          "book": "Unibet",
+          "odds": 255
         },
-        "fair": 0.2755,
-        "vendorFair": 0.2809,
+        "fair": 0.2812,
+        "vendorFair": 0.2817,
         "open": {
           "line": null,
           "odds": -114
         },
         "now": {
           "line": null,
-          "odds": 256
+          "odds": 255
         }
       },
       "sgoHistory": [
@@ -646,6 +652,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 256,
           "best": 260,
+          "n": 8
+        },
+        {
+          "at": "2026-12-25T01:10:49.424Z",
+          "fair": 0.2812,
+          "vendorFair": 0.2817,
+          "line": null,
+          "odds": 255,
+          "best": 255,
           "n": 8
         }
       ],

@@ -13,24 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:155fbdda10-h2h-Edmonton-Oilers@edgeline
-DTSTAMP:20261125T074451Z
-DTSTART:20261125T011000Z
-DTEND:20261125T041000Z
-SUMMARY:Edmonton Oilers ML +109 at BetOnline.ag · Lost -1.00u
-DESCRIPTION:NHL · Vegas Golden Knights @ Edmonton Oilers · Tue Nov 24\, 8
- :10 PM ET\nMoneyline: Edmonton Oilers ML at +109 (BetOnline.ag). Lost -1.0
- 0u.\nFinal: 5-3\nClosing line value: -0.0 pts (closed +100\, DraftKings cl
- ose (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgel
- ine-ai/performance.html
-LOCATION:Rogers Place\, Edmonton
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261125T074451Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:70e9e98dcc-totals-Over@edgeline
 DTSTAMP:20261126T073614Z
 DTSTART:20261126T000000Z
@@ -2609,7 +2591,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f226ec540-h2h-Philadelphia-Eagles@edgeline
-DTSTAMP:20261224T203415Z
+DTSTAMP:20261225T011049Z
 DTSTART:20261225T011500Z
 DTEND:20261225T041500Z
 SUMMARY:Philadelphia Eagles ML +300 at FanDuel · Medium
@@ -2634,14 +2616,14 @@ DESCRIPTION:NFL · Houston Texans @ Philadelphia Eagles · Thu Dec 24\, 8:1
  gles.\n- Weather at kickoff: Light rain\, 64°F\, wind 10 mph\, 100% rain.
   Rough conditions add variance.\nVerdict: More working against this one th
  an for it\; size down.\nPrices: theScore Bet +280\, BetOnline.ag +280\, Be
- tRivers +265\, FanDuel +260\, ESPN BET +260 and 6 more.\nFull breakdown: h
- ttps://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadelphia
- -Eagles
+ tRivers +265\, Unibet +255\, FanDuel +245 and 6 more.\nFull breakdown: htt
+ ps://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadelphia-E
+ agles
 LOCATION:Lincoln Financial Field\, Philadelphia
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadel
  phia-Eagles
 CATEGORIES:NFL
-LAST-MODIFIED:20261224T203415Z
+LAST-MODIFIED:20261225T011049Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
