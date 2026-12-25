@@ -98198,8 +98198,8 @@
    "Edge 14.6 points over the price, 4.9 past its bar of 9.7",
    "Market reference 25.1%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-23T20:31:00.534Z",
   "availability": null,
   "current": {
@@ -98718,7 +98718,30 @@
      "fair": 0.2793
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "17-13",
+  "finalScore": {
+   "home": 13,
+   "away": 17
+  },
+  "gradedAt": "2026-12-25T05:14:10.849Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401873140",
+   "line": null,
+   "odds": 244,
+   "fair": 0.2793,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -135,
+    "fair": 0.5514
+   },
+   "samples": 2
+  },
+  "clv": 0.0293,
+  "lineMove": null
  },
  {
   "key": "2e586aeb4e336bdecc29a43d15e1d1e4|h2h|Oklahoma City Thunder|null",
@@ -99539,12 +99562,13 @@
   ],
   "proj": 0.5,
   "linesAt": "2026-12-24T20:32:55.664Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
+  "status": "graded",
+  "actual": 2,
+  "result": "Win",
+  "units": 0.59,
   "lockedAt": "2026-12-24T20:33:39.621Z",
   "potd": "2026-12-24",
-  "potdAt": "2026-12-24T20:33:39.621Z"
+  "potdAt": "2026-12-24T20:33:39.621Z",
+  "gradedAt": "2026-12-25T05:14:10.849Z"
  }
 ]

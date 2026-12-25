@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-24T20:31:18.519Z",
- "checkedAt": null,
+ "checkedAt": "2026-12-25T05:14:12.403Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -53,20 +53,20 @@ window.NFL_WEEK_DATA = {
   },
   "week": {
    "label": "Week 16",
-   "w": 0,
+   "w": 1,
    "l": 0,
    "p": 0,
-   "pending": 16,
-   "pct": null,
-   "avgProb": null
+   "pending": 15,
+   "pct": 1,
+   "avgProb": 0.591
   },
   "season": {
-   "w": 56,
+   "w": 57,
    "l": 31,
    "p": 1,
-   "pending": 16,
-   "pct": 0.6437,
-   "avgProb": 0.6547
+   "pending": 15,
+   "pct": 0.6477,
+   "avgProb": 0.654
   }
  },
  "games": [
@@ -75,10 +75,13 @@ window.NFL_WEEK_DATA = {
    "week": 16,
    "kickoff": "2026-12-25T01:15Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "12/24 - 8:15 PM EST",
-   "score": null,
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
+   "score": {
+    "home": 13,
+    "away": 17
+   },
    "home": {
     "id": "21",
     "abbr": "PHI",
@@ -105,7 +108,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-12-24T20:31:18.519Z",
-    "locked": false,
+    "locked": true,
     "margin": -3.32,
     "total": 44.1,
     "marginSd": 3.67,
@@ -244,30 +247,8 @@ window.NFL_WEEK_DATA = {
     "at": "2026-12-24T20:00:00-05:00",
     "source": "National Weather Service"
    },
-   "leanFrom": {
-    "home": {
-     "prob": 0.409,
-     "bar": 0.0979,
-     "price": 222
-    },
-    "away": {
-     "prob": 0.591,
-     "bar": 0.0978,
-     "price": 103
-    }
-   },
-   "board": {
-    "eventId": "3f226ec5402c6ec4d84a59be80c2fa67",
-    "pricedAt": "2026-12-24T20:30:53.300Z",
-    "home": {
-     "odds": 260,
-     "book": "FanDuel"
-    },
-    "away": {
-     "odds": -295,
-     "book": "BetMGM"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": {
     "id": "3f226ec540-h2h-Philadelphia-Eagles",
     "pick": "Philadelphia Eagles ML",
@@ -275,10 +256,16 @@ window.NFL_WEEK_DATA = {
     "marketKey": "h2h",
     "odds": 300,
     "book": "FanDuel",
-    "status": "pending",
-    "result": null
+    "status": "graded",
+    "result": "Loss"
    },
-   "result": null
+   "result": {
+    "home": 13,
+    "away": 17,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-25T05:14:12.403Z"
+   }
   },
   {
    "id": "401873141",

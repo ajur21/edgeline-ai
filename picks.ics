@@ -2590,72 +2590,41 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:3f226ec540-h2h-Philadelphia-Eagles@edgeline
-DTSTAMP:20261225T011049Z
-DTSTART:20261225T011500Z
-DTEND:20261225T041500Z
-SUMMARY:Philadelphia Eagles ML +300 at FanDuel · Medium
-DESCRIPTION:NFL · Houston Texans @ Philadelphia Eagles · Thu Dec 24\, 8:1
- 5 PM ET\nMoneyline: Philadelphia Eagles ML at +300 (FanDuel). Our probabil
- ity 39.6% from game data\, the price implies 25.0%\, edge +14.6 pts\, EV +
- 58.4% per unit. Confidence: Medium.\nOur probability is 39.6%\, from the g
- ame data: this season's results and margins\, recent form\, rest\, the inj
- ury report and home edge (projected margin -3.8 for the home side). FanDue
- l offers +300\, which implies only 25.0%. Its bar is 9.7 points: the model
- 's own margin of error on this side\, with 14 games behind the thinner tea
- m (±3.67 points on the margin). It clears it by 4.9. Not graded against o
- ther books' prices\; for reference the market makes it 25.1%.\nWhat suppor
- ts it:\n- Jalen Hurts starts for Philadelphia Eagles (Joe Milton III is li
- sted out): +0.05 EPA a dropback against -0.01 behind their numbers (+1.5 p
- oints).\n- Home edge +2.1 for Philadelphia Eagles.\n- Houston Texans witho
- ut Ed Ingram (G)\, Dominique Robinson (DE) (+1.9).\nWhat could go wrong:\n
- - Philadelphia Eagles rate -3.1 and Houston Texans +2 points a game agains
- t their schedules (this season's results\, last season carried over)\; EPA
-  a play -0.09 and +0 net of defence (nflverse).\n- Philadelphia Eagles wit
- hout Byron Young (DT) (-2.9).\n- Projected margin -3.8 for Philadelphia Ea
- gles.\n- Weather at kickoff: Light rain\, 64°F\, wind 10 mph\, 100% rain.
-  Rough conditions add variance.\nVerdict: More working against this one th
- an for it\; size down.\nPrices: theScore Bet +280\, BetOnline.ag +280\, Be
- tRivers +265\, Unibet +255\, FanDuel +245 and 6 more.\nFull breakdown: htt
- ps://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadelphia-E
- agles
-LOCATION:Lincoln Financial Field\, Philadelphia
-URL:https://ajur21.github.io/edgeline-ai/picks.html#3f226ec540-h2h-Philadel
- phia-Eagles
-CATEGORIES:NFL
-LAST-MODIFIED:20261225T011049Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Philadelphia Eagles ML +300 at FanDuel · Medium
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:prop-NFL-401873140-4429013-rec-under-2.5@edgeline
-DTSTAMP:20261224T203339Z
+DTSTAMP:20261225T051410Z
 DTSTART:20261225T011500Z
 DTEND:20261225T041500Z
 SUMMARY:Lean of the day: Tank Bigsby under 2.5 receptions -170 at Bovada ·
-  High
+  Won +0.59u
 DESCRIPTION:NFL · Houston Texans @ Philadelphia Eagles · Thu Dec 24\, 8:1
  5 PM ET\nPlayer prop: Tank Bigsby under 2.5 receptions at -170 (Bovada). O
  ur chance 63.0% (the model's own 86.4%\, cut to the 36% of an edge that gr
  aded props have borne out)\, the price implies 63.0%\, EV +0.1% per unit. 
- Grade: High.\n- Stayed under 2.5 in 6 of the last 6\n- Projects 0.5 (0.8 t
- argets a game\, 69% caught\, +3% at home\; season 0.5)\nEvery prop\, ranke
- d: https://ajur21.github.io/edgeline-ai/props.html
-URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+ Grade: High.\nWon +0.59u: finished on 2 receptions\, graded on the box sco
+ re.\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/pe
+ rformance.html
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL,Prop
-LAST-MODIFIED:20261224T203339Z
+LAST-MODIFIED:20261225T051410Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Tank Bigsby under 2.5 receptions -170 at Bovad
- a · High
-TRIGGER:-PT30M
-END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3f226ec540-h2h-Philadelphia-Eagles@edgeline
+DTSTAMP:20261225T051410Z
+DTSTART:20261225T011500Z
+DTEND:20261225T041500Z
+SUMMARY:Philadelphia Eagles ML +300 at FanDuel · Lost -1.00u
+DESCRIPTION:NFL · Houston Texans @ Philadelphia Eagles · Thu Dec 24\, 8:1
+ 5 PM ET\nMoneyline: Philadelphia Eagles ML at +300 (FanDuel). Lost -1.00u.
+ \nFinal: 17-13\nClosing line value: +2.9 pts (closed +244\, DraftKings clo
+ se (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeli
+ ne-ai/performance.html
+LOCATION:Lincoln Financial Field\, Philadelphia
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:NFL
+LAST-MODIFIED:20261225T051410Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -2,7 +2,7 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "windowDays": 30,
   "record": {
     "wins": 73,
@@ -11,140 +11,140 @@ window.PERF_DATA = {
   },
   "units": 24.91,
   "roi": 18.2,
-  "avgEdge": 8.5,
+  "avgEdge": 8.6,
   "graded": 137,
   "daily": [
     {
-      "date": "2026-11-24",
-      "units": -1
-    },
-    {
       "date": "2026-11-25",
-      "units": -1.28
+      "units": -0.28
     },
     {
       "date": "2026-11-26",
-      "units": -2.28
+      "units": -1.28
     },
     {
       "date": "2026-11-27",
-      "units": 0.75
+      "units": 1.75
     },
     {
       "date": "2026-11-28",
-      "units": 5.81
-    },
-    {
-      "date": "2026-11-29",
-      "units": 7.07
-    },
-    {
-      "date": "2026-11-30",
-      "units": 9.57
-    },
-    {
-      "date": "2026-12-01",
-      "units": 10.29
-    },
-    {
-      "date": "2026-12-02",
-      "units": 7.98
-    },
-    {
-      "date": "2026-12-03",
-      "units": 7.77
-    },
-    {
-      "date": "2026-12-04",
       "units": 6.81
     },
     {
+      "date": "2026-11-29",
+      "units": 8.07
+    },
+    {
+      "date": "2026-11-30",
+      "units": 10.57
+    },
+    {
+      "date": "2026-12-01",
+      "units": 11.29
+    },
+    {
+      "date": "2026-12-02",
+      "units": 8.98
+    },
+    {
+      "date": "2026-12-03",
+      "units": 8.77
+    },
+    {
+      "date": "2026-12-04",
+      "units": 7.81
+    },
+    {
       "date": "2026-12-05",
-      "units": 14
+      "units": 15
     },
     {
       "date": "2026-12-06",
-      "units": 16.63
+      "units": 17.63
     },
     {
       "date": "2026-12-07",
-      "units": 16.99
+      "units": 17.99
     },
     {
       "date": "2026-12-08",
-      "units": 17.82
+      "units": 18.82
     },
     {
       "date": "2026-12-09",
-      "units": 18.89
+      "units": 19.89
     },
     {
       "date": "2026-12-10",
-      "units": 20.17
+      "units": 21.17
     },
     {
       "date": "2026-12-11",
-      "units": 19.17
+      "units": 20.17
     },
     {
       "date": "2026-12-12",
-      "units": 17.87
+      "units": 18.87
     },
     {
       "date": "2026-12-13",
-      "units": 13.63
+      "units": 14.63
     },
     {
       "date": "2026-12-14",
-      "units": 15.6
+      "units": 16.6
     },
     {
       "date": "2026-12-15",
-      "units": 14.75
+      "units": 15.75
     },
     {
       "date": "2026-12-16",
-      "units": 14.39
+      "units": 15.39
     },
     {
       "date": "2026-12-17",
-      "units": 13.12
+      "units": 14.12
     },
     {
       "date": "2026-12-18",
-      "units": 15.64
+      "units": 16.64
     },
     {
       "date": "2026-12-19",
-      "units": 18.14
+      "units": 19.14
     },
     {
       "date": "2026-12-20",
-      "units": 20.72
+      "units": 21.72
     },
     {
       "date": "2026-12-21",
-      "units": 21.73
+      "units": 22.73
     },
     {
       "date": "2026-12-22",
-      "units": 24.16
+      "units": 25.16
     },
     {
       "date": "2026-12-23",
+      "units": 25.91
+    },
+    {
+      "date": "2026-12-24",
       "units": 24.91
     }
   ],
   "bySport": [
     {
       "sport": "NHL",
-      "units": 13.56,
-      "record": "44-34"
+      "units": 14.56,
+      "record": "44-33"
     },
     {
       "sport": "NFL",
-      "units": -5.06,
-      "record": "3-9"
+      "units": -6.06,
+      "record": "3-10"
     },
     {
       "sport": "Soccer",
@@ -158,6 +158,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-24",
+      "sport": "NFL",
+      "event": "Houston Texans @ Philadelphia Eagles",
+      "pick": "Philadelphia Eagles ML",
+      "odds": 300,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0293,
+      "closeOdds": 244,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-23",
       "sport": "NBA",
@@ -319,21 +334,6 @@ window.PERF_DATA = {
       "clv": -0.0044,
       "closeOdds": -122,
       "closeLine": 5.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "NHL",
-      "event": "Tampa Bay Lightning @ Detroit Red Wings",
-      "pick": "Detroit Red Wings ML",
-      "odds": 116,
-      "result": "Win",
-      "units": 1.16,
-      "clv": 0.0478,
-      "closeOdds": -115,
-      "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -668,16 +668,33 @@ window.PERF_DATA = {
       "wins": 1,
       "losses": 0,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-24",
+      "units": -1,
+      "wins": 0,
+      "losses": 1,
+      "pushes": 0
     }
   ],
   "potd": {
-    "wins": 16,
-    "losses": 12,
+    "wins": 17,
+    "losses": 11,
     "pushes": 0,
-    "units": -1.27,
+    "units": 0.32,
     "n": 28,
-    "props": 8,
+    "props": 9,
     "recent": [
+      {
+        "date": "2026-12-24",
+        "kind": "prop",
+        "sport": "NFL",
+        "event": "Houston Texans @ Philadelphia Eagles",
+        "pick": "Tank Bigsby under 2.5 receptions",
+        "odds": -170,
+        "result": "Win",
+        "units": 0.59
+      },
       {
         "date": "2026-12-23",
         "kind": "lean",
@@ -767,31 +784,21 @@ window.PERF_DATA = {
         "odds": -250,
         "result": "Loss",
         "units": -1
-      },
-      {
-        "date": "2026-12-14",
-        "kind": "lean",
-        "sport": "NBA",
-        "event": "Milwaukee Bucks @ Dallas Mavericks",
-        "pick": "Dallas Mavericks ML",
-        "odds": -270,
-        "result": "Win",
-        "units": 0.37
       }
     ]
   },
   "parlays": {
     "wins": 10,
-    "losses": 17,
+    "losses": 16,
     "pushes": 0,
-    "units": 6.83,
-    "n": 27
+    "units": 7.83,
+    "n": 26
   },
   "clv": {
     "n": 118,
-    "avg": -1.01,
-    "beat": 39,
-    "beatPct": 33.1,
+    "avg": -0.99,
+    "beat": 40,
+    "beatPct": 33.9,
     "graded": 137,
     "lineToward": 5,
     "lineAway": 14,
@@ -806,7 +813,7 @@ window.PERF_DATA = {
       "units": 24.91,
       "n": 137,
       "roi": 18.2,
-      "pending": 1,
+      "pending": 0,
       "since": "2026-11-05"
     },
     "price": {
