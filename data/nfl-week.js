@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-25T14:06:52.666Z",
- "checkedAt": null,
+ "checkedAt": "2026-12-25T20:28:10.330Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -272,10 +272,13 @@ window.NFL_WEEK_DATA = {
    "week": 16,
    "kickoff": "2026-12-25T18:00Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "12/25 - 1:00 PM EST",
-   "score": null,
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
+   "detail": "9:43 - 4th",
+   "score": {
+    "home": 14,
+    "away": 10
+   },
    "home": {
     "id": "3",
     "abbr": "CHI",
@@ -302,7 +305,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-12-25T14:06:52.666Z",
-    "locked": false,
+    "locked": true,
     "margin": 5.03,
     "total": 47.3,
     "marginSd": 3.6,
@@ -441,30 +444,8 @@ window.NFL_WEEK_DATA = {
     "at": "2026-12-25T12:00:00-06:00",
     "source": "National Weather Service"
    },
-   "leanFrom": {
-    "home": {
-     "prob": 0.6363,
-     "bar": 0.0926,
-     "price": -119
-    },
-    "away": {
-     "prob": 0.3637,
-     "bar": 0.0926,
-     "price": 269
-    }
-   },
-   "board": {
-    "eventId": "2828c07018dfafbe96aba205809cc7ac",
-    "pricedAt": "2026-12-24T20:30:53.300Z",
-    "home": {
-     "odds": -172,
-     "book": "DraftKings"
-    },
-    "away": {
-     "odds": 165,
-     "book": "Bovada"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": null,
    "result": null
   },
