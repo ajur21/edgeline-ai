@@ -13,24 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:9b825e6518-h2h-Detroit-Lions@edgeline
-DTSTAMP:20261126T233719Z
-DTSTART:20261126T180000Z
-DTEND:20261126T210000Z
-SUMMARY:Detroit Lions ML +105 at theScore Bet · Lost -1.00u
-DESCRIPTION:NFL · Chicago Bears @ Detroit Lions · Thu Nov 26\, 1:00 PM ET
- \nMoneyline: Detroit Lions ML at +105 (theScore Bet). Lost -1.00u.\nFinal:
-  39-35\nClosing line value: -2.6 pts (closed +108\, DraftKings close (ESPN
- )).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/pe
- rformance.html
-LOCATION:Ford Field\, Detroit
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NFL
-LAST-MODIFIED:20261126T233719Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b5234ea578-h2h-Nashville-Predators@edgeline
 DTSTAMP:20261127T231848Z
 DTSTART:20261127T180000Z
@@ -2575,45 +2557,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7064340b12-totals-Over@edgeline
-DTSTAMP:20261225T203056Z
+DTSTAMP:20261226T191942Z
 DTSTART:20261226T150000Z
 DTEND:20261226T180000Z
-SUMMARY:Over 2.5 goals +114 at Bovada · Low
+SUMMARY:Over 2.5 goals +114 at Bovada · Lost -1.00u
 DESCRIPTION:Soccer · Everton vs. Sunderland · Sat Dec 26\, 10:00 AM ET\nT
- otal: Over 2.5 goals at +114 (Bovada). Our probability 53.0% from game dat
- a\, the price implies 46.7%\, edge +6.3 pts\, EV +13.4% per unit. Confiden
- ce: Lean.\nOur probability at 2.5 is 53.0%\, from the game data: this seas
- on's results and margins\, recent form\, rest\, the injury report and home
-  edge (projected total 2.7). Bovada offers +114\, which implies only 46.7%
- . Its bar is 4.3 points: the model's own margin of error on this side\, wi
- th 16 games behind the thinner team (±0.17 goals on the total). It clears
-  it by 1.9. Not graded against other books' prices\; for reference the mar
- ket makes it 44.6%.\nWhat supports it:\n- Combined scoring 2.6 a game in E
- verton's games\, 2.4 in Sunderland's (league average 2.8).\n- Projected to
- tal 2.7 against 2.5.\nWhat could go wrong:\n- Weather at kickoff: Drizzle\
- , 44°F\, wind 12 mph\, 100% rain. Wind\, rain or cold suppresses scoring.
- \nVerdict: The game data lines up behind this side at this price.\nPrices:
-  Bovada +114\, BetOnline.ag +113\, BetMGM +110\, BetRivers +110.\nFull bre
- akdown: https://ajur21.github.io/edgeline-ai/picks.html#7064340b12-totals-
- Over
+ otal: Over 2.5 goals at +114 (Bovada). Lost -1.00u.\nFinal: 2-0\nClosing l
+ ine value: -0.4 pts (closed +105\, DraftKings close (ESPN)).\nRecord and e
+ very graded lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Hill Dickinson Stadium\, Liverpool
-URL:https://ajur21.github.io/edgeline-ai/picks.html#7064340b12-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261225T203056Z
+LAST-MODIFIED:20261226T191942Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 2.5 goals +114 at Bovada · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:680ffa7384-h2h-Hull-City@edgeline
-DTSTAMP:20261225T203056Z
+DTSTAMP:20261226T191942Z
 DTSTART:20261226T173000Z
 DTEND:20261226T203000Z
-SUMMARY:Hull City ML +575 at BetOnline.ag · High
+SUMMARY:Hull City ML +575 at BetOnline.ag · in play
 DESCRIPTION:Soccer · Hull City vs. Liverpool · Sat Dec 26\, 12:30 PM ET\n
  Moneyline: Hull City ML at +575 (BetOnline.ag). Our probability 43.0% from
   game data\, the price implies 14.8%\, edge +28.2 pts\, EV +190.6% per uni
@@ -2639,18 +2603,13 @@ LOCATION:The MKM Stadium\, Hull
 URL:https://ajur21.github.io/edgeline-ai/picks.html#680ffa7384-h2h-Hull-Cit
  y
 CATEGORIES:Soccer
-LAST-MODIFIED:20261225T203056Z
+LAST-MODIFIED:20261226T191942Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hull City ML +575 at BetOnline.ag · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca8982dccb-h2h-Indianapolis-Colts@edgeline
-DTSTAMP:20261226T140646Z
+DTSTAMP:20261226T191942Z
 DTSTART:20261226T213000Z
 DTEND:20261227T003000Z
 SUMMARY:Indianapolis Colts ML +333 at BetMGM · High
@@ -2666,7 +2625,7 @@ DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\,
  er books' prices\; for reference the market makes it 23.0%.\nWhat supports
   it:\n- Home edge +2.1 for Indianapolis Colts.\n- Cincinnati Bengals witho
  ut Kyle Dugger (S)\, Cedric Johnson (DE)\, Swayze Bozeman (LB) and 1 more 
- (+2.1).\n- A better price is available now: +390 at FanDuel.\nWhat could g
+ (+2.1).\n- A better price is available now: +410 at FanDuel.\nWhat could g
  o wrong:\n- Indianapolis Colts rate -2.4 and Cincinnati Bengals +1.2 point
  s a game against their schedules (this season's results\, last season carr
  ied over)\; EPA a play -0.06 and +0.05 net of defence (nflverse).\n- Antho
@@ -2676,14 +2635,14 @@ DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\,
  points).\n- Indianapolis Colts without Justin Walley (CB)\, Akeem Davis-Ga
  ither (LB)\, CJ Allen (LB) and 2 more (-1.8).\n- Projected margin -4.3 for
   Indianapolis Colts.\nVerdict: More working against this one than for it\;
-  size down.\nPrices: FanDuel +390\, BetMGM +375\, ESPN BET +360\, DraftKin
- gs +354\, PointsBet +350 and 6 more.\nFull breakdown: https://ajur21.githu
+  size down.\nPrices: FanDuel +410\, BetMGM +400\, ESPN BET +380\, PointsBe
+ t +375\, DraftKings +366 and 6 more.\nFull breakdown: https://ajur21.githu
  b.io/edgeline-ai/picks.html#ca8982dccb-h2h-Indianapolis-Colts
 LOCATION:Lucas Oil Stadium\, Indianapolis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ca8982dccb-h2h-Indianap
  olis-Colts
 CATEGORIES:NFL
-LAST-MODIFIED:20261226T140646Z
+LAST-MODIFIED:20261226T191942Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2694,7 +2653,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-26@edgeline
-DTSTAMP:20261226T140646Z
+DTSTAMP:20261226T191942Z
 DTSTART:20261226T213000Z
 DTEND:20261227T040000Z
 SUMMARY:Parlay lean of the day: 2 legs +257 at DraftKings
@@ -2705,7 +2664,7 @@ DESCRIPTION:All legs priced at DraftKings. Fair 33.7%\, implied 28.0%\, EV
  tps://ajur21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261226T140646Z
+LAST-MODIFIED:20261226T191942Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2716,7 +2675,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8e5bf71e7-spreads-Florida-Panthers@edgeline
-DTSTAMP:20261226T140646Z
+DTSTAMP:20261226T191942Z
 DTSTART:20261226T230000Z
 DTEND:20261227T020000Z
 SUMMARY:Florida Panthers -1.5 +215 at Bovada · Low
@@ -2736,16 +2695,17 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Florida Panthers · Sat Dec 26\, 6
  dge +0.2 for Florida Panthers.\n- Florida Panthers are rested (5 days).\n-
   Tampa Bay Lightning without Brandon Hagel (LW)\, Yanni Gourde (C)\, Emil 
  Lilleberg (D) and 2 more (+0.3).\n- Projected margin +0.6 for Florida Pant
- hers against -1.5.\nWhat could go wrong:\n- Tampa Bay Lightning are rested
-  (4 days).\nVerdict: The game data lines up behind this side at this price
- .\nPrices: Bovada +215\, FanDuel +210\, BetOnline.ag +207\, BetRivers +200
- \, DraftKings +200 and 4 more.\nFull breakdown: https://ajur21.github.io/e
- dgeline-ai/picks.html#a8e5bf71e7-spreads-Florida-Panthers
+ hers against -1.5.\n- A better price is available now: +220 at DraftKings.
+ \nWhat could go wrong:\n- Tampa Bay Lightning are rested (4 days).\nVerdic
+ t: The game data lines up behind this side at this price.\nPrices: DraftKi
+ ngs +220\, Bovada +220\, Caesars +215\, ESPN BET +215\, FanDuel +210 and 4
+  more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#a8
+ e5bf71e7-spreads-Florida-Panthers
 LOCATION:Amerant Bank Arena\, Sunrise
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a8e5bf71e7-spreads-Flor
  ida-Panthers
 CATEGORIES:NHL
-LAST-MODIFIED:20261226T140646Z
+LAST-MODIFIED:20261226T191942Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

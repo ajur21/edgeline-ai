@@ -100525,17 +100525,17 @@
   "odds": 333,
   "book": "BetMGM",
   "prices": {
-   "DraftKings": 354,
-   "FanDuel": 390,
+   "DraftKings": 366,
+   "FanDuel": 410,
    "BetOnline.ag": 316,
    "theScore Bet": 320,
    "BetRivers": 285,
-   "BetMGM": 375,
-   "Bovada": 340,
-   "Caesars": 330,
-   "Unibet": 325,
-   "ESPN BET": 360,
-   "PointsBet": 350
+   "BetMGM": 400,
+   "Bovada": 350,
+   "Caesars": 350,
+   "Unibet": 335,
+   "ESPN BET": 380,
+   "PointsBet": 375
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -100819,17 +100819,17 @@
     "now": {
      "spread": 9.5,
      "spreadOdds": {
-      "home": -112,
-      "away": -107
+      "home": -108,
+      "away": -111
      },
      "total": 53.5,
      "totalOdds": {
-      "over": -119,
-      "under": -101
+      "over": -111,
+      "under": -108
      },
      "ml": {
-      "home": 354,
-      "away": -456
+      "home": 366,
+      "away": -474
      },
      "draw": null
     },
@@ -100882,6 +100882,12 @@
     "line": null,
     "odds": 354,
     "fair": 0.2117
+   },
+   {
+    "at": "2026-12-26T19:19:42.577Z",
+    "line": null,
+    "odds": 366,
+    "fair": 0.2063
    }
   ],
   "dk": {
@@ -100893,11 +100899,11 @@
    },
    "now": {
     "line": null,
-    "odds": 354,
-    "fair": 0.21170951626660167
+    "odds": 366,
+    "fair": 0.20626410429633038
    },
    "moved": "away",
-   "label": "DraftKings opened +105, now +354"
+   "label": "DraftKings opened +105, now +366"
   },
   "mkt": {
    "book": "Market consensus",
@@ -100908,10 +100914,10 @@
    },
    "now": {
     "line": null,
-    "odds": 369
+    "odds": 383
    },
    "moved": "away",
-   "label": "The market (8 books) opened +257, now +369"
+   "label": "The market (8 books) opened +257, now +383"
   },
   "breakdown": {
    "tier": "High",
@@ -100920,7 +100926,7 @@
    "support": [
     "Home edge +2.1 for Indianapolis Colts.",
     "Cincinnati Bengals without Kyle Dugger (S), Cedric Johnson (DE), Swayze Bozeman (LB) and 1 more (+2.1).",
-    "A better price is available now: +390 at FanDuel."
+    "A better price is available now: +410 at FanDuel."
    ],
    "risks": [
     "Indianapolis Colts rate -2.4 and Cincinnati Bengals +1.2 points a game against their schedules (this season's results, last season carried over); EPA a play -0.06 and +0.05 net of defence (nflverse).",
@@ -100931,8 +100937,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 23.0% (-0.1 points against the best price). For reference only.",
-    "Market: DraftKings opened +105, now +354, moving against this side since the open.",
-    "Market: The market (8 books) opened +257, now +369, the consensus moving against this side since the open.",
+    "Market: DraftKings opened +105, now +366, moving against this side since the open.",
+    "Market: The market (8 books) opened +257, now +383, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: Cincinnati Bengals 9-5 · Indianapolis Colts 4-10 · Lucas Oil Stadium, Indianapolis."
    ],
@@ -100942,28 +100948,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "pCK4hl4e20v4hXU7eHDj",
-   "at": "2026-12-26T14:06:46.574Z",
+   "at": "2026-12-26T19:19:42.577Z",
    "books": {
-    "Caesars": 330,
-    "DraftKings": 354,
-    "FanDuel": 390,
-    "Unibet": 325,
-    "ESPN BET": 360,
-    "PointsBet": 350,
-    "BetMGM": 375,
-    "Bovada": 340
+    "Caesars": 350,
+    "DraftKings": 366,
+    "FanDuel": 410,
+    "Unibet": 335,
+    "ESPN BET": 380,
+    "PointsBet": 375,
+    "BetMGM": 400,
+    "Bovada": 350
    },
    "n": 8,
    "best": {
     "book": "FanDuel",
-    "odds": 390
+    "odds": 410
    },
-   "fair": 0.212,
+   "fair": 0.2041,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": 369,
-    "fair": 0.2132,
+    "odds": 383,
+    "fair": 0.207,
     "sameLine": true
    },
    "open": {
@@ -100972,12 +100978,12 @@
    },
    "now": {
     "line": null,
-    "odds": 369
+    "odds": 383
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-26T14:06:46.574Z",
+  "pricesAt": "2026-12-26T19:19:42.577Z",
   "sgoHistory": [
    {
     "at": "2026-12-25T20:30:56.951Z",
@@ -101004,6 +101010,15 @@
     "line": null,
     "odds": 369,
     "best": 390,
+    "n": 8
+   },
+   {
+    "at": "2026-12-26T19:19:42.577Z",
+    "fair": 0.2041,
+    "vendorFair": 0.207,
+    "line": null,
+    "odds": 383,
+    "best": 410,
     "n": 8
    }
   ]
@@ -101092,8 +101107,8 @@
    "Edge 6.3 points over the price, 1.9 past its bar of 4.3",
    "Market reference 44.6%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-25T20:30:56.951Z",
   "availability": null,
   "current": {
@@ -101279,7 +101294,30 @@
      "fair": 0.4586
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "2-0",
+  "finalScore": {
+   "home": 0,
+   "away": 2
+  },
+  "gradedAt": "2026-12-26T19:19:42.577Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401879197",
+   "line": 2.5,
+   "odds": 105,
+   "fair": 0.4632,
+   "moved": null,
+   "open": {
+    "line": 2.5,
+    "odds": 105,
+    "fair": 0.4518
+   },
+   "samples": 2
+  },
+  "clv": -0.0041,
+  "lineMove": null
  },
  {
   "key": "a8e5bf71e712f21d9f3973c9c69023aa|spreads|Florida Panthers|-1.5",
@@ -101305,14 +101343,14 @@
   "book": "Bovada",
   "prices": {
    "BetRivers": 200,
-   "DraftKings": 200,
+   "DraftKings": 220,
    "BetMGM": 200,
    "BetOnline.ag": 207,
    "FanDuel": 210,
    "theScore Bet": 190,
-   "Bovada": 215,
-   "Caesars": 195,
-   "ESPN BET": 190
+   "Bovada": 220,
+   "Caesars": 215,
+   "ESPN BET": 215
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -101515,17 +101553,17 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 200,
-      "away": -245
+      "home": 220,
+      "away": -270
      },
-     "total": 5.5,
+     "total": 6.5,
      "totalOdds": {
-      "over": -125,
-      "under": 105
+      "over": 114,
+      "under": -135
      },
      "ml": {
-      "home": -125,
-      "away": 105
+      "home": -110,
+      "away": -110
      },
      "draw": null
     },
@@ -101554,6 +101592,12 @@
     "line": -1.5,
     "odds": 200,
     "fair": 0.3194
+   },
+   {
+    "at": "2026-12-26T19:19:42.577Z",
+    "line": -1.5,
+    "odds": 220,
+    "fair": 0.2998
    }
   ],
   "dk": {
@@ -101565,25 +101609,25 @@
    },
    "now": {
     "line": -1.5,
-    "odds": 200,
-    "fair": 0.3194444444444444
+    "odds": 220,
+    "fair": 0.299837925445705
    },
-   "moved": null,
-   "label": "DraftKings opened -1.5 (+200), now -1.5 (+200)"
+   "moved": "away",
+   "label": "DraftKings opened -1.5 (+200), now -1.5 (+220)"
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 6,
+   "n": 5,
    "open": {
     "line": 0,
     "odds": -116
    },
    "now": {
     "line": 0,
-    "odds": -110
+    "odds": 100
    },
    "moved": "away",
-   "label": "The market (6 books) opened 0 (-116), now 0 (-110)"
+   "label": "The market (5 books) opened 0 (-116), now 0 (+100)"
   },
   "breakdown": {
    "tier": "Lean",
@@ -101595,14 +101639,16 @@
     "Home edge +0.2 for Florida Panthers.",
     "Florida Panthers are rested (5 days).",
     "Tampa Bay Lightning without Brandon Hagel (LW), Yanni Gourde (C), Emil Lilleberg (D) and 2 more (+0.3).",
-    "Projected margin +0.6 for Florida Panthers against -1.5."
+    "Projected margin +0.6 for Florida Panthers against -1.5.",
+    "A better price is available now: +220 at DraftKings."
    ],
    "risks": [
     "Tampa Bay Lightning are rested (4 days)."
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 30.7% (-1.0 points against the best price). For reference only.",
-    "Market: The market (6 books) opened 0 (-116), now 0 (-110), the consensus moving against this side since the open.",
+    "Market: DraftKings opened -1.5 (+200), now -1.5 (+220), moving against this side since the open.",
+    "Market: The market (5 books) opened 0 (-116), now 0 (+100), the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Panthers Jacob Markstrom · Lightning Andrei Vasilevskiy.",
     "Records: Tampa Bay Lightning 20-12-5 · Florida Panthers 21-11-5 · Amerant Bank Arena, Sunrise."
@@ -101613,26 +101659,25 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "0QAoR6slckRvnJai5REC",
-   "at": "2026-12-26T14:06:46.574Z",
+   "at": "2026-12-26T19:19:42.577Z",
    "books": {
-    "DraftKings": 200,
-    "BetMGM": 200,
-    "Caesars": 195,
+    "DraftKings": 220,
+    "Caesars": 215,
     "FanDuel": 210,
-    "ESPN BET": 190,
-    "Bovada": 215
+    "ESPN BET": 215,
+    "Bovada": 220
    },
-   "n": 6,
+   "n": 5,
    "best": {
-    "book": "Bovada",
-    "odds": 215
+    "book": "DraftKings",
+    "odds": 220
    },
-   "fair": 0.3174,
-   "fairBooks": 6,
+   "fair": 0.3021,
+   "fairBooks": 5,
    "vendor": {
     "line": 0,
-    "odds": -110,
-    "fair": 0.5238,
+    "odds": 100,
+    "fair": 0.5,
     "sameLine": false
    },
    "open": {
@@ -101641,12 +101686,12 @@
    },
    "now": {
     "line": 0,
-    "odds": -110
+    "odds": 100
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-26T14:06:46.574Z",
+  "pricesAt": "2026-12-26T19:19:42.577Z",
   "sgoHistory": [
    {
     "at": "2026-12-26T14:06:46.574Z",
@@ -101656,6 +101701,15 @@
     "odds": -110,
     "best": 215,
     "n": 6
+   },
+   {
+    "at": "2026-12-26T19:19:42.577Z",
+    "fair": 0.3021,
+    "vendorFair": 0.5,
+    "line": 0,
+    "odds": 100,
+    "best": 220,
+    "n": 5
    }
   ]
  },
