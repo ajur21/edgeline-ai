@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-26T20:32:26.764Z",
- "checkedAt": null,
+ "checkedAt": "2026-12-26T23:29:10.230Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -836,10 +836,13 @@ window.NFL_WEEK_DATA = {
    "week": 16,
    "kickoff": "2026-12-26T21:30Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "12/26 - 4:30 PM EST",
-   "score": null,
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
+   "detail": "9:11 - 3rd",
+   "score": {
+    "home": 16,
+    "away": 27
+   },
    "home": {
     "id": "11",
     "abbr": "IND",
@@ -866,7 +869,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-12-26T20:32:26.764Z",
-    "locked": false,
+    "locked": true,
     "margin": -3.59,
     "total": 47,
     "marginSd": 3.67,
@@ -996,30 +999,8 @@ window.NFL_WEEK_DATA = {
     }
    },
    "weather": null,
-   "leanFrom": {
-    "home": {
-     "prob": 0.4016,
-     "bar": 0.0973,
-     "price": 229
-    },
-    "away": {
-     "prob": 0.5984,
-     "bar": 0.0973,
-     "price": 100
-    }
-   },
-   "board": {
-    "eventId": "ca8982dccb6c3ae01525800317287f02",
-    "pricedAt": "2026-12-26T20:31:03.711Z",
-    "home": {
-     "odds": 410,
-     "book": "FanDuel"
-    },
-    "away": {
-     "odds": -450,
-     "book": "Bovada"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": {
     "id": "ca8982dccb-h2h-Indianapolis-Colts",
     "pick": "Indianapolis Colts ML",

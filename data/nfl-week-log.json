@@ -2814,8 +2814,9 @@
     "model": "nflverse",
     "marginSd": 3.67
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-26T21:30Z"
   },
   "401873146": {
    "id": "401873146",

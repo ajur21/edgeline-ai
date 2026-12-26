@@ -2591,11 +2591,53 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:parlay-2026-12-26@edgeline
+DTSTAMP:20261226T232856Z
+DTSTART:20261226T213000Z
+DTEND:20261227T040000Z
+SUMMARY:Parlay lean of the day: 2 legs +257 at DraftKings
+DESCRIPTION:All legs priced at DraftKings. Fair 33.7%\, implied 28.0%\, EV 
+ +20.1% per unit.\n- NFL: Ben Yurosek over 0.5 receiving yards -105 · Wash
+ ington Commanders @ Minnesota Vikings\n- NFL: Anthony Gould under 2.5 rece
+ ptions -121 · Cincinnati Bengals @ Indianapolis Colts\n\nEvery parlay: ht
+ tps://ajur21.github.io/edgeline-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261226T232856Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +257 at DraftKings
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prop-NFL-401873145-3116389-car-under-14.5@edgeline
+DTSTAMP:20261226T203415Z
+DTSTART:20261226T213000Z
+DTEND:20261227T003000Z
+SUMMARY:Lean of the day: Samaje Perine under 14.5 carries -119 at DraftKing
+ s · in play
+DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\, 
+ 4:30 PM ET\nPlayer prop: Samaje Perine under 14.5 carries at -119 (DraftKi
+ ngs). Our chance 61.1% (the model's own 83.6%\, cut to the 33% of an edge 
+ that graded props have borne out)\, the price implies 54.3%\, EV +12.4% pe
+ r unit. Grade: High.\n- Stayed under 14.5 in 10 of the last 10\n- Projects
+  7.5 (7.7 carries a game\, -3% on the road\; season 6.3)\nEvery prop\, ran
+ ked: https://ajur21.github.io/edgeline-ai/props.html
+URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+CATEGORIES:NFL,Prop
+LAST-MODIFIED:20261226T203415Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ca8982dccb-h2h-Indianapolis-Colts@edgeline
 DTSTAMP:20261226T203103Z
 DTSTART:20261226T213000Z
 DTEND:20261227T003000Z
-SUMMARY:Indianapolis Colts ML +333 at BetMGM · High
+SUMMARY:Indianapolis Colts ML +333 at BetMGM · in play
 DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\, 
  4:30 PM ET\nMoneyline: Indianapolis Colts ML at +333 (BetMGM). Our probabi
  lity 38.2% from game data\, the price implies 23.1%\, edge +15.1 pts\, EV 
@@ -2629,66 +2671,13 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261226T203103Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Indianapolis Colts ML +333 at BetMGM · High
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-12-26@edgeline
-DTSTAMP:20261226T203103Z
-DTSTART:20261226T213000Z
-DTEND:20261227T040000Z
-SUMMARY:Parlay lean of the day: 2 legs +257 at DraftKings
-DESCRIPTION:All legs priced at DraftKings. Fair 33.7%\, implied 28.0%\, EV 
- +20.1% per unit.\n- NFL: Ben Yurosek over 0.5 receiving yards -105 · Wash
- ington Commanders @ Minnesota Vikings\n- NFL: Anthony Gould under 2.5 rece
- ptions -121 · Cincinnati Bengals @ Indianapolis Colts\n\nEvery parlay: ht
- tps://ajur21.github.io/edgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261226T203103Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +257 at DraftKings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:prop-NFL-401873145-3116389-car-under-14.5@edgeline
-DTSTAMP:20261226T203415Z
-DTSTART:20261226T213000Z
-DTEND:20261227T003000Z
-SUMMARY:Lean of the day: Samaje Perine under 14.5 carries -119 at DraftKing
- s · High
-DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\, 
- 4:30 PM ET\nPlayer prop: Samaje Perine under 14.5 carries at -119 (DraftKi
- ngs). Our chance 61.1% (the model's own 83.6%\, cut to the 33% of an edge 
- that graded props have borne out)\, the price implies 54.3%\, EV +12.4% pe
- r unit. Grade: High.\n- Stayed under 14.5 in 10 of the last 10\n- Projects
-  7.5 (7.7 carries a game\, -3% on the road\; season 6.3)\nEvery prop\, ran
- ked: https://ajur21.github.io/edgeline-ai/props.html
-URL:https://ajur21.github.io/edgeline-ai/index.html#plays
-CATEGORIES:NFL,Prop
-LAST-MODIFIED:20261226T203415Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Samaje Perine under 14.5 carries -119 at Draft
- Kings · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8e5bf71e7-spreads-Florida-Panthers@edgeline
 DTSTAMP:20261226T203103Z
 DTSTART:20261226T230000Z
 DTEND:20261227T020000Z
-SUMMARY:Florida Panthers -1.5 +215 at Bovada · Low
+SUMMARY:Florida Panthers -1.5 +215 at Bovada · in play
 DESCRIPTION:NHL · Tampa Bay Lightning @ Florida Panthers · Sat Dec 26\, 6
  :00 PM ET\nPuck line: Florida Panthers -1.5 at +215 (Bovada). Our probabil
  ity 37.9% from game data\, the price implies 31.7%\, edge +6.1 pts\, EV +1
@@ -2719,11 +2708,6 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261226T203103Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Florida Panthers -1.5 +215 at Bovada · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:355849e1e3-spreads-St-Louis-Blues@edgeline
