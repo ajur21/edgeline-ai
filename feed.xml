@@ -5,9 +5,17 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 20:30:56 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:59:44 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Graded: Los Angeles Lakers ML -115 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">dfd908bad3-h2h-Los-Angeles-Lakers#graded</guid>
+<pubDate>Sat, 26 Dec 2026 00:59:44 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Philadelphia 76ers @ Los Angeles Lakers · Fri Dec 25, 5:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Los Angeles Lakers ML at -115 (BetMGM). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 126-104&lt;/p&gt;&lt;p&gt;Closing line value: +1.0 pts (closed -131, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
 <item>
 <title>Fri Dec 25 slate: 4 leans tonight from 171 priced sides</title>
 <link>https://ajur21.github.io/edgeline-ai/digest.html</link>
@@ -23,14 +31,6 @@
 <pubDate>Fri, 25 Dec 2026 20:30:56 GMT</pubDate>
 <category>Soccer</category>
 <description>&lt;p&gt;Soccer · Hull City vs. Liverpool · Sat Dec 26, 12:30 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Hull City ML at +575 (BetOnline.ag). Our probability 43.0% from game data, the price implies 14.8%, edge +28.2 pts, EV +190.6% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 43.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.2 for the home side). BetOnline.ag offers +575, which implies only 14.8%. Its bar is 10.0 points: the model's own margin of error on this side, with 16 games behind the thinner team (±0.46 goals on the margin). It clears it by 18.2. Not graded against other books' prices; for reference the market makes it 15.1%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hull City trending: last five +0.8 vs +0.4 on the season.&lt;/li&gt;&lt;li&gt;Liverpool trending: last five -0.2 vs +0.4 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Hull City.&lt;/li&gt;&lt;li&gt;Hull City are rested (7 days).&lt;/li&gt;&lt;li&gt;Projected margin +0.2 for Hull City.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hull City rate +0.3 a game over 16 (6-4), Liverpool +0.3 over 16 (8-3); last season none and +0.3 a game.&lt;/li&gt;&lt;li&gt;Liverpool are rested (7 days).&lt;/li&gt;&lt;li&gt;Weather at kickoff: Overcast, 44°F, wind 11 mph, 100% rain. Rough conditions add variance.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag +575, BetRivers +525, FanDuel +500, DraftKings +500, theScore Bet +500 and 2 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#680ffa7384-h2h-Hull-City&lt;/p&gt;</description>
-</item>
-<item>
-<title>Lean of the day: Los Angeles Lakers ML -115 at BetMGM (High, +15.3 pts)</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#dfd908bad3-h2h-Los-Angeles-Lakers</link>
-<guid isPermaLink="false">dfd908bad3-h2h-Los-Angeles-Lakers</guid>
-<pubDate>Fri, 25 Dec 2026 20:30:56 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · Philadelphia 76ers @ Los Angeles Lakers · Fri Dec 25, 5:00 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Los Angeles Lakers ML at -115 (BetMGM). Our probability 68.8% from game data, the price implies 53.5%, edge +15.3 pts, EV +28.7% per unit. Confidence: High.&lt;/p&gt;&lt;p&gt;Our probability is 68.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +6.2 for the home side). BetMGM offers -115, which implies only 53.5%. Its bar is 9.1 points: the model's own margin of error on this side, with 30 games behind the thinner team (±3.2 points on the margin). It clears it by 6.2. Not graded against other books' prices; for reference the market makes it 52.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Los Angeles Lakers rate +3.5 a game over 30 (23-7), Philadelphia 76ers -2.7 over 30 (19-11); last season +1.8 and -0.2 a game.&lt;/li&gt;&lt;li&gt;Philadelphia 76ers trending: last five -17 vs -2.1 on the season.&lt;/li&gt;&lt;li&gt;Home edge +1.9 for Los Angeles Lakers.&lt;/li&gt;&lt;li&gt;Philadelphia 76ers without Joel Embiid (C) (+1.7), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Projected margin +6.2 for Los Angeles Lakers.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Los Angeles Lakers trending: last five +1 vs +4.7 on the season.&lt;/li&gt;&lt;li&gt;Los Angeles Lakers without Luka Doncic (G) (-3.6), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Philadelphia 76ers have LeBron James (F) probable per the 3:30 PM ET official report (ESPN still lists him day-to-day).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetMGM -115, Caesars -115, PointsBet -115, FanDuel -116, BetOnline.ag -116 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#dfd908bad3-h2h-Los-Angeles-Lakers&lt;/p&gt;</description>
 </item>
 <item>
 <title>NFL: Indianapolis Colts ML +333 at BetMGM (High, +15.1 pts)</title>

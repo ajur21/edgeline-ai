@@ -6,13 +6,13 @@ window.PERF_DATA = {
   "windowDays": 30,
   "record": {
     "wins": 73,
-    "losses": 62,
+    "losses": 63,
     "pushes": 2
   },
-  "units": 24.91,
-  "roi": 18.2,
+  "units": 23.91,
+  "roi": 17.3,
   "avgEdge": 8.6,
-  "graded": 137,
+  "graded": 138,
   "daily": [
     {
       "date": "2026-11-25",
@@ -133,6 +133,10 @@ window.PERF_DATA = {
     {
       "date": "2026-12-24",
       "units": 24.91
+    },
+    {
+      "date": "2026-12-25",
+      "units": 23.91
     }
   ],
   "bySport": [
@@ -153,11 +157,26 @@ window.PERF_DATA = {
     },
     {
       "sport": "NBA",
-      "units": 3.57,
-      "record": "10-3"
+      "units": 2.57,
+      "record": "10-4"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-25",
+      "sport": "NBA",
+      "event": "Philadelphia 76ers @ Los Angeles Lakers",
+      "pick": "Los Angeles Lakers ML",
+      "odds": -115,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0098,
+      "closeOdds": -131,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-24",
       "sport": "NFL",
@@ -319,21 +338,6 @@ window.PERF_DATA = {
       "clv": -0.0592,
       "closeOdds": 130,
       "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "NHL",
-      "event": "Dallas Stars @ Winnipeg Jets",
-      "pick": "Over 5.5",
-      "odds": -113,
-      "result": "Win",
-      "units": 0.88,
-      "clv": -0.0044,
-      "closeOdds": -122,
-      "closeLine": 5.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -675,16 +679,33 @@ window.PERF_DATA = {
       "wins": 0,
       "losses": 1,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-25",
+      "units": -1,
+      "wins": 0,
+      "losses": 1,
+      "pushes": 0
     }
   ],
   "potd": {
     "wins": 17,
-    "losses": 11,
+    "losses": 12,
     "pushes": 0,
-    "units": 0.32,
-    "n": 28,
+    "units": -0.68,
+    "n": 29,
     "props": 9,
     "recent": [
+      {
+        "date": "2026-12-25",
+        "kind": "lean",
+        "sport": "NBA",
+        "event": "Philadelphia 76ers @ Los Angeles Lakers",
+        "pick": "Los Angeles Lakers ML",
+        "odds": -115,
+        "result": "Loss",
+        "units": -1
+      },
       {
         "date": "2026-12-24",
         "kind": "prop",
@@ -774,16 +795,6 @@ window.PERF_DATA = {
         "odds": -920,
         "result": "Win",
         "units": 0.11
-      },
-      {
-        "date": "2026-12-15",
-        "kind": "lean",
-        "sport": "NHL",
-        "event": "Los Angeles Kings @ Detroit Red Wings",
-        "pick": "Los Angeles Kings +1.5",
-        "odds": -250,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
@@ -795,25 +806,25 @@ window.PERF_DATA = {
     "n": 26
   },
   "clv": {
-    "n": 118,
-    "avg": -0.99,
-    "beat": 40,
-    "beatPct": 33.9,
-    "graded": 137,
+    "n": 119,
+    "avg": -0.97,
+    "beat": 41,
+    "beatPct": 34.5,
+    "graded": 138,
     "lineToward": 5,
     "lineAway": 14,
-    "espnCloses": 137,
+    "espnCloses": 138,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 73,
-      "losses": 62,
+      "losses": 63,
       "pushes": 2,
-      "units": 24.91,
-      "n": 137,
-      "roi": 18.2,
-      "pending": 4,
+      "units": 23.91,
+      "n": 138,
+      "roi": 17.3,
+      "pending": 3,
       "since": "2026-11-05"
     },
     "price": {

@@ -13,42 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:70e9e98dcc-totals-Over@edgeline
-DTSTAMP:20261126T073614Z
-DTSTART:20261126T000000Z
-DTEND:20261126T030000Z
-SUMMARY:Over 5.5 -114 at FanDuel · Lost -1.00u
-DESCRIPTION:NHL · St Louis Blues @ New York Islanders · Wed Nov 25\, 7:00
-  PM ET\nTotal: Over 5.5 at -114 (FanDuel). Lost -1.00u.\nFinal: 2-3\nClosi
- ng line value: +1.9 pts (closed -135\, DraftKings close (ESPN)).\nRecord a
- nd every graded lean: https://ajur21.github.io/edgeline-ai/performance.htm
- l
-LOCATION:UBS Arena\, Elmont
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261126T073614Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:03b0506602-totals-Over@edgeline
-DTSTAMP:20261126T073614Z
-DTSTART:20261126T000000Z
-DTEND:20261126T030000Z
-SUMMARY:Over 5.5 -117 at BetOnline.ag · Won +0.85u
-DESCRIPTION:NHL · Ottawa Senators @ Florida Panthers · Wed Nov 25\, 7:00 
- PM ET\nTotal: Over 5.5 at -117 (BetOnline.ag). Won +0.85u.\nFinal: 3-5\nCl
- osing line value: -4.3 pts (closed -108\, DraftKings close (ESPN)).\nRecor
- d and every graded lean: https://ajur21.github.io/edgeline-ai/performance.
- html
-LOCATION:Amerant Bank Arena\, Sunrise
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261126T073614Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:696cf3d878-spreads-Minnesota-Wild@edgeline
 DTSTAMP:20261126T073614Z
 DTSTART:20261126T011000Z
@@ -2629,7 +2593,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-25@edgeline
-DTSTAMP:20261225T203056Z
+DTSTAMP:20261226T005944Z
 DTSTART:20261225T213000Z
 DTEND:20261226T041500Z
 SUMMARY:Parlay lean of the day: 2 legs +232 at Caesars
@@ -2640,7 +2604,7 @@ DESCRIPTION:All legs priced at Caesars. Fair 34.8%\, implied 30.1%\, EV +15
  dgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261225T203056Z
+LAST-MODIFIED:20261226T005944Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2651,45 +2615,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dfd908bad3-h2h-Los-Angeles-Lakers@edgeline
-DTSTAMP:20261225T203056Z
+DTSTAMP:20261226T005944Z
 DTSTART:20261225T220000Z
 DTEND:20261226T010000Z
-SUMMARY:Lean of the day: Los Angeles Lakers ML -115 at BetMGM · High
+SUMMARY:Los Angeles Lakers ML -115 at BetMGM · Lost -1.00u
 DESCRIPTION:NBA · Philadelphia 76ers @ Los Angeles Lakers · Fri Dec 25\, 
- 5:00 PM ET\nMoneyline: Los Angeles Lakers ML at -115 (BetMGM). Our probabi
- lity 68.8% from game data\, the price implies 53.5%\, edge +15.3 pts\, EV 
- +28.7% per unit. Confidence: High.\nOur probability is 68.8%\, from the ga
- me data: this season's results and margins\, recent form\, rest\, the inju
- ry report and home edge (projected margin +6.2 for the home side). BetMGM 
- offers -115\, which implies only 53.5%. Its bar is 9.1 points: the model's
-  own margin of error on this side\, with 30 games behind the thinner team 
- (±3.2 points on the margin). It clears it by 6.2. Not graded against othe
- r books' prices\; for reference the market makes it 52.9%.\nWhat supports 
- it:\n- Los Angeles Lakers rate +3.5 a game over 30 (23-7)\, Philadelphia 7
- 6ers -2.7 over 30 (19-11)\; last season +1.8 and -0.2 a game.\n- Philadelp
- hia 76ers trending: last five -17 vs -2.1 on the season.\n- Home edge +1.9
-  for Los Angeles Lakers.\n- Philadelphia 76ers without Joel Embiid (C) (+1
- .7)\, out per the 3:30 PM ET official report.\n- Projected margin +6.2 for
-  Los Angeles Lakers.\nWhat could go wrong:\n- Los Angeles Lakers trending:
-  last five +1 vs +4.7 on the season.\n- Los Angeles Lakers without Luka Do
- ncic (G) (-3.6)\, out per the 3:30 PM ET official report.\n- Philadelphia 
- 76ers have LeBron James (F) probable per the 3:30 PM ET official report (E
- SPN still lists him day-to-day).\nVerdict: The game data lines up behind t
- his side at this price.\nPrices: BetMGM -115\, Caesars -115\, PointsBet -1
- 15\, FanDuel -116\, BetOnline.ag -116 and 6 more.\nFull breakdown: https:/
- /ajur21.github.io/edgeline-ai/picks.html#dfd908bad3-h2h-Los-Angeles-Lakers
+ 5:00 PM ET\nMoneyline: Los Angeles Lakers ML at -115 (BetMGM). Lost -1.00u
+ .\nFinal: 126-104\nClosing line value: +1.0 pts (closed -131\, DraftKings 
+ close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edg
+ eline-ai/performance.html
 LOCATION:crypto.com Arena\, Los Angeles
-URL:https://ajur21.github.io/edgeline-ai/picks.html#dfd908bad3-h2h-Los-Ange
- les-Lakers
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NBA
-LAST-MODIFIED:20261225T203056Z
+LAST-MODIFIED:20261226T005944Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Los Angeles Lakers ML -115 at BetMGM · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7064340b12-totals-Over@edgeline

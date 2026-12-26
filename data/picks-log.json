@@ -99689,11 +99689,12 @@
   ],
   "proj": 3.3,
   "linesAt": "2026-12-25T14:08:06.096Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-12-25T14:08:40.339Z"
+  "status": "graded",
+  "actual": 3,
+  "result": "Win",
+  "units": 0.77,
+  "lockedAt": "2026-12-25T14:08:40.339Z",
+  "gradedAt": "2026-12-26T00:59:44.484Z"
  },
  {
   "type": "parlay",
@@ -99893,14 +99894,14 @@
      },
      "total": 3.5,
      "totalOdds": {
-      "over": 135,
-      "under": -165
+      "over": 120,
+      "under": -150
      },
      "ml": {
       "home": 500,
-      "away": -205
+      "away": -210
      },
-     "draw": 370
+     "draw": 380
     },
     "open": {
      "spread": 1.5,
@@ -99939,7 +99940,7 @@
    "now": {
     "line": null,
     "odds": 500,
-    "fair": 0.15849411244402675
+    "fair": 0.1583652618135377
    },
    "moved": "away",
    "label": "DraftKings opened +475, now +500"
@@ -100067,8 +100068,8 @@
    "Edge 15.3 points over the price, 6.2 past its bar of 9.1",
    "Market reference 52.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-25T20:30:56.951Z",
   "availability": {
    "posted": {
@@ -100447,7 +100448,30 @@
    }
   ],
   "potd": "2026-12-25",
-  "potdAt": "2026-12-25T20:33:54.860Z"
+  "potdAt": "2026-12-25T20:33:54.860Z",
+  "result": "Loss",
+  "score": "126-104",
+  "finalScore": {
+   "home": 104,
+   "away": 126
+  },
+  "gradedAt": "2026-12-26T00:59:44.484Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401909099",
+   "line": null,
+   "odds": -131,
+   "fair": 0.5447,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -120,
+    "fair": 0.5217
+   },
+   "samples": 1
+  },
+  "clv": 0.0098,
+  "lineMove": null
  },
  {
   "key": "ca8982dccb6c3ae01525800317287f02|h2h|Indianapolis Colts|null",
@@ -100778,17 +100802,17 @@
     "now": {
      "spread": 8.5,
      "spreadOdds": {
-      "home": -114,
-      "away": -105
+      "home": -110,
+      "away": -109
      },
      "total": 53.5,
      "totalOdds": {
-      "over": -115,
-      "under": -104
+      "over": -120,
+      "under": 100
      },
      "ml": {
-      "home": 319,
-      "away": -404
+      "home": 338,
+      "away": -432
      },
      "draw": null
     },
@@ -100817,6 +100841,12 @@
     "line": null,
     "odds": 319,
     "fair": 0.2294
+   },
+   {
+    "at": "2026-12-26T00:59:44.484Z",
+    "line": null,
+    "odds": 338,
+    "fair": 0.2195
    }
   ],
   "dk": {
@@ -100828,11 +100858,11 @@
    },
    "now": {
     "line": null,
-    "odds": 319,
-    "fair": 0.2294287951346528
+    "odds": 338,
+    "fair": 0.2194574615536928
    },
    "moved": "away",
-   "label": "DraftKings opened +105, now +319"
+   "label": "DraftKings opened +105, now +338"
   },
   "mkt": {
    "book": "Market consensus",
@@ -100865,7 +100895,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 23.0% (-0.1 points against the best price). For reference only.",
-    "Market: DraftKings opened +105, now +319, moving against this side since the open.",
+    "Market: DraftKings opened +105, now +338, moving against this side since the open.",
     "Market: The market (8 books) opened +257, now +331, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: Cincinnati Bengals 9-5 · Indianapolis Colts 4-10 · Lucas Oil Stadium, Indianapolis."

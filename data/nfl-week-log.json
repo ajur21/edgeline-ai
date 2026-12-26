@@ -2702,7 +2702,13 @@
     "marginSd": 3.6
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 21,
+    "away": 19,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-26T00:59:59.190Z"
+   },
    "lockedAt": "2026-12-25T18:00Z"
   },
   "401873142": {
@@ -2725,8 +2731,15 @@
     "model": "nflverse",
     "marginSd": 3.68
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": {
+    "home": 20,
+    "away": 24,
+    "winner": "away",
+    "call": "Win",
+    "gradedAt": "2026-12-26T00:59:59.190Z"
+   },
+   "lockedAt": "2026-12-25T21:30Z"
   },
   "401873143": {
    "id": "401873143",
