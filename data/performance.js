@@ -6,13 +6,13 @@ window.PERF_DATA = {
   "windowDays": 30,
   "record": {
     "wins": 71,
-    "losses": 62,
+    "losses": 63,
     "pushes": 2
   },
-  "units": 23.19,
-  "roi": 17.2,
-  "avgEdge": 8.7,
-  "graded": 135,
+  "units": 22.19,
+  "roi": 16.3,
+  "avgEdge": 8.8,
+  "graded": 136,
   "daily": [
     {
       "date": "2026-11-26",
@@ -136,7 +136,7 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-26",
-      "units": 23.19
+      "units": 22.19
     }
   ],
   "bySport": [
@@ -152,8 +152,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 11.84,
-      "record": "16-17"
+      "units": 10.84,
+      "record": "16-18"
     },
     {
       "sport": "NBA",
@@ -162,6 +162,21 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-26",
+      "sport": "Soccer",
+      "event": "Hull City vs. Liverpool",
+      "pick": "Hull City ML",
+      "odds": 575,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.035,
+      "closeOdds": 425,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-26",
       "sport": "Soccer",
@@ -323,21 +338,6 @@ window.PERF_DATA = {
       "clv": -0.0129,
       "closeOdds": -130,
       "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "NBA",
-      "event": "Golden State Warriors @ Milwaukee Bucks",
-      "pick": "Golden State Warriors ML",
-      "odds": -150,
-      "result": "Win",
-      "units": 0.67,
-      "clv": 0.1324,
-      "closeOdds": -321,
-      "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -689,9 +689,9 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-26",
-      "units": -1,
+      "units": -2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "pushes": 0
     }
   ],
@@ -813,25 +813,25 @@ window.PERF_DATA = {
     "n": 26
   },
   "clv": {
-    "n": 116,
-    "avg": -0.97,
-    "beat": 39,
-    "beatPct": 33.6,
-    "graded": 135,
+    "n": 117,
+    "avg": -0.93,
+    "beat": 40,
+    "beatPct": 34.2,
+    "graded": 136,
     "lineToward": 5,
     "lineAway": 14,
-    "espnCloses": 135,
+    "espnCloses": 136,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 71,
-      "losses": 62,
+      "losses": 63,
       "pushes": 2,
-      "units": 23.19,
-      "n": 135,
-      "roi": 17.2,
-      "pending": 3,
+      "units": 22.19,
+      "n": 136,
+      "roi": 16.3,
+      "pending": 5,
       "since": "2026-11-05"
     },
     "price": {

@@ -2574,42 +2574,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:680ffa7384-h2h-Hull-City@edgeline
-DTSTAMP:20261226T191942Z
+DTSTAMP:20261226T203103Z
 DTSTART:20261226T173000Z
 DTEND:20261226T203000Z
-SUMMARY:Hull City ML +575 at BetOnline.ag · in play
+SUMMARY:Hull City ML +575 at BetOnline.ag · Lost -1.00u
 DESCRIPTION:Soccer · Hull City vs. Liverpool · Sat Dec 26\, 12:30 PM ET\n
- Moneyline: Hull City ML at +575 (BetOnline.ag). Our probability 43.0% from
-  game data\, the price implies 14.8%\, edge +28.2 pts\, EV +190.6% per uni
- t. Confidence: High.\nOur probability is 43.0%\, from the game data: this 
- season's results and margins\, recent form\, rest\, the injury report and 
- home edge (projected margin +0.2 for the home side). BetOnline.ag offers +
- 575\, which implies only 14.8%. Its bar is 10.0 points: the model's own ma
- rgin of error on this side\, with 16 games behind the thinner team (±0.46
-  goals on the margin). It clears it by 18.2. Not graded against other book
- s' prices\; for reference the market makes it 15.1%.\nWhat supports it:\n-
-  Hull City trending: last five +0.8 vs +0.4 on the season.\n- Liverpool tr
- ending: last five -0.2 vs +0.4 on the season.\n- Home edge +0.2 for Hull C
- ity.\n- Hull City are rested (7 days).\n- Projected margin +0.2 for Hull C
- ity.\nWhat could go wrong:\n- Hull City rate +0.3 a game over 16 (6-4)\, L
- iverpool +0.3 over 16 (8-3)\; last season none and +0.3 a game.\n- Liverpo
- ol are rested (7 days).\n- Weather at kickoff: Drizzle\, 45°F\, wind 13 m
- ph\, 100% rain. Rough conditions add variance.\nVerdict: The game data lin
- es up behind this side at this price.\nPrices: BetOnline.ag +575\, BetRive
- rs +525\, FanDuel +500\, DraftKings +500\, theScore Bet +500 and 2 more.\n
- Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#680ffa7384
- -h2h-Hull-City
+ Moneyline: Hull City ML at +575 (BetOnline.ag). Lost -1.00u.\nFinal: 1-1\n
+ Closing line value: +3.5 pts (closed +425\, DraftKings close (ESPN)).\nRec
+ ord and every graded lean: https://ajur21.github.io/edgeline-ai/performanc
+ e.html
 LOCATION:The MKM Stadium\, Hull
-URL:https://ajur21.github.io/edgeline-ai/picks.html#680ffa7384-h2h-Hull-Cit
- y
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261226T191942Z
+LAST-MODIFIED:20261226T203103Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ca8982dccb-h2h-Indianapolis-Colts@edgeline
-DTSTAMP:20261226T191942Z
+DTSTAMP:20261226T203103Z
 DTSTART:20261226T213000Z
 DTEND:20261227T003000Z
 SUMMARY:Indianapolis Colts ML +333 at BetMGM · High
@@ -2625,24 +2608,25 @@ DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\,
  er books' prices\; for reference the market makes it 23.0%.\nWhat supports
   it:\n- Home edge +2.1 for Indianapolis Colts.\n- Cincinnati Bengals witho
  ut Kyle Dugger (S)\, Cedric Johnson (DE)\, Swayze Bozeman (LB) and 1 more 
- (+2.1).\n- A better price is available now: +410 at FanDuel.\nWhat could g
- o wrong:\n- Indianapolis Colts rate -2.4 and Cincinnati Bengals +1.2 point
- s a game against their schedules (this season's results\, last season carr
- ied over)\; EPA a play -0.06 and +0.05 net of defence (nflverse).\n- Antho
- ny Richardson starts for Indianapolis Colts: -0.09 EPA a dropback against 
- -0.06 behind their numbers (-0.8 points).\n- Joe Burrow starts for Cincinn
- ati Bengals: +0.1 EPA a dropback against +0.06 behind their numbers (+1.2 
- points).\n- Indianapolis Colts without Justin Walley (CB)\, Akeem Davis-Ga
- ither (LB)\, CJ Allen (LB) and 2 more (-1.8).\n- Projected margin -4.3 for
-  Indianapolis Colts.\nVerdict: More working against this one than for it\;
-  size down.\nPrices: FanDuel +410\, BetMGM +400\, ESPN BET +380\, PointsBe
- t +375\, DraftKings +366 and 6 more.\nFull breakdown: https://ajur21.githu
- b.io/edgeline-ai/picks.html#ca8982dccb-h2h-Indianapolis-Colts
+ (+2.1).\n- A better price is now available: +410 at FanDuel.\n- A better p
+ rice is available now: +410 at FanDuel.\nWhat could go wrong:\n- Indianapo
+ lis Colts rate -2.4 and Cincinnati Bengals +1.2 points a game against thei
+ r schedules (this season's results\, last season carried over)\; EPA a pla
+ y -0.06 and +0.05 net of defence (nflverse).\n- Anthony Richardson starts 
+ for Indianapolis Colts: -0.09 EPA a dropback against -0.06 behind their nu
+ mbers (-0.8 points).\n- Joe Burrow starts for Cincinnati Bengals: +0.1 EPA
+  a dropback against +0.06 behind their numbers (+1.2 points).\n- Indianapo
+ lis Colts without Justin Walley (CB)\, Akeem Davis-Gaither (LB)\, CJ Allen
+  (LB) and 2 more (-1.8).\n- Projected margin -4.3 for Indianapolis Colts.\
+ nVerdict: More working against this one than for it\; size down.\nPrices: 
+ FanDuel +410\, BetMGM +400\, ESPN BET +380\, PointsBet +375\, DraftKings +
+ 364 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pick
+ s.html#ca8982dccb-h2h-Indianapolis-Colts
 LOCATION:Lucas Oil Stadium\, Indianapolis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ca8982dccb-h2h-Indianap
  olis-Colts
 CATEGORIES:NFL
-LAST-MODIFIED:20261226T191942Z
+LAST-MODIFIED:20261226T203103Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2653,7 +2637,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-26@edgeline
-DTSTAMP:20261226T191942Z
+DTSTAMP:20261226T203103Z
 DTSTART:20261226T213000Z
 DTEND:20261227T040000Z
 SUMMARY:Parlay lean of the day: 2 legs +257 at DraftKings
@@ -2664,7 +2648,7 @@ DESCRIPTION:All legs priced at DraftKings. Fair 33.7%\, implied 28.0%\, EV
  tps://ajur21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261226T191942Z
+LAST-MODIFIED:20261226T203103Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2674,8 +2658,34 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:prop-NFL-401873145-3116389-car-under-14.5@edgeline
+DTSTAMP:20261226T203415Z
+DTSTART:20261226T213000Z
+DTEND:20261227T003000Z
+SUMMARY:Lean of the day: Samaje Perine under 14.5 carries -119 at DraftKing
+ s · High
+DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\, 
+ 4:30 PM ET\nPlayer prop: Samaje Perine under 14.5 carries at -119 (DraftKi
+ ngs). Our chance 61.1% (the model's own 83.6%\, cut to the 33% of an edge 
+ that graded props have borne out)\, the price implies 54.3%\, EV +12.4% pe
+ r unit. Grade: High.\n- Stayed under 14.5 in 10 of the last 10\n- Projects
+  7.5 (7.7 carries a game\, -3% on the road\; season 6.3)\nEvery prop\, ran
+ ked: https://ajur21.github.io/edgeline-ai/props.html
+URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+CATEGORIES:NFL,Prop
+LAST-MODIFIED:20261226T203415Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Samaje Perine under 14.5 carries -119 at Draft
+ Kings · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a8e5bf71e7-spreads-Florida-Panthers@edgeline
-DTSTAMP:20261226T191942Z
+DTSTAMP:20261226T203103Z
 DTSTART:20261226T230000Z
 DTEND:20261227T020000Z
 SUMMARY:Florida Panthers -1.5 +215 at Bovada · Low
@@ -2695,22 +2705,140 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Florida Panthers · Sat Dec 26\, 6
  dge +0.2 for Florida Panthers.\n- Florida Panthers are rested (5 days).\n-
   Tampa Bay Lightning without Brandon Hagel (LW)\, Yanni Gourde (C)\, Emil 
  Lilleberg (D) and 2 more (+0.3).\n- Projected margin +0.6 for Florida Pant
- hers against -1.5.\n- A better price is available now: +220 at DraftKings.
- \nWhat could go wrong:\n- Tampa Bay Lightning are rested (4 days).\nVerdic
- t: The game data lines up behind this side at this price.\nPrices: DraftKi
- ngs +220\, Bovada +220\, Caesars +215\, ESPN BET +215\, FanDuel +210 and 4
-  more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#a8
- e5bf71e7-spreads-Florida-Panthers
+ hers against -1.5.\n- A better price is now available: +222 at BetOnline.a
+ g.\n- A better price is available now: +220 at DraftKings.\nWhat could go 
+ wrong:\n- Tampa Bay Lightning are rested (4 days).\nVerdict: The game data
+  lines up behind this side at this price.\nPrices: DraftKings +220\, Bovad
+ a +220\, Caesars +215\, ESPN BET +215\, FanDuel +210 and 4 more.\nFull bre
+ akdown: https://ajur21.github.io/edgeline-ai/picks.html#a8e5bf71e7-spreads
+ -Florida-Panthers
 LOCATION:Amerant Bank Arena\, Sunrise
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a8e5bf71e7-spreads-Flor
  ida-Panthers
 CATEGORIES:NHL
-LAST-MODIFIED:20261226T191942Z
+LAST-MODIFIED:20261226T203103Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Florida Panthers -1.5 +215 at Bovada · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:355849e1e3-spreads-St-Louis-Blues@edgeline
+DTSTAMP:20261226T203103Z
+DTSTART:20261227T221000Z
+DTEND:20261228T011000Z
+SUMMARY:St Louis Blues -1.5 +215 at BetRivers · Low
+DESCRIPTION:NHL · New York Rangers @ St Louis Blues · Sun Dec 27\, 5:10 P
+ M ET\nPuck line: St Louis Blues -1.5 at +215 (BetRivers). Our probability 
+ 39.4% from game data\, the price implies 31.7%\, edge +7.7 pts\, EV +24.2%
+  per unit. Confidence: Lean.\nOur probability at -1.5 is 39.4%\, from the 
+ game data: this season's results and margins\, recent form\, rest\, the in
+ jury report and home edge (projected margin +0.7 for the home side). BetRi
+ vers offers +215\, which implies only 31.7%. Its bar is 5.8 points: the mo
+ del's own margin of error on this side\, with 38 games behind the thinner 
+ team (±0.38 goals on the margin). It clears it by 1.9. Not graded against
+  other books' prices\; for reference the market makes it 31.3%.\nWhat supp
+ orts it:\n- St Louis Blues rate +0.1 a game over 39 (21-18)\, New York Ran
+ gers -0.2 over 38 (19-19)\; last season -0.3 and -0.1 a game.\n- St Louis 
+ Blues trending: last five +1.4 vs +0.1 on the season.\n- New York Rangers 
+ trending: last five -1 vs -0.3 on the season.\n- Home edge +0.2 for St Lou
+ is Blues.\n- St Louis Blues are rested (5 days).\n- New York Rangers witho
+ ut Eeli Tolvanen (RW)\, Alberts Smits (D) (+0.1).\n- Projected margin +0.7
+  for St Louis Blues against -1.5.\nWhat could go wrong:\n- New York Ranger
+ s are rested (5 days).\nVerdict: The game data lines up behind this side a
+ t this price.\nPrices: BetRivers +215\, FanDuel +210\, BetMGM +200\, Caesa
+ rs +200\, DraftKings +195.\nFull breakdown: https://ajur21.github.io/edgel
+ ine-ai/picks.html#355849e1e3-spreads-St-Louis-Blues
+LOCATION:Enterprise Center\, St. Louis
+URL:https://ajur21.github.io/edgeline-ai/picks.html#355849e1e3-spreads-St-L
+ ouis-Blues
+CATEGORIES:NHL
+LAST-MODIFIED:20261226T203103Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:St Louis Blues -1.5 +215 at BetRivers · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb2c078327-totals-Over@edgeline
+DTSTAMP:20261226T203103Z
+DTSTART:20261228T001000Z
+DTEND:20261228T031000Z
+SUMMARY:Over 5.5 -110 at BetOnline.ag · Low
+DESCRIPTION:NHL · Dallas Stars @ Montréal Canadiens · Sun Dec 27\, 7:10 
+ PM ET\nTotal: Over 5.5 at -110 (BetOnline.ag). Our probability 56.2% from 
+ game data\, the price implies 52.4%\, edge +3.8 pts\, EV +7.2% per unit. C
+ onfidence: Lean.\nOur probability at 5.5 is 56.2%\, from the game data: th
+ is season's results and margins\, recent form\, rest\, the injury report a
+ nd home edge (projected total 6.2). BetOnline.ag offers -110\, which impli
+ es only 52.4%. Its bar is 3.0 points (the floor: the model's own margin of
+  error here is smaller). It clears it by 0.8. Not graded against other boo
+ ks' prices\; for reference the market makes it 50.7%.\nWhat supports it:\n
+ - Combined scoring 5.9 a game in Montréal Canadiens's games\, 5.8 in Dall
+ as Stars's (league average 6.4).\n- Projected total 6.2 against 5.5.\nWhat
+  could go wrong:\n- Scorers out: Ivan Demidov (RW)\, undisclosed\; Kaiden 
+ Guhle (D)\, upper body\; Tyler Seguin (C)\, lower body and 4 more. Fewer h
+ ealthy scorers leans under.\nVerdict: The game data lines up behind this s
+ ide at this price.\nPrices: BetOnline.ag -110\, FanDuel -110\, Unibet -112
+ \, BetRivers -113\, BetMGM -115 and 2 more.\nFull breakdown: https://ajur2
+ 1.github.io/edgeline-ai/picks.html#bb2c078327-totals-Over
+LOCATION:Bell Centre\, Montreal
+URL:https://ajur21.github.io/edgeline-ai/picks.html#bb2c078327-totals-Over
+CATEGORIES:NHL
+LAST-MODIFIED:20261226T203103Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Over 5.5 -110 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:903eac20c9-spreads-Anaheim-Ducks@edgeline
+DTSTAMP:20261226T203103Z
+DTSTART:20261228T011000Z
+DTEND:20261228T041000Z
+SUMMARY:Anaheim Ducks +1.5 -150 at BetMGM · Medium
+DESCRIPTION:NHL · Colorado Avalanche @ Anaheim Ducks · Sun Dec 27\, 8:10 
+ PM ET\nPuck line: Anaheim Ducks +1.5 at -150 (BetMGM). Our probability 67.
+ 5% from game data\, the price implies 60.0%\, edge +7.5 pts\, EV +12.6% pe
+ r unit. Confidence: Medium.\nOur probability at +1.5 is 67.5%\, from the g
+ ame data: this season's results and margins\, recent form\, rest\, the inj
+ ury report and home edge (projected margin -0.2 for the home side). BetMGM
+  offers -150\, which implies only 60.0%. Its bar is 5.4 points: the model'
+ s own margin of error on this side\, with 36 games behind the thinner team
+  (±0.39 goals on the margin). It clears it by 2.1. Not graded against oth
+ er books' prices\; for reference the market makes it 57.9%.\nWhat supports
+  it:\n- Anaheim Ducks trending: last five +0.6 vs 0 on the season.\n- Colo
+ rado Avalanche trending: last five -0.2 vs +1 on the season.\n- Home edge 
+ +0.2 for Anaheim Ducks.\n- Anaheim Ducks are rested (5 days).\n- Colorado 
+ Avalanche without Mackenzie Blackwood (G)\, Logan O'Connor (RW)\, Josh Man
+ son (D) (+0.4).\nWhat could go wrong:\n- Anaheim Ducks rate 0 a game over 
+ 39 (18-21)\, Colorado Avalanche +0.6 over 36 (22-14)\; last season -0.2 an
+ d +1.2 a game.\n- Colorado Avalanche are rested (7 days).\n- Anaheim Ducks
+  without Troy Terry (RW)\, Jeff Malott (LW)\, Tim Washe (C) (-0.2).\n- Pro
+ jected margin -0.2 for Anaheim Ducks against +1.5.\nVerdict: The game data
+  lines up behind this side at this price.\nPrices: BetMGM -150\, FanDuel -
+ 154\, DraftKings -155\, BetRivers -157\, Caesars -157.\nFull breakdown: ht
+ tps://ajur21.github.io/edgeline-ai/picks.html#903eac20c9-spreads-Anaheim-D
+ ucks
+LOCATION:Honda Center\, Anaheim
+URL:https://ajur21.github.io/edgeline-ai/picks.html#903eac20c9-spreads-Anah
+ eim-Ducks
+CATEGORIES:NHL
+LAST-MODIFIED:20261226T203103Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anaheim Ducks +1.5 -150 at BetMGM · Medium
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
