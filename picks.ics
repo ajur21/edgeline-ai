@@ -13,42 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:696cf3d878-spreads-Minnesota-Wild@edgeline
-DTSTAMP:20261126T073614Z
-DTSTART:20261126T011000Z
-DTEND:20261126T041000Z
-SUMMARY:Minnesota Wild -1.5 +176 at FanDuel · Lost -1.00u
-DESCRIPTION:NHL · Utah Mammoth @ Minnesota Wild · Wed Nov 25\, 8:10 PM ET
- \nPuck line: Minnesota Wild -1.5 at +176 (FanDuel). Lost -1.00u.\nFinal: 4
- -3\nClosing line value: +0.1 pts (closed +164\, DraftKings close (ESPN)).\
- nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/perfor
- mance.html
-LOCATION:Grand Casino Arena\, Saint Paul
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261126T073614Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b99129d023-h2h-Colorado-Avalanche@edgeline
-DTSTAMP:20261126T073614Z
-DTSTART:20261126T024000Z
-DTEND:20261126T054000Z
-SUMMARY:Colorado Avalanche ML -115 at theScore Bet · Won +0.87u
-DESCRIPTION:NHL · Montréal Canadiens @ Colorado Avalanche · Wed Nov 25\,
-  9:40 PM ET\nMoneyline: Colorado Avalanche ML at -115 (theScore Bet). Won 
- +0.87u.\nFinal: 0-6\nClosing line value: -1.3 pts (closed -120\, DraftKing
- s close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/e
- dgeline-ai/performance.html
-LOCATION:Ball Arena\, Denver
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261126T073614Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:9b825e6518-h2h-Detroit-Lions@edgeline
 DTSTAMP:20261126T233719Z
 DTSTART:20261126T180000Z
@@ -2590,28 +2554,6 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261225T051410Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-12-25@edgeline
-DTSTAMP:20261226T005944Z
-DTSTART:20261225T213000Z
-DTEND:20261226T041500Z
-SUMMARY:Parlay lean of the day: 2 legs +232 at Caesars
-DESCRIPTION:All legs priced at Caesars. Fair 34.8%\, implied 30.1%\, EV +15
- .5% per unit.\n- NFL: Kyren Williams over 5.5 carries -114 · Los Angeles 
- Rams @ Seattle Seahawks\n- NFL: Jonah Coleman over 1.5 receptions -130 · 
- Buffalo Bills @ Denver Broncos\n\nEvery parlay: https://ajur21.github.io/e
- dgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261226T005944Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +232 at Caesars
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dfd908bad3-h2h-Los-Angeles-Lakers@edgeline

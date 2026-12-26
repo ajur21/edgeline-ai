@@ -3,475 +3,32 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-25T20:30:56.951Z",
-  "trackedAt": "2026-12-26T00:59:44.484Z",
-  "playOfDay": {
-    "id": "dfd908bad3-h2h-Los-Angeles-Lakers",
-    "sport": "NBA",
-    "league": "NBA",
-    "sportKey": "basketball_nba",
-    "event": "Philadelphia 76ers @ Los Angeles Lakers",
-    "home": "Los Angeles Lakers",
-    "away": "Philadelphia 76ers",
-    "marketKey": "h2h",
-    "outcome": {
-      "name": "Los Angeles Lakers",
-      "point": null
-    },
-    "commence": "2026-12-25T22:00:00Z",
-    "start": "Today 5:00 PM ET",
-    "market": "Moneyline",
-    "pick": "Los Angeles Lakers ML",
-    "odds": -115,
-    "book": "BetMGM",
-    "prices": {
-      "FanDuel": -116,
-      "BetRivers": -121,
-      "DraftKings": -117,
-      "BetMGM": -115,
-      "Bovada": -125,
-      "theScore Bet": -120,
-      "BetOnline.ag": -116,
-      "Unibet": -118,
-      "Caesars": -115,
-      "ESPN BET": -120,
-      "PointsBet": -115
-    },
-    "pricesAt": "2026-12-25T20:30:56.951Z",
-    "books": 8,
-    "anchor": "Pinnacle",
-    "modelProb": 0.6882,
-    "ev": 0.2866,
-    "confidence": "High",
-    "basis": "game",
-    "model": {
-      "margin": 6.2,
-      "total": 226.1,
-      "sd": 14.3,
-      "sdTotal": 19,
-      "gp": 30,
-      "gpHome": 30,
-      "gpAway": 30,
-      "thin": false,
-      "parts": {
-        "ratingHome": 3.5,
-        "ratingAway": -2.7,
-        "lastHome": 1.8,
-        "lastAway": -0.2,
-        "homeEdge": 1.9,
-        "rest": 0,
-        "injuriesHome": -3.6,
-        "injuriesAway": 1.7,
-        "scoringOut": 0,
-        "pace": 226.1
-      },
-      "reasons": {
-        "for": [
-          "Los Angeles Lakers rate +3.5 a game over 30 (23-7), Philadelphia 76ers -2.7 over 30 (19-11); last season +1.8 and -0.2 a game",
-          "Philadelphia 76ers trending: last five -17 vs -2.1 on the season",
-          "Home edge +1.9 for Los Angeles Lakers",
-          "Philadelphia 76ers without Joel Embiid (C) (+1.7), out per the 3:30 PM ET official report",
-          "Projected margin +6.2 for Los Angeles Lakers"
-        ],
-        "against": [
-          "Los Angeles Lakers trending: last five +1 vs +4.7 on the season",
-          "Los Angeles Lakers without Luka Doncic (G) (-3.6), out per the 3:30 PM ET official report",
-          "Philadelphia 76ers have LeBron James (F) probable per the 3:30 PM ET official report (ESPN still lists him day-to-day)"
-        ]
-      }
-    },
-    "marketFair": 0.5286,
-    "marketEdge": -0.0063,
-    "rationale": "Our probability is 68.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +6.2 for the home side). BetMGM offers -115, which implies only 53.5%. Its bar is 9.1 points: the model's own margin of error on this side, with 30 games behind the thinner team (±3.2 points on the margin). It clears it by 6.2. Not graded against other books' prices; for reference the market makes it 52.9%.",
-    "factors": [
-      "Best price -115 at BetMGM",
-      "Probability 68.8% from game data, not other books",
-      "Edge 15.3 points over the price, 6.2 past its bar of 9.1",
-      "Market reference 52.9%"
-    ],
-    "breakdown": {
-      "tier": "High",
-      "tierWhy": "Our probability for this side is 68.8%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetMGM implies 53.5%, so the edge is 15.3 points. Its bar is 9.1 points: the model's own margin of error on this side, with 30 games behind the thinner team (±3.2 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 6.2 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-      "price": "Our probability is 68.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +6.2 for the home side). BetMGM offers -115, which implies only 53.5%. Its bar is 9.1 points: the model's own margin of error on this side, with 30 games behind the thinner team (±3.2 points on the margin). It clears it by 6.2. Not graded against other books' prices; for reference the market makes it 52.9%.",
-      "support": [
-        "Los Angeles Lakers rate +3.5 a game over 30 (23-7), Philadelphia 76ers -2.7 over 30 (19-11); last season +1.8 and -0.2 a game.",
-        "Philadelphia 76ers trending: last five -17 vs -2.1 on the season.",
-        "Home edge +1.9 for Los Angeles Lakers.",
-        "Philadelphia 76ers without Joel Embiid (C) (+1.7), out per the 3:30 PM ET official report.",
-        "Projected margin +6.2 for Los Angeles Lakers."
-      ],
-      "risks": [
-        "Los Angeles Lakers trending: last five +1 vs +4.7 on the season.",
-        "Los Angeles Lakers without Luka Doncic (G) (-3.6), out per the 3:30 PM ET official report.",
-        "Philadelphia 76ers have LeBron James (F) probable per the 3:30 PM ET official report (ESPN still lists him day-to-day)."
-      ],
-      "notes": [
-        "Where the market sits: Pinnacle's de-vigged price makes this side 52.9% (-0.6 points against the best price). For reference only.",
-        "Market: DraftKings opened -120, now -117, moving against this side since the open.",
-        "Market: The market (8 books) opened -103, now -107, the consensus moving toward this side since the open.",
-        "Indoor venue; weather is not a factor.",
-        "Records: Philadelphia 76ers 19-11 · Los Angeles Lakers 23-7 · crypto.com Arena, Los Angeles."
-      ],
-      "verdict": "The game data lines up behind this side at this price."
-    },
-    "context": {
-      "espnEventId": "401909099",
-      "venue": "crypto.com Arena, Los Angeles",
-      "indoor": true,
-      "records": {
-        "Los Angeles Lakers": {
-          "overall": "23-7",
-          "home": "10-4",
-          "away": "13-3"
-        },
-        "Philadelphia 76ers": {
-          "overall": "19-11",
-          "home": "11-6",
-          "away": "8-5"
-        }
-      },
-      "probables": {},
-      "injuries": {
-        "Los Angeles Lakers": [
-          {
-            "name": "Luka Doncic",
-            "pos": "G",
-            "athleteId": "3945274",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3945274.png",
-            "status": "Out",
-            "type": "Quadriceps",
-            "detail": "",
-            "returnDate": "2026-12-27",
-            "date": "2026-12-25T01:17Z",
-            "note": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers."
-          }
-        ],
-        "Philadelphia 76ers": [
-          {
-            "name": "Joel Embiid",
-            "pos": "C",
-            "athleteId": "3059318",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
-            "status": "Out",
-            "type": "Ankle",
-            "detail": "Sprain",
-            "returnDate": "2026-12-29",
-            "date": "2026-12-25T16:11Z",
-            "note": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
-          },
-          {
-            "name": "LeBron James",
-            "pos": "F",
-            "athleteId": "1966",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png",
-            "status": "Day-To-Day",
-            "type": "Back",
-            "detail": "",
-            "returnDate": "2026-12-25",
-            "date": "2026-12-25T01:07Z",
-            "note": "James (back) is probable for Friday's game against the Lakers."
-          },
-          {
-            "name": "Ariel Hukporti",
-            "pos": "C",
-            "athleteId": "4871141",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871141.png",
-            "status": "Out",
-            "type": "Achilles",
-            "detail": "Surgery",
-            "returnDate": "2027-10-01",
-            "date": "2026-10-06T19:17Z",
-            "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
-          }
-        ]
-      },
-      "rest": {
-        "Los Angeles Lakers": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-24",
-          "gamesLast7": 4
-        },
-        "Philadelphia 76ers": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-24",
-          "gamesLast7": 2
-        }
-      },
-      "weather": null,
-      "broadcast": "ABC, ESPN",
-      "odds": {
-        "provider": "DraftKings",
-        "now": {
-          "spread": -1.5,
-          "spreadOdds": {
-            "home": -107,
-            "away": -113
-          },
-          "total": 219.5,
-          "totalOdds": {
-            "over": -108,
-            "under": -112
-          },
-          "ml": {
-            "home": -117,
-            "away": -101
-          },
-          "draw": null
-        },
-        "open": {
-          "spread": -1.5,
-          "spreadOdds": {
-            "home": -110,
-            "away": -110
-          },
-          "total": 234.5,
-          "totalOdds": {
-            "over": -110,
-            "under": -110
-          },
-          "ml": {
-            "home": -120,
-            "away": 100
-          },
-          "draw": null
-        }
-      }
-    },
-    "movement": null,
-    "dk": {
-      "book": "DraftKings",
-      "open": {
-        "line": null,
-        "odds": -120,
-        "fair": 0.5217391304347826
-      },
-      "now": {
-        "line": null,
-        "odds": -117,
-        "fair": 0.5176079587973764
-      },
-      "moved": "away",
-      "label": "DraftKings opened -120, now -117"
-    },
-    "dkHistory": [
-      {
-        "at": "2026-12-25T20:30:56.951Z",
-        "line": null,
-        "odds": -117,
-        "fair": 0.5176
-      }
-    ],
-    "mkt": {
-      "book": "Market consensus",
-      "n": 8,
-      "open": {
-        "line": null,
-        "odds": -103
-      },
-      "now": {
-        "line": null,
-        "odds": -107
-      },
-      "moved": "toward",
-      "label": "The market (8 books) opened -103, now -107"
-    },
-    "sgo": {
-      "at": "2026-12-25T20:30:56.951Z",
-      "n": 8,
-      "best": {
-        "book": "BetMGM",
-        "odds": -115
-      },
-      "fair": 0.518,
-      "vendorFair": 0.5169,
-      "open": {
-        "line": null,
-        "odds": -103
-      },
-      "now": {
-        "line": null,
-        "odds": -107
-      }
-    },
-    "sgoHistory": [
-      {
-        "at": "2026-12-25T20:30:56.951Z",
-        "fair": 0.518,
-        "vendorFair": 0.5169,
-        "line": null,
-        "odds": -107,
-        "best": -115,
-        "n": 8
-      }
-    ],
-    "status": "graded",
-    "started": true,
-    "result": "Loss",
-    "units": -1,
-    "score": {
-      "home": 104,
-      "away": 126
-    },
-    "loggedAt": "2026-12-25T20:30:56.951Z",
-    "valueTo": -148,
-    "bar": 0.0911,
-    "past": 0.0622,
-    "barParts": {
-      "error": 0.0911,
-      "units": 3.2,
-      "unit": "points",
-      "gp": 30,
-      "floor": 0.03
-    },
-    "now": null,
-    "standing": null,
-    "availability": {
-      "changed": false,
-      "note": null,
-      "swing": null,
-      "changes": [],
-      "checkedAt": null,
-      "posted": {
-        "read": "2026-12-25T20:30:56.951Z",
-        "report": {
-          "source": "NBA official injury report",
-          "label": "3:30 PM ET",
-          "at": "2026-12-25T20:30:00.000Z",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_30PM.pdf"
-        },
-        "players": [
-          {
-            "side": "home",
-            "name": "Luka Doncic",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-25T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Joel Embiid",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-25T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Ariel Hukporti",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-25T20:30:00.000Z"
-          }
-        ]
-      }
-    },
-    "kind": "lean",
-    "lockedAt": "2026-12-25T20:33:54.860Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-25",
-    "date": "2026-12-25",
-    "book": "Caesars",
-    "odds": 232,
-    "decimal": 3.3212,
-    "fairProb": 0.3477,
-    "ev": 0.1547,
-    "status": "pending",
-    "result": null,
-    "units": null,
-    "lockedAt": "2026-12-25T14:08:40.339Z",
-    "legs": [
-      {
-        "id": "prop-NFL-401873143-4430737-car-over-5.5",
-        "kind": "prop",
-        "pick": "Kyren Williams over 5.5 carries",
-        "event": "Los Angeles Rams @ Seattle Seahawks",
-        "sport": "NFL",
-        "price": -114,
-        "commence": "2026-12-26T01:15:00.000Z",
-        "started": false,
-        "result": null,
-        "void": false,
-        "league": "NFL",
-        "sportKey": "americanfootball_nfl",
-        "home": "Seattle Seahawks",
-        "away": "Los Angeles Rams",
-        "gameId": "401873143",
-        "player": {
-          "id": "4430737",
-          "name": "Kyren Williams",
-          "pos": "RB",
-          "teamId": "14",
-          "teamAbbr": "LAR",
-          "oppAbbr": "SEA",
-          "home": false,
-          "headshot": null
-        },
-        "stat": "car",
-        "statShort": "CAR",
-        "side": "over",
-        "line": 5.5,
-        "modelProb": 0.5977,
-        "actual": null
-      },
-      {
-        "id": "prop-NFL-401873142-4702555-rec-over-1.5",
-        "kind": "prop",
-        "pick": "Jonah Coleman over 1.5 receptions",
-        "event": "Buffalo Bills @ Denver Broncos",
-        "sport": "NFL",
-        "price": -130,
-        "commence": "2026-12-25T21:30:00.000Z",
-        "started": true,
-        "result": "Win",
-        "void": false,
-        "league": "NFL",
-        "sportKey": "americanfootball_nfl",
-        "home": "Denver Broncos",
-        "away": "Buffalo Bills",
-        "gameId": "401873142",
-        "player": {
-          "id": "4702555",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "teamId": "7",
-          "teamAbbr": "DEN",
-          "oppAbbr": "BUF",
-          "home": true,
-          "headshot": null
-        },
-        "stat": "rec",
-        "statShort": "REC",
-        "side": "over",
-        "line": 1.5,
-        "modelProb": 0.5817,
-        "actual": 3
-      }
-    ]
-  },
+  "trackedAt": "2026-12-26T05:12:10.342Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-25",
-    "lockAt": "2026-12-25T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-25T20:33:54.860Z",
+    "date": "2026-12-26",
+    "lockAt": "2026-12-26T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-24",
-        "kind": "prop",
-        "sport": "NFL",
-        "event": "Houston Texans @ Philadelphia Eagles",
-        "pick": "Tank Bigsby under 2.5 receptions",
-        "odds": -170,
+        "date": "2026-12-25",
+        "kind": "lean",
+        "sport": "NBA",
+        "event": "Philadelphia 76ers @ Los Angeles Lakers",
+        "pick": "Los Angeles Lakers ML",
+        "odds": -115,
         "status": "graded",
-        "result": "Win",
-        "units": 0.59
+        "result": "Loss",
+        "units": -1
       },
       "parlay": {
-        "date": "2026-12-23",
+        "date": "2026-12-25",
         "legs": 2,
-        "odds": 220,
+        "odds": 232,
         "status": "graded",
         "result": "Loss",
         "units": -1
@@ -493,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-26T17:30:00Z",
-      "start": "Tomorrow 12:30 PM ET",
+      "start": "Today 12:30 PM ET",
       "market": "Moneyline",
       "pick": "Hull City ML",
       "odds": 575,
@@ -635,8 +192,8 @@ window.PICKS_DATA = {
             },
             "total": 3.5,
             "totalOdds": {
-              "over": 120,
-              "under": -150
+              "over": 115,
+              "under": -145
             },
             "ml": {
               "home": 500,
@@ -724,7 +281,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-26T21:30:00Z",
-      "start": "Tomorrow 4:30 PM ET",
+      "start": "Today 4:30 PM ET",
       "market": "Moneyline",
       "pick": "Indianapolis Colts ML",
       "odds": 333,
@@ -818,7 +375,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 23.0% (-0.1 points against the best price). For reference only.",
-          "Market: DraftKings opened +105, now +338, moving against this side since the open.",
+          "Market: DraftKings opened +105, now +337, moving against this side since the open.",
           "Market: The market (8 books) opened +257, now +331, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: Cincinnati Bengals 9-5 · Indianapolis Colts 4-10 · Lucas Oil Stadium, Indianapolis."
@@ -1034,12 +591,12 @@ window.PICKS_DATA = {
             },
             "total": 53.5,
             "totalOdds": {
-              "over": -120,
-              "under": 100
+              "over": -115,
+              "under": -104
             },
             "ml": {
-              "home": 338,
-              "away": -432
+              "home": 337,
+              "away": -431
             },
             "draw": null
           },
@@ -1072,11 +629,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 338,
-          "fair": 0.2194574615536928
+          "odds": 337,
+          "fair": 0.21992404130098947
         },
         "moved": "away",
-        "label": "DraftKings opened +105, now +338"
+        "label": "DraftKings opened +105, now +337"
       },
       "dkHistory": [
         {
@@ -1090,6 +647,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 338,
           "fair": 0.2195
+        },
+        {
+          "at": "2026-12-26T05:12:10.342Z",
+          "line": null,
+          "odds": 337,
+          "fair": 0.2199
         }
       ],
       "mkt": {
@@ -1169,7 +732,7 @@ window.PICKS_DATA = {
         "point": 2.5
       },
       "commence": "2026-12-26T15:00:00Z",
-      "start": "Tomorrow 10:00 AM ET",
+      "start": "Today 10:00 AM ET",
       "market": "Total",
       "pick": "Over 2.5 goals",
       "odds": 114,
@@ -1238,7 +801,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 44.6% (-2.1 points against the best price). For reference only.",
-          "Market: DraftKings opened 2.5 (+105), now 2.5 (+115), moving against this side since the open.",
+          "Market: DraftKings opened 2.5 (+105), now 2.5 (+120), moving against this side since the open.",
           "Records: Sunderland 3-5-8 · Everton 4-6-6 · Hill Dickinson Stadium, Liverpool."
         ],
         "verdict": "The game data lines up behind this side at this price."
@@ -1292,13 +855,13 @@ window.PICKS_DATA = {
           "now": {
             "spread": -0.5,
             "spreadOdds": {
-              "home": -120,
-              "away": -115
+              "home": -115,
+              "away": -120
             },
             "total": 2.5,
             "totalOdds": {
-              "over": 115,
-              "under": -140
+              "over": 120,
+              "under": -150
             },
             "ml": {
               "home": -110,
@@ -1335,11 +898,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 2.5,
-          "odds": 115,
-          "fair": 0.44362292051756
+          "odds": 120,
+          "fair": 0.4310344827586207
         },
         "moved": "away",
-        "label": "DraftKings opened 2.5 (+105), now 2.5 (+115)"
+        "label": "DraftKings opened 2.5 (+105), now 2.5 (+120)"
       },
       "dkHistory": [
         {
@@ -1347,6 +910,12 @@ window.PICKS_DATA = {
           "line": 2.5,
           "odds": 115,
           "fair": 0.4436
+        },
+        {
+          "at": "2026-12-26T05:12:10.342Z",
+          "line": 2.5,
+          "odds": 120,
+          "fair": 0.431
         }
       ],
       "mkt": null,
@@ -1386,7 +955,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-25T22:00:00Z",
-      "start": "Today 5:00 PM ET",
+      "start": "Yesterday 5:00 PM ET",
       "market": "Moneyline",
       "pick": "Los Angeles Lakers ML",
       "odds": -115,

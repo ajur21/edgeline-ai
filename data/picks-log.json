@@ -99627,11 +99627,12 @@
   ],
   "proj": 10.6,
   "linesAt": "2026-12-25T14:08:06.096Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-12-25T14:08:40.339Z"
+  "status": "graded",
+  "actual": 4,
+  "result": "Loss",
+  "units": -1,
+  "lockedAt": "2026-12-25T14:08:40.339Z",
+  "gradedAt": "2026-12-26T05:12:10.342Z"
  },
  {
   "type": "prop",
@@ -99700,8 +99701,8 @@
   "type": "parlay",
   "id": "parlay-2026-12-25",
   "date": "2026-12-25",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-25T14:08:40.339Z",
   "book": "Caesars",
   "legs": [
@@ -99715,7 +99716,9 @@
   "decimal": 3.3212,
   "odds": 232,
   "fairProb": 0.3477,
-  "ev": 0.1547
+  "ev": 0.1547,
+  "gradedAt": "2026-12-26T05:12:10.342Z",
+  "result": "Loss"
  },
  {
   "type": "day",
@@ -99894,8 +99897,8 @@
      },
      "total": 3.5,
      "totalOdds": {
-      "over": 120,
-      "under": -150
+      "over": 115,
+      "under": -145
      },
      "ml": {
       "home": 500,
@@ -100807,12 +100810,12 @@
      },
      "total": 53.5,
      "totalOdds": {
-      "over": -120,
-      "under": 100
+      "over": -115,
+      "under": -104
      },
      "ml": {
-      "home": 338,
-      "away": -432
+      "home": 337,
+      "away": -431
      },
      "draw": null
     },
@@ -100847,6 +100850,12 @@
     "line": null,
     "odds": 338,
     "fair": 0.2195
+   },
+   {
+    "at": "2026-12-26T05:12:10.342Z",
+    "line": null,
+    "odds": 337,
+    "fair": 0.2199
    }
   ],
   "dk": {
@@ -100858,11 +100867,11 @@
    },
    "now": {
     "line": null,
-    "odds": 338,
-    "fair": 0.2194574615536928
+    "odds": 337,
+    "fair": 0.21992404130098947
    },
    "moved": "away",
-   "label": "DraftKings opened +105, now +338"
+   "label": "DraftKings opened +105, now +337"
   },
   "mkt": {
    "book": "Market consensus",
@@ -100895,7 +100904,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 23.0% (-0.1 points against the best price). For reference only.",
-    "Market: DraftKings opened +105, now +338, moving against this side since the open.",
+    "Market: DraftKings opened +105, now +337, moving against this side since the open.",
     "Market: The market (8 books) opened +257, now +331, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: Cincinnati Bengals 9-5 · Indianapolis Colts 4-10 · Lucas Oil Stadium, Indianapolis."
@@ -101107,13 +101116,13 @@
     "now": {
      "spread": -0.5,
      "spreadOdds": {
-      "home": -120,
-      "away": -115
+      "home": -115,
+      "away": -120
      },
      "total": 2.5,
      "totalOdds": {
-      "over": 115,
-      "under": -140
+      "over": 120,
+      "under": -150
      },
      "ml": {
       "home": -110,
@@ -101146,6 +101155,12 @@
     "line": 2.5,
     "odds": 115,
     "fair": 0.4436
+   },
+   {
+    "at": "2026-12-26T05:12:10.342Z",
+    "line": 2.5,
+    "odds": 120,
+    "fair": 0.431
    }
   ],
   "dk": {
@@ -101157,11 +101172,11 @@
    },
    "now": {
     "line": 2.5,
-    "odds": 115,
-    "fair": 0.44362292051756
+    "odds": 120,
+    "fair": 0.4310344827586207
    },
    "moved": "away",
-   "label": "DraftKings opened 2.5 (+105), now 2.5 (+115)"
+   "label": "DraftKings opened 2.5 (+105), now 2.5 (+120)"
   },
   "mkt": null,
   "breakdown": {
@@ -101177,7 +101192,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 44.6% (-2.1 points against the best price). For reference only.",
-    "Market: DraftKings opened 2.5 (+105), now 2.5 (+115), moving against this side since the open.",
+    "Market: DraftKings opened 2.5 (+105), now 2.5 (+120), moving against this side since the open.",
     "Records: Sunderland 3-5-8 · Everton 4-6-6 · Hill Dickinson Stadium, Liverpool."
    ],
    "verdict": "The game data lines up behind this side at this price."
