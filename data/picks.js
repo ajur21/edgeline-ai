@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-25T20:30:56.951Z",
-  "trackedAt": "2026-12-26T05:12:10.342Z",
+  "trackedAt": "2026-12-26T12:40:22.877Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -187,19 +187,19 @@ window.PICKS_DATA = {
           "now": {
             "spread": 1.5,
             "spreadOdds": {
-              "home": -165,
-              "away": 120
+              "home": -160,
+              "away": 115
             },
             "total": 3.5,
             "totalOdds": {
-              "over": 115,
-              "under": -145
+              "over": 105,
+              "under": -130
             },
             "ml": {
               "home": 500,
-              "away": -210
+              "away": -215
             },
-            "draw": 380
+            "draw": 390
           },
           "open": {
             "spread": 1.5,
@@ -231,7 +231,7 @@ window.PICKS_DATA = {
         "now": {
           "line": null,
           "odds": 500,
-          "fair": 0.1583652618135377
+          "fair": 0.1582346609257266
         },
         "moved": "away",
         "label": "DraftKings opened +475, now +500"
@@ -287,19 +287,19 @@ window.PICKS_DATA = {
       "odds": 333,
       "book": "BetMGM",
       "prices": {
-        "DraftKings": 319,
-        "FanDuel": 330,
+        "DraftKings": 341,
+        "FanDuel": 385,
         "BetOnline.ag": 316,
         "theScore Bet": 320,
         "BetRivers": 285,
-        "BetMGM": 333,
-        "Bovada": 315,
-        "Caesars": 290,
-        "Unibet": 285,
-        "ESPN BET": 320,
-        "PointsBet": 310
+        "BetMGM": 360,
+        "Bovada": 320,
+        "Caesars": 305,
+        "Unibet": 340,
+        "ESPN BET": 340,
+        "PointsBet": 350
       },
-      "pricesAt": "2026-12-25T20:30:56.951Z",
+      "pricesAt": "2026-12-26T12:40:22.877Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.3817,
@@ -364,7 +364,8 @@ window.PICKS_DATA = {
         "price": "Our probability is 38.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -4.3 for the home side). BetMGM offers +333, which implies only 23.1%. Its bar is 9.6 points: the model's own margin of error on this side, with 14 games behind the thinner team (±3.67 points on the margin). It clears it by 5.5. Not graded against other books' prices; for reference the market makes it 23.0%.",
         "support": [
           "Home edge +2.1 for Indianapolis Colts.",
-          "Cincinnati Bengals without Kyle Dugger (S), Cedric Johnson (DE), Swayze Bozeman (LB) and 1 more (+2.1)."
+          "Cincinnati Bengals without Kyle Dugger (S), Cedric Johnson (DE), Swayze Bozeman (LB) and 1 more (+2.1).",
+          "A better price is available now: +385 at FanDuel."
         ],
         "risks": [
           "Indianapolis Colts rate -2.4 and Cincinnati Bengals +1.2 points a game against their schedules (this season's results, last season carried over); EPA a play -0.06 and +0.05 net of defence (nflverse).",
@@ -375,8 +376,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 23.0% (-0.1 points against the best price). For reference only.",
-          "Market: DraftKings opened +105, now +337, moving against this side since the open.",
-          "Market: The market (8 books) opened +257, now +331, the consensus moving against this side since the open.",
+          "Market: DraftKings opened +105, now +341, moving against this side since the open.",
+          "Market: The market (8 books) opened +257, now +361, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: Cincinnati Bengals 9-5 · Indianapolis Colts 4-10 · Lucas Oil Stadium, Indianapolis."
         ],
@@ -584,10 +585,10 @@ window.PICKS_DATA = {
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": 8.5,
+            "spread": 9.5,
             "spreadOdds": {
-              "home": -110,
-              "away": -109
+              "home": -112,
+              "away": -107
             },
             "total": 53.5,
             "totalOdds": {
@@ -595,8 +596,8 @@ window.PICKS_DATA = {
               "under": -104
             },
             "ml": {
-              "home": 337,
-              "away": -431
+              "home": 341,
+              "away": -436
             },
             "draw": null
           },
@@ -629,11 +630,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 337,
-          "fair": 0.21992404130098947
+          "odds": 341,
+          "fair": 0.21799606305617467
         },
         "moved": "away",
-        "label": "DraftKings opened +105, now +337"
+        "label": "DraftKings opened +105, now +341"
       },
       "dkHistory": [
         {
@@ -653,6 +654,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 337,
           "fair": 0.2199
+        },
+        {
+          "at": "2026-12-26T12:40:22.877Z",
+          "line": null,
+          "odds": 341,
+          "fair": 0.218
         }
       ],
       "mkt": {
@@ -664,27 +671,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 331
+          "odds": 361
         },
         "moved": "away",
-        "label": "The market (8 books) opened +257, now +331"
+        "label": "The market (8 books) opened +257, now +361"
       },
       "sgo": {
-        "at": "2026-12-25T20:30:56.951Z",
+        "at": "2026-12-26T12:40:22.877Z",
         "n": 8,
         "best": {
-          "book": "BetMGM",
-          "odds": 333
+          "book": "FanDuel",
+          "odds": 385
         },
-        "fair": 0.2322,
-        "vendorFair": 0.232,
+        "fair": 0.2171,
+        "vendorFair": 0.2169,
         "open": {
           "line": null,
           "odds": 257
         },
         "now": {
           "line": null,
-          "odds": 331
+          "odds": 361
         }
       },
       "sgoHistory": [
@@ -695,6 +702,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 331,
           "best": 333,
+          "n": 8
+        },
+        {
+          "at": "2026-12-26T12:40:22.877Z",
+          "fair": 0.2171,
+          "vendorFair": 0.2169,
+          "line": null,
+          "odds": 361,
+          "best": 385,
           "n": 8
         }
       ],
@@ -801,7 +817,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 44.6% (-2.1 points against the best price). For reference only.",
-          "Market: DraftKings opened 2.5 (+105), now 2.5 (+120), moving against this side since the open.",
+          "Market: DraftKings opened 2.5 (+105), now 2.5 (+110), moving against this side since the open.",
           "Records: Sunderland 3-5-8 · Everton 4-6-6 · Hill Dickinson Stadium, Liverpool."
         ],
         "verdict": "The game data lines up behind this side at this price."
@@ -855,19 +871,19 @@ window.PICKS_DATA = {
           "now": {
             "spread": -0.5,
             "spreadOdds": {
-              "home": -115,
-              "away": -120
+              "home": -120,
+              "away": -115
             },
             "total": 2.5,
             "totalOdds": {
-              "over": 120,
-              "under": -150
+              "over": 110,
+              "under": -135
             },
             "ml": {
               "home": -110,
               "away": 330
             },
-            "draw": 240
+            "draw": 245
           },
           "open": {
             "spread": -0.5,
@@ -898,11 +914,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 2.5,
-          "odds": 120,
-          "fair": 0.4310344827586207
+          "odds": 110,
+          "fair": 0.4532304725168756
         },
         "moved": "away",
-        "label": "DraftKings opened 2.5 (+105), now 2.5 (+120)"
+        "label": "DraftKings opened 2.5 (+105), now 2.5 (+110)"
       },
       "dkHistory": [
         {
@@ -916,6 +932,12 @@ window.PICKS_DATA = {
           "line": 2.5,
           "odds": 120,
           "fair": 0.431
+        },
+        {
+          "at": "2026-12-26T12:40:22.877Z",
+          "line": 2.5,
+          "odds": 110,
+          "fair": 0.4532
         }
       ],
       "mkt": null,
