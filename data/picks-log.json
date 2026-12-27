@@ -102454,10 +102454,12 @@
   "book": "BetRivers",
   "prices": {
    "DraftKings": 195,
-   "FanDuel": 210,
-   "BetMGM": 200,
+   "FanDuel": 184,
+   "BetMGM": 190,
    "BetRivers": 215,
-   "Caesars": 200
+   "Caesars": 195,
+   "Bovada": 200,
+   "ESPN BET": 180
   },
   "books": 4,
   "anchor": null,
@@ -102642,8 +102644,8 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": 110,
-      "under": -130
+      "over": 102,
+      "under": -122
      },
      "ml": {
       "home": -130,
@@ -102695,17 +102697,17 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 4,
+   "n": 6,
    "open": {
     "line": 0,
     "odds": -114
    },
    "now": {
     "line": 0,
-    "odds": -113
+    "odds": -119
    },
-   "moved": "away",
-   "label": "The market (4 books) opened 0 (-114), now 0 (-113)"
+   "moved": "toward",
+   "label": "The market (6 books) opened 0 (-114), now 0 (-119)"
   },
   "breakdown": {
    "tier": "Lean",
@@ -102726,7 +102728,7 @@
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 31.3% (-0.4 points against the best price). For reference only.",
     "Market: DraftKings opened -1.5 (+180), now -1.5 (+195), moving against this side since the open.",
-    "Market: The market (4 books) opened 0 (-114), now 0 (-113), the consensus moving against this side since the open.",
+    "Market: The market (6 books) opened 0 (-114), now 0 (-119), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Blues Joel Hofer · Rangers Joonas Korpisalo.",
     "Records: New York Rangers 19-16-3 · St Louis Blues 21-14-4 · Enterprise Center, St. Louis."
@@ -102737,24 +102739,26 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "zq1CPTDp5WIAEyxGAjfA",
-   "at": "2026-12-26T20:31:03.711Z",
+   "at": "2026-12-27T11:41:40.716Z",
    "books": {
     "DraftKings": 195,
-    "FanDuel": 210,
-    "Caesars": 200,
-    "BetMGM": 200
+    "FanDuel": 184,
+    "Caesars": 195,
+    "BetMGM": 190,
+    "Bovada": 200,
+    "ESPN BET": 180
    },
-   "n": 4,
+   "n": 6,
    "best": {
-    "book": "FanDuel",
-    "odds": 210
+    "book": "Bovada",
+    "odds": 200
    },
-   "fair": 0.3172,
-   "fairBooks": 4,
+   "fair": 0.329,
+   "fairBooks": 6,
    "vendor": {
     "line": 0,
-    "odds": -113,
-    "fair": 0.5305,
+    "odds": -119,
+    "fair": 0.5434,
     "sameLine": false
    },
    "open": {
@@ -102763,12 +102767,12 @@
    },
    "now": {
     "line": 0,
-    "odds": -113
+    "odds": -119
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-26T20:31:03.711Z",
+  "pricesAt": "2026-12-27T11:41:40.716Z",
   "sgoHistory": [
    {
     "at": "2026-12-26T20:31:03.711Z",
@@ -102778,6 +102782,15 @@
     "odds": -113,
     "best": 210,
     "n": 4
+   },
+   {
+    "at": "2026-12-27T11:41:40.716Z",
+    "fair": 0.329,
+    "vendorFair": 0.5434,
+    "line": 0,
+    "odds": -119,
+    "best": 200,
+    "n": 6
    }
   ]
  },
