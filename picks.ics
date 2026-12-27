@@ -2646,8 +2646,72 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:8fd00347b6-h2h-Arizona-Cardinals@edgeline
+DTSTAMP:20261227T140701Z
+DTSTART:20261227T180000Z
+DTEND:20261227T210000Z
+SUMMARY:Arizona Cardinals ML +277 at DraftKings · Low
+DESCRIPTION:NFL · Arizona Cardinals @ New Orleans Saints · Sun Dec 27\, 1
+ :00 PM ET\nMoneyline: Arizona Cardinals ML at +277 (DraftKings). Our proba
+ bility 37.3% from game data\, the price implies 26.5%\, edge +10.8 pts\, E
+ V +40.7% per unit. Confidence: Lean.\nOur probability is 37.3%\, from the 
+ game data: this season's results and margins\, recent form\, rest\, the in
+ jury report and home edge (projected margin +4.7 for the home side). Draft
+ Kings offers +277\, which implies only 26.5%. Its bar is 9.6 points: the m
+ odel's own margin of error on this side\, with 14 games behind the thinner
+  team (±3.69 points on the margin). It clears it by 1.2. Not graded again
+ st other books' prices\; for reference the market makes it 26.0%.\nWhat su
+ pports it:\n- Spencer Rattler starts for New Orleans Saints: -0.12 EPA a d
+ ropback against -0.06 behind their numbers (-1.8 points).\n- New Orleans S
+ aints without Martin Emerson Jr. (CB)\, Anfernee Jennings (LB)\, Barion Br
+ own (WR) (-1.1).\nWhat could go wrong:\n- New Orleans Saints rate -3.5 and
+  Arizona Cardinals -6.2 points a game against their schedules (this season
+ 's results\, last season carried over)\; EPA a play -0.04 and -0.08 net of
+  defence (nflverse).\n- Home edge +2.1 for New Orleans Saints.\n- Arizona 
+ Cardinals without Karson Sharar (LB)\, Jayden Williams (OT)\, L.J. Collier
+  (DE) and 2 more (+2.5).\n- Projected margin -4.7 for Arizona Cardinals.\n
+ Verdict: More working against this one than for it\; size down.\nPrices: D
+ raftKings +277\, FanDuel +275\, BetMGM +270\, theScore Bet +270\, ESPN BET
+  +270 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pi
+ cks.html#8fd00347b6-h2h-Arizona-Cardinals
+LOCATION:Caesars Superdome\, New Orleans
+URL:https://ajur21.github.io/edgeline-ai/picks.html#8fd00347b6-h2h-Arizona-
+ Cardinals
+CATEGORIES:NFL
+LAST-MODIFIED:20261227T140701Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arizona Cardinals ML +277 at DraftKings · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-27@edgeline
+DTSTAMP:20261227T140701Z
+DTSTART:20261227T180000Z
+DTEND:20261228T041000Z
+SUMMARY:Parlay lean of the day: 2 legs +189 at BetMGM
+DESCRIPTION:All legs priced at BetMGM. Fair 40.6%\, implied 34.6%\, EV +17.
+ 4% per unit.\n- NHL: Anaheim Ducks +1.5 -165 · Colorado Avalanche @ Anahe
+ im Ducks\n- NFL: Zachariah Branch under 3.5 receptions -125 · Tampa Bay B
+ uccaneers @ Atlanta Falcons\n\nEvery parlay: https://ajur21.github.io/edge
+ line-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261227T140701Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +189 at BetMGM
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:355849e1e3-spreads-St-Louis-Blues@edgeline
-DTSTAMP:20261227T114140Z
+DTSTAMP:20261227T140701Z
 DTSTART:20261227T221000Z
 DTEND:20261228T011000Z
 SUMMARY:St Louis Blues -1.5 +215 at BetRivers · Low
@@ -2669,14 +2733,14 @@ DESCRIPTION:NHL · New York Rangers @ St Louis Blues · Sun Dec 27\, 5:10 P
  ut Eeli Tolvanen (RW)\, Alberts Smits (D) (+0.1).\n- Projected margin +0.7
   for St Louis Blues against -1.5.\nWhat could go wrong:\n- New York Ranger
  s are rested (5 days).\nVerdict: The game data lines up behind this side a
- t this price.\nPrices: BetRivers +215\, Bovada +200\, DraftKings +195\, Ca
- esars +195\, BetMGM +190 and 2 more.\nFull breakdown: https://ajur21.githu
+ t this price.\nPrices: BetRivers +215\, DraftKings +195\, Caesars +195\, B
+ etMGM +190\, Bovada +190 and 2 more.\nFull breakdown: https://ajur21.githu
  b.io/edgeline-ai/picks.html#355849e1e3-spreads-St-Louis-Blues
 LOCATION:Enterprise Center\, St. Louis
 URL:https://ajur21.github.io/edgeline-ai/picks.html#355849e1e3-spreads-St-L
  ouis-Blues
 CATEGORIES:NHL
-LAST-MODIFIED:20261227T114140Z
+LAST-MODIFIED:20261227T140701Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2687,7 +2751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb2c078327-totals-Over@edgeline
-DTSTAMP:20261226T203103Z
+DTSTAMP:20261227T140701Z
 DTSTART:20261228T001000Z
 DTEND:20261228T031000Z
 SUMMARY:Over 5.5 -110 at BetOnline.ag · Low
@@ -2701,17 +2765,20 @@ DESCRIPTION:NHL · Dallas Stars @ Montréal Canadiens · Sun Dec 27\, 7:10
   error here is smaller). It clears it by 0.8. Not graded against other boo
  ks' prices\; for reference the market makes it 50.7%.\nWhat supports it:\n
  - Combined scoring 5.9 a game in Montréal Canadiens's games\, 5.8 in Dall
- as Stars's (league average 6.4).\n- Projected total 6.2 against 5.5.\nWhat
-  could go wrong:\n- Scorers out: Ivan Demidov (RW)\, undisclosed\; Kaiden 
- Guhle (D)\, upper body\; Tyler Seguin (C)\, lower body and 4 more. Fewer h
- ealthy scorers leans under.\nVerdict: The game data lines up behind this s
- ide at this price.\nPrices: BetOnline.ag -110\, FanDuel -110\, Unibet -112
- \, BetRivers -113\, BetMGM -115 and 2 more.\nFull breakdown: https://ajur2
- 1.github.io/edgeline-ai/picks.html#bb2c078327-totals-Over
+ as Stars's (league average 6.4).\n- Projected total 6.2 against 5.5.\n- A 
+ better price is now available: +105 at Bovada.\n- A better price is availa
+ ble now: +105 at Caesars.\nWhat could go wrong:\n- Scorers out: Ivan Demid
+ ov (RW)\, undisclosed\; Kaiden Guhle (D)\, upper body\; Tyler Seguin (C)\,
+  lower body and 4 more. Fewer healthy scorers leans under.\n- Montréal Ca
+ nadiens on a back-to-back\; tired legs lean under.\nVerdict: The game data
+  lines up behind this side at this price.\nPrices: Caesars +105\, Bovada +
+ 105\, ESPN BET +105\, DraftKings +102\, FanDuel +102 and 5 more.\nFull bre
+ akdown: https://ajur21.github.io/edgeline-ai/picks.html#bb2c078327-totals-
+ Over
 LOCATION:Bell Centre\, Montreal
 URL:https://ajur21.github.io/edgeline-ai/picks.html#bb2c078327-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261226T203103Z
+LAST-MODIFIED:20261227T140701Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2721,8 +2788,44 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:183d00f3b9-totals-Under@edgeline
+DTSTAMP:20261227T140701Z
+DTSTART:20261228T001000Z
+DTEND:20261228T031000Z
+SUMMARY:Under 6.5 +113 at BetOnline.ag · Low
+DESCRIPTION:NHL · Boston Bruins @ New Jersey Devils · Sun Dec 27\, 7:10 P
+ M ET\nTotal: Under 6.5 at +113 (BetOnline.ag). Our probability 50.6% from 
+ game data\, the price implies 46.9%\, edge +3.6 pts\, EV +7.7% per unit. C
+ onfidence: Lean.\nOur probability at 6.5 is 50.6%\, from the game data: th
+ is season's results and margins\, recent form\, rest\, the injury report a
+ nd home edge (projected total 6.4). BetOnline.ag offers +113\, which impli
+ es only 46.9%. Its bar is 3.0 points (the floor: the model's own margin of
+  error here is smaller). It clears it by 0.6. Not graded against other boo
+ ks' prices\; for reference the market makes it 46.6%.\nWhat supports it:\n
+ - Combined scoring 6.8 a game in New Jersey Devils's games\, 6.6 in Boston
+  Bruins's (league average 6.3).\n- Projected total 6.4 against 6.5.\n- Sco
+ rers out: Cody Glass (C)\, upper body\; Brett Pesce (D)\, neck\; Johnathan
+  Kovacevic (D)\, ankle and 5 more. Fewer healthy scorers leans under.\n- N
+ ew Jersey Devils and Boston Bruins on a back-to-back\; tired legs lean und
+ er.\nVerdict: The game data lines up behind this side at this price.\nPric
+ es: BetOnline.ag +113\, theScore Bet +110\, ESPN BET +110\, Bovada +107\, 
+ FanDuel +106 and 6 more.\nFull breakdown: https://ajur21.github.io/edgelin
+ e-ai/picks.html#183d00f3b9-totals-Under
+LOCATION:Prudential Center\, Newark
+URL:https://ajur21.github.io/edgeline-ai/picks.html#183d00f3b9-totals-Under
+CATEGORIES:NHL
+LAST-MODIFIED:20261227T140701Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 6.5 +113 at BetOnline.ag · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:903eac20c9-spreads-Anaheim-Ducks@edgeline
-DTSTAMP:20261226T203103Z
+DTSTAMP:20261227T140701Z
 DTSTART:20261228T011000Z
 DTEND:20261228T041000Z
 SUMMARY:Anaheim Ducks +1.5 -150 at BetMGM · Medium
@@ -2745,15 +2848,15 @@ DESCRIPTION:NHL · Colorado Avalanche @ Anaheim Ducks · Sun Dec 27\, 8:10
  d +1.2 a game.\n- Colorado Avalanche are rested (7 days).\n- Anaheim Ducks
   without Troy Terry (RW)\, Jeff Malott (LW)\, Tim Washe (C) (-0.2).\n- Pro
  jected margin -0.2 for Anaheim Ducks against +1.5.\nVerdict: The game data
-  lines up behind this side at this price.\nPrices: BetMGM -150\, FanDuel -
- 154\, DraftKings -155\, BetRivers -157\, Caesars -157.\nFull breakdown: ht
- tps://ajur21.github.io/edgeline-ai/picks.html#903eac20c9-spreads-Anaheim-D
- ucks
+  lines up behind this side at this price.\nPrices: ESPN BET -155\, BetRive
+ rs -157\, DraftKings -162\, Caesars -162\, FanDuel -164 and 2 more.\nFull 
+ breakdown: https://ajur21.github.io/edgeline-ai/picks.html#903eac20c9-spre
+ ads-Anaheim-Ducks
 LOCATION:Honda Center\, Anaheim
 URL:https://ajur21.github.io/edgeline-ai/picks.html#903eac20c9-spreads-Anah
  eim-Ducks
 CATEGORIES:NHL
-LAST-MODIFIED:20261226T203103Z
+LAST-MODIFIED:20261227T140701Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
