@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-26T20:31:03.711Z",
-  "trackedAt": "2026-12-26T23:28:56.926Z",
+  "trackedAt": "2026-12-27T04:58:21.357Z",
   "playOfDay": {
     "kind": "prop",
     "id": "prop-NFL-401873145-3116389-car-under-14.5",
@@ -57,11 +57,11 @@ window.PICKS_DATA = {
       "Stayed under 14.5 in 10 of the last 10",
       "Projects 7.5 (7.7 carries a game, -3% on the road; season 6.3)"
     ],
-    "status": "pending",
+    "status": "graded",
     "started": true,
-    "result": null,
-    "units": null,
-    "actual": null,
+    "result": "Loss",
+    "units": -1,
+    "actual": 20,
     "voidReason": null,
     "score": null,
     "loggedAt": "2026-12-26T20:34:15.934Z",
@@ -75,9 +75,9 @@ window.PICKS_DATA = {
     "decimal": 3.5659,
     "fairProb": 0.3367,
     "ev": 0.2006,
-    "status": "pending",
-    "result": null,
-    "units": null,
+    "status": "graded",
+    "result": "Loss",
+    "units": -1,
     "lockedAt": "2026-12-26T14:08:57.304Z",
     "legs": [
       {
@@ -88,8 +88,8 @@ window.PICKS_DATA = {
         "sport": "NFL",
         "price": -105,
         "commence": "2026-12-27T01:00:00.000Z",
-        "started": false,
-        "result": null,
+        "started": true,
+        "result": "Loss",
         "void": false,
         "league": "NFL",
         "sportKey": "americanfootball_nfl",
@@ -111,7 +111,7 @@ window.PICKS_DATA = {
         "side": "over",
         "line": 0.5,
         "modelProb": 0.5973,
-        "actual": null
+        "actual": 0
       },
       {
         "id": "prop-NFL-401873145-4429684-rec-under-2.5",
@@ -122,7 +122,7 @@ window.PICKS_DATA = {
         "price": -121,
         "commence": "2026-12-26T21:30:00.000Z",
         "started": true,
-        "result": null,
+        "result": "Loss",
         "void": false,
         "league": "NFL",
         "sportKey": "americanfootball_nfl",
@@ -144,7 +144,7 @@ window.PICKS_DATA = {
         "side": "under",
         "line": 2.5,
         "modelProb": 0.5637,
-        "actual": null
+        "actual": 5
       }
     ]
   },
@@ -595,7 +595,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 57.9% (-2.1 points against the best price). For reference only.",
-          "Market: DraftKings opened +1.5 (-192), now +1.5 (-155), moving against this side since the open.",
+          "Market: DraftKings opened +1.5 (-192), now +1.5 (-162), moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Ducks Ville Husso · Avalanche Scott Wedgewood.",
           "Records: Colorado Avalanche 22-9-5 · Anaheim Ducks 18-18-3 · Honda Center, Anaheim."
@@ -733,8 +733,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": 1.5,
             "spreadOdds": {
-              "home": -155,
-              "away": 130
+              "home": -162,
+              "away": 136
             },
             "total": 6.5,
             "totalOdds": {
@@ -776,11 +776,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -155,
-          "fair": 0.5829926410466066
+          "odds": -162,
+          "fair": 0.593369754159424
         },
         "moved": "away",
-        "label": "DraftKings opened +1.5 (-192), now +1.5 (-155)"
+        "label": "DraftKings opened +1.5 (-192), now +1.5 (-162)"
       },
       "dkHistory": [
         {
@@ -788,6 +788,12 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": -155,
           "fair": 0.583
+        },
+        {
+          "at": "2026-12-27T04:58:21.357Z",
+          "line": 1.5,
+          "odds": -162,
+          "fair": 0.5934
         }
       ],
       "mkt": {
@@ -939,7 +945,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 50.7% (-1.7 points against the best price). For reference only.",
-          "Market: DraftKings opened 5.5 (-125), now 5.5 (-118), moving against this side since the open.",
+          "Market: DraftKings opened 5.5 (-125), now 5.5 (+102), moving against this side since the open.",
           "Market: The market (5 books) opened 5.5 (-108), now 6 (+129), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Canadiens Jacob Fowler · Stars Jake Oettinger.",
@@ -1078,17 +1084,17 @@ window.PICKS_DATA = {
           "now": {
             "spread": 1.5,
             "spreadOdds": {
-              "home": -245,
-              "away": 200
+              "home": -278,
+              "away": 225
             },
             "total": 5.5,
             "totalOdds": {
-              "over": -118,
-              "under": -102
+              "over": 102,
+              "under": -122
             },
             "ml": {
-              "home": -115,
-              "away": -105
+              "home": -105,
+              "away": -115
             },
             "draw": null
           },
@@ -1121,11 +1127,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 5.5,
-          "odds": -118,
-          "fair": 0.5173641257162701
+          "odds": 102,
+          "fair": 0.4739134147382802
         },
         "moved": "away",
-        "label": "DraftKings opened 5.5 (-125), now 5.5 (-118)"
+        "label": "DraftKings opened 5.5 (-125), now 5.5 (+102)"
       },
       "dkHistory": [
         {
@@ -1133,6 +1139,12 @@ window.PICKS_DATA = {
           "line": 5.5,
           "odds": -118,
           "fair": 0.5174
+        },
+        {
+          "at": "2026-12-27T04:58:21.357Z",
+          "line": 5.5,
+          "odds": 102,
+          "fair": 0.4739
         }
       ],
       "mkt": {
@@ -2274,11 +2286,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 23,
+        "away": 41
+      },
       "loggedAt": "2026-12-25T20:30:56.951Z",
       "valueTo": 251,
       "bar": 0.096,
@@ -2648,11 +2663,14 @@ window.PICKS_DATA = {
           "n": 3
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 2.15,
+      "score": {
+        "home": 4,
+        "away": 1
+      },
       "loggedAt": "2026-12-26T14:06:46.574Z",
       "valueTo": 212,
       "bar": 0.0576,

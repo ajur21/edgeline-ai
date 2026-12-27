@@ -2592,120 +2592,79 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-26@edgeline
-DTSTAMP:20261226T232856Z
+DTSTAMP:20261227T045821Z
 DTSTART:20261226T213000Z
 DTEND:20261227T040000Z
-SUMMARY:Parlay lean of the day: 2 legs +257 at DraftKings
+SUMMARY:Parlay lean of the day: 2 legs +257 at DraftKings · Lost -1.00u
 DESCRIPTION:All legs priced at DraftKings. Fair 33.7%\, implied 28.0%\, EV 
  +20.1% per unit.\n- NFL: Ben Yurosek over 0.5 receiving yards -105 · Wash
  ington Commanders @ Minnesota Vikings\n- NFL: Anthony Gould under 2.5 rece
- ptions -121 · Cincinnati Bengals @ Indianapolis Colts\n\nEvery parlay: ht
- tps://ajur21.github.io/edgeline-ai/picks.html#parlays
+ ptions -121 · Cincinnati Bengals @ Indianapolis Colts\nResult: Lost -1.00
+ u\nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261226T232856Z
+LAST-MODIFIED:20261227T045821Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +257 at DraftKings
+DESCRIPTION:Parlay lean of the day: 2 legs +257 at DraftKings · Lost -1.00
+ u
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prop-NFL-401873145-3116389-car-under-14.5@edgeline
-DTSTAMP:20261226T203415Z
+DTSTAMP:20261227T045821Z
 DTSTART:20261226T213000Z
 DTEND:20261227T003000Z
 SUMMARY:Lean of the day: Samaje Perine under 14.5 carries -119 at DraftKing
- s · in play
+ s · Lost -1.00u
 DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\, 
  4:30 PM ET\nPlayer prop: Samaje Perine under 14.5 carries at -119 (DraftKi
  ngs). Our chance 61.1% (the model's own 83.6%\, cut to the 33% of an edge 
  that graded props have borne out)\, the price implies 54.3%\, EV +12.4% pe
- r unit. Grade: High.\n- Stayed under 14.5 in 10 of the last 10\n- Projects
-  7.5 (7.7 carries a game\, -3% on the road\; season 6.3)\nEvery prop\, ran
- ked: https://ajur21.github.io/edgeline-ai/props.html
-URL:https://ajur21.github.io/edgeline-ai/index.html#plays
+ r unit. Grade: High.\nLost -1.00u: finished on 20 carries\, graded on the 
+ box score.\nRecord and every graded lean: https://ajur21.github.io/edgelin
+ e-ai/performance.html
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL,Prop
-LAST-MODIFIED:20261226T203415Z
+LAST-MODIFIED:20261227T045821Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ca8982dccb-h2h-Indianapolis-Colts@edgeline
-DTSTAMP:20261226T203103Z
+DTSTAMP:20261227T045821Z
 DTSTART:20261226T213000Z
 DTEND:20261227T003000Z
-SUMMARY:Indianapolis Colts ML +333 at BetMGM · in play
+SUMMARY:Indianapolis Colts ML +333 at BetMGM · Lost -1.00u
 DESCRIPTION:NFL · Cincinnati Bengals @ Indianapolis Colts · Sat Dec 26\, 
- 4:30 PM ET\nMoneyline: Indianapolis Colts ML at +333 (BetMGM). Our probabi
- lity 38.2% from game data\, the price implies 23.1%\, edge +15.1 pts\, EV 
- +65.3% per unit. Confidence: High.\nOur probability is 38.2%\, from the ga
- me data: this season's results and margins\, recent form\, rest\, the inju
- ry report and home edge (projected margin -4.3 for the home side). BetMGM 
- offers +333\, which implies only 23.1%. Its bar is 9.6 points: the model's
-  own margin of error on this side\, with 14 games behind the thinner team 
- (±3.67 points on the margin). It clears it by 5.5. Not graded against oth
- er books' prices\; for reference the market makes it 23.0%.\nWhat supports
-  it:\n- Home edge +2.1 for Indianapolis Colts.\n- Cincinnati Bengals witho
- ut Kyle Dugger (S)\, Cedric Johnson (DE)\, Swayze Bozeman (LB) and 1 more 
- (+2.1).\n- A better price is now available: +410 at FanDuel.\n- A better p
- rice is available now: +410 at FanDuel.\nWhat could go wrong:\n- Indianapo
- lis Colts rate -2.4 and Cincinnati Bengals +1.2 points a game against thei
- r schedules (this season's results\, last season carried over)\; EPA a pla
- y -0.06 and +0.05 net of defence (nflverse).\n- Anthony Richardson starts 
- for Indianapolis Colts: -0.09 EPA a dropback against -0.06 behind their nu
- mbers (-0.8 points).\n- Joe Burrow starts for Cincinnati Bengals: +0.1 EPA
-  a dropback against +0.06 behind their numbers (+1.2 points).\n- Indianapo
- lis Colts without Justin Walley (CB)\, Akeem Davis-Gaither (LB)\, CJ Allen
-  (LB) and 2 more (-1.8).\n- Projected margin -4.3 for Indianapolis Colts.\
- nVerdict: More working against this one than for it\; size down.\nPrices: 
- FanDuel +410\, BetMGM +400\, ESPN BET +380\, PointsBet +375\, DraftKings +
- 364 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pick
- s.html#ca8982dccb-h2h-Indianapolis-Colts
+ 4:30 PM ET\nMoneyline: Indianapolis Colts ML at +333 (BetMGM). Lost -1.00u
+ .\nFinal: 41-23\nClosing line value: -0.9 pts (closed +333\, DraftKings cl
+ ose (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgel
+ ine-ai/performance.html
 LOCATION:Lucas Oil Stadium\, Indianapolis
-URL:https://ajur21.github.io/edgeline-ai/picks.html#ca8982dccb-h2h-Indianap
- olis-Colts
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL
-LAST-MODIFIED:20261226T203103Z
+LAST-MODIFIED:20261227T045821Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a8e5bf71e7-spreads-Florida-Panthers@edgeline
-DTSTAMP:20261226T203103Z
+DTSTAMP:20261227T045821Z
 DTSTART:20261226T230000Z
 DTEND:20261227T020000Z
-SUMMARY:Florida Panthers -1.5 +215 at Bovada · in play
+SUMMARY:Florida Panthers -1.5 +215 at Bovada · Won +2.15u
 DESCRIPTION:NHL · Tampa Bay Lightning @ Florida Panthers · Sat Dec 26\, 6
- :00 PM ET\nPuck line: Florida Panthers -1.5 at +215 (Bovada). Our probabil
- ity 37.9% from game data\, the price implies 31.7%\, edge +6.1 pts\, EV +1
- 9.2% per unit. Confidence: Lean.\nOur probability at -1.5 is 37.9%\, from 
- the game data: this season's results and margins\, recent form\, rest\, th
- e injury report and home edge (projected margin +0.6 for the home side). B
- ovada offers +215\, which implies only 31.7%. Its bar is 5.8 points: the m
- odel's own margin of error on this side\, with 37 games behind the thinner
-  team (±0.39 goals on the margin). It clears it by 0.3. Not graded agains
- t other books' prices\; for reference the market makes it 30.7%.\nWhat sup
- ports it:\n- Florida Panthers rate +0.1 a game over 37 (21-16)\, Tampa Bay
-  Lightning +0.1 over 37 (20-17)\; last season -0.3 and +0.7 a game.\n- Tam
- pa Bay Lightning trending: last five -0.6 vs +0.1 on the season.\n- Home e
- dge +0.2 for Florida Panthers.\n- Florida Panthers are rested (5 days).\n-
-  Tampa Bay Lightning without Brandon Hagel (LW)\, Yanni Gourde (C)\, Emil 
- Lilleberg (D) and 2 more (+0.3).\n- Projected margin +0.6 for Florida Pant
- hers against -1.5.\n- A better price is now available: +222 at BetOnline.a
- g.\n- A better price is available now: +220 at DraftKings.\nWhat could go 
- wrong:\n- Tampa Bay Lightning are rested (4 days).\nVerdict: The game data
-  lines up behind this side at this price.\nPrices: DraftKings +220\, Bovad
- a +220\, Caesars +215\, ESPN BET +215\, FanDuel +210 and 4 more.\nFull bre
- akdown: https://ajur21.github.io/edgeline-ai/picks.html#a8e5bf71e7-spreads
- -Florida-Panthers
+ :00 PM ET\nPuck line: Florida Panthers -1.5 at +215 (Bovada). Won +2.15u.\
+ nFinal: 1-4\nThe line moved away the lean before close.\nRecord and every 
+ graded lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Amerant Bank Arena\, Sunrise
-URL:https://ajur21.github.io/edgeline-ai/picks.html#a8e5bf71e7-spreads-Flor
- ida-Panthers
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261226T203103Z
+LAST-MODIFIED:20261227T045821Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

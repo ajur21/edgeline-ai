@@ -5,14 +5,14 @@ window.PERF_DATA = {
   "asOf": "2026-12-26",
   "windowDays": 30,
   "record": {
-    "wins": 71,
-    "losses": 63,
+    "wins": 72,
+    "losses": 64,
     "pushes": 2
   },
-  "units": 22.19,
-  "roi": 16.3,
-  "avgEdge": 8.8,
-  "graded": 136,
+  "units": 23.34,
+  "roi": 16.9,
+  "avgEdge": 8.9,
+  "graded": 138,
   "daily": [
     {
       "date": "2026-11-26",
@@ -136,19 +136,19 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-26",
-      "units": 22.19
+      "units": 23.34
     }
   ],
   "bySport": [
     {
       "sport": "NFL",
-      "units": -6.06,
-      "record": "3-10"
+      "units": -7.06,
+      "record": "3-11"
     },
     {
       "sport": "NHL",
-      "units": 14.84,
-      "record": "42-31"
+      "units": 16.99,
+      "record": "43-31"
     },
     {
       "sport": "Soccer",
@@ -162,6 +162,36 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-26",
+      "sport": "NHL",
+      "event": "Tampa Bay Lightning @ Florida Panthers",
+      "pick": "Florida Panthers -1.5",
+      "odds": 215,
+      "result": "Win",
+      "units": 2.15,
+      "clv": null,
+      "closeOdds": -265,
+      "closeLine": 1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "NFL",
+      "event": "Cincinnati Bengals @ Indianapolis Colts",
+      "pick": "Indianapolis Colts ML",
+      "odds": 333,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0089,
+      "closeOdds": 333,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-26",
       "sport": "Soccer",
@@ -308,36 +338,6 @@ window.PERF_DATA = {
       "clv": -0.0235,
       "closeOdds": 110,
       "closeLine": 6.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-21",
-      "sport": "NBA",
-      "event": "Milwaukee Bucks @ San Antonio Spurs",
-      "pick": "San Antonio Spurs ML",
-      "odds": -467,
-      "result": "Win",
-      "units": 0.21,
-      "clv": -0.0006,
-      "closeOdds": -597,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-21",
-      "sport": "NHL",
-      "event": "St Louis Blues @ Florida Panthers",
-      "pick": "St Louis Blues +1.5",
-      "odds": -125,
-      "result": "Win",
-      "units": 0.8,
-      "clv": -0.0129,
-      "closeOdds": -130,
-      "closeLine": 1.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -689,20 +689,30 @@ window.PERF_DATA = {
     },
     {
       "date": "2026-12-26",
-      "units": -2,
-      "wins": 0,
-      "losses": 2,
+      "units": -0.85,
+      "wins": 1,
+      "losses": 3,
       "pushes": 0
     }
   ],
   "potd": {
     "wins": 16,
-    "losses": 12,
+    "losses": 13,
     "pushes": 0,
-    "units": -1.55,
-    "n": 28,
-    "props": 9,
+    "units": -2.55,
+    "n": 29,
+    "props": 10,
     "recent": [
+      {
+        "date": "2026-12-26",
+        "kind": "prop",
+        "sport": "NFL",
+        "event": "Cincinnati Bengals @ Indianapolis Colts",
+        "pick": "Samaje Perine under 14.5 carries",
+        "odds": -119,
+        "result": "Loss",
+        "units": -1
+      },
       {
         "date": "2026-12-25",
         "kind": "lean",
@@ -792,46 +802,36 @@ window.PERF_DATA = {
         "odds": -130,
         "result": "Win",
         "units": 0.77
-      },
-      {
-        "date": "2026-12-16",
-        "kind": "lean",
-        "sport": "NBA",
-        "event": "Milwaukee Bucks @ Houston Rockets",
-        "pick": "Houston Rockets ML",
-        "odds": -920,
-        "result": "Win",
-        "units": 0.11
       }
     ]
   },
   "parlays": {
     "wins": 9,
-    "losses": 17,
+    "losses": 18,
     "pushes": 0,
-    "units": 4.38,
-    "n": 26
+    "units": 3.38,
+    "n": 27
   },
   "clv": {
-    "n": 117,
+    "n": 118,
     "avg": -0.93,
     "beat": 40,
-    "beatPct": 34.2,
-    "graded": 136,
+    "beatPct": 33.9,
+    "graded": 138,
     "lineToward": 5,
-    "lineAway": 14,
-    "espnCloses": 136,
+    "lineAway": 15,
+    "espnCloses": 138,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 71,
-      "losses": 63,
+      "wins": 72,
+      "losses": 64,
       "pushes": 2,
-      "units": 22.19,
-      "n": 136,
-      "roi": 16.3,
-      "pending": 5,
+      "units": 23.34,
+      "n": 138,
+      "roi": 16.9,
+      "pending": 3,
       "since": "2026-11-05"
     },
     "price": {
