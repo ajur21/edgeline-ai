@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-27T20:30:50.714Z",
+  "trackedAt": "2026-12-27T23:36:32.523Z",
   "playOfDay": {
     "id": "f6dae664b0-h2h-San-Antonio-Spurs",
     "sport": "NBA",
@@ -23,19 +24,19 @@ window.PICKS_DATA = {
     "odds": -184,
     "book": "FanDuel",
     "prices": {
-      "FanDuel": -184,
+      "FanDuel": -190,
       "BetOnline.ag": -190,
       "DraftKings": -191,
       "BetMGM": -200,
-      "Bovada": -195,
+      "Bovada": -180,
       "theScore Bet": -185,
       "BetRivers": -195,
       "PointsBet": -189,
-      "Unibet": -192,
+      "Unibet": -189,
       "Caesars": -200,
-      "ESPN BET": -185
+      "ESPN BET": -190
     },
-    "pricesAt": "2026-12-27T20:30:50.714Z",
+    "pricesAt": "2026-12-27T23:36:32.523Z",
     "books": 8,
     "anchor": "Pinnacle",
     "modelProb": 0.7411,
@@ -96,7 +97,8 @@ window.PICKS_DATA = {
         "Atlanta Hawks are on the second night of a back-to-back.",
         "San Antonio Spurs have Maliq Brown (F) available per the 3:30 PM ET official report (ESPN still lists him day-to-day).",
         "Atlanta Hawks without Jalen Johnson (F), Corey Kispert (F), CJ McCollum (G) and 1 more (+4.8), out per the 3:30 PM ET official report.",
-        "Projected margin +8.2 for San Antonio Spurs."
+        "Projected margin +8.2 for San Antonio Spurs.",
+        "A better price is available now: -180 at Bovada."
       ],
       "risks": [
         "San Antonio Spurs without De'Aaron Fox (G), Keldon Johnson (F), Jordan McLaughlin (G) and 1 more (-5.4), out per the 3:30 PM ET official report."
@@ -307,15 +309,15 @@ window.PICKS_DATA = {
       "odds": {
         "provider": "DraftKings",
         "now": {
-          "spread": -4.5,
+          "spread": -5.5,
           "spreadOdds": {
-            "home": -118,
-            "away": -102
+            "home": -104,
+            "away": -116
           },
-          "total": 219.5,
+          "total": 217.5,
           "totalOdds": {
-            "over": -107,
-            "under": -113
+            "over": -110,
+            "under": -110
           },
           "ml": {
             "home": -191,
@@ -381,13 +383,13 @@ window.PICKS_DATA = {
       "label": "The market (8 books) opened -172, now -172"
     },
     "sgo": {
-      "at": "2026-12-27T20:30:50.714Z",
+      "at": "2026-12-27T23:36:32.523Z",
       "n": 8,
       "best": {
-        "book": "FanDuel",
-        "odds": -184
+        "book": "Bovada",
+        "odds": -180
       },
-      "fair": 0.6302,
+      "fair": 0.6299,
       "vendorFair": 0.6324,
       "open": {
         "line": null,
@@ -406,6 +408,15 @@ window.PICKS_DATA = {
         "line": null,
         "odds": -172,
         "best": -184,
+        "n": 8
+      },
+      {
+        "at": "2026-12-27T23:36:32.523Z",
+        "fair": 0.6299,
+        "vendorFair": 0.6324,
+        "line": null,
+        "odds": -172,
+        "best": -180,
         "n": 8
       }
     ],
@@ -432,7 +443,7 @@ window.PICKS_DATA = {
       "note": null,
       "swing": null,
       "changes": [],
-      "checkedAt": null,
+      "checkedAt": "2026-12-27T23:36:32.523Z",
       "posted": {
         "read": "2026-12-27T20:30:50.714Z",
         "report": {
@@ -566,7 +577,7 @@ window.PICKS_DATA = {
         "price": -125,
         "commence": "2026-12-27T18:00:00.000Z",
         "started": true,
-        "result": null,
+        "result": "Loss",
         "void": false,
         "league": "NFL",
         "sportKey": "americanfootball_nfl",
@@ -588,7 +599,7 @@ window.PICKS_DATA = {
         "side": "under",
         "line": 3.5,
         "modelProb": 0.6011,
-        "actual": null
+        "actual": 4
       }
     ]
   },
@@ -642,19 +653,19 @@ window.PICKS_DATA = {
       "odds": -184,
       "book": "FanDuel",
       "prices": {
-        "FanDuel": -184,
+        "FanDuel": -190,
         "BetOnline.ag": -190,
         "DraftKings": -191,
         "BetMGM": -200,
-        "Bovada": -195,
+        "Bovada": -180,
         "theScore Bet": -185,
         "BetRivers": -195,
         "PointsBet": -189,
-        "Unibet": -192,
+        "Unibet": -189,
         "Caesars": -200,
-        "ESPN BET": -185
+        "ESPN BET": -190
       },
-      "pricesAt": "2026-12-27T20:30:50.714Z",
+      "pricesAt": "2026-12-27T23:36:32.523Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.7411,
@@ -715,7 +726,8 @@ window.PICKS_DATA = {
           "Atlanta Hawks are on the second night of a back-to-back.",
           "San Antonio Spurs have Maliq Brown (F) available per the 3:30 PM ET official report (ESPN still lists him day-to-day).",
           "Atlanta Hawks without Jalen Johnson (F), Corey Kispert (F), CJ McCollum (G) and 1 more (+4.8), out per the 3:30 PM ET official report.",
-          "Projected margin +8.2 for San Antonio Spurs."
+          "Projected margin +8.2 for San Antonio Spurs.",
+          "A better price is available now: -180 at Bovada."
         ],
         "risks": [
           "San Antonio Spurs without De'Aaron Fox (G), Keldon Johnson (F), Jordan McLaughlin (G) and 1 more (-5.4), out per the 3:30 PM ET official report."
@@ -926,15 +938,15 @@ window.PICKS_DATA = {
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": -4.5,
+            "spread": -5.5,
             "spreadOdds": {
-              "home": -118,
-              "away": -102
+              "home": -104,
+              "away": -116
             },
-            "total": 219.5,
+            "total": 217.5,
             "totalOdds": {
-              "over": -107,
-              "under": -113
+              "over": -110,
+              "under": -110
             },
             "ml": {
               "home": -191,
@@ -1000,13 +1012,13 @@ window.PICKS_DATA = {
         "label": "The market (8 books) opened -172, now -172"
       },
       "sgo": {
-        "at": "2026-12-27T20:30:50.714Z",
+        "at": "2026-12-27T23:36:32.523Z",
         "n": 8,
         "best": {
-          "book": "FanDuel",
-          "odds": -184
+          "book": "Bovada",
+          "odds": -180
         },
-        "fair": 0.6302,
+        "fair": 0.6299,
         "vendorFair": 0.6324,
         "open": {
           "line": null,
@@ -1025,6 +1037,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -172,
           "best": -184,
+          "n": 8
+        },
+        {
+          "at": "2026-12-27T23:36:32.523Z",
+          "fair": 0.6299,
+          "vendorFair": 0.6324,
+          "line": null,
+          "odds": -172,
+          "best": -180,
           "n": 8
         }
       ],
@@ -1051,7 +1072,7 @@ window.PICKS_DATA = {
         "note": null,
         "swing": null,
         "changes": [],
-        "checkedAt": null,
+        "checkedAt": "2026-12-27T23:36:32.523Z",
         "posted": {
           "read": "2026-12-27T20:30:50.714Z",
           "report": {
@@ -1831,450 +1852,6 @@ window.PICKS_DATA = {
       "availability": null
     },
     {
-      "id": "355849e1e3-spreads-St-Louis-Blues",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "New York Rangers @ St Louis Blues",
-      "home": "St Louis Blues",
-      "away": "New York Rangers",
-      "marketKey": "spreads",
-      "outcome": {
-        "name": "St Louis Blues",
-        "point": -1.5
-      },
-      "commence": "2026-12-27T22:10:00Z",
-      "start": "Today 5:10 PM ET",
-      "market": "Puck line",
-      "pick": "St Louis Blues -1.5",
-      "odds": 215,
-      "book": "BetRivers",
-      "prices": {
-        "DraftKings": 185,
-        "FanDuel": 184,
-        "BetMGM": 180,
-        "BetRivers": 215,
-        "Caesars": 175,
-        "Bovada": 185,
-        "ESPN BET": 175
-      },
-      "pricesAt": "2026-12-27T20:30:50.714Z",
-      "books": 4,
-      "anchor": null,
-      "modelProb": 0.3943,
-      "ev": 0.242,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 0.7,
-        "total": 6.3,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 38,
-        "gpHome": 39,
-        "gpAway": 38,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0.1,
-          "ratingAway": -0.2,
-          "lastHome": -0.3,
-          "lastAway": -0.1,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0.1,
-          "scoringOut": 0,
-          "pace": 6.3
-        },
-        "reasons": {
-          "for": [
-            "St Louis Blues rate +0.1 a game over 39 (21-18), New York Rangers -0.2 over 38 (19-19); last season -0.3 and -0.1 a game",
-            "St Louis Blues trending: last five +1.4 vs +0.1 on the season",
-            "New York Rangers trending: last five -1 vs -0.3 on the season",
-            "Home edge +0.2 for St Louis Blues",
-            "St Louis Blues are rested (5 days)",
-            "New York Rangers without Eeli Tolvanen (RW), Alberts Smits (D) (+0.1)",
-            "Projected margin +0.7 for St Louis Blues against -1.5"
-          ],
-          "against": [
-            "New York Rangers are rested (5 days)"
-          ]
-        }
-      },
-      "marketFair": 0.3131,
-      "marketEdge": -0.0044,
-      "rationale": "Our probability at -1.5 is 39.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.7 for the home side). BetRivers offers +215, which implies only 31.7%. Its bar is 5.8 points: the model's own margin of error on this side, with 38 games behind the thinner team (±0.38 goals on the margin). It clears it by 1.9. Not graded against other books' prices; for reference the market makes it 31.3%.",
-      "factors": [
-        "Best price +215 at BetRivers",
-        "Probability 39.4% from game data, not other books",
-        "Edge 7.7 points over the price, 1.9 past its bar of 5.8",
-        "Market reference 31.3%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 39.4%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetRivers implies 31.7%, so the edge is 7.7 points. Its bar is 5.8 points: the model's own margin of error on this side, with 38 games behind the thinner team (±0.38 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 1.9 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at -1.5 is 39.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.7 for the home side). BetRivers offers +215, which implies only 31.7%. Its bar is 5.8 points: the model's own margin of error on this side, with 38 games behind the thinner team (±0.38 goals on the margin). It clears it by 1.9. Not graded against other books' prices; for reference the market makes it 31.3%.",
-        "support": [
-          "St Louis Blues rate +0.1 a game over 39 (21-18), New York Rangers -0.2 over 38 (19-19); last season -0.3 and -0.1 a game.",
-          "St Louis Blues trending: last five +1.4 vs +0.1 on the season.",
-          "New York Rangers trending: last five -1 vs -0.3 on the season.",
-          "Home edge +0.2 for St Louis Blues.",
-          "St Louis Blues are rested (5 days).",
-          "New York Rangers without Eeli Tolvanen (RW), Alberts Smits (D) (+0.1).",
-          "Projected margin +0.7 for St Louis Blues against -1.5."
-        ],
-        "risks": [
-          "New York Rangers are rested (5 days)."
-        ],
-        "notes": [
-          "Where the market sits: the de-vigged consensus of 4 books makes this side 31.3% (-0.4 points against the best price). For reference only.",
-          "Market: the sharp line has moved toward this side since it was logged (31.3% → 32.9%).",
-          "Market: DraftKings opened -1.5 (+180), now -1.5 (+185), moving against this side since the open.",
-          "Market: The market (6 books) opened 0 (-114), now 0 (-119), the consensus moving toward this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Blues Joel Hofer · Rangers Joonas Korpisalo.",
-          "Records: New York Rangers 19-16-3 · St Louis Blues 21-14-4 · Enterprise Center, St. Louis."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401893007",
-        "venue": "Enterprise Center, St. Louis",
-        "indoor": true,
-        "records": {
-          "St Louis Blues": {
-            "overall": "21-14-4",
-            "home": "12-6-2",
-            "away": "9-8-2"
-          },
-          "New York Rangers": {
-            "overall": "19-16-3",
-            "home": "13-6-1",
-            "away": "6-10-2"
-          }
-        },
-        "probables": {
-          "St Louis Blues": "Joel Hofer",
-          "New York Rangers": "Joonas Korpisalo"
-        },
-        "injuries": {
-          "St Louis Blues": [
-            {
-              "name": "Dillon Dube",
-              "pos": "C",
-              "athleteId": "4063268",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4063268.png",
-              "status": "Injured Reserve",
-              "type": "Neck",
-              "detail": "Not Specified",
-              "returnDate": "2027-01-02",
-              "date": "2026-12-07T18:05Z",
-              "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
-            },
-            {
-              "name": "Torey Krug",
-              "pos": "D",
-              "athleteId": "2952729",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2952729.png",
-              "status": "Injured Reserve",
-              "type": "Ankle",
-              "detail": "",
-              "returnDate": "2027-07-01",
-              "date": "2026-10-13T01:42Z",
-              "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
-            }
-          ],
-          "New York Rangers": [
-            {
-              "name": "Eeli Tolvanen",
-              "pos": "RW",
-              "athleteId": "4233720",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233720.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2027-04-06",
-              "date": "2026-12-10T18:18Z",
-              "note": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic."
-            },
-            {
-              "name": "Oliver Bjorkstrand",
-              "pos": "RW",
-              "athleteId": "3042095",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042095.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "Not Specified",
-              "returnDate": "2027-01-30",
-              "date": "2026-11-21T16:33Z",
-              "note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
-            },
-            {
-              "name": "Alberts Smits",
-              "pos": "D",
-              "athleteId": "5334662",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5334662.png",
-              "status": "Injured Reserve",
-              "type": "Upper Body",
-              "detail": "",
-              "returnDate": "2027-01-30",
-              "date": "2026-11-21T16:18Z",
-              "note": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday."
-            },
-            {
-              "name": "Joe Veleno",
-              "pos": "C",
-              "athleteId": "4352804",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4352804.png",
-              "status": "Injured Reserve",
-              "type": "Lower Body",
-              "detail": "",
-              "returnDate": "2027-01-03",
-              "date": "2026-11-20T16:23Z",
-              "note": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
-            },
-            {
-              "name": "Igor Shesterkin",
-              "pos": "G",
-              "athleteId": "3151297",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3151297.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Surgery",
-              "returnDate": "2027-09-15",
-              "date": "2026-10-11T21:06Z",
-              "note": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
-            },
-            {
-              "name": "Aidan Thompson",
-              "pos": "C",
-              "athleteId": "5136624",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5136624.png",
-              "status": "Injured Reserve",
-              "type": "Undisclosed",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-31",
-              "date": "2026-09-29T16:39Z",
-              "note": "ir-nr"
-            }
-          ]
-        },
-        "rest": {
-          "St Louis Blues": {
-            "restDays": 5,
-            "b2b": false,
-            "lastGame": "2026-12-23",
-            "gamesLast7": 2
-          },
-          "New York Rangers": {
-            "restDays": 5,
-            "b2b": false,
-            "lastGame": "2026-12-23",
-            "gamesLast7": 2
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 185,
-              "away": -225
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -108,
-              "under": -112
-            },
-            "ml": {
-              "home": -135,
-              "away": 114
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": 180,
-              "away": -218
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -110,
-              "under": -110
-            },
-            "ml": {
-              "home": -135,
-              "away": 114
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": {
-        "loggedOdds": 215,
-        "loggedFair": 0.3943,
-        "currentOdds": 185,
-        "currentBook": "DraftKings",
-        "currentFair": 0.3294,
-        "currentEdge": 0.066,
-        "checkedAt": "2026-12-27T20:30:50.714Z",
-        "history": [
-          {
-            "at": "2026-12-26T20:31:03.711Z",
-            "odds": 215,
-            "fair": 0.3131
-          },
-          {
-            "at": "2026-12-27T14:07:01.005Z",
-            "odds": 195,
-            "fair": 0.3277
-          },
-          {
-            "at": "2026-12-27T20:30:50.714Z",
-            "odds": 185,
-            "fair": 0.3294
-          }
-        ]
-      },
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": -1.5,
-          "odds": 180,
-          "fair": 0.34252477380439467
-        },
-        "now": {
-          "line": -1.5,
-          "odds": 185,
-          "fair": 0.33635187580853815
-        },
-        "moved": "away",
-        "label": "DraftKings opened -1.5 (+180), now -1.5 (+185)"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-26T20:31:03.711Z",
-          "line": -1.5,
-          "odds": 195,
-          "fair": 0.325
-        },
-        {
-          "at": "2026-12-27T19:31:04.329Z",
-          "line": -1.5,
-          "odds": 185,
-          "fair": 0.3364
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 6,
-        "open": {
-          "line": 0,
-          "odds": -114
-        },
-        "now": {
-          "line": 0,
-          "odds": -119
-        },
-        "moved": "toward",
-        "label": "The market (6 books) opened 0 (-114), now 0 (-119)"
-      },
-      "sgo": {
-        "at": "2026-12-27T20:30:50.714Z",
-        "n": 6,
-        "best": {
-          "book": "DraftKings",
-          "odds": 185
-        },
-        "fair": 0.3406,
-        "vendorFair": 0.5434,
-        "open": {
-          "line": 0,
-          "odds": -114
-        },
-        "now": {
-          "line": 0,
-          "odds": -119
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2026-12-26T20:31:03.711Z",
-          "fair": 0.3172,
-          "vendorFair": 0.5305,
-          "line": 0,
-          "odds": -113,
-          "best": 210,
-          "n": 4
-        },
-        {
-          "at": "2026-12-27T11:41:40.716Z",
-          "fair": 0.329,
-          "vendorFair": 0.5434,
-          "line": 0,
-          "odds": -119,
-          "best": 200,
-          "n": 6
-        },
-        {
-          "at": "2026-12-27T14:07:01.005Z",
-          "fair": 0.3312,
-          "vendorFair": 0.5434,
-          "line": 0,
-          "odds": -119,
-          "best": 195,
-          "n": 6
-        },
-        {
-          "at": "2026-12-27T19:31:04.329Z",
-          "fair": 0.3441,
-          "vendorFair": 0.5536,
-          "line": 0,
-          "odds": -124,
-          "best": 185,
-          "n": 6
-        },
-        {
-          "at": "2026-12-27T20:30:50.714Z",
-          "fair": 0.3406,
-          "vendorFair": 0.5434,
-          "line": 0,
-          "odds": -119,
-          "best": 185,
-          "n": 6
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2026-12-26T20:31:03.711Z",
-      "valueTo": 198,
-      "bar": 0.0579,
-      "past": 0.0189,
-      "barParts": {
-        "error": 0.0579,
-        "units": 0.38,
-        "unit": "goals",
-        "gp": 38,
-        "floor": 0.03
-      },
-      "now": {
-        "at": "2026-12-27T20:30:50.714Z",
-        "odds": 185,
-        "book": "DraftKings",
-        "modelProb": 0.4169,
-        "edge": 0.066,
-        "bar": 0.0589
-      },
-      "standing": "clears",
-      "availability": null
-    },
-    {
       "id": "903eac20c9-spreads-Anaheim-Ducks",
       "sport": "NHL",
       "league": "NHL",
@@ -2299,10 +1876,10 @@ window.PICKS_DATA = {
         "BetMGM": -160,
         "BetRivers": -157,
         "Caesars": -162,
-        "Bovada": -163,
+        "Bovada": -165,
         "ESPN BET": -155
       },
-      "pricesAt": "2026-12-27T20:30:50.714Z",
+      "pricesAt": "2026-12-27T23:36:32.523Z",
       "books": 4,
       "anchor": null,
       "modelProb": 0.6754,
@@ -2518,8 +2095,8 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -130,
-              "under": 110
+              "over": -135,
+              "under": 114
             },
             "ml": {
               "home": 145,
@@ -2616,13 +2193,13 @@ window.PICKS_DATA = {
         "label": "The market (6 books) opened +1 (+100), now +1 (+100)"
       },
       "sgo": {
-        "at": "2026-12-27T20:30:50.714Z",
+        "at": "2026-12-27T23:36:32.523Z",
         "n": 6,
         "best": {
           "book": "ESPN BET",
           "odds": -155
         },
-        "fair": 0.5914,
+        "fair": 0.5921,
         "vendorFair": 0.5,
         "open": {
           "line": 1,
@@ -2664,6 +2241,15 @@ window.PICKS_DATA = {
         {
           "at": "2026-12-27T20:30:50.714Z",
           "fair": 0.5914,
+          "vendorFair": 0.5,
+          "line": 1,
+          "odds": 100,
+          "best": -155,
+          "n": 6
+        },
+        {
+          "at": "2026-12-27T23:36:32.523Z",
+          "fair": 0.5921,
           "vendorFair": 0.5,
           "line": 1,
           "odds": 100,
@@ -2723,13 +2309,13 @@ window.PICKS_DATA = {
         "BetMGM": 110,
         "FanDuel": 108,
         "BetRivers": -113,
-        "Caesars": 110,
+        "Caesars": 108,
         "Unibet": 110,
-        "Bovada": 102,
-        "ESPN BET": 110,
+        "Bovada": 110,
+        "ESPN BET": 115,
         "PointsBet": 110
       },
-      "pricesAt": "2026-12-27T20:30:50.714Z",
+      "pricesAt": "2026-12-27T23:36:32.523Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.5617,
@@ -2782,7 +2368,7 @@ window.PICKS_DATA = {
           "Combined scoring 5.9 a game in Montréal Canadiens's games, 5.8 in Dallas Stars's (league average 6.4).",
           "Projected total 6.2 against 5.5.",
           "A better price is now available: +112 at BetOnline.ag.",
-          "A better price is available now: +110 at DraftKings."
+          "A better price is available now: +115 at ESPN BET."
         ],
         "risks": [
           "Scorers out: Dylan Larkin (C), lower body; Ivan Demidov (RW), undisclosed; Juraj Slafkovsky (LW), lower body and 7 more. Fewer healthy scorers leans under.",
@@ -3075,13 +2661,13 @@ window.PICKS_DATA = {
         "label": "The market (8 books) opened 5.5 (-108), now 5.5 (+119)"
       },
       "sgo": {
-        "at": "2026-12-27T20:30:50.714Z",
+        "at": "2026-12-27T23:36:32.523Z",
         "n": 8,
         "best": {
-          "book": "DraftKings",
-          "odds": 110
+          "book": "ESPN BET",
+          "odds": 115
         },
-        "fair": 0.4591,
+        "fair": 0.456,
         "vendorFair": 0.4566,
         "open": {
           "line": 5.5,
@@ -3127,6 +2713,15 @@ window.PICKS_DATA = {
           "line": 5.5,
           "odds": 119,
           "best": 110,
+          "n": 8
+        },
+        {
+          "at": "2026-12-27T23:36:32.523Z",
+          "fair": 0.456,
+          "vendorFair": 0.4566,
+          "line": 5.5,
+          "odds": 119,
+          "best": 115,
           "n": 8
         }
       ],
@@ -3180,7 +2775,7 @@ window.PICKS_DATA = {
         "DraftKings": 105,
         "BetOnline.ag": 113,
         "BetMGM": 110,
-        "FanDuel": 104,
+        "FanDuel": 106,
         "BetRivers": 102,
         "Bovada": 110,
         "theScore Bet": 110,
@@ -3189,7 +2784,7 @@ window.PICKS_DATA = {
         "ESPN BET": 105,
         "PointsBet": 105
       },
-      "pricesAt": "2026-12-27T20:30:50.714Z",
+      "pricesAt": "2026-12-27T23:36:32.523Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.5056,
@@ -3250,7 +2845,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 46.6% (-0.4 points against the best price). For reference only.",
           "Market: DraftKings opened 6.5 (-102), now 6.5 (+105), moving against this side since the open.",
-          "Market: The market (8 books) opened 6.5 (+104), now 6.5 (+113), the consensus moving against this side since the open.",
+          "Market: The market (8 books) opened 6.5 (+104), now 6.5 (+114), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Devils Jake Allen · Bruins Michael DiPietro.",
           "Records: Boston Bruins 20-17-1 · New Jersey Devils 27-12-0 · Prudential Center, Newark."
@@ -3492,27 +3087,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 6.5,
-          "odds": 113
+          "odds": 114
         },
         "moved": "away",
-        "label": "The market (8 books) opened 6.5 (+104), now 6.5 (+113)"
+        "label": "The market (8 books) opened 6.5 (+104), now 6.5 (+114)"
       },
       "sgo": {
-        "at": "2026-12-27T20:30:50.714Z",
+        "at": "2026-12-27T23:36:32.523Z",
         "n": 8,
         "best": {
           "book": "Caesars",
           "odds": 110
         },
-        "fair": 0.4709,
-        "vendorFair": 0.4695,
+        "fair": 0.4704,
+        "vendorFair": 0.4673,
         "open": {
           "line": 6.5,
           "odds": 104
         },
         "now": {
           "line": 6.5,
-          "odds": 113
+          "odds": 114
         }
       },
       "sgoHistory": [
@@ -3540,6 +3135,15 @@ window.PICKS_DATA = {
           "vendorFair": 0.4695,
           "line": 6.5,
           "odds": 113,
+          "best": 110,
+          "n": 8
+        },
+        {
+          "at": "2026-12-27T23:36:32.523Z",
+          "fair": 0.4704,
+          "vendorFair": 0.4673,
+          "line": 6.5,
+          "odds": 114,
           "best": 110,
           "n": 8
         }
@@ -3591,19 +3195,19 @@ window.PICKS_DATA = {
       "odds": -113,
       "book": "BetOnline.ag",
       "prices": {
-        "DraftKings": -118,
+        "DraftKings": -115,
         "BetOnline.ag": -113,
-        "BetMGM": -120,
-        "FanDuel": -118,
+        "BetMGM": -115,
+        "FanDuel": -114,
         "BetRivers": -122,
         "Bovada": -117,
         "theScore Bet": -115,
-        "Caesars": -120,
-        "Unibet": -122,
+        "Caesars": -112,
+        "Unibet": -127,
         "ESPN BET": -115,
-        "PointsBet": -120
+        "PointsBet": -111
       },
-      "pricesAt": "2026-12-27T20:30:50.714Z",
+      "pricesAt": "2026-12-27T23:36:32.523Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.5614,
@@ -3654,7 +3258,8 @@ window.PICKS_DATA = {
         "price": "Our probability at 5.5 is 56.1%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.2). BetOnline.ag offers -113, which implies only 53.1%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 0.1. Not graded against other books' prices; for reference the market makes it 50.5%.",
         "support": [
           "Combined scoring 5.9 a game in New York Islanders's games, 5.9 in Ottawa Senators's (league average 6.3).",
-          "Projected total 6.2 against 5.5."
+          "Projected total 6.2 against 5.5.",
+          "A better price is available now: -111 at PointsBet."
         ],
         "risks": [
           "Scorers out: Bo Horvat (C), lower body; Mitchell Chaffee (RW), lower body; Ryan Pulock (D), shoulder and 5 more. Fewer healthy scorers leans under.",
@@ -3662,8 +3267,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 50.5% (-2.6 points against the best price). For reference only.",
-          "Market: DraftKings opened 5.5 (-130), now 5.5 (-118), moving against this side since the open.",
-          "Market: The market (8 books) opened 5.5 (-104), now 6 (+122), the consensus moving toward this side since the open.",
+          "Market: DraftKings opened 5.5 (-130), now 5.5 (-115), moving against this side since the open.",
+          "Market: The market (8 books) opened 5.5 (-104), now 6 (+120), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Islanders Semyon Varlamov · Senators Linus Ullmark.",
           "Records: Ottawa Senators 23-10-5 · New York Islanders 18-13-7 · UBS Arena, Elmont."
@@ -3825,13 +3430,13 @@ window.PICKS_DATA = {
           "now": {
             "spread": 1.5,
             "spreadOdds": {
-              "home": -170,
-              "away": 142
+              "home": -162,
+              "away": 136
             },
             "total": 5.5,
             "totalOdds": {
-              "over": -118,
-              "under": -102
+              "over": -115,
+              "under": -105
             },
             "ml": {
               "home": 164,
@@ -3868,11 +3473,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 5.5,
-          "odds": -118,
-          "fair": 0.5173641257162701
+          "odds": -115,
+          "fair": 0.5108342361863488
         },
         "moved": "away",
-        "label": "DraftKings opened 5.5 (-130), now 5.5 (-118)"
+        "label": "DraftKings opened 5.5 (-130), now 5.5 (-115)"
       },
       "dkHistory": [
         {
@@ -3880,6 +3485,12 @@ window.PICKS_DATA = {
           "line": 5.5,
           "odds": -118,
           "fair": 0.5174
+        },
+        {
+          "at": "2026-12-27T23:36:32.523Z",
+          "line": 5.5,
+          "odds": -115,
+          "fair": 0.5108
         }
       ],
       "mkt": {
@@ -3891,27 +3502,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 6,
-          "odds": 122
+          "odds": 120
         },
         "moved": "toward",
-        "label": "The market (8 books) opened 5.5 (-104), now 6 (+122)"
+        "label": "The market (8 books) opened 5.5 (-104), now 6 (+120)"
       },
       "sgo": {
-        "at": "2026-12-27T20:30:50.714Z",
+        "at": "2026-12-27T23:36:32.523Z",
         "n": 8,
         "best": {
-          "book": "ESPN BET",
-          "odds": -115
+          "book": "PointsBet",
+          "odds": -111
         },
-        "fair": 0.5181,
-        "vendorFair": 0.4505,
+        "fair": 0.5114,
+        "vendorFair": 0.4545,
         "open": {
           "line": 5.5,
           "odds": -104
         },
         "now": {
           "line": 6,
-          "odds": 122
+          "odds": 120
         }
       },
       "sgoHistory": [
@@ -3922,6 +3533,15 @@ window.PICKS_DATA = {
           "line": 6,
           "odds": 122,
           "best": -115,
+          "n": 8
+        },
+        {
+          "at": "2026-12-27T23:36:32.523Z",
+          "fair": 0.5114,
+          "vendorFair": 0.4545,
+          "line": 6,
+          "odds": 120,
+          "best": -111,
           "n": 8
         }
       ],
@@ -4362,11 +3982,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 41,
+        "away": 16
+      },
       "loggedAt": "2026-12-27T14:07:01.005Z",
       "valueTo": 261,
       "bar": 0.0959,
@@ -4380,6 +4003,450 @@ window.PICKS_DATA = {
       },
       "now": null,
       "standing": null,
+      "availability": null
+    },
+    {
+      "id": "355849e1e3-spreads-St-Louis-Blues",
+      "sport": "NHL",
+      "league": "NHL",
+      "sportKey": "icehockey_nhl",
+      "event": "New York Rangers @ St Louis Blues",
+      "home": "St Louis Blues",
+      "away": "New York Rangers",
+      "marketKey": "spreads",
+      "outcome": {
+        "name": "St Louis Blues",
+        "point": -1.5
+      },
+      "commence": "2026-12-27T22:10:00Z",
+      "start": "Today 5:10 PM ET",
+      "market": "Puck line",
+      "pick": "St Louis Blues -1.5",
+      "odds": 215,
+      "book": "BetRivers",
+      "prices": {
+        "DraftKings": 185,
+        "FanDuel": 184,
+        "BetMGM": 180,
+        "BetRivers": 215,
+        "Caesars": 175,
+        "Bovada": 185,
+        "ESPN BET": 175
+      },
+      "pricesAt": "2026-12-27T20:30:50.714Z",
+      "books": 4,
+      "anchor": null,
+      "modelProb": 0.3943,
+      "ev": 0.242,
+      "confidence": "Lean",
+      "basis": "game",
+      "model": {
+        "margin": 0.7,
+        "total": 6.3,
+        "sd": 2.4,
+        "sdTotal": 2.3,
+        "gp": 38,
+        "gpHome": 39,
+        "gpAway": 38,
+        "thin": false,
+        "parts": {
+          "ratingHome": 0.1,
+          "ratingAway": -0.2,
+          "lastHome": -0.3,
+          "lastAway": -0.1,
+          "homeEdge": 0.24,
+          "rest": 0,
+          "injuriesHome": 0,
+          "injuriesAway": 0.1,
+          "scoringOut": 0,
+          "pace": 6.3
+        },
+        "reasons": {
+          "for": [
+            "St Louis Blues rate +0.1 a game over 39 (21-18), New York Rangers -0.2 over 38 (19-19); last season -0.3 and -0.1 a game",
+            "St Louis Blues trending: last five +1.4 vs +0.1 on the season",
+            "New York Rangers trending: last five -1 vs -0.3 on the season",
+            "Home edge +0.2 for St Louis Blues",
+            "St Louis Blues are rested (5 days)",
+            "New York Rangers without Eeli Tolvanen (RW), Alberts Smits (D) (+0.1)",
+            "Projected margin +0.7 for St Louis Blues against -1.5"
+          ],
+          "against": [
+            "New York Rangers are rested (5 days)"
+          ]
+        }
+      },
+      "marketFair": 0.3131,
+      "marketEdge": -0.0044,
+      "rationale": "Our probability at -1.5 is 39.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.7 for the home side). BetRivers offers +215, which implies only 31.7%. Its bar is 5.8 points: the model's own margin of error on this side, with 38 games behind the thinner team (±0.38 goals on the margin). It clears it by 1.9. Not graded against other books' prices; for reference the market makes it 31.3%.",
+      "factors": [
+        "Best price +215 at BetRivers",
+        "Probability 39.4% from game data, not other books",
+        "Edge 7.7 points over the price, 1.9 past its bar of 5.8",
+        "Market reference 31.3%"
+      ],
+      "breakdown": {
+        "tier": "Lean",
+        "tierWhy": "Our probability for this side is 39.4%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetRivers implies 31.7%, so the edge is 7.7 points. Its bar is 5.8 points: the model's own margin of error on this side, with 38 games behind the thinner team (±0.38 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 1.9 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability at -1.5 is 39.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.7 for the home side). BetRivers offers +215, which implies only 31.7%. Its bar is 5.8 points: the model's own margin of error on this side, with 38 games behind the thinner team (±0.38 goals on the margin). It clears it by 1.9. Not graded against other books' prices; for reference the market makes it 31.3%.",
+        "support": [
+          "St Louis Blues rate +0.1 a game over 39 (21-18), New York Rangers -0.2 over 38 (19-19); last season -0.3 and -0.1 a game.",
+          "St Louis Blues trending: last five +1.4 vs +0.1 on the season.",
+          "New York Rangers trending: last five -1 vs -0.3 on the season.",
+          "Home edge +0.2 for St Louis Blues.",
+          "St Louis Blues are rested (5 days).",
+          "New York Rangers without Eeli Tolvanen (RW), Alberts Smits (D) (+0.1).",
+          "Projected margin +0.7 for St Louis Blues against -1.5."
+        ],
+        "risks": [
+          "New York Rangers are rested (5 days)."
+        ],
+        "notes": [
+          "Where the market sits: the de-vigged consensus of 4 books makes this side 31.3% (-0.4 points against the best price). For reference only.",
+          "Market: the sharp line has moved toward this side since it was logged (31.3% → 32.9%).",
+          "Market: DraftKings opened -1.5 (+180), now -1.5 (+185), moving against this side since the open.",
+          "Market: The market (6 books) opened 0 (-114), now 0 (-119), the consensus moving toward this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Probable pitchers: Blues Joel Hofer · Rangers Joonas Korpisalo.",
+          "Records: New York Rangers 19-16-3 · St Louis Blues 21-14-4 · Enterprise Center, St. Louis."
+        ],
+        "verdict": "The game data lines up behind this side at this price."
+      },
+      "context": {
+        "espnEventId": "401893007",
+        "venue": "Enterprise Center, St. Louis",
+        "indoor": true,
+        "records": {
+          "St Louis Blues": {
+            "overall": "21-14-4",
+            "home": "12-6-2",
+            "away": "9-8-2"
+          },
+          "New York Rangers": {
+            "overall": "19-16-3",
+            "home": "13-6-1",
+            "away": "6-10-2"
+          }
+        },
+        "probables": {
+          "St Louis Blues": "Joel Hofer",
+          "New York Rangers": "Joonas Korpisalo"
+        },
+        "injuries": {
+          "St Louis Blues": [
+            {
+              "name": "Dillon Dube",
+              "pos": "C",
+              "athleteId": "4063268",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4063268.png",
+              "status": "Injured Reserve",
+              "type": "Neck",
+              "detail": "Not Specified",
+              "returnDate": "2027-01-02",
+              "date": "2026-12-07T18:05Z",
+              "note": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com reports."
+            },
+            {
+              "name": "Torey Krug",
+              "pos": "D",
+              "athleteId": "2952729",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2952729.png",
+              "status": "Injured Reserve",
+              "type": "Ankle",
+              "detail": "",
+              "returnDate": "2027-07-01",
+              "date": "2026-10-13T01:42Z",
+              "note": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
+            }
+          ],
+          "New York Rangers": [
+            {
+              "name": "Eeli Tolvanen",
+              "pos": "RW",
+              "athleteId": "4233720",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233720.png",
+              "status": "Injured Reserve",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2027-04-06",
+              "date": "2026-12-10T18:18Z",
+              "note": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic."
+            },
+            {
+              "name": "Oliver Bjorkstrand",
+              "pos": "RW",
+              "athleteId": "3042095",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042095.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "Not Specified",
+              "returnDate": "2027-01-30",
+              "date": "2026-11-21T16:33Z",
+              "note": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
+            },
+            {
+              "name": "Alberts Smits",
+              "pos": "D",
+              "athleteId": "5334662",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5334662.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2027-01-30",
+              "date": "2026-11-21T16:18Z",
+              "note": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday."
+            },
+            {
+              "name": "Joe Veleno",
+              "pos": "C",
+              "athleteId": "4352804",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4352804.png",
+              "status": "Injured Reserve",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2027-01-03",
+              "date": "2026-11-20T16:23Z",
+              "note": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
+            },
+            {
+              "name": "Igor Shesterkin",
+              "pos": "G",
+              "athleteId": "3151297",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3151297.png",
+              "status": "Injured Reserve",
+              "type": "Knee",
+              "detail": "Surgery",
+              "returnDate": "2027-09-15",
+              "date": "2026-10-11T21:06Z",
+              "note": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
+            },
+            {
+              "name": "Aidan Thompson",
+              "pos": "C",
+              "athleteId": "5136624",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5136624.png",
+              "status": "Injured Reserve",
+              "type": "Undisclosed",
+              "detail": "Not Specified",
+              "returnDate": "2026-12-31",
+              "date": "2026-09-29T16:39Z",
+              "note": "ir-nr"
+            }
+          ]
+        },
+        "rest": {
+          "St Louis Blues": {
+            "restDays": 5,
+            "b2b": false,
+            "lastGame": "2026-12-23",
+            "gamesLast7": 2
+          },
+          "New York Rangers": {
+            "restDays": 5,
+            "b2b": false,
+            "lastGame": "2026-12-23",
+            "gamesLast7": 2
+          }
+        },
+        "weather": null,
+        "broadcast": "ESPN+",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 185,
+              "away": -225
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -108,
+              "under": -112
+            },
+            "ml": {
+              "home": -135,
+              "away": 114
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": 180,
+              "away": -218
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -110,
+              "under": -110
+            },
+            "ml": {
+              "home": -135,
+              "away": 114
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": {
+        "loggedOdds": 215,
+        "loggedFair": 0.3943,
+        "currentOdds": 185,
+        "currentBook": "DraftKings",
+        "currentFair": 0.3294,
+        "currentEdge": 0.066,
+        "checkedAt": "2026-12-27T20:30:50.714Z",
+        "history": [
+          {
+            "at": "2026-12-26T20:31:03.711Z",
+            "odds": 215,
+            "fair": 0.3131
+          },
+          {
+            "at": "2026-12-27T14:07:01.005Z",
+            "odds": 195,
+            "fair": 0.3277
+          },
+          {
+            "at": "2026-12-27T20:30:50.714Z",
+            "odds": 185,
+            "fair": 0.3294
+          }
+        ]
+      },
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": -1.5,
+          "odds": 180,
+          "fair": 0.34252477380439467
+        },
+        "now": {
+          "line": -1.5,
+          "odds": 185,
+          "fair": 0.33635187580853815
+        },
+        "moved": "away",
+        "label": "DraftKings opened -1.5 (+180), now -1.5 (+185)"
+      },
+      "dkHistory": [
+        {
+          "at": "2026-12-26T20:31:03.711Z",
+          "line": -1.5,
+          "odds": 195,
+          "fair": 0.325
+        },
+        {
+          "at": "2026-12-27T19:31:04.329Z",
+          "line": -1.5,
+          "odds": 185,
+          "fair": 0.3364
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 6,
+        "open": {
+          "line": 0,
+          "odds": -114
+        },
+        "now": {
+          "line": 0,
+          "odds": -119
+        },
+        "moved": "toward",
+        "label": "The market (6 books) opened 0 (-114), now 0 (-119)"
+      },
+      "sgo": {
+        "at": "2026-12-27T20:30:50.714Z",
+        "n": 6,
+        "best": {
+          "book": "DraftKings",
+          "odds": 185
+        },
+        "fair": 0.3406,
+        "vendorFair": 0.5434,
+        "open": {
+          "line": 0,
+          "odds": -114
+        },
+        "now": {
+          "line": 0,
+          "odds": -119
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2026-12-26T20:31:03.711Z",
+          "fair": 0.3172,
+          "vendorFair": 0.5305,
+          "line": 0,
+          "odds": -113,
+          "best": 210,
+          "n": 4
+        },
+        {
+          "at": "2026-12-27T11:41:40.716Z",
+          "fair": 0.329,
+          "vendorFair": 0.5434,
+          "line": 0,
+          "odds": -119,
+          "best": 200,
+          "n": 6
+        },
+        {
+          "at": "2026-12-27T14:07:01.005Z",
+          "fair": 0.3312,
+          "vendorFair": 0.5434,
+          "line": 0,
+          "odds": -119,
+          "best": 195,
+          "n": 6
+        },
+        {
+          "at": "2026-12-27T19:31:04.329Z",
+          "fair": 0.3441,
+          "vendorFair": 0.5536,
+          "line": 0,
+          "odds": -124,
+          "best": 185,
+          "n": 6
+        },
+        {
+          "at": "2026-12-27T20:30:50.714Z",
+          "fair": 0.3406,
+          "vendorFair": 0.5434,
+          "line": 0,
+          "odds": -119,
+          "best": 185,
+          "n": 6
+        }
+      ],
+      "status": "pending",
+      "started": true,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-12-26T20:31:03.711Z",
+      "valueTo": 198,
+      "bar": 0.0579,
+      "past": 0.0189,
+      "barParts": {
+        "error": 0.0579,
+        "units": 0.38,
+        "unit": "goals",
+        "gp": 38,
+        "floor": 0.03
+      },
+      "now": {
+        "at": "2026-12-27T20:30:50.714Z",
+        "odds": 185,
+        "book": "DraftKings",
+        "modelProb": 0.4169,
+        "edge": 0.066,
+        "bar": 0.0589
+      },
+      "standing": "clears",
       "availability": null
     }
   ]
