@@ -2791,8 +2791,9 @@
     "model": "nflverse",
     "marginSd": 3.67
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-27T18:00Z"
   },
   "401873145": {
    "id": "401873145",
@@ -2844,8 +2845,9 @@
     "model": "nflverse",
     "marginSd": 3.6
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-27T18:00Z"
   },
   "401873147": {
    "id": "401873147",
@@ -2897,8 +2899,9 @@
     "model": "nflverse",
     "marginSd": 3.69
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-27T18:00Z"
   },
   "401873149": {
    "id": "401873149",
@@ -2920,8 +2923,9 @@
     "model": "nflverse",
     "marginSd": 3.6
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-27T18:00Z"
   },
   "401873150": {
    "id": "401873150",
@@ -2943,8 +2947,9 @@
     "model": "nflverse",
     "marginSd": 3.68
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-27T18:00Z"
   },
   "401873151": {
    "id": "401873151",
@@ -2966,8 +2971,9 @@
     "model": "nflverse",
     "marginSd": 3.6
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2026-12-27T18:00Z"
   },
   "401873152": {
    "id": "401873152",
