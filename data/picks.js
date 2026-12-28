@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-27T20:30:50.714Z",
-  "trackedAt": "2026-12-28T05:29:55.090Z",
+  "generatedAt": "2026-12-28T14:06:57.932Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-28T14:08:57.285Z",
     "last": {
       "play": {
         "date": "2026-12-27",
@@ -57,15 +56,16 @@ window.PICKS_DATA = {
       "book": "BetMGM",
       "prices": {
         "DraftKings": 130,
-        "BetMGM": 135,
-        "FanDuel": 134,
+        "BetMGM": 125,
+        "FanDuel": 130,
         "BetRivers": 132,
         "Bovada": 133,
         "theScore Bet": 125,
         "Caesars": 120,
-        "ESPN BET": 125
+        "ESPN BET": 135,
+        "PointsBet": 130
       },
-      "pricesAt": "2026-12-27T20:30:50.714Z",
+      "pricesAt": "2026-12-28T14:06:57.932Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5164,
@@ -131,14 +131,14 @@ window.PICKS_DATA = {
         "risks": [
           "Home edge +0.2 for Washington Capitals.",
           "Edmonton Oilers without Trent Frederic (C), Zach Hyman (LW), Filip Hallander (C) (+0.2).",
-          "Edmonton Oilers have Shakir Mukhamadullin (D) listed day-to-day or questionable."
+          "Edmonton Oilers have Shakir Mukhamadullin (D) listed day-to-day or questionable.",
+          "At current prices our edge is 3.5 points, under its bar of 6.4 points; the pick stays posted and is graded at the price it was posted at."
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 6 books makes this side 41.5% (-1.0 points against the best price). For reference only.",
-          "Market: The market (6 books) opened +139, now +140, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Capitals Logan Thompson · Oilers Tristan Jarry.",
-          "Records: Edmonton Oilers 27-8-4 · Washington Capitals 20-15-0 · Capital One Arena, Washington."
+          "Records: Edmonton Oilers 28-8-4 · Washington Capitals 20-15-0 · Capital One Arena, Washington."
         ],
         "verdict": "The game data lines up behind this side at this price."
       },
@@ -153,9 +153,9 @@ window.PICKS_DATA = {
             "away": "10-6-0"
           },
           "Edmonton Oilers": {
-            "overall": "27-8-4",
+            "overall": "28-8-4",
             "home": "12-5-2",
-            "away": "15-3-2"
+            "away": "16-3-2"
           }
         },
         "probables": {
@@ -207,12 +207,12 @@ window.PICKS_DATA = {
               "pos": "D",
               "athleteId": "4697403",
               "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4697403.png",
-              "status": "Day-To-Day",
+              "status": "Out",
               "type": "Undisclosed",
               "detail": "",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-21T05:17Z",
-              "note": "day-to-day"
+              "returnDate": "2026-12-28",
+              "date": "2026-12-27T22:28Z",
+              "note": "out"
             },
             {
               "name": "Trent Frederic",
@@ -272,10 +272,10 @@ window.PICKS_DATA = {
             "gamesLast7": 1
           },
           "Edmonton Oilers": {
-            "restDays": 8,
-            "b2b": false,
-            "lastGame": "2026-12-21",
-            "gamesLast7": 0
+            "restDays": 1,
+            "b2b": true,
+            "lastGame": "2026-12-27",
+            "gamesLast7": 1
           }
         },
         "weather": null,
@@ -318,7 +318,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 135,
+        "loggedFair": 0.5164,
+        "currentOdds": 135,
+        "currentBook": "theScore Bet",
+        "currentFair": 0.4133,
+        "currentEdge": 0.0354,
+        "checkedAt": "2026-12-28T14:06:57.932Z",
+        "history": [
+          {
+            "at": "2026-12-27T20:30:50.714Z",
+            "odds": 135,
+            "fair": 0.4152
+          },
+          {
+            "at": "2026-12-28T14:06:57.932Z",
+            "odds": 135,
+            "fair": 0.4133
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -344,34 +364,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 6,
+        "n": 7,
         "open": {
           "line": null,
           "odds": 139
         },
         "now": {
           "line": null,
-          "odds": 140
+          "odds": 139
         },
-        "moved": "away",
-        "label": "The market (6 books) opened +139, now +140"
+        "moved": null,
+        "label": "The market (7 books) opened +139, now +139"
       },
       "sgo": {
-        "at": "2026-12-27T20:30:50.714Z",
-        "n": 6,
+        "at": "2026-12-28T14:06:57.932Z",
+        "n": 7,
         "best": {
-          "book": "BetMGM",
+          "book": "ESPN BET",
           "odds": 135
         },
-        "fair": 0.418,
-        "vendorFair": 0.4167,
+        "fair": 0.419,
+        "vendorFair": 0.4184,
         "open": {
           "line": null,
           "odds": 139
         },
         "now": {
           "line": null,
-          "odds": 140
+          "odds": 139
         }
       },
       "sgoHistory": [
@@ -383,6 +403,15 @@ window.PICKS_DATA = {
           "odds": 140,
           "best": 135,
           "n": 6
+        },
+        {
+          "at": "2026-12-28T14:06:57.932Z",
+          "fair": 0.419,
+          "vendorFair": 0.4184,
+          "line": null,
+          "odds": 139,
+          "best": 135,
+          "n": 7
         }
       ],
       "status": "pending",
@@ -401,8 +430,15 @@ window.PICKS_DATA = {
         "gp": 35,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-28T14:06:57.932Z",
+        "odds": 135,
+        "book": "theScore Bet",
+        "modelProb": 0.4609,
+        "edge": 0.0354,
+        "bar": 0.0637
+      },
+      "standing": "below",
       "availability": null
     },
     {
@@ -425,17 +461,18 @@ window.PICKS_DATA = {
       "odds": -175,
       "book": "theScore Bet",
       "prices": {
-        "DraftKings": -192,
-        "BetMGM": -190,
+        "DraftKings": -218,
+        "BetMGM": -220,
         "BetOnline.ag": -190,
-        "FanDuel": -192,
+        "FanDuel": -220,
         "BetRivers": -190,
-        "Bovada": -195,
+        "Bovada": -225,
         "theScore Bet": -175,
-        "Caesars": -188,
-        "ESPN BET": -175
+        "Caesars": -225,
+        "ESPN BET": -210,
+        "PointsBet": -227
       },
-      "pricesAt": "2026-12-27T20:30:50.714Z",
+      "pricesAt": "2026-12-28T14:06:57.932Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.725,
@@ -492,11 +529,14 @@ window.PICKS_DATA = {
           "Tampa Bay Lightning without Yanni Gourde (C), Emil Lilleberg (D), Pontus Holmberg (RW) and 1 more (+0.2).",
           "Projected margin +1.4 for Carolina Hurricanes."
         ],
-        "risks": [],
+        "risks": [
+          "At current prices our edge is 4.8 points, under its bar of 5.7 points; the pick stays posted and is graded at the price it was posted at."
+        ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 63.4% (-0.3 points against the best price). For reference only.",
+          "Market: the sharp line has moved toward this side since it was logged (63.4% → 66.4%).",
           "Market: DraftKings opened -170, now -218, moving toward this side since the open.",
-          "Market: The market (6 books) opened -216, now -169, the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened -216, now -192, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Hurricanes Pyotr Kochetkov · Lightning Andrei Vasilevskiy.",
           "Records: Tampa Bay Lightning 20-13-5 · Carolina Hurricanes 28-6-3 · Lenovo Center, Raleigh."
@@ -597,8 +637,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 124,
-              "away": -148
+              "home": 120,
+              "away": -142
             },
             "total": 6.5,
             "totalOdds": {
@@ -630,7 +670,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": -175,
+        "loggedFair": 0.725,
+        "currentOdds": -210,
+        "currentBook": "BetOnline.ag",
+        "currentFair": 0.664,
+        "currentEdge": 0.0476,
+        "checkedAt": "2026-12-28T14:06:57.932Z",
+        "history": [
+          {
+            "at": "2026-12-27T20:30:50.714Z",
+            "odds": -175,
+            "fair": 0.6337
+          },
+          {
+            "at": "2026-12-28T14:06:57.932Z",
+            "odds": -210,
+            "fair": 0.664
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -662,34 +722,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 6,
+        "n": 7,
         "open": {
           "line": null,
           "odds": -216
         },
         "now": {
           "line": null,
-          "odds": -169
+          "odds": -192
         },
         "moved": "away",
-        "label": "The market (6 books) opened -216, now -169"
+        "label": "The market (7 books) opened -216, now -192"
       },
       "sgo": {
-        "at": "2026-12-27T20:30:50.714Z",
-        "n": 6,
+        "at": "2026-12-28T14:06:57.932Z",
+        "n": 7,
         "best": {
           "book": "ESPN BET",
-          "odds": -175
+          "odds": -210
         },
-        "fair": 0.6259,
-        "vendorFair": 0.6283,
+        "fair": 0.6583,
+        "vendorFair": 0.6575,
         "open": {
           "line": null,
           "odds": -216
         },
         "now": {
           "line": null,
-          "odds": -169
+          "odds": -192
         }
       },
       "sgoHistory": [
@@ -701,6 +761,15 @@ window.PICKS_DATA = {
           "odds": -169,
           "best": -175,
           "n": 6
+        },
+        {
+          "at": "2026-12-28T14:06:57.932Z",
+          "fair": 0.6583,
+          "vendorFair": 0.6575,
+          "line": null,
+          "odds": -192,
+          "best": -210,
+          "n": 7
         }
       ],
       "status": "pending",
@@ -719,355 +788,319 @@ window.PICKS_DATA = {
         "gp": 37,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-28T14:06:57.932Z",
+        "odds": -210,
+        "book": "BetOnline.ag",
+        "modelProb": 0.725,
+        "edge": 0.0476,
+        "bar": 0.0568
+      },
+      "standing": "below",
       "availability": null
     },
     {
-      "id": "8fd00347b6-h2h-Arizona-Cardinals",
-      "sport": "NFL",
-      "league": "NFL",
-      "sportKey": "americanfootball_nfl",
-      "event": "Arizona Cardinals @ New Orleans Saints",
-      "home": "New Orleans Saints",
-      "away": "Arizona Cardinals",
-      "marketKey": "h2h",
+      "id": "2351c7f3eb-spreads-Vancouver-Canucks",
+      "sport": "NHL",
+      "league": "NHL",
+      "sportKey": "icehockey_nhl",
+      "event": "Los Angeles Kings @ Vancouver Canucks",
+      "home": "Vancouver Canucks",
+      "away": "Los Angeles Kings",
+      "marketKey": "spreads",
       "outcome": {
-        "name": "Arizona Cardinals",
-        "point": null
+        "name": "Vancouver Canucks",
+        "point": 1.5
       },
-      "commence": "2026-12-27T18:00:00Z",
-      "start": "Yesterday 1:00 PM ET",
-      "market": "Moneyline",
-      "pick": "Arizona Cardinals ML",
-      "odds": 277,
-      "book": "DraftKings",
+      "commence": "2026-12-29T02:40:00Z",
+      "start": "Today 9:40 PM ET",
+      "market": "Puck line",
+      "pick": "Vancouver Canucks +1.5",
+      "odds": -122,
+      "book": "BetRivers",
       "prices": {
-        "DraftKings": 277,
-        "FanDuel": 275,
-        "BetOnline.ag": 267,
-        "BetRivers": 225,
-        "BetMGM": 270,
-        "theScore Bet": 270,
-        "Bovada": 265,
-        "Caesars": 255,
-        "Unibet": 225,
-        "PointsBet": 260,
-        "ESPN BET": 270
+        "DraftKings": -130,
+        "BetMGM": -135,
+        "BetOnline.ag": -130,
+        "FanDuel": -132,
+        "Bovada": -125,
+        "BetRivers": -122,
+        "theScore Bet": -125,
+        "Caesars": -127,
+        "ESPN BET": -125
       },
-      "pricesAt": "2026-12-27T14:07:01.005Z",
+      "pricesAt": "2026-12-28T14:06:57.932Z",
       "books": 8,
       "anchor": "Pinnacle",
-      "modelProb": 0.3732,
-      "ev": 0.407,
+      "modelProb": 0.6149,
+      "ev": 0.1189,
       "confidence": "Lean",
       "basis": "game",
       "model": {
-        "margin": 4.7,
-        "total": 46.3,
-        "sd": 13.3,
-        "sdTotal": 13.4,
-        "gp": 14,
-        "gpHome": 14,
-        "gpAway": 14,
+        "margin": -0.6,
+        "total": 6.4,
+        "sd": 2.4,
+        "sdTotal": 2.3,
+        "gp": 36,
+        "gpHome": 40,
+        "gpAway": 36,
         "thin": false,
         "parts": {
-          "ratingHome": -3.5,
-          "ratingAway": -6.2,
-          "lastHome": -4.5,
-          "lastAway": -7.8,
-          "homeEdge": 2.146,
+          "ratingHome": -0.9,
+          "ratingAway": 0,
+          "lastHome": -1.2,
+          "lastAway": -0.3,
+          "homeEdge": 0.24,
           "rest": 0,
-          "injuriesHome": -1.1,
-          "injuriesAway": 2.5,
-          "scoringOut": 2,
-          "pace": 49.1,
-          "model": "nflverse",
-          "epaHome": -0.043,
-          "epaAway": -0.08,
-          "epaPoints": 0.4,
-          "qbPoints": -2,
-          "qbHome": "Spencer Rattler",
-          "qbAway": "Jacoby Brissett",
-          "marginSd": 3.69
+          "injuriesHome": -0.4,
+          "injuriesAway": 0.4,
+          "scoringOut": 0,
+          "pace": 6.6
         },
         "reasons": {
           "for": [
-            "Spencer Rattler starts for New Orleans Saints: -0.12 EPA a dropback against -0.06 behind their numbers (-1.8 points)",
-            "New Orleans Saints without Martin Emerson Jr. (CB), Anfernee Jennings (LB), Barion Brown (WR) (-1.1)"
+            "Vancouver Canucks trending: last five -0.6 vs -1.6 on the season",
+            "Home edge +0.2 for Vancouver Canucks",
+            "Los Angeles Kings without Mikey Anderson (D), Darcy Kuemper (G) (+0.4)"
           ],
           "against": [
-            "New Orleans Saints rate -3.5 and Arizona Cardinals -6.2 points a game against their schedules (this season's results, last season carried over); EPA a play -0.04 and -0.08 net of defence (nflverse)",
-            "Home edge +2.1 for New Orleans Saints",
-            "Arizona Cardinals without Karson Sharar (LB), Jayden Williams (OT), L.J. Collier (DE) and 2 more (+2.5)",
-            "Projected margin -4.7 for Arizona Cardinals"
+            "Vancouver Canucks rate -0.9 a game over 40 (8-32), Los Angeles Kings 0 over 36 (16-20); last season -1.2 and -0.3 a game",
+            "Los Angeles Kings trending: last five +1.4 vs -0.1 on the season",
+            "Vancouver Canucks without Cole Reinhardt (LW), Elias Pettersson (C), Jake DeBrusk (LW) and 2 more (-0.4)",
+            "Vancouver Canucks have Arshdeep Bains (LW) listed day-to-day or questionable",
+            "Projected margin -0.6 for Vancouver Canucks against +1.5"
           ]
         }
       },
-      "marketFair": 0.2603,
-      "marketEdge": -0.005,
-      "rationale": "Our probability is 37.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +4.7 for the home side). DraftKings offers +277, which implies only 26.5%. Its bar is 9.6 points: the model's own margin of error on this side, with 14 games behind the thinner team (±3.69 points on the margin). It clears it by 1.2. Not graded against other books' prices; for reference the market makes it 26.0%.",
+      "marketFair": 0.5334,
+      "marketEdge": -0.0162,
+      "rationale": "Our probability at +1.5 is 61.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.6 for the home side). BetRivers offers -122, which implies only 55.0%. Its bar is 5.8 points: the model's own margin of error on this side, with 36 games behind the thinner team (±0.38 goals on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 53.3%.",
       "factors": [
-        "Best price +277 at DraftKings",
-        "Probability 37.3% from game data, not other books",
-        "Edge 10.8 points over the price, 1.2 past its bar of 9.6",
-        "Market reference 26.0%"
+        "Best price -122 at BetRivers",
+        "Probability 61.5% from game data, not other books",
+        "Edge 6.5 points over the price, 0.8 past its bar of 5.8",
+        "Market reference 53.3%"
       ],
       "breakdown": {
         "tier": "Lean",
-        "tierWhy": "Our probability for this side is 37.3%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at DraftKings implies 26.5%, so the edge is 10.8 points. Its bar is 9.6 points: the model's own margin of error on this side, with 14 games behind the thinner team (±3.69 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 1.2 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 37.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +4.7 for the home side). DraftKings offers +277, which implies only 26.5%. Its bar is 9.6 points: the model's own margin of error on this side, with 14 games behind the thinner team (±3.69 points on the margin). It clears it by 1.2. Not graded against other books' prices; for reference the market makes it 26.0%.",
+        "tierWhy": "Our probability for this side is 61.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetRivers implies 55.0%, so the edge is 6.5 points. Its bar is 5.8 points: the model's own margin of error on this side, with 36 games behind the thinner team (±0.38 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 0.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability at +1.5 is 61.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.6 for the home side). BetRivers offers -122, which implies only 55.0%. Its bar is 5.8 points: the model's own margin of error on this side, with 36 games behind the thinner team (±0.38 goals on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 53.3%.",
         "support": [
-          "Spencer Rattler starts for New Orleans Saints: -0.12 EPA a dropback against -0.06 behind their numbers (-1.8 points).",
-          "New Orleans Saints without Martin Emerson Jr. (CB), Anfernee Jennings (LB), Barion Brown (WR) (-1.1)."
+          "Vancouver Canucks trending: last five -0.6 vs -1.6 on the season.",
+          "Home edge +0.2 for Vancouver Canucks.",
+          "Los Angeles Kings without Mikey Anderson (D), Darcy Kuemper (G) (+0.4)."
         ],
         "risks": [
-          "New Orleans Saints rate -3.5 and Arizona Cardinals -6.2 points a game against their schedules (this season's results, last season carried over); EPA a play -0.04 and -0.08 net of defence (nflverse).",
-          "Home edge +2.1 for New Orleans Saints.",
-          "Arizona Cardinals without Karson Sharar (LB), Jayden Williams (OT), L.J. Collier (DE) and 2 more (+2.5).",
-          "Projected margin -4.7 for Arizona Cardinals."
+          "Vancouver Canucks rate -0.9 a game over 40 (8-32), Los Angeles Kings 0 over 36 (16-20); last season -1.2 and -0.3 a game.",
+          "Los Angeles Kings trending: last five +1.4 vs -0.1 on the season.",
+          "Vancouver Canucks without Cole Reinhardt (LW), Elias Pettersson (C), Jake DeBrusk (LW) and 2 more (-0.4).",
+          "Vancouver Canucks have Arshdeep Bains (LW) listed day-to-day or questionable.",
+          "Projected margin -0.6 for Vancouver Canucks against +1.5."
         ],
         "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 26.0% (-0.5 points against the best price). For reference only.",
-          "Market: DraftKings opened +205, now +277, moving against this side since the open.",
-          "Market: The market (8 books) opened +214, now +276, the consensus moving against this side since the open.",
+          "Where the market sits: Pinnacle's de-vigged price makes this side 53.3% (-1.6 points against the best price). For reference only.",
+          "Market: The market (6 books) opened 0 (+192), now +1.5 (-117), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
-          "Records: Arizona Cardinals 4-10 · New Orleans Saints 4-10 · Caesars Superdome, New Orleans."
+          "Probable pitchers: Canucks Leevi Merilainen · Kings Anton Forsberg.",
+          "Records: Los Angeles Kings 16-17-3 · Vancouver Canucks 8-30-2 · Rogers Arena, Vancouver."
         ],
         "verdict": "More working against this one than for it; size down."
       },
       "context": {
-        "espnEventId": "401873148",
-        "venue": "Caesars Superdome, New Orleans",
+        "espnEventId": "401893018",
+        "venue": "Rogers Arena, Vancouver",
         "indoor": true,
         "records": {
-          "New Orleans Saints": {
-            "overall": "4-10",
-            "home": "1-6",
-            "away": "3-4"
+          "Vancouver Canucks": {
+            "overall": "8-30-2",
+            "home": "3-15-0",
+            "away": "5-15-2"
           },
-          "Arizona Cardinals": {
-            "overall": "4-10",
-            "home": "1-6",
-            "away": "3-4"
+          "Los Angeles Kings": {
+            "overall": "16-17-3",
+            "home": "7-10-0",
+            "away": "9-7-3"
           }
         },
-        "probables": {},
+        "probables": {
+          "Vancouver Canucks": "Leevi Merilainen",
+          "Los Angeles Kings": "Anton Forsberg"
+        },
         "injuries": {
-          "New Orleans Saints": [
+          "Vancouver Canucks": [
             {
-              "name": "Martin Emerson Jr.",
-              "pos": "CB",
-              "athleteId": "4429568",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429568.png",
+              "name": "Cole Reinhardt",
+              "pos": "LW",
+              "athleteId": "4894702",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4894702.png",
               "status": "Injured Reserve",
-              "type": "Shin",
-              "detail": "Not Specified",
-              "returnDate": "2027-02-15",
-              "date": "2026-12-27T00:43Z",
-              "note": "The Saints placed Emerson (shin) on injured reserve Saturday, Katherine Terrell of ESPN.com reports."
+              "type": "Abdomen",
+              "detail": "",
+              "returnDate": "2027-01-16",
+              "date": "2026-12-28T00:30Z",
+              "note": "ir"
             },
             {
-              "name": "Anfernee Jennings",
-              "pos": "LB",
-              "athleteId": "3925350",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3925350.png",
-              "status": "Out",
-              "type": "Hamstring",
-              "detail": "Not Specified",
-              "returnDate": "2027-01-03",
-              "date": "2026-12-26T05:03Z",
-              "note": "Jennings (hamstring) has been ruled out for Sunday's clash against the Cardinals."
+              "name": "Elias Pettersson",
+              "pos": "C",
+              "athleteId": "4233566",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233566.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2027-01-16",
+              "date": "2026-12-27T17:16Z",
+              "note": "Pettersson (upper body) was placed on injured reserve Sunday."
             },
             {
-              "name": "Barion Brown",
-              "pos": "WR",
-              "athleteId": "4698597",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4698597.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2027-01-03",
-              "date": "2026-12-23T00:52Z",
-              "note": "Saints head coach Kellen Moore said Tuesday that Brown (knee) won't play Sunday against the Cardinals, Mike Triplett of NewOrleans.Football reports."
+              "name": "Arshdeep Bains",
+              "pos": "LW",
+              "athleteId": "5103536",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5103536.png",
+              "status": "Day-To-Day",
+              "type": "Undisclosed",
+              "detail": "",
+              "returnDate": "2026-12-28",
+              "date": "2026-12-27T05:12Z",
+              "note": "day-to-day"
             },
             {
-              "name": "Tyler Shough",
-              "pos": "QB",
-              "athleteId": "4360689",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360689.png",
-              "status": "Out",
-              "type": "Shoulder - AC Joint",
-              "detail": "Sprain",
-              "returnDate": "2027-01-03",
-              "date": "2026-12-21T19:53Z",
-              "note": "Head coach Kellen Moore said Monday that Shough (shoulder) has been ruled out for the Saints' Week 16 game against the Cardinals, Katherine Terrell of ESPN.com "
+              "name": "Jake DeBrusk",
+              "pos": "LW",
+              "athleteId": "3900240",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3900240.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2027-01-09",
+              "date": "2026-12-19T20:48Z",
+              "note": "DeBrusk (upper body) is week-to-week, according to Sportsnet on Saturday."
+            },
+            {
+              "name": "Zeev Buium",
+              "pos": "D",
+              "athleteId": "5206642",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5206642.png",
+              "status": "Injured Reserve",
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2027-01-02",
+              "date": "2026-12-07T18:39Z",
+              "note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's"
+            },
+            {
+              "name": "Filip Chytil",
+              "pos": "C",
+              "athleteId": "4233643",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233643.png",
+              "status": "Injured Reserve",
+              "type": "Upper Body",
+              "detail": "",
+              "returnDate": "2027-01-30",
+              "date": "2026-12-03T18:32Z",
+              "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday."
+            },
+            {
+              "name": "Guillaume Brisebois",
+              "pos": "D",
+              "athleteId": "3942866",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942866.png",
+              "status": "Injured Reserve",
+              "type": "Undisclosed",
+              "detail": "",
+              "returnDate": "2027-01-18",
+              "date": "2026-11-13T22:59Z",
+              "note": "ir"
+            },
+            {
+              "name": "Mackenzie MacEachern",
+              "pos": "LW",
+              "athleteId": "3069342",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3069342.png",
+              "status": "Injured Reserve",
+              "type": "Undisclosed",
+              "detail": "",
+              "returnDate": "2026-12-30",
+              "date": "2026-09-29T17:03Z",
+              "note": "ir-nr"
             }
           ],
-          "Arizona Cardinals": [
+          "Los Angeles Kings": [
             {
-              "name": "Andrew Wingard",
-              "pos": "S",
-              "athleteId": "3918331",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918331.png",
-              "status": "Questionable",
-              "type": "Wrist",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-27T00:59Z",
-              "note": "The Cardinals activated Wingard (wrist) from injured reserve Saturday, Josh Weinfuss of ESPN.com reports."
-            },
-            {
-              "name": "Karson Sharar",
-              "pos": "LB",
-              "athleteId": "4709695",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4709695.png",
-              "status": "Out",
-              "type": "Concussion",
-              "detail": "Concussion",
-              "returnDate": "2027-01-03",
-              "date": "2026-12-25T19:24Z",
-              "note": "Sharar (concussion) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports."
-            },
-            {
-              "name": "Kedon Slovis",
-              "pos": "QB",
-              "athleteId": "4428512",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428512.png",
-              "status": "Out",
-              "type": "Abdomen",
-              "detail": "Not Specified",
-              "returnDate": "2027-01-03",
-              "date": "2026-12-25T19:22Z",
-              "note": "Slovis (abdomen) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports."
-            },
-            {
-              "name": "Jayden Williams",
-              "pos": "OT",
-              "athleteId": "4709718",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4709718.png",
+              "name": "Mikey Anderson",
+              "pos": "D",
+              "athleteId": "4588178",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4588178.png",
               "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Surgery",
-              "returnDate": "2027-02-15",
-              "date": "2026-12-24T01:00Z",
-              "note": "The Cardinals placed Williams (knee) on injured reserve Wednesday, Darren Urban of the team's official site reports."
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2027-01-04",
+              "date": "2026-12-27T22:39Z",
+              "note": "ir"
             },
             {
-              "name": "L.J. Collier",
-              "pos": "DE",
-              "athleteId": "3116449",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116449.png",
+              "name": "Darcy Kuemper",
+              "pos": "G",
+              "athleteId": "2610321",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2610321.png",
               "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2027-02-15",
-              "date": "2026-12-24T01:00Z",
-              "note": "Collier (knee) was placed on injured reserve by the Cardinals on Wednesday, Darren Urban of the team's official site reports."
-            },
-            {
-              "name": "Hjalte Froholdt",
-              "pos": "C",
-              "athleteId": "3886633",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3886633.png",
-              "status": "Injured Reserve",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2027-02-15",
-              "date": "2026-12-24T00:58Z",
-              "note": "The Cardinals placed Froholdt (knee) on injured reserve Wednesday, Darren Urban of the Cardinals' official site reports."
-            },
-            {
-              "name": "Ke'Shawn Williams",
-              "pos": "WR",
-              "athleteId": "4570738",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4570738.png",
-              "status": "Questionable",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-24T00:10Z",
-              "note": "questionable"
-            },
-            {
-              "name": "Teagan Quitoriano",
-              "pos": "TE",
-              "athleteId": "4374045",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374045.png",
-              "status": "Injured Reserve",
-              "type": "Hamstring",
-              "detail": "Not Specified",
-              "returnDate": "2027-02-15",
-              "date": "2026-12-22T23:24Z",
-              "note": "The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday."
-            },
-            {
-              "name": "Wydett Williams Jr.",
-              "pos": "S",
-              "athleteId": "5099542",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5099542.png",
-              "status": "Questionable",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2026-12-27",
-              "date": "2026-12-22T12:23Z",
-              "note": "questionable"
+              "type": "Lower Body",
+              "detail": "",
+              "returnDate": "2026-12-28",
+              "date": "2026-12-18T19:06Z",
+              "note": "Kuemper (undisclosed) was placed on injured reserve Friday."
             }
           ]
         },
         "rest": {
-          "New Orleans Saints": {
-            "restDays": 7,
+          "Vancouver Canucks": {
+            "restDays": 2,
             "b2b": false,
-            "lastGame": "2026-12-20",
+            "lastGame": "2026-12-27",
             "gamesLast7": 1
           },
-          "Arizona Cardinals": {
-            "restDays": 7,
+          "Los Angeles Kings": {
+            "restDays": 2,
             "b2b": false,
-            "lastGame": "2026-12-20",
-            "gamesLast7": 1
+            "lastGame": "2026-12-27",
+            "gamesLast7": 2
           }
         },
-        "weather": {
-          "summary": "Partly sunny",
-          "tempF": 56,
-          "source": "ESPN"
-        },
-        "broadcast": "Fox",
+        "weather": null,
+        "broadcast": "ESPN+",
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": -7,
+            "spread": 1.5,
             "spreadOdds": {
-              "home": -112,
-              "away": -107
+              "home": -130,
+              "away": 110
             },
-            "total": 44.5,
+            "total": 6.5,
             "totalOdds": {
-              "over": -108,
-              "under": -111
+              "over": 105,
+              "under": -125
             },
             "ml": {
-              "home": -345,
-              "away": 277
+              "home": 195,
+              "away": -238
             },
             "draw": null
           },
           "open": {
-            "spread": -5.5,
+            "spread": 1.5,
             "spreadOdds": {
-              "home": -110,
-              "away": -110
+              "home": -130,
+              "away": 110
             },
-            "total": 44.5,
+            "total": 6.5,
             "totalOdds": {
-              "over": -110,
-              "under": -110
+              "over": -108,
+              "under": -112
             },
             "ml": {
-              "home": -250,
-              "away": 205
+              "home": 190,
+              "away": -230
             },
             "draw": null
           }
@@ -1077,86 +1110,83 @@ window.PICKS_DATA = {
       "dk": {
         "book": "DraftKings",
         "open": {
-          "line": null,
-          "odds": 205,
-          "fair": 0.31460674157303364
+          "line": 1.5,
+          "odds": -130,
+          "fair": 0.5427435387673957
         },
         "now": {
-          "line": null,
-          "odds": 277,
-          "fair": 0.25491937100793405
+          "line": 1.5,
+          "odds": -130,
+          "fair": 0.5427435387673957
         },
-        "moved": "away",
-        "label": "DraftKings opened +205, now +277"
+        "moved": null,
+        "label": "DraftKings opened +1.5 (-130), now +1.5 (-130)"
       },
       "dkHistory": [
         {
-          "at": "2026-12-27T14:07:01.005Z",
-          "line": null,
-          "odds": 277,
-          "fair": 0.2549
+          "at": "2026-12-28T14:06:57.932Z",
+          "line": 1.5,
+          "odds": -130,
+          "fair": 0.5427
         }
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 8,
+        "n": 6,
         "open": {
-          "line": null,
-          "odds": 214
+          "line": 0,
+          "odds": 192
         },
         "now": {
-          "line": null,
-          "odds": 276
+          "line": 1.5,
+          "odds": -117
         },
         "moved": "away",
-        "label": "The market (8 books) opened +214, now +276"
+        "label": "The market (6 books) opened 0 (+192), now +1.5 (-117)"
       },
       "sgo": {
-        "at": "2026-12-27T14:07:01.005Z",
-        "n": 8,
+        "at": "2026-12-28T14:06:57.932Z",
+        "n": 6,
         "best": {
-          "book": "DraftKings",
-          "odds": 277
+          "book": "Bovada",
+          "odds": -125
         },
-        "fair": 0.2651,
-        "vendorFair": 0.266,
+        "fair": 0.539,
+        "vendorFair": 0.5392,
         "open": {
-          "line": null,
-          "odds": 214
+          "line": 0,
+          "odds": 192
         },
         "now": {
-          "line": null,
-          "odds": 276
+          "line": 1.5,
+          "odds": -117
         }
       },
       "sgoHistory": [
         {
-          "at": "2026-12-27T14:07:01.005Z",
-          "fair": 0.2651,
-          "vendorFair": 0.266,
-          "line": null,
-          "odds": 276,
-          "best": 277,
-          "n": 8
+          "at": "2026-12-28T14:06:57.932Z",
+          "fair": 0.539,
+          "vendorFair": 0.5392,
+          "line": 1.5,
+          "odds": -117,
+          "best": -125,
+          "n": 6
         }
       ],
-      "status": "graded",
-      "started": true,
-      "result": "Loss",
-      "units": -1,
-      "score": {
-        "home": 41,
-        "away": 16
-      },
-      "loggedAt": "2026-12-27T14:07:01.005Z",
-      "valueTo": 261,
-      "bar": 0.0959,
-      "past": 0.012,
+      "status": "pending",
+      "started": false,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2026-12-28T14:06:57.932Z",
+      "valueTo": -125,
+      "bar": 0.0576,
+      "past": 0.0078,
       "barParts": {
-        "error": 0.0959,
-        "units": 3.69,
-        "unit": "points",
-        "gp": 14,
+        "error": 0.0576,
+        "units": 0.38,
+        "unit": "goals",
+        "gp": 36,
         "floor": 0.03
       },
       "now": null,

@@ -104723,15 +104723,16 @@
   "odds": -175,
   "book": "theScore Bet",
   "prices": {
-   "DraftKings": -192,
-   "BetMGM": -190,
+   "DraftKings": -218,
+   "BetMGM": -220,
    "BetOnline.ag": -190,
-   "FanDuel": -192,
+   "FanDuel": -220,
    "BetRivers": -190,
-   "Bovada": -195,
+   "Bovada": -225,
    "theScore Bet": -175,
-   "Caesars": -188,
-   "ESPN BET": -175
+   "Caesars": -225,
+   "ESPN BET": -210,
+   "PointsBet": -227
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -104796,11 +104797,11 @@
   "loggedAt": "2026-12-27T20:30:50.714Z",
   "availability": null,
   "current": {
-   "at": "2026-12-27T20:30:50.714Z",
-   "odds": -175,
-   "book": "theScore Bet",
-   "fair": 0.6337,
-   "edge": 0.0886,
+   "at": "2026-12-28T14:06:57.932Z",
+   "odds": -210,
+   "book": "BetOnline.ag",
+   "fair": 0.664,
+   "edge": 0.0476,
    "modelProb": 0.725,
    "bar": 0.0568
   },
@@ -104809,6 +104810,11 @@
     "at": "2026-12-27T20:30:50.714Z",
     "odds": -175,
     "fair": 0.6337
+   },
+   {
+    "at": "2026-12-28T14:06:57.932Z",
+    "odds": -210,
+    "fair": 0.664
    }
   ],
   "context": {
@@ -104905,8 +104911,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 124,
-      "away": -148
+      "home": 120,
+      "away": -142
      },
      "total": 6.5,
      "totalOdds": {
@@ -104969,17 +104975,17 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 6,
+   "n": 7,
    "open": {
     "line": null,
     "odds": -216
    },
    "now": {
     "line": null,
-    "odds": -169
+    "odds": -192
    },
    "moved": "away",
-   "label": "The market (6 books) opened -216, now -169"
+   "label": "The market (7 books) opened -216, now -192"
   },
   "breakdown": {
    "tier": "Medium",
@@ -104991,11 +104997,14 @@
     "Tampa Bay Lightning without Yanni Gourde (C), Emil Lilleberg (D), Pontus Holmberg (RW) and 1 more (+0.2).",
     "Projected margin +1.4 for Carolina Hurricanes."
    ],
-   "risks": [],
+   "risks": [
+    "At current prices our edge is 4.8 points, under its bar of 5.7 points; the pick stays posted and is graded at the price it was posted at."
+   ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 63.4% (-0.3 points against the best price). For reference only.",
+    "Market: the sharp line has moved toward this side since it was logged (63.4% → 66.4%).",
     "Market: DraftKings opened -170, now -218, moving toward this side since the open.",
-    "Market: The market (6 books) opened -216, now -169, the consensus moving against this side since the open.",
+    "Market: The market (7 books) opened -216, now -192, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Hurricanes Pyotr Kochetkov · Lightning Andrei Vasilevskiy.",
     "Records: Tampa Bay Lightning 20-13-5 · Carolina Hurricanes 28-6-3 · Lenovo Center, Raleigh."
@@ -105006,26 +105015,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "y2wmrjHAJhfo3ijIdNY9",
-   "at": "2026-12-27T20:30:50.714Z",
+   "at": "2026-12-28T14:06:57.932Z",
    "books": {
-    "DraftKings": -192,
-    "Caesars": -188,
-    "BetMGM": -190,
-    "FanDuel": -192,
-    "Bovada": -195,
-    "ESPN BET": -175
+    "DraftKings": -218,
+    "Caesars": -225,
+    "BetMGM": -220,
+    "FanDuel": -220,
+    "Bovada": -225,
+    "ESPN BET": -210,
+    "PointsBet": -227
    },
-   "n": 6,
+   "n": 7,
    "best": {
     "book": "ESPN BET",
-    "odds": -175
+    "odds": -210
    },
-   "fair": 0.6259,
-   "fairBooks": 6,
+   "fair": 0.6583,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": -169,
-    "fair": 0.6283,
+    "odds": -192,
+    "fair": 0.6575,
     "sameLine": true
    },
    "open": {
@@ -105034,12 +105044,12 @@
    },
    "now": {
     "line": null,
-    "odds": -169
+    "odds": -192
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-27T20:30:50.714Z",
+  "pricesAt": "2026-12-28T14:06:57.932Z",
   "sgoHistory": [
    {
     "at": "2026-12-27T20:30:50.714Z",
@@ -105049,8 +105059,38 @@
     "odds": -169,
     "best": -175,
     "n": 6
+   },
+   {
+    "at": "2026-12-28T14:06:57.932Z",
+    "fair": 0.6583,
+    "vendorFair": 0.6575,
+    "line": null,
+    "odds": -192,
+    "best": -210,
+    "n": 7
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": -175,
+   "loggedFair": 0.725,
+   "currentOdds": -210,
+   "currentBook": "BetOnline.ag",
+   "currentFair": 0.664,
+   "currentEdge": 0.0476,
+   "checkedAt": "2026-12-28T14:06:57.932Z",
+   "history": [
+    {
+     "at": "2026-12-27T20:30:50.714Z",
+     "odds": -175,
+     "fair": 0.6337
+    },
+    {
+     "at": "2026-12-28T14:06:57.932Z",
+     "odds": -210,
+     "fair": 0.664
+    }
+   ]
+  }
  },
  {
   "key": "48793bcb274ba526dc7fcec8f236566c|h2h|Edmonton Oilers|null",
@@ -105076,13 +105116,14 @@
   "book": "BetMGM",
   "prices": {
    "DraftKings": 130,
-   "BetMGM": 135,
-   "FanDuel": 134,
+   "BetMGM": 125,
+   "FanDuel": 130,
    "BetRivers": 132,
    "Bovada": 133,
    "theScore Bet": 125,
    "Caesars": 120,
-   "ESPN BET": 125
+   "ESPN BET": 135,
+   "PointsBet": 130
   },
   "books": 6,
   "anchor": null,
@@ -105152,19 +105193,24 @@
   "loggedAt": "2026-12-27T20:30:50.714Z",
   "availability": null,
   "current": {
-   "at": "2026-12-27T20:30:50.714Z",
+   "at": "2026-12-28T14:06:57.932Z",
    "odds": 135,
-   "book": "BetMGM",
-   "fair": 0.4152,
-   "edge": 0.0909,
-   "modelProb": 0.5164,
-   "bar": 0.0641
+   "book": "theScore Bet",
+   "fair": 0.4133,
+   "edge": 0.0354,
+   "modelProb": 0.4609,
+   "bar": 0.0637
   },
   "history": [
    {
     "at": "2026-12-27T20:30:50.714Z",
     "odds": 135,
     "fair": 0.4152
+   },
+   {
+    "at": "2026-12-28T14:06:57.932Z",
+    "odds": 135,
+    "fair": 0.4133
    }
   ],
   "context": {
@@ -105178,9 +105224,9 @@
      "away": "10-6-0"
     },
     "Edmonton Oilers": {
-     "overall": "27-8-4",
+     "overall": "28-8-4",
      "home": "12-5-2",
-     "away": "15-3-2"
+     "away": "16-3-2"
     }
    },
    "probables": {
@@ -105232,12 +105278,12 @@
       "pos": "D",
       "athleteId": "4697403",
       "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4697403.png",
-      "status": "Day-To-Day",
+      "status": "Out",
       "type": "Undisclosed",
       "detail": "",
-      "returnDate": "2026-12-27",
-      "date": "2026-12-21T05:17Z",
-      "note": "day-to-day"
+      "returnDate": "2026-12-28",
+      "date": "2026-12-27T22:28Z",
+      "note": "out"
      },
      {
       "name": "Trent Frederic",
@@ -105297,10 +105343,10 @@
      "gamesLast7": 1
     },
     "Edmonton Oilers": {
-     "restDays": 8,
-     "b2b": false,
-     "lastGame": "2026-12-21",
-     "gamesLast7": 0
+     "restDays": 1,
+     "b2b": true,
+     "lastGame": "2026-12-27",
+     "gamesLast7": 1
     }
    },
    "weather": null,
@@ -105368,17 +105414,17 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 6,
+   "n": 7,
    "open": {
     "line": null,
     "odds": 139
    },
    "now": {
     "line": null,
-    "odds": 140
+    "odds": 139
    },
-   "moved": "away",
-   "label": "The market (6 books) opened +139, now +140"
+   "moved": null,
+   "label": "The market (7 books) opened +139, now +139"
   },
   "breakdown": {
    "tier": "Medium",
@@ -105394,14 +105440,14 @@
    "risks": [
     "Home edge +0.2 for Washington Capitals.",
     "Edmonton Oilers without Trent Frederic (C), Zach Hyman (LW), Filip Hallander (C) (+0.2).",
-    "Edmonton Oilers have Shakir Mukhamadullin (D) listed day-to-day or questionable."
+    "Edmonton Oilers have Shakir Mukhamadullin (D) listed day-to-day or questionable.",
+    "At current prices our edge is 3.5 points, under its bar of 6.4 points; the pick stays posted and is graded at the price it was posted at."
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 41.5% (-1.0 points against the best price). For reference only.",
-    "Market: The market (6 books) opened +139, now +140, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Capitals Logan Thompson · Oilers Tristan Jarry.",
-    "Records: Edmonton Oilers 27-8-4 · Washington Capitals 20-15-0 · Capital One Arena, Washington."
+    "Records: Edmonton Oilers 28-8-4 · Washington Capitals 20-15-0 · Capital One Arena, Washington."
    ],
    "verdict": "The game data lines up behind this side at this price."
   },
@@ -105409,26 +105455,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "lZCrR5VCaH0POtOhXbNv",
-   "at": "2026-12-27T20:30:50.714Z",
+   "at": "2026-12-28T14:06:57.932Z",
    "books": {
     "DraftKings": 130,
     "Caesars": 120,
-    "BetMGM": 135,
-    "FanDuel": 134,
+    "BetMGM": 125,
+    "FanDuel": 130,
     "Bovada": 133,
-    "ESPN BET": 125
+    "ESPN BET": 135,
+    "PointsBet": 130
    },
-   "n": 6,
+   "n": 7,
    "best": {
-    "book": "BetMGM",
+    "book": "ESPN BET",
     "odds": 135
    },
-   "fair": 0.418,
-   "fairBooks": 6,
+   "fair": 0.419,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 140,
-    "fair": 0.4167,
+    "odds": 139,
+    "fair": 0.4184,
     "sameLine": true
    },
    "open": {
@@ -105437,12 +105484,12 @@
    },
    "now": {
     "line": null,
-    "odds": 140
+    "odds": 139
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-27T20:30:50.714Z",
+  "pricesAt": "2026-12-28T14:06:57.932Z",
   "sgoHistory": [
    {
     "at": "2026-12-27T20:30:50.714Z",
@@ -105452,8 +105499,38 @@
     "odds": 140,
     "best": 135,
     "n": 6
+   },
+   {
+    "at": "2026-12-28T14:06:57.932Z",
+    "fair": 0.419,
+    "vendorFair": 0.4184,
+    "line": null,
+    "odds": 139,
+    "best": 135,
+    "n": 7
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": 135,
+   "loggedFair": 0.5164,
+   "currentOdds": 135,
+   "currentBook": "theScore Bet",
+   "currentFair": 0.4133,
+   "currentEdge": 0.0354,
+   "checkedAt": "2026-12-28T14:06:57.932Z",
+   "history": [
+    {
+     "at": "2026-12-27T20:30:50.714Z",
+     "odds": 135,
+     "fair": 0.4152
+    },
+    {
+     "at": "2026-12-28T14:06:57.932Z",
+     "odds": 135,
+     "fair": 0.4133
+    }
+   ]
+  }
  },
  {
   "key": "f6dae664b09deb354075b57032fdf18c|h2h|San Antonio Spurs|null",
@@ -106612,5 +106689,443 @@
   },
   "clv": -0.0197,
   "lineMove": null
+ },
+ {
+  "key": "2351c7f3eb58e0c620551c74f201849a|spreads|Vancouver Canucks|1.5",
+  "id": "2351c7f3eb-spreads-Vancouver-Canucks",
+  "date": "2026-12-28",
+  "commence": "2026-12-29T02:40:00Z",
+  "sport": "NHL",
+  "league": "NHL",
+  "sportKey": "icehockey_nhl",
+  "eventId": "2351c7f3eb58e0c620551c74f201849a",
+  "home": "Vancouver Canucks",
+  "away": "Los Angeles Kings",
+  "event": "Los Angeles Kings @ Vancouver Canucks",
+  "market": "Puck line",
+  "marketKey": "spreads",
+  "outcome": {
+   "name": "Vancouver Canucks",
+   "point": 1.5
+  },
+  "threeWay": false,
+  "pick": "Vancouver Canucks +1.5",
+  "odds": -122,
+  "book": "BetRivers",
+  "prices": {
+   "DraftKings": -130,
+   "BetMGM": -135,
+   "BetOnline.ag": -130,
+   "FanDuel": -132,
+   "Bovada": -125,
+   "BetRivers": -122,
+   "theScore Bet": -125,
+   "Caesars": -127,
+   "ESPN BET": -125
+  },
+  "books": 8,
+  "anchor": "Pinnacle",
+  "anchorNote": null,
+  "anchorShift": 0,
+  "modelProb": 0.6149,
+  "edge": 0.0654,
+  "ev": 0.1189,
+  "confidence": "Lean",
+  "bar": 0.0576,
+  "past": 0.0078,
+  "barParts": {
+   "error": 0.0576,
+   "units": 0.38,
+   "unit": "goals",
+   "gp": 36,
+   "floor": 0.03
+  },
+  "basis": "game",
+  "model": {
+   "margin": -0.6,
+   "total": 6.4,
+   "sd": 2.4,
+   "sdTotal": 2.3,
+   "gp": 36,
+   "gpHome": 40,
+   "gpAway": 36,
+   "thin": false,
+   "parts": {
+    "ratingHome": -0.9,
+    "ratingAway": 0,
+    "lastHome": -1.2,
+    "lastAway": -0.3,
+    "homeEdge": 0.24,
+    "rest": 0,
+    "injuriesHome": -0.4,
+    "injuriesAway": 0.4,
+    "scoringOut": 0,
+    "pace": 6.6
+   },
+   "reasons": {
+    "for": [
+     "Vancouver Canucks trending: last five -0.6 vs -1.6 on the season",
+     "Home edge +0.2 for Vancouver Canucks",
+     "Los Angeles Kings without Mikey Anderson (D), Darcy Kuemper (G) (+0.4)"
+    ],
+    "against": [
+     "Vancouver Canucks rate -0.9 a game over 40 (8-32), Los Angeles Kings 0 over 36 (16-20); last season -1.2 and -0.3 a game",
+     "Los Angeles Kings trending: last five +1.4 vs -0.1 on the season",
+     "Vancouver Canucks without Cole Reinhardt (LW), Elias Pettersson (C), Jake DeBrusk (LW) and 2 more (-0.4)",
+     "Vancouver Canucks have Arshdeep Bains (LW) listed day-to-day or questionable",
+     "Projected margin -0.6 for Vancouver Canucks against +1.5"
+    ]
+   }
+  },
+  "marketFair": 0.5334,
+  "marketEdge": -0.0162,
+  "rationale": "Our probability at +1.5 is 61.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.6 for the home side). BetRivers offers -122, which implies only 55.0%. Its bar is 5.8 points: the model's own margin of error on this side, with 36 games behind the thinner team (±0.38 goals on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 53.3%.",
+  "factors": [
+   "Best price -122 at BetRivers",
+   "Probability 61.5% from game data, not other books",
+   "Edge 6.5 points over the price, 0.8 past its bar of 5.8",
+   "Market reference 53.3%"
+  ],
+  "status": "pending",
+  "units": 0,
+  "loggedAt": "2026-12-28T14:06:57.932Z",
+  "availability": null,
+  "current": {
+   "at": "2026-12-28T14:06:57.932Z",
+   "odds": -122,
+   "book": "BetRivers",
+   "fair": 0.5334,
+   "edge": 0.0654,
+   "modelProb": 0.6149,
+   "bar": 0.0576
+  },
+  "history": [
+   {
+    "at": "2026-12-28T14:06:57.932Z",
+    "odds": -122,
+    "fair": 0.5334
+   }
+  ],
+  "context": {
+   "espnEventId": "401893018",
+   "venue": "Rogers Arena, Vancouver",
+   "indoor": true,
+   "records": {
+    "Vancouver Canucks": {
+     "overall": "8-30-2",
+     "home": "3-15-0",
+     "away": "5-15-2"
+    },
+    "Los Angeles Kings": {
+     "overall": "16-17-3",
+     "home": "7-10-0",
+     "away": "9-7-3"
+    }
+   },
+   "probables": {
+    "Vancouver Canucks": "Leevi Merilainen",
+    "Los Angeles Kings": "Anton Forsberg"
+   },
+   "injuries": {
+    "Vancouver Canucks": [
+     {
+      "name": "Cole Reinhardt",
+      "pos": "LW",
+      "athleteId": "4894702",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4894702.png",
+      "status": "Injured Reserve",
+      "type": "Abdomen",
+      "detail": "",
+      "returnDate": "2027-01-16",
+      "date": "2026-12-28T00:30Z",
+      "note": "ir"
+     },
+     {
+      "name": "Elias Pettersson",
+      "pos": "C",
+      "athleteId": "4233566",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233566.png",
+      "status": "Injured Reserve",
+      "type": "Upper Body",
+      "detail": "",
+      "returnDate": "2027-01-16",
+      "date": "2026-12-27T17:16Z",
+      "note": "Pettersson (upper body) was placed on injured reserve Sunday."
+     },
+     {
+      "name": "Arshdeep Bains",
+      "pos": "LW",
+      "athleteId": "5103536",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5103536.png",
+      "status": "Day-To-Day",
+      "type": "Undisclosed",
+      "detail": "",
+      "returnDate": "2026-12-28",
+      "date": "2026-12-27T05:12Z",
+      "note": "day-to-day"
+     },
+     {
+      "name": "Jake DeBrusk",
+      "pos": "LW",
+      "athleteId": "3900240",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3900240.png",
+      "status": "Injured Reserve",
+      "type": "Upper Body",
+      "detail": "",
+      "returnDate": "2027-01-09",
+      "date": "2026-12-19T20:48Z",
+      "note": "DeBrusk (upper body) is week-to-week, according to Sportsnet on Saturday."
+     },
+     {
+      "name": "Zeev Buium",
+      "pos": "D",
+      "athleteId": "5206642",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5206642.png",
+      "status": "Injured Reserve",
+      "type": "Lower Body",
+      "detail": "",
+      "returnDate": "2027-01-02",
+      "date": "2026-12-07T18:39Z",
+      "note": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's"
+     },
+     {
+      "name": "Filip Chytil",
+      "pos": "C",
+      "athleteId": "4233643",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4233643.png",
+      "status": "Injured Reserve",
+      "type": "Upper Body",
+      "detail": "",
+      "returnDate": "2027-01-30",
+      "date": "2026-12-03T18:32Z",
+      "note": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday."
+     },
+     {
+      "name": "Guillaume Brisebois",
+      "pos": "D",
+      "athleteId": "3942866",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3942866.png",
+      "status": "Injured Reserve",
+      "type": "Undisclosed",
+      "detail": "",
+      "returnDate": "2027-01-18",
+      "date": "2026-11-13T22:59Z",
+      "note": "ir"
+     },
+     {
+      "name": "Mackenzie MacEachern",
+      "pos": "LW",
+      "athleteId": "3069342",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3069342.png",
+      "status": "Injured Reserve",
+      "type": "Undisclosed",
+      "detail": "",
+      "returnDate": "2026-12-30",
+      "date": "2026-09-29T17:03Z",
+      "note": "ir-nr"
+     }
+    ],
+    "Los Angeles Kings": [
+     {
+      "name": "Mikey Anderson",
+      "pos": "D",
+      "athleteId": "4588178",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4588178.png",
+      "status": "Injured Reserve",
+      "type": "Lower Body",
+      "detail": "",
+      "returnDate": "2027-01-04",
+      "date": "2026-12-27T22:39Z",
+      "note": "ir"
+     },
+     {
+      "name": "Darcy Kuemper",
+      "pos": "G",
+      "athleteId": "2610321",
+      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2610321.png",
+      "status": "Injured Reserve",
+      "type": "Lower Body",
+      "detail": "",
+      "returnDate": "2026-12-28",
+      "date": "2026-12-18T19:06Z",
+      "note": "Kuemper (undisclosed) was placed on injured reserve Friday."
+     }
+    ]
+   },
+   "rest": {
+    "Vancouver Canucks": {
+     "restDays": 2,
+     "b2b": false,
+     "lastGame": "2026-12-27",
+     "gamesLast7": 1
+    },
+    "Los Angeles Kings": {
+     "restDays": 2,
+     "b2b": false,
+     "lastGame": "2026-12-27",
+     "gamesLast7": 2
+    }
+   },
+   "weather": null,
+   "broadcast": "ESPN+",
+   "odds": {
+    "provider": "DraftKings",
+    "now": {
+     "spread": 1.5,
+     "spreadOdds": {
+      "home": -130,
+      "away": 110
+     },
+     "total": 6.5,
+     "totalOdds": {
+      "over": 105,
+      "under": -125
+     },
+     "ml": {
+      "home": 195,
+      "away": -238
+     },
+     "draw": null
+    },
+    "open": {
+     "spread": 1.5,
+     "spreadOdds": {
+      "home": -130,
+      "away": 110
+     },
+     "total": 6.5,
+     "totalOdds": {
+      "over": -108,
+      "under": -112
+     },
+     "ml": {
+      "home": 190,
+      "away": -230
+     },
+     "draw": null
+    }
+   }
+  },
+  "dkHistory": [
+   {
+    "at": "2026-12-28T14:06:57.932Z",
+    "line": 1.5,
+    "odds": -130,
+    "fair": 0.5427
+   }
+  ],
+  "dk": {
+   "book": "DraftKings",
+   "open": {
+    "line": 1.5,
+    "odds": -130,
+    "fair": 0.5427435387673957
+   },
+   "now": {
+    "line": 1.5,
+    "odds": -130,
+    "fair": 0.5427435387673957
+   },
+   "moved": null,
+   "label": "DraftKings opened +1.5 (-130), now +1.5 (-130)"
+  },
+  "mkt": {
+   "book": "Market consensus",
+   "n": 6,
+   "open": {
+    "line": 0,
+    "odds": 192
+   },
+   "now": {
+    "line": 1.5,
+    "odds": -117
+   },
+   "moved": "away",
+   "label": "The market (6 books) opened 0 (+192), now +1.5 (-117)"
+  },
+  "breakdown": {
+   "tier": "Lean",
+   "tierWhy": "Our probability for this side is 61.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetRivers implies 55.0%, so the edge is 6.5 points. Its bar is 5.8 points: the model's own margin of error on this side, with 36 games behind the thinner team (±0.38 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 0.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+   "price": "Our probability at +1.5 is 61.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.6 for the home side). BetRivers offers -122, which implies only 55.0%. Its bar is 5.8 points: the model's own margin of error on this side, with 36 games behind the thinner team (±0.38 goals on the margin). It clears it by 0.8. Not graded against other books' prices; for reference the market makes it 53.3%.",
+   "support": [
+    "Vancouver Canucks trending: last five -0.6 vs -1.6 on the season.",
+    "Home edge +0.2 for Vancouver Canucks.",
+    "Los Angeles Kings without Mikey Anderson (D), Darcy Kuemper (G) (+0.4)."
+   ],
+   "risks": [
+    "Vancouver Canucks rate -0.9 a game over 40 (8-32), Los Angeles Kings 0 over 36 (16-20); last season -1.2 and -0.3 a game.",
+    "Los Angeles Kings trending: last five +1.4 vs -0.1 on the season.",
+    "Vancouver Canucks without Cole Reinhardt (LW), Elias Pettersson (C), Jake DeBrusk (LW) and 2 more (-0.4).",
+    "Vancouver Canucks have Arshdeep Bains (LW) listed day-to-day or questionable.",
+    "Projected margin -0.6 for Vancouver Canucks against +1.5."
+   ],
+   "notes": [
+    "Where the market sits: Pinnacle's de-vigged price makes this side 53.3% (-1.6 points against the best price). For reference only.",
+    "Market: The market (6 books) opened 0 (+192), now +1.5 (-117), the consensus moving against this side since the open.",
+    "Indoor venue; weather is not a factor.",
+    "Probable pitchers: Canucks Leevi Merilainen · Kings Anton Forsberg.",
+    "Records: Los Angeles Kings 16-17-3 · Vancouver Canucks 8-30-2 · Rogers Arena, Vancouver."
+   ],
+   "verdict": "More working against this one than for it; size down."
+  },
+  "sgoEventId": "qw2DP1fmCO2Lru4crcqD",
+  "sgo": {
+   "source": "SportsGameOdds",
+   "eventId": "qw2DP1fmCO2Lru4crcqD",
+   "at": "2026-12-28T14:06:57.932Z",
+   "books": {
+    "DraftKings": -130,
+    "BetMGM": -135,
+    "Caesars": -127,
+    "FanDuel": -132,
+    "Bovada": -125,
+    "ESPN BET": -125
+   },
+   "n": 6,
+   "best": {
+    "book": "Bovada",
+    "odds": -125
+   },
+   "fair": 0.539,
+   "fairBooks": 6,
+   "vendor": {
+    "line": 1.5,
+    "odds": -117,
+    "fair": 0.5392,
+    "sameLine": true
+   },
+   "open": {
+    "line": 0,
+    "odds": 192
+   },
+   "now": {
+    "line": 1.5,
+    "odds": -117
+   },
+   "finished": false,
+   "score": null
+  },
+  "pricesAt": "2026-12-28T14:06:57.932Z",
+  "sgoHistory": [
+   {
+    "at": "2026-12-28T14:06:57.932Z",
+    "fair": 0.539,
+    "vendorFair": 0.5392,
+    "line": 1.5,
+    "odds": -117,
+    "best": -125,
+    "n": 6
+   }
+  ]
+ },
+ {
+  "type": "day",
+  "id": "day-2026-12-28",
+  "date": "2026-12-28",
+  "checkedAt": "2026-12-28T14:08:57.285Z",
+  "closedAt": null,
+  "candidates": 6,
+  "leans": 1,
+  "props": 5
  }
 ]

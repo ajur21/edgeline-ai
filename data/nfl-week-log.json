@@ -3110,13 +3110,13 @@
    "home": "DET",
    "away": "NYG",
    "forecast": {
-    "at": "2026-12-27T20:32:06.914Z",
+    "at": "2026-12-28T14:07:28.416Z",
     "winner": "home",
     "team": "DET",
     "prob": 0.7354,
     "margin": 9.09,
-    "total": 47.7,
-    "home": 28.4,
+    "total": 47.6,
+    "home": 28.3,
     "away": 19.3,
     "model": "nflverse",
     "marginSd": 3.69

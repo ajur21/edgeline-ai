@@ -2702,7 +2702,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:48793bcb27-h2h-Edmonton-Oilers@edgeline
-DTSTAMP:20261227T203050Z
+DTSTAMP:20261228T140657Z
 DTSTART:20261229T001000Z
 DTEND:20261229T031000Z
 SUMMARY:Edmonton Oilers ML +135 at BetMGM · Medium
@@ -2724,15 +2724,17 @@ DESCRIPTION:NHL · Edmonton Oilers @ Washington Capitals · Mon Dec 28\, 7:
  ers.\nWhat could go wrong:\n- Home edge +0.2 for Washington Capitals.\n- E
  dmonton Oilers without Trent Frederic (C)\, Zach Hyman (LW)\, Filip Hallan
  der (C) (+0.2).\n- Edmonton Oilers have Shakir Mukhamadullin (D) listed da
- y-to-day or questionable.\nVerdict: The game data lines up behind this sid
- e at this price.\nPrices: BetMGM +135\, FanDuel +134\, Bovada +133\, BetRi
- vers +132\, DraftKings +130 and 3 more.\nFull breakdown: https://ajur21.gi
- thub.io/edgeline-ai/picks.html#48793bcb27-h2h-Edmonton-Oilers
+ y-to-day or questionable.\n- At current prices our edge is 3.5 points\, un
+ der its bar of 6.4 points\; the pick stays posted and is graded at the pri
+ ce it was posted at.\nVerdict: The game data lines up behind this side at 
+ this price.\nPrices: ESPN BET +135\, Bovada +133\, BetRivers +132\, DraftK
+ ings +130\, FanDuel +130 and 4 more.\nFull breakdown: https://ajur21.githu
+ b.io/edgeline-ai/picks.html#48793bcb27-h2h-Edmonton-Oilers
 LOCATION:Capital One Arena\, Washington
 URL:https://ajur21.github.io/edgeline-ai/picks.html#48793bcb27-h2h-Edmonton
  -Oilers
 CATEGORIES:NHL
-LAST-MODIFIED:20261227T203050Z
+LAST-MODIFIED:20261228T140657Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2743,7 +2745,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9bd3d6ead6-h2h-Carolina-Hurricanes@edgeline
-DTSTAMP:20261227T203050Z
+DTSTAMP:20261228T140657Z
 DTSTART:20261229T001000Z
 DTEND:20261229T031000Z
 SUMMARY:Carolina Hurricanes ML -175 at theScore Bet · Medium
@@ -2761,21 +2763,65 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Carolina Hurricanes · Mon Dec 28\
   Tampa Bay Lightning +0.1 over 38 (20-18)\; last season +0.7 and +0.7 a ga
  me.\n- Home edge +0.2 for Carolina Hurricanes.\n- Tampa Bay Lightning with
  out Yanni Gourde (C)\, Emil Lilleberg (D)\, Pontus Holmberg (RW) and 1 mor
- e (+0.2).\n- Projected margin +1.4 for Carolina Hurricanes.\nVerdict: The 
- game data lines up behind this side at this price.\nPrices: theScore Bet -
- 175\, ESPN BET -175\, Caesars -188\, BetMGM -190\, BetOnline.ag -190 and 4
-  more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#9b
- d3d6ead6-h2h-Carolina-Hurricanes
+ e (+0.2).\n- Projected margin +1.4 for Carolina Hurricanes.\nWhat could go
+  wrong:\n- At current prices our edge is 4.8 points\, under its bar of 5.7
+  points\; the pick stays posted and is graded at the price it was posted a
+ t.\nVerdict: The game data lines up behind this side at this price.\nPrice
+ s: theScore Bet -175\, BetOnline.ag -190\, BetRivers -190\, ESPN BET -210\
+ , DraftKings -218 and 5 more.\nFull breakdown: https://ajur21.github.io/ed
+ geline-ai/picks.html#9bd3d6ead6-h2h-Carolina-Hurricanes
 LOCATION:Lenovo Center\, Raleigh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#9bd3d6ead6-h2h-Carolina
  -Hurricanes
 CATEGORIES:NHL
-LAST-MODIFIED:20261227T203050Z
+LAST-MODIFIED:20261228T140657Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Carolina Hurricanes ML -175 at theScore Bet · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2351c7f3eb-spreads-Vancouver-Canucks@edgeline
+DTSTAMP:20261228T140657Z
+DTSTART:20261229T024000Z
+DTEND:20261229T054000Z
+SUMMARY:Vancouver Canucks +1.5 -122 at BetRivers · Low
+DESCRIPTION:NHL · Los Angeles Kings @ Vancouver Canucks · Mon Dec 28\, 9:
+ 40 PM ET\nPuck line: Vancouver Canucks +1.5 at -122 (BetRivers). Our proba
+ bility 61.5% from game data\, the price implies 55.0%\, edge +6.5 pts\, EV
+  +11.9% per unit. Confidence: Lean.\nOur probability at +1.5 is 61.5%\, fr
+ om the game data: this season's results and margins\, recent form\, rest\,
+  the injury report and home edge (projected margin -0.6 for the home side)
+ . BetRivers offers -122\, which implies only 55.0%. Its bar is 5.8 points:
+  the model's own margin of error on this side\, with 36 games behind the t
+ hinner team (±0.38 goals on the margin). It clears it by 0.8. Not graded 
+ against other books' prices\; for reference the market makes it 53.3%.\nWh
+ at supports it:\n- Vancouver Canucks trending: last five -0.6 vs -1.6 on t
+ he season.\n- Home edge +0.2 for Vancouver Canucks.\n- Los Angeles Kings w
+ ithout Mikey Anderson (D)\, Darcy Kuemper (G) (+0.4).\nWhat could go wrong
+ :\n- Vancouver Canucks rate -0.9 a game over 40 (8-32)\, Los Angeles Kings
+  0 over 36 (16-20)\; last season -1.2 and -0.3 a game.\n- Los Angeles King
+ s trending: last five +1.4 vs -0.1 on the season.\n- Vancouver Canucks wit
+ hout Cole Reinhardt (LW)\, Elias Pettersson (C)\, Jake DeBrusk (LW) and 2 
+ more (-0.4).\n- Vancouver Canucks have Arshdeep Bains (LW) listed day-to-d
+ ay or questionable.\n- Projected margin -0.6 for Vancouver Canucks against
+  +1.5.\nVerdict: More working against this one than for it\; size down.\nP
+ rices: BetRivers -122\, Bovada -125\, theScore Bet -125\, ESPN BET -125\, 
+ Caesars -127 and 4 more.\nFull breakdown: https://ajur21.github.io/edgelin
+ e-ai/picks.html#2351c7f3eb-spreads-Vancouver-Canucks
+LOCATION:Rogers Arena\, Vancouver
+URL:https://ajur21.github.io/edgeline-ai/picks.html#2351c7f3eb-spreads-Vanc
+ ouver-Canucks
+CATEGORIES:NHL
+LAST-MODIFIED:20261228T140657Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vancouver Canucks +1.5 -122 at BetRivers · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

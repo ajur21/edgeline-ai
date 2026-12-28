@@ -3,8 +3,8 @@ window.NFL_WEEK_DATA = {
  "sample": false,
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
- "generatedAt": "2026-12-27T20:32:06.914Z",
- "checkedAt": "2026-12-28T05:30:02.262Z",
+ "generatedAt": "2026-12-28T14:07:28.416Z",
+ "checkedAt": null,
  "season": 2026,
  "week": {
   "type": 2,
@@ -1215,14 +1215,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "PIT",
     "name": "Pittsburgh Steelers",
     "short": "Steelers",
-    "record": "8-5-1"
+    "record": "8-6-1"
    },
    "away": {
     "id": "29",
     "abbr": "CAR",
     "name": "Carolina Panthers",
     "short": "Panthers",
-    "record": "8-6"
+    "record": "9-6"
    },
    "venue": {
     "name": "Acrisure Stadium",
@@ -1403,14 +1403,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "ATL",
     "name": "Atlanta Falcons",
     "short": "Falcons",
-    "record": "4-10"
+    "record": "4-11"
    },
    "away": {
     "id": "27",
     "abbr": "TB",
     "name": "Tampa Bay Buccaneers",
     "short": "Buccaneers",
-    "record": "5-9"
+    "record": "6-9"
    },
    "venue": {
     "name": "Mercedes-Benz Stadium",
@@ -1582,14 +1582,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "NO",
     "name": "New Orleans Saints",
     "short": "Saints",
-    "record": "4-10"
+    "record": "5-10"
    },
    "away": {
     "id": "22",
     "abbr": "ARI",
     "name": "Arizona Cardinals",
     "short": "Cardinals",
-    "record": "4-10"
+    "record": "4-11"
    },
    "venue": {
     "name": "Caesars Superdome",
@@ -1764,14 +1764,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "BAL",
     "name": "Baltimore Ravens",
     "short": "Ravens",
-    "record": "4-9-1"
+    "record": "5-9-1"
    },
    "away": {
     "id": "5",
     "abbr": "CLE",
     "name": "Cleveland Browns",
     "short": "Browns",
-    "record": "8-6"
+    "record": "8-7"
    },
    "venue": {
     "name": "M&T Bank Stadium",
@@ -1946,14 +1946,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "MIA",
     "name": "Miami Dolphins",
     "short": "Dolphins",
-    "record": "1-13"
+    "record": "1-14"
    },
    "away": {
     "id": "24",
     "abbr": "LAC",
     "name": "Los Angeles Chargers",
     "short": "Chargers",
-    "record": "2-12"
+    "record": "3-12"
    },
    "venue": {
     "name": "Hard Rock Stadium",
@@ -2134,14 +2134,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "NYJ",
     "name": "New York Jets",
     "short": "Jets",
-    "record": "5-9"
+    "record": "6-9"
    },
    "away": {
     "id": "17",
     "abbr": "NE",
     "name": "New England Patriots",
     "short": "Patriots",
-    "record": "8-6"
+    "record": "8-7"
    },
    "venue": {
     "name": "MetLife Stadium",
@@ -2316,14 +2316,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "LV",
     "name": "Las Vegas Raiders",
     "short": "Raiders",
-    "record": "5-9"
+    "record": "6-9"
    },
    "away": {
     "id": "10",
     "abbr": "TEN",
     "name": "Tennessee Titans",
     "short": "Titans",
-    "record": "3-11"
+    "record": "3-12"
    },
    "venue": {
     "name": "Allegiant Stadium",
@@ -2495,14 +2495,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "KC",
     "name": "Kansas City Chiefs",
     "short": "Chiefs",
-    "record": "9-5"
+    "record": "10-5"
    },
    "away": {
     "id": "25",
     "abbr": "SF",
     "name": "San Francisco 49ers",
     "short": "49ers",
-    "record": "13-1"
+    "record": "13-2"
    },
    "venue": {
     "name": "Arrowhead Stadium",
@@ -2683,14 +2683,14 @@ window.NFL_WEEK_DATA = {
     "abbr": "DAL",
     "name": "Dallas Cowboys",
     "short": "Cowboys",
-    "record": "5-9"
+    "record": "5-10"
    },
    "away": {
     "id": "30",
     "abbr": "JAX",
     "name": "Jacksonville Jaguars",
     "short": "Jaguars",
-    "record": "10-4"
+    "record": "11-4"
    },
    "venue": {
     "name": "AT&T Stadium",
@@ -2879,12 +2879,12 @@ window.NFL_WEEK_DATA = {
    "tv": "ESPN, ABC",
    "projection": {
     "model": "nflverse",
-    "at": "2026-12-27T20:32:06.914Z",
+    "at": "2026-12-28T14:07:28.416Z",
     "locked": false,
     "margin": 9.09,
-    "total": 47.7,
+    "total": 47.6,
     "marginSd": 3.69,
-    "home": 28.4,
+    "home": 28.3,
     "away": 19.3,
     "winner": "home",
     "prob": 0.7354,
