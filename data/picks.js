@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-28T14:06:57.932Z",
+  "trackedAt": "2026-12-28T15:56:04.245Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -56,16 +57,16 @@ window.PICKS_DATA = {
       "book": "BetMGM",
       "prices": {
         "DraftKings": 130,
-        "BetMGM": 125,
+        "BetMGM": 135,
         "FanDuel": 130,
         "BetRivers": 132,
-        "Bovada": 133,
+        "Bovada": 135,
         "theScore Bet": 125,
         "Caesars": 120,
         "ESPN BET": 135,
         "PointsBet": 130
       },
-      "pricesAt": "2026-12-28T14:06:57.932Z",
+      "pricesAt": "2026-12-28T15:56:04.245Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5164,
@@ -285,8 +286,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 160,
-              "away": -192
+              "home": 164,
+              "away": -198
             },
             "total": 6.5,
             "totalOdds": {
@@ -377,13 +378,13 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened +139, now +139"
       },
       "sgo": {
-        "at": "2026-12-28T14:06:57.932Z",
+        "at": "2026-12-28T15:56:04.245Z",
         "n": 7,
         "best": {
-          "book": "ESPN BET",
+          "book": "BetMGM",
           "odds": 135
         },
-        "fair": 0.419,
+        "fair": 0.4164,
         "vendorFair": 0.4184,
         "open": {
           "line": null,
@@ -407,6 +408,15 @@ window.PICKS_DATA = {
         {
           "at": "2026-12-28T14:06:57.932Z",
           "fair": 0.419,
+          "vendorFair": 0.4184,
+          "line": null,
+          "odds": 139,
+          "best": 135,
+          "n": 7
+        },
+        {
+          "at": "2026-12-28T15:56:04.245Z",
+          "fair": 0.4164,
           "vendorFair": 0.4184,
           "line": null,
           "odds": 139,
@@ -469,10 +479,10 @@ window.PICKS_DATA = {
         "Bovada": -225,
         "theScore Bet": -175,
         "Caesars": -225,
-        "ESPN BET": -210,
+        "ESPN BET": -215,
         "PointsBet": -227
       },
-      "pricesAt": "2026-12-28T14:06:57.932Z",
+      "pricesAt": "2026-12-28T15:56:04.245Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.725,
@@ -536,7 +546,7 @@ window.PICKS_DATA = {
           "Where the market sits: Pinnacle's de-vigged price makes this side 63.4% (-0.3 points against the best price). For reference only.",
           "Market: the sharp line has moved toward this side since it was logged (63.4% → 66.4%).",
           "Market: DraftKings opened -170, now -218, moving toward this side since the open.",
-          "Market: The market (7 books) opened -216, now -192, the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened -216, now -193, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Hurricanes Pyotr Kochetkov · Lightning Andrei Vasilevskiy.",
           "Records: Tampa Bay Lightning 20-13-5 · Carolina Hurricanes 28-6-3 · Lenovo Center, Raleigh."
@@ -729,27 +739,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -192
+          "odds": -193
         },
         "moved": "away",
-        "label": "The market (7 books) opened -216, now -192"
+        "label": "The market (7 books) opened -216, now -193"
       },
       "sgo": {
-        "at": "2026-12-28T14:06:57.932Z",
+        "at": "2026-12-28T15:56:04.245Z",
         "n": 7,
         "best": {
           "book": "ESPN BET",
-          "odds": -210
+          "odds": -215
         },
-        "fair": 0.6583,
-        "vendorFair": 0.6575,
+        "fair": 0.6591,
+        "vendorFair": 0.6587,
         "open": {
           "line": null,
           "odds": -216
         },
         "now": {
           "line": null,
-          "odds": -192
+          "odds": -193
         }
       },
       "sgoHistory": [
@@ -769,6 +779,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -192,
           "best": -210,
+          "n": 7
+        },
+        {
+          "at": "2026-12-28T15:56:04.245Z",
+          "fair": 0.6591,
+          "vendorFair": 0.6587,
+          "line": null,
+          "odds": -193,
+          "best": -215,
           "n": 7
         }
       ],
@@ -829,7 +848,7 @@ window.PICKS_DATA = {
         "Caesars": -127,
         "ESPN BET": -125
       },
-      "pricesAt": "2026-12-28T14:06:57.932Z",
+      "pricesAt": "2026-12-28T15:56:04.245Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.6149,
@@ -899,7 +918,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 53.3% (-1.6 points against the best price). For reference only.",
-          "Market: The market (6 books) opened 0 (+192), now +1.5 (-117), the consensus moving against this side since the open.",
+          "Market: The market (6 books) opened 0 (+192), now +1.5 (-116), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Canucks Leevi Merilainen · Kings Anton Forsberg.",
           "Records: Los Angeles Kings 16-17-3 · Vancouver Canucks 8-30-2 · Rogers Arena, Vancouver."
@@ -1139,27 +1158,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -117
+          "odds": -116
         },
         "moved": "away",
-        "label": "The market (6 books) opened 0 (+192), now +1.5 (-117)"
+        "label": "The market (6 books) opened 0 (+192), now +1.5 (-116)"
       },
       "sgo": {
-        "at": "2026-12-28T14:06:57.932Z",
+        "at": "2026-12-28T15:56:04.245Z",
         "n": 6,
         "best": {
           "book": "Bovada",
           "odds": -125
         },
         "fair": 0.539,
-        "vendorFair": 0.5392,
+        "vendorFair": 0.537,
         "open": {
           "line": 0,
           "odds": 192
         },
         "now": {
           "line": 1.5,
-          "odds": -117
+          "odds": -116
         }
       },
       "sgoHistory": [
@@ -1169,6 +1188,15 @@ window.PICKS_DATA = {
           "vendorFair": 0.5392,
           "line": 1.5,
           "odds": -117,
+          "best": -125,
+          "n": 6
+        },
+        {
+          "at": "2026-12-28T15:56:04.245Z",
+          "fair": 0.539,
+          "vendorFair": 0.537,
+          "line": 1.5,
+          "odds": -116,
           "best": -125,
           "n": 6
         }
