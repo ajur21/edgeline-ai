@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-28T20:31:01.750Z",
+  "trackedAt": "2026-12-29T00:07:46.726Z",
   "playOfDay": {
     "id": "2351c7f3eb-spreads-Vancouver-Canucks",
     "sport": "NHL",
@@ -24,16 +25,16 @@ window.PICKS_DATA = {
     "book": "BetRivers",
     "prices": {
       "DraftKings": -130,
-      "BetMGM": -135,
+      "BetMGM": -130,
       "BetOnline.ag": -130,
       "FanDuel": -132,
-      "Bovada": -128,
+      "Bovada": -130,
       "BetRivers": -122,
       "theScore Bet": -125,
-      "Caesars": -127,
+      "Caesars": -125,
       "ESPN BET": -125
     },
-    "pricesAt": "2026-12-28T20:31:01.750Z",
+    "pricesAt": "2026-12-29T00:07:46.726Z",
     "books": 8,
     "anchor": "Pinnacle",
     "modelProb": 0.6149,
@@ -104,7 +105,7 @@ window.PICKS_DATA = {
       "notes": [
         "Where the market sits: Pinnacle's de-vigged price makes this side 53.3% (-1.6 points against the best price). For reference only.",
         "Market: the sharp line has moved toward this side since it was logged (53.3% → 54.4%).",
-        "Market: The market (6 books) opened 0 (+192), now +1.5 (-117), the consensus moving against this side since the open.",
+        "Market: The market (6 books) opened 0 (+192), now +1.5 (-119), the consensus moving against this side since the open.",
         "Indoor venue; weather is not a factor.",
         "Probable pitchers: Canucks Kevin Lankinen · Kings Anton Forsberg.",
         "Records: Los Angeles Kings 16-17-3 · Vancouver Canucks 8-30-2 · Rogers Arena, Vancouver."
@@ -388,27 +389,27 @@ window.PICKS_DATA = {
       },
       "now": {
         "line": 1.5,
-        "odds": -117
+        "odds": -119
       },
       "moved": "away",
-      "label": "The market (6 books) opened 0 (+192), now +1.5 (-117)"
+      "label": "The market (6 books) opened 0 (+192), now +1.5 (-119)"
     },
     "sgo": {
-      "at": "2026-12-28T20:31:01.750Z",
+      "at": "2026-12-29T00:07:46.726Z",
       "n": 6,
       "best": {
-        "book": "ESPN BET",
+        "book": "Caesars",
         "odds": -125
       },
-      "fair": 0.5399,
-      "vendorFair": 0.5392,
+      "fair": 0.5396,
+      "vendorFair": 0.5434,
       "open": {
         "line": 0,
         "odds": 192
       },
       "now": {
         "line": 1.5,
-        "odds": -117
+        "odds": -119
       }
     },
     "sgoHistory": [
@@ -436,6 +437,15 @@ window.PICKS_DATA = {
         "vendorFair": 0.5392,
         "line": 1.5,
         "odds": -117,
+        "best": -125,
+        "n": 6
+      },
+      {
+        "at": "2026-12-29T00:07:46.726Z",
+        "fair": 0.5396,
+        "vendorFair": 0.5434,
+        "line": 1.5,
+        "odds": -119,
         "best": -125,
         "n": 6
       }
@@ -1239,10 +1249,10 @@ window.PICKS_DATA = {
               "home": 150,
               "away": -180
             },
-            "total": 5.5,
+            "total": 6.5,
             "totalOdds": {
-              "over": -135,
-              "under": 114
+              "over": 114,
+              "under": -135
             },
             "ml": {
               "home": -162,
@@ -1376,19 +1386,19 @@ window.PICKS_DATA = {
       "odds": 300,
       "book": "FanDuel",
       "prices": {
-        "FanDuel": 300,
-        "DraftKings": 296,
-        "BetMGM": 300,
+        "FanDuel": 295,
+        "DraftKings": 286,
+        "BetMGM": 280,
         "BetOnline.ag": 292,
-        "Bovada": 280,
+        "Bovada": 275,
         "theScore Bet": 290,
         "BetRivers": 290,
         "Unibet": 295,
         "Caesars": 300,
-        "ESPN BET": 290,
+        "ESPN BET": 280,
         "PointsBet": 300
       },
-      "pricesAt": "2026-12-28T20:31:01.750Z",
+      "pricesAt": "2026-12-29T00:07:46.726Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.3597,
@@ -1454,8 +1464,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 24.8% (-0.2 points against the best price). For reference only.",
-          "Market: DraftKings opened +291, now +296, moving against this side since the open.",
-          "Market: The market (8 books) opened +205, now +309, the consensus moving against this side since the open.",
+          "Market: DraftKings opened +291, now +286, moving toward this side since the open.",
+          "Market: The market (8 books) opened +205, now +304, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: Golden State Warriors 16-16 · Phoenix Suns 15-16 · Mortgage Matchup Center, Phoenix."
         ],
@@ -1628,14 +1638,14 @@ window.PICKS_DATA = {
               "home": -107,
               "away": -113
             },
-            "total": 219.5,
+            "total": 220.5,
             "totalOdds": {
               "over": -109,
-              "under": -110
+              "under": -111
             },
             "ml": {
-              "home": -372,
-              "away": 296
+              "home": -359,
+              "away": 286
             },
             "draw": null
           },
@@ -1668,11 +1678,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 296,
-          "fair": 0.2426585506292671
+          "odds": 286,
+          "fair": 0.24881555124299357
         },
-        "moved": "away",
-        "label": "DraftKings opened +291, now +296"
+        "moved": "toward",
+        "label": "DraftKings opened +291, now +286"
       },
       "dkHistory": [
         {
@@ -1680,6 +1690,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 296,
           "fair": 0.2427
+        },
+        {
+          "at": "2026-12-29T00:07:46.726Z",
+          "line": null,
+          "odds": 286,
+          "fair": 0.2488
         }
       ],
       "mkt": {
@@ -1691,27 +1707,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 309
+          "odds": 304
         },
         "moved": "away",
-        "label": "The market (8 books) opened +205, now +309"
+        "label": "The market (8 books) opened +205, now +304"
       },
       "sgo": {
-        "at": "2026-12-28T20:31:01.750Z",
+        "at": "2026-12-29T00:07:46.726Z",
         "n": 8,
         "best": {
-          "book": "FanDuel",
+          "book": "Caesars",
           "odds": 300
         },
-        "fair": 0.2428,
-        "vendorFair": 0.2445,
+        "fair": 0.2466,
+        "vendorFair": 0.2475,
         "open": {
           "line": null,
           "odds": 205
         },
         "now": {
           "line": null,
-          "odds": 309
+          "odds": 304
         }
       },
       "sgoHistory": [
@@ -1721,6 +1737,15 @@ window.PICKS_DATA = {
           "vendorFair": 0.2445,
           "line": null,
           "odds": 309,
+          "best": 300,
+          "n": 8
+        },
+        {
+          "at": "2026-12-29T00:07:46.726Z",
+          "fair": 0.2466,
+          "vendorFair": 0.2475,
+          "line": null,
+          "odds": 304,
           "best": 300,
           "n": 8
         }
@@ -1748,7 +1773,7 @@ window.PICKS_DATA = {
         "note": null,
         "swing": null,
         "changes": [],
-        "checkedAt": null,
+        "checkedAt": "2026-12-29T00:07:46.726Z",
         "posted": {
           "read": "2026-12-28T20:31:01.750Z",
           "report": {
@@ -1856,13 +1881,13 @@ window.PICKS_DATA = {
         "BetMGM": 140,
         "FanDuel": 140,
         "BetRivers": 132,
-        "Bovada": 137,
+        "Bovada": 133,
         "theScore Bet": 125,
         "Caesars": 130,
-        "ESPN BET": 145,
-        "PointsBet": 140
+        "ESPN BET": 140,
+        "PointsBet": 135
       },
-      "pricesAt": "2026-12-28T20:31:01.750Z",
+      "pricesAt": "2026-12-29T00:07:46.726Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.5164,
@@ -1925,7 +1950,7 @@ window.PICKS_DATA = {
           "Washington Capitals have Jordan Kyrou (RW) listed day-to-day or questionable.",
           "Projected margin +0.1 for Edmonton Oilers.",
           "A better price is now available: +147 at BetOnline.ag.",
-          "A better price is available now: +145 at ESPN BET."
+          "A better price is available now: +142 at DraftKings."
         ],
         "risks": [
           "Home edge +0.2 for Washington Capitals.",
@@ -1936,7 +1961,7 @@ window.PICKS_DATA = {
           "Where the market sits: the de-vigged consensus of 6 books makes this side 41.5% (-1.0 points against the best price). For reference only.",
           "Market: the sharp line has moved away since it was logged (41.5% → 39.0%).",
           "Market: DraftKings opened +130, now +142, moving against this side since the open.",
-          "Market: The market (7 books) opened +139, now +150, the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened +139, now +148, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Capitals Logan Thompson · Oilers Tristan Jarry.",
           "Records: Edmonton Oilers 28-8-4 · Washington Capitals 20-15-0 · Capital One Arena, Washington."
@@ -2183,27 +2208,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 150
+          "odds": 148
         },
         "moved": "away",
-        "label": "The market (7 books) opened +139, now +150"
+        "label": "The market (7 books) opened +139, now +148"
       },
       "sgo": {
-        "at": "2026-12-28T20:31:01.750Z",
+        "at": "2026-12-29T00:07:46.726Z",
         "n": 7,
         "best": {
-          "book": "ESPN BET",
-          "odds": 145
+          "book": "DraftKings",
+          "odds": 142
         },
-        "fair": 0.4004,
-        "vendorFair": 0.4,
+        "fair": 0.4046,
+        "vendorFair": 0.4032,
         "open": {
           "line": null,
           "odds": 139
         },
         "now": {
           "line": null,
-          "odds": 150
+          "odds": 148
         }
       },
       "sgoHistory": [
@@ -2241,6 +2266,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 150,
           "best": 145,
+          "n": 7
+        },
+        {
+          "at": "2026-12-29T00:07:46.726Z",
+          "fair": 0.4046,
+          "vendorFair": 0.4032,
+          "line": null,
+          "odds": 148,
+          "best": 142,
           "n": 7
         }
       ],
@@ -2291,18 +2325,18 @@ window.PICKS_DATA = {
       "odds": -175,
       "book": "theScore Bet",
       "prices": {
-        "DraftKings": -238,
-        "BetMGM": -235,
+        "DraftKings": -250,
+        "BetMGM": -250,
         "BetOnline.ag": -190,
         "FanDuel": -245,
         "BetRivers": -190,
-        "Bovada": -240,
+        "Bovada": -250,
         "theScore Bet": -175,
         "Caesars": -250,
-        "ESPN BET": -225,
-        "PointsBet": -227
+        "ESPN BET": -240,
+        "PointsBet": -250
       },
-      "pricesAt": "2026-12-28T20:31:01.750Z",
+      "pricesAt": "2026-12-29T00:07:46.726Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.725,
@@ -2366,7 +2400,7 @@ window.PICKS_DATA = {
           "Where the market sits: Pinnacle's de-vigged price makes this side 63.4% (-0.3 points against the best price). For reference only.",
           "Market: the sharp line has moved toward this side since it was logged (63.4% → 68.0%).",
           "Market: DraftKings opened -170, now -238, moving toward this side since the open.",
-          "Market: The market (7 books) opened -216, now -208, the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened -216, now -214, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Hurricanes Pyotr Kochetkov · Lightning Andrei Vasilevskiy.",
           "Records: Tampa Bay Lightning 20-13-5 · Carolina Hurricanes 28-6-3 · Lenovo Center, Raleigh."
@@ -2594,27 +2628,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -208
+          "odds": -214
         },
         "moved": "away",
-        "label": "The market (7 books) opened -216, now -208"
+        "label": "The market (7 books) opened -216, now -214"
       },
       "sgo": {
-        "at": "2026-12-28T20:31:01.750Z",
+        "at": "2026-12-29T00:07:46.726Z",
         "n": 7,
         "best": {
           "book": "ESPN BET",
-          "odds": -225
+          "odds": -240
         },
-        "fair": 0.6734,
-        "vendorFair": 0.6753,
+        "fair": 0.6815,
+        "vendorFair": 0.6815,
         "open": {
           "line": null,
           "odds": -216
         },
         "now": {
           "line": null,
-          "odds": -208
+          "odds": -214
         }
       },
       "sgoHistory": [
@@ -2652,6 +2686,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -208,
           "best": -225,
+          "n": 7
+        },
+        {
+          "at": "2026-12-29T00:07:46.726Z",
+          "fair": 0.6815,
+          "vendorFair": 0.6815,
+          "line": null,
+          "odds": -214,
+          "best": -240,
           "n": 7
         }
       ],
@@ -2906,8 +2949,8 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -120,
-              "under": 100
+              "over": -115,
+              "under": -105
             },
             "ml": {
               "home": -205,
@@ -3421,16 +3464,16 @@ window.PICKS_DATA = {
       "book": "BetRivers",
       "prices": {
         "DraftKings": -130,
-        "BetMGM": -135,
+        "BetMGM": -130,
         "BetOnline.ag": -130,
         "FanDuel": -132,
-        "Bovada": -128,
+        "Bovada": -130,
         "BetRivers": -122,
         "theScore Bet": -125,
-        "Caesars": -127,
+        "Caesars": -125,
         "ESPN BET": -125
       },
-      "pricesAt": "2026-12-28T20:31:01.750Z",
+      "pricesAt": "2026-12-29T00:07:46.726Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.6149,
@@ -3501,7 +3544,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 53.3% (-1.6 points against the best price). For reference only.",
           "Market: the sharp line has moved toward this side since it was logged (53.3% → 54.4%).",
-          "Market: The market (6 books) opened 0 (+192), now +1.5 (-117), the consensus moving against this side since the open.",
+          "Market: The market (6 books) opened 0 (+192), now +1.5 (-119), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Canucks Kevin Lankinen · Kings Anton Forsberg.",
           "Records: Los Angeles Kings 16-17-3 · Vancouver Canucks 8-30-2 · Rogers Arena, Vancouver."
@@ -3785,27 +3828,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -117
+          "odds": -119
         },
         "moved": "away",
-        "label": "The market (6 books) opened 0 (+192), now +1.5 (-117)"
+        "label": "The market (6 books) opened 0 (+192), now +1.5 (-119)"
       },
       "sgo": {
-        "at": "2026-12-28T20:31:01.750Z",
+        "at": "2026-12-29T00:07:46.726Z",
         "n": 6,
         "best": {
-          "book": "ESPN BET",
+          "book": "Caesars",
           "odds": -125
         },
-        "fair": 0.5399,
-        "vendorFair": 0.5392,
+        "fair": 0.5396,
+        "vendorFair": 0.5434,
         "open": {
           "line": 0,
           "odds": 192
         },
         "now": {
           "line": 1.5,
-          "odds": -117
+          "odds": -119
         }
       },
       "sgoHistory": [
@@ -3833,6 +3876,15 @@ window.PICKS_DATA = {
           "vendorFair": 0.5392,
           "line": 1.5,
           "odds": -117,
+          "best": -125,
+          "n": 6
+        },
+        {
+          "at": "2026-12-29T00:07:46.726Z",
+          "fair": 0.5396,
+          "vendorFair": 0.5434,
+          "line": 1.5,
+          "odds": -119,
           "best": -125,
           "n": 6
         }
@@ -3958,6 +4010,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 64.7% (-1.8 points against the best price). For reference only.",
+          "Market: DraftKings opened -198, now -205, moving toward this side since the open.",
           "Market: The market (5 books) opened -187, now -182, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Penguins Arturs Silovs · Hurricanes Brandon Bussi.",
@@ -4104,8 +4157,8 @@ window.PICKS_DATA = {
               "under": -115
             },
             "ml": {
-              "home": 164,
-              "away": -198
+              "home": 170,
+              "away": -205
             },
             "draw": null
           },
@@ -4138,11 +4191,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -198,
-          "fair": 0.6369041816941223
+          "odds": -205,
+          "fair": 0.644729178800233
         },
-        "moved": null,
-        "label": "DraftKings opened -198, now -198"
+        "moved": "toward",
+        "label": "DraftKings opened -198, now -205"
       },
       "dkHistory": [
         {
@@ -4150,6 +4203,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -198,
           "fair": 0.6369
+        },
+        {
+          "at": "2026-12-29T00:07:46.726Z",
+          "line": null,
+          "odds": -205,
+          "fair": 0.6447
         }
       ],
       "mkt": {
@@ -4452,8 +4511,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 170,
-              "away": -205
+              "home": 180,
+              "away": -218
             },
             "total": 5.5,
             "totalOdds": {

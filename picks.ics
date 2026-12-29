@@ -13,42 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:6a172659dc-spreads-Vegas-Golden-Knights@edgeline
-DTSTAMP:20261129T013016Z
-DTSTART:20261128T211000Z
-DTEND:20261129T001000Z
-SUMMARY:Vegas Golden Knights -1.5 +210 at BetRivers · Won +2.10u
-DESCRIPTION:NHL · Montréal Canadiens @ Vegas Golden Knights · Sat Nov 28
- \, 4:10 PM ET\nPuck line: Vegas Golden Knights -1.5 at +210 (BetRivers). W
- on +2.10u.\nFinal: 2-6\nClosing line value: +0.8 pts (closed +190\, DraftK
- ings close (ESPN)).\nRecord and every graded lean: https://ajur21.github.i
- o/edgeline-ai/performance.html
-LOCATION:T-Mobile Arena\, Las Vegas
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261129T013016Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:43752672d2-h2h-New-England-Revolution@edgeline
-DTSTAMP:20261129T013016Z
-DTSTART:20261128T213000Z
-DTEND:20261129T003000Z
-SUMMARY:New England Revolution ML +460 at BetRivers · Lost -1.00u
-DESCRIPTION:Soccer · Philadelphia Union vs. New England Revolution · Sat 
- Nov 28\, 4:30 PM ET\nMoneyline: New England Revolution ML at +460 (BetRive
- rs). Lost -1.00u.\nFinal: 0-1\nClosing line value: +2.7 pts (closed +350\,
-  DraftKings close (ESPN)).\nRecord and every graded lean: https://ajur21.g
- ithub.io/edgeline-ai/performance.html
-LOCATION:Subaru Park\, Chester\, Pennsylvania
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261129T013016Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:274d3542bf-spreads-Winnipeg-Jets@edgeline
 DTSTAMP:20261129T033626Z
 DTSTART:20261129T001000Z
@@ -2649,7 +2613,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:48793bcb27-h2h-Edmonton-Oilers@edgeline
-DTSTAMP:20261228T203101Z
+DTSTAMP:20261229T000746Z
 DTSTART:20261229T001000Z
 DTEND:20261229T031000Z
 SUMMARY:Edmonton Oilers ML +135 at BetMGM · Medium
@@ -2669,19 +2633,19 @@ DESCRIPTION:NHL · Edmonton Oilers @ Washington Capitals · Mon Dec 28\, 7:
  akob Chychrun (D) (-0.2).\n- Washington Capitals have Jordan Kyrou (RW) li
  sted day-to-day or questionable.\n- Projected margin +0.1 for Edmonton Oil
  ers.\n- A better price is now available: +147 at BetOnline.ag.\n- A better
-  price is available now: +145 at ESPN BET.\nWhat could go wrong:\n- Home e
- dge +0.2 for Washington Capitals.\n- Edmonton Oilers without Trent Frederi
- c (C)\, Zach Hyman (LW)\, Filip Hallander (C) (+0.2).\n- Edmonton Oilers h
- ave Shakir Mukhamadullin (D) listed day-to-day or questionable.\nVerdict: 
- The game data lines up behind this side at this price.\nPrices: ESPN BET +
- 145\, DraftKings +142\, BetMGM +140\, FanDuel +140\, PointsBet +140 and 4 
- more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#487
- 93bcb27-h2h-Edmonton-Oilers
+  price is available now: +142 at DraftKings.\nWhat could go wrong:\n- Home
+  edge +0.2 for Washington Capitals.\n- Edmonton Oilers without Trent Frede
+ ric (C)\, Zach Hyman (LW)\, Filip Hallander (C) (+0.2).\n- Edmonton Oilers
+  have Shakir Mukhamadullin (D) listed day-to-day or questionable.\nVerdict
+ : The game data lines up behind this side at this price.\nPrices: DraftKin
+ gs +142\, BetMGM +140\, FanDuel +140\, ESPN BET +140\, PointsBet +135 and 
+ 4 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#4
+ 8793bcb27-h2h-Edmonton-Oilers
 LOCATION:Capital One Arena\, Washington
 URL:https://ajur21.github.io/edgeline-ai/picks.html#48793bcb27-h2h-Edmonton
  -Oilers
 CATEGORIES:NHL
-LAST-MODIFIED:20261228T203101Z
+LAST-MODIFIED:20261229T000746Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2692,7 +2656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9bd3d6ead6-h2h-Carolina-Hurricanes@edgeline
-DTSTAMP:20261228T203101Z
+DTSTAMP:20261229T000746Z
 DTSTART:20261229T001000Z
 DTEND:20261229T031000Z
 SUMMARY:Carolina Hurricanes ML -175 at theScore Bet · Medium
@@ -2714,14 +2678,14 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Carolina Hurricanes · Mon Dec 28\
   wrong:\n- At current prices our edge is 5.1 points\, under its bar of 5.5
   points\; the pick stays posted and is graded at the price it was posted a
  t.\nVerdict: The game data lines up behind this side at this price.\nPrice
- s: theScore Bet -175\, BetOnline.ag -190\, BetRivers -190\, ESPN BET -225\
- , PointsBet -227 and 5 more.\nFull breakdown: https://ajur21.github.io/edg
- eline-ai/picks.html#9bd3d6ead6-h2h-Carolina-Hurricanes
+ s: theScore Bet -175\, BetOnline.ag -190\, BetRivers -190\, ESPN BET -240\
+ , FanDuel -245 and 5 more.\nFull breakdown: https://ajur21.github.io/edgel
+ ine-ai/picks.html#9bd3d6ead6-h2h-Carolina-Hurricanes
 LOCATION:Lenovo Center\, Raleigh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#9bd3d6ead6-h2h-Carolina
  -Hurricanes
 CATEGORIES:NHL
-LAST-MODIFIED:20261228T203101Z
+LAST-MODIFIED:20261229T000746Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2732,7 +2696,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-28@edgeline
-DTSTAMP:20261228T203101Z
+DTSTAMP:20261229T000746Z
 DTSTART:20261229T003000Z
 DTEND:20261229T054000Z
 SUMMARY:Parlay lean of the day: 2 legs +230 at ESPN BET
@@ -2743,7 +2707,7 @@ DESCRIPTION:All legs priced at ESPN BET. Fair 34.5%\, implied 30.3%\, EV +1
  line-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261228T203101Z
+LAST-MODIFIED:20261229T000746Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2754,7 +2718,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:df23cf6e2b-h2h-Golden-State-Warriors@edgeline
-DTSTAMP:20261228T203101Z
+DTSTAMP:20261229T000746Z
 DTSTART:20261229T021000Z
 DTEND:20261229T051000Z
 SUMMARY:Golden State Warriors ML +300 at FanDuel · Low
@@ -2776,15 +2740,15 @@ DESCRIPTION:NBA · Golden State Warriors @ Phoenix Suns · Mon Dec 28\, 9:1
  Golden State Warriors without Stephen Curry (G)\, Draymond Green (F)\, Al 
  Horford (C) and 1 more (+3.8)\, out per the 3:30 PM ET official report.\n-
   Projected margin -4.6 for Golden State Warriors.\nVerdict: More working a
- gainst this one than for it\; size down.\nPrices: FanDuel +300\, BetMGM +3
- 00\, Caesars +300\, PointsBet +300\, DraftKings +296 and 6 more.\nFull bre
- akdown: https://ajur21.github.io/edgeline-ai/picks.html#df23cf6e2b-h2h-Gol
- den-State-Warriors
+ gainst this one than for it\; size down.\nPrices: Caesars +300\, PointsBet
+  +300\, FanDuel +295\, Unibet +295\, BetOnline.ag +292 and 6 more.\nFull b
+ reakdown: https://ajur21.github.io/edgeline-ai/picks.html#df23cf6e2b-h2h-G
+ olden-State-Warriors
 LOCATION:Mortgage Matchup Center\, Phoenix
 URL:https://ajur21.github.io/edgeline-ai/picks.html#df23cf6e2b-h2h-Golden-S
  tate-Warriors
 CATEGORIES:NBA
-LAST-MODIFIED:20261228T203101Z
+LAST-MODIFIED:20261229T000746Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2795,7 +2759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2351c7f3eb-spreads-Vancouver-Canucks@edgeline
-DTSTAMP:20261228T203101Z
+DTSTAMP:20261229T000746Z
 DTSTART:20261229T024000Z
 DTEND:20261229T054000Z
 SUMMARY:Lean of the day: Vancouver Canucks +1.5 -122 at BetRivers · Low
@@ -2819,14 +2783,14 @@ DESCRIPTION:NHL · Los Angeles Kings @ Vancouver Canucks · Mon Dec 28\, 9:
  more (-0.4).\n- Vancouver Canucks have Arshdeep Bains (LW) listed day-to-d
  ay or questionable.\n- Projected margin -0.6 for Vancouver Canucks against
   +1.5.\nVerdict: More working against this one than for it\; size down.\nP
- rices: BetRivers -122\, theScore Bet -125\, ESPN BET -125\, Caesars -127\,
-  Bovada -128 and 4 more.\nFull breakdown: https://ajur21.github.io/edgelin
- e-ai/picks.html#2351c7f3eb-spreads-Vancouver-Canucks
+ rices: BetRivers -122\, theScore Bet -125\, Caesars -125\, ESPN BET -125\,
+  DraftKings -130 and 4 more.\nFull breakdown: https://ajur21.github.io/edg
+ eline-ai/picks.html#2351c7f3eb-spreads-Vancouver-Canucks
 LOCATION:Rogers Arena\, Vancouver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#2351c7f3eb-spreads-Vanc
  ouver-Canucks
 CATEGORIES:NHL
-LAST-MODIFIED:20261228T203101Z
+LAST-MODIFIED:20261229T000746Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
