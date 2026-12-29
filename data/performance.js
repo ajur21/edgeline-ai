@@ -6,13 +6,13 @@ window.PERF_DATA = {
   "windowDays": 30,
   "record": {
     "wins": 68,
-    "losses": 64,
+    "losses": 66,
     "pushes": 2
   },
-  "units": 13.98,
-  "roi": 10.4,
-  "avgEdge": 8.9,
-  "graded": 134,
+  "units": 11.98,
+  "roi": 8.8,
+  "avgEdge": 9,
+  "graded": 136,
   "daily": [
     {
       "date": "2026-11-29",
@@ -133,13 +133,17 @@ window.PERF_DATA = {
     {
       "date": "2026-12-28",
       "units": 13.98
+    },
+    {
+      "date": "2026-12-29",
+      "units": 11.98
     }
   ],
   "bySport": [
     {
       "sport": "Soccer",
-      "units": 8.33,
-      "record": "13-15"
+      "units": 6.33,
+      "record": "13-17"
     },
     {
       "sport": "NFL",
@@ -158,6 +162,36 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-29",
+      "sport": "Soccer",
+      "event": "Tottenham Hotspur vs. Brighton and Hove Albion",
+      "pick": "Brighton and Hove Albion ML",
+      "odds": 152,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0447,
+      "closeOdds": 115,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-29",
+      "sport": "Soccer",
+      "event": "Hull City vs. Leeds United",
+      "pick": "Hull City ML",
+      "odds": 355,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0288,
+      "closeOdds": 400,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-28",
       "sport": "NHL",
@@ -306,36 +340,6 @@ window.PERF_DATA = {
       "closeLine": -1.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-27",
-      "sport": "NFL",
-      "event": "Arizona Cardinals @ New Orleans Saints",
-      "pick": "Arizona Cardinals ML",
-      "odds": 277,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0207,
-      "closeOdds": 293,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-26",
-      "sport": "NHL",
-      "event": "Tampa Bay Lightning @ Florida Panthers",
-      "pick": "Florida Panthers -1.5",
-      "odds": 215,
-      "result": "Win",
-      "units": 2.15,
-      "clv": null,
-      "closeOdds": -265,
-      "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": "away",
       "basis": "game"
     }
   ],
@@ -703,6 +707,13 @@ window.PERF_DATA = {
       "wins": 2,
       "losses": 2,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-29",
+      "units": -2,
+      "wins": 0,
+      "losses": 2,
+      "pushes": 0
     }
   ],
   "potd": {
@@ -823,25 +834,25 @@ window.PERF_DATA = {
     "n": 26
   },
   "clv": {
-    "n": 115,
-    "avg": -0.95,
-    "beat": 37,
-    "beatPct": 32.2,
-    "graded": 134,
+    "n": 117,
+    "avg": -0.92,
+    "beat": 38,
+    "beatPct": 32.5,
+    "graded": 136,
     "lineToward": 4,
     "lineAway": 15,
-    "espnCloses": 134,
+    "espnCloses": 136,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 68,
-      "losses": 64,
+      "losses": 66,
       "pushes": 2,
-      "units": 13.98,
-      "n": 134,
-      "roi": 10.4,
-      "pending": 12,
+      "units": 11.98,
+      "n": 136,
+      "roi": 8.8,
+      "pending": 10,
       "since": "2026-11-05"
     },
     "price": {
