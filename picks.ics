@@ -13,62 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:prop-NFL-401873090-4362619-car-under-18.5@edgeline
-DTSTAMP:20261129T220525Z
-DTSTART:20261129T180000Z
-DTEND:20261129T210000Z
-SUMMARY:Lean of the day: Chris Rodriguez Jr. under 18.5 carries -127 at Dra
- ftKings · Won +0.79u
-DESCRIPTION:NFL · Tennessee Titans @ Jacksonville Jaguars · Sun Nov 29\, 
- 1:00 PM ET\nPlayer prop: Chris Rodriguez Jr. under 18.5 carries at -127 (D
- raftKings). Our chance 59.7% (the model's own 86.4%\, cut to the 27% of an
-  edge that graded props have borne out)\, the price implies 55.9%\, EV +6.
- 7% per unit. Grade: High.\nWon +0.79u: finished on 12 carries\, graded on 
- the box score.\nRecord and every graded lean: https://ajur21.github.io/edg
- eline-ai/performance.html
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NFL,Prop
-LAST-MODIFIED:20261129T220525Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e9da808e36-h2h-Indianapolis-Colts@edgeline
-DTSTAMP:20261129T220525Z
-DTSTART:20261129T180000Z
-DTEND:20261129T210000Z
-SUMMARY:Indianapolis Colts ML +225 at theScore Bet · Lost -1.00u
-DESCRIPTION:NFL · New York Giants @ Indianapolis Colts · Sun Nov 29\, 1:0
- 0 PM ET\nMoneyline: Indianapolis Colts ML at +225 (theScore Bet). Lost -1.
- 00u.\nFinal: 34-30\nClosing line value: +3.8 pts (closed +178\, DraftKings
-  close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/ed
- geline-ai/performance.html
-LOCATION:Lucas Oil Stadium\, Indianapolis
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NFL
-LAST-MODIFIED:20261129T220525Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:5ea0e3ea59-h2h-Miami-Dolphins@edgeline
-DTSTAMP:20261129T220525Z
-DTSTART:20261129T180000Z
-DTEND:20261129T210000Z
-SUMMARY:Miami Dolphins ML +230 at theScore Bet · Lost -1.00u
-DESCRIPTION:NFL · New York Jets @ Miami Dolphins · Sun Nov 29\, 1:00 PM E
- T\nMoneyline: Miami Dolphins ML at +230 (theScore Bet). Lost -1.00u.\nFina
- l: 23-12\nClosing line value: -2.3 pts (closed +243\, DraftKings close (ES
- PN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/
- performance.html
-LOCATION:Hard Rock Stadium\, Miami Gardens
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NFL
-LAST-MODIFIED:20261129T220525Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:69a1dbe9de-h2h-Arizona-Cardinals@edgeline
 DTSTAMP:20261130T040339Z
 DTSTART:20261129T212500Z
@@ -2452,24 +2396,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:48793bcb27-h2h-Edmonton-Oilers@edgeline
-DTSTAMP:20261229T063220Z
-DTSTART:20261229T001000Z
-DTEND:20261229T031000Z
-SUMMARY:Edmonton Oilers ML +135 at BetMGM · Lost -1.00u
-DESCRIPTION:NHL · Edmonton Oilers @ Washington Capitals · Mon Dec 28\, 7:
- 10 PM ET\nMoneyline: Edmonton Oilers ML at +135 (BetMGM). Lost -1.00u.\nFi
- nal: 2-4\nClosing line value: -2.9 pts (closed +142\, DraftKings close (ES
- PN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/
- performance.html
-LOCATION:Capital One Arena\, Washington
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261229T063220Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:9bd3d6ead6-h2h-Carolina-Hurricanes@edgeline
 DTSTAMP:20261229T063220Z
 DTSTART:20261229T001000Z
@@ -2481,6 +2407,24 @@ DESCRIPTION:NHL · Tampa Bay Lightning @ Carolina Hurricanes · Mon Dec 28\
  ngs close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io
  /edgeline-ai/performance.html
 LOCATION:Lenovo Center\, Raleigh
+URL:https://ajur21.github.io/edgeline-ai/performance.html
+CATEGORIES:NHL
+LAST-MODIFIED:20261229T063220Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48793bcb27-h2h-Edmonton-Oilers@edgeline
+DTSTAMP:20261229T063220Z
+DTSTART:20261229T001000Z
+DTEND:20261229T031000Z
+SUMMARY:Edmonton Oilers ML +135 at BetMGM · Lost -1.00u
+DESCRIPTION:NHL · Edmonton Oilers @ Washington Capitals · Mon Dec 28\, 7:
+ 10 PM ET\nMoneyline: Edmonton Oilers ML at +135 (BetMGM). Lost -1.00u.\nFi
+ nal: 2-4\nClosing line value: -2.9 pts (closed +142\, DraftKings close (ES
+ PN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/
+ performance.html
+LOCATION:Capital One Arena\, Washington
 URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
 LAST-MODIFIED:20261229T063220Z
@@ -2525,10 +2469,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11f8dde7b5-h2h-Hull-City@edgeline
-DTSTAMP:20261228T203101Z
+DTSTAMP:20261229T203059Z
 DTSTART:20261229T193000Z
 DTEND:20261229T223000Z
-SUMMARY:Hull City ML +355 at BetOnline.ag · High
+SUMMARY:Hull City ML +355 at BetOnline.ag · in play
 DESCRIPTION:Soccer · Hull City vs. Leeds United · Tue Dec 29\, 2:30 PM ET
  \nMoneyline: Hull City ML at +355 (BetOnline.ag). Our probability 45.4% fr
  om game data\, the price implies 22.0%\, edge +23.4 pts\, EV +106.6% per u
@@ -2553,21 +2497,16 @@ LOCATION:The MKM Stadium\, Hull
 URL:https://ajur21.github.io/edgeline-ai/picks.html#11f8dde7b5-h2h-Hull-Cit
  y
 CATEGORIES:Soccer
-LAST-MODIFIED:20261228T203101Z
+LAST-MODIFIED:20261229T203059Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hull City ML +355 at BetOnline.ag · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7b8e9fbe2e-h2h-Brighton-and-Hove-Albion@edgeline
-DTSTAMP:20261228T203101Z
+DTSTAMP:20261229T203059Z
 DTSTART:20261229T193000Z
 DTEND:20261229T223000Z
-SUMMARY:Brighton and Hove Albion ML +152 at BetOnline.ag · Medium
+SUMMARY:Brighton and Hove Albion ML +152 at BetOnline.ag · in play
 DESCRIPTION:Soccer · Tottenham Hotspur vs. Brighton and Hove Albion · Tue
   Dec 29\, 2:30 PM ET\nMoneyline: Brighton and Hove Albion ML at +152 (BetO
  nline.ag). Our probability 53.2% from game data\, the price implies 39.7%\
@@ -2592,18 +2531,13 @@ LOCATION:Tottenham Hotspur Stadium\, London
 URL:https://ajur21.github.io/edgeline-ai/picks.html#7b8e9fbe2e-h2h-Brighton
  -and-Hove-Albion
 CATEGORIES:Soccer
-LAST-MODIFIED:20261228T203101Z
+LAST-MODIFIED:20261229T203059Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Brighton and Hove Albion ML +152 at BetOnline.ag · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7403b7533f-h2h-Nashville-Predators@edgeline
-DTSTAMP:20261229T140644Z
+DTSTAMP:20261229T203059Z
 DTSTART:20261230T001000Z
 DTEND:20261230T031000Z
 SUMMARY:Nashville Predators ML +146 at FanDuel · High
@@ -2624,14 +2558,14 @@ DESCRIPTION:NHL · Nashville Predators @ Tampa Bay Lightning · Tue Dec 29\
  n- Projected margin +0.1 for Nashville Predators.\nWhat could go wrong:\n-
   Home edge +0.2 for Tampa Bay Lightning.\n- Tampa Bay Lightning are rested
   (3 days).\nVerdict: The game data lines up behind this side at this price
- .\nPrices: theScore Bet +140\, BetRivers +132\, DraftKings +120\, BetMGM +
- 115\, ESPN BET +115 and 4 more.\nFull breakdown: https://ajur21.github.io/
- edgeline-ai/picks.html#7403b7533f-h2h-Nashville-Predators
+ .\nPrices: theScore Bet +140\, BetRivers +132\, DraftKings +105\, PointsBe
+ t +105\, FanDuel +104 and 4 more.\nFull breakdown: https://ajur21.github.i
+ o/edgeline-ai/picks.html#7403b7533f-h2h-Nashville-Predators
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#7403b7533f-h2h-Nashvill
  e-Predators
 CATEGORIES:NHL
-LAST-MODIFIED:20261229T140644Z
+LAST-MODIFIED:20261229T203059Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2642,7 +2576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1aeb9d5e19-h2h-Detroit-Red-Wings@edgeline
-DTSTAMP:20261229T140644Z
+DTSTAMP:20261229T203059Z
 DTSTART:20261230T001000Z
 DTEND:20261230T031000Z
 SUMMARY:Detroit Red Wings ML +136 at BetOnline.ag · Low
@@ -2663,17 +2597,17 @@ DESCRIPTION:NHL · Detroit Red Wings @ New York Rangers · Tue Dec 29\, 7:1
  , Oliver Bjorkstrand (RW)\, Alberts Smits (D) (-0.3).\nWhat could go wrong
  :\n- Home edge +0.2 for New York Rangers.\n- Detroit Red Wings without Vik
  tor Arvidsson (LW)\, Mason Appleton (C) (+0.1).\n- Projected margin -0.03 
- for Detroit Red Wings.\n- At current prices our edge is 2.0 points\, under
+ for Detroit Red Wings.\n- At current prices our edge is 2.9 points\, under
   its bar of 6.3 points\; the pick stays posted and is graded at the price 
  it was posted at.\nVerdict: The game data lines up behind this side at thi
- s price.\nPrices: BetOnline.ag +136\, DraftKings +130\, theScore Bet +130\
- , BetRivers +130\, FanDuel +130 and 5 more.\nFull breakdown: https://ajur2
- 1.github.io/edgeline-ai/picks.html#1aeb9d5e19-h2h-Detroit-Red-Wings
+ s price.\nPrices: BetOnline.ag +136\, ESPN BET +135\, Bovada +135\, FanDue
+ l +134\, DraftKings +130 and 5 more.\nFull breakdown: https://ajur21.githu
+ b.io/edgeline-ai/picks.html#1aeb9d5e19-h2h-Detroit-Red-Wings
 LOCATION:Madison Square Garden\, New York
 URL:https://ajur21.github.io/edgeline-ai/picks.html#1aeb9d5e19-h2h-Detroit-
  Red-Wings
 CATEGORIES:NHL
-LAST-MODIFIED:20261229T140644Z
+LAST-MODIFIED:20261229T203059Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2684,7 +2618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:798ea98ccb-h2h-Carolina-Hurricanes@edgeline
-DTSTAMP:20261229T140644Z
+DTSTAMP:20261229T203059Z
 DTSTART:20261230T001000Z
 DTEND:20261230T031000Z
 SUMMARY:Carolina Hurricanes ML -198 at DraftKings · Low
@@ -2704,17 +2638,17 @@ DESCRIPTION:NHL · Carolina Hurricanes @ Pittsburgh Penguins · Tue Dec 29\
  muel Girard (D)\, Rickard Rakell (RW)\, Blake Lizotte (C) and 2 more (-0.4
  ).\n- Projected margin +1.4 for Carolina Hurricanes.\nWhat could go wrong:
  \n- Home edge +0.2 for Pittsburgh Penguins.\n- Pittsburgh Penguins are res
- ted (3 days).\n- At current prices our edge is 0.5 points\, under its bar 
- of 5.9 points\; the pick stays posted and is graded at the price it was po
- sted at.\nVerdict: The game data lines up behind this side at this price.\
- nPrices: theScore Bet -200\, BetRivers -205\, ESPN BET -210\, DraftKings -
- 218\, BetMGM -225 and 4 more.\nFull breakdown: https://ajur21.github.io/ed
+ ted (3 days).\n- At current prices our edge is -1.8 points\, under its bar
+  of 6.0 points\; the pick stays posted and is graded at the price it was p
+ osted at.\nVerdict: The game data lines up behind this side at this price.
+ \nPrices: theScore Bet -200\, BetRivers -205\, DraftKings -225\, BetMGM -2
+ 25\, Caesars -225 and 4 more.\nFull breakdown: https://ajur21.github.io/ed
  geline-ai/picks.html#798ea98ccb-h2h-Carolina-Hurricanes
 LOCATION:PPG Paints Arena\, Pittsburgh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#798ea98ccb-h2h-Carolina
  -Hurricanes
 CATEGORIES:NHL
-LAST-MODIFIED:20261229T140644Z
+LAST-MODIFIED:20261229T203059Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2725,7 +2659,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:13517b835c-totals-Over@edgeline
-DTSTAMP:20261229T140644Z
+DTSTAMP:20261229T203059Z
 DTSTART:20261230T001000Z
 DTEND:20261230T031000Z
 SUMMARY:Over 5.5 -104 at BetOnline.ag · Low
@@ -2740,18 +2674,17 @@ DESCRIPTION:NHL · Dallas Stars @ Ottawa Senators · Tue Dec 29\, 7:10 PM E
  prices\; for reference the market makes it 49.4%.\nWhat supports it:\n- Co
  mbined scoring 5.9 a game in Ottawa Senators's games\, 5.8 in Dallas Stars
  's (league average 6.3).\n- Projected total 6.2 against 5.5.\n- A better p
- rice is now available: +109 at BetOnline.ag.\n- A better price is availabl
- e now: +106 at FanDuel.\nWhat could go wrong:\n- Scorers out: William Eklu
- nd (LW)\, ankle\; Warren Foegele (LW)\, jaw\; Casey DeSmith (G)\, personal
-  and 5 more. Fewer healthy scorers leans under.\nVerdict: The game data li
- nes up behind this side at this price.\nPrices: FanDuel +106\, DraftKings 
- +105\, BetMGM +105\, Caesars +105\, ESPN BET +105 and 6 more.\nFull breakd
- own: https://ajur21.github.io/edgeline-ai/picks.html#13517b835c-totals-Ove
- r
+ rice is now available: +117 at BetOnline.ag.\n- A better price is availabl
+ e now: +112 at Bovada.\nWhat could go wrong:\n- Scorers out: William Eklun
+ d (LW)\, ankle\; Warren Foegele (LW)\, jaw\; Casey DeSmith (G)\, personal 
+ and 5 more. Fewer healthy scorers leans under.\nVerdict: The game data lin
+ es up behind this side at this price.\nPrices: Bovada +112\, DraftKings +1
+ 10\, BetMGM +110\, ESPN BET +110\, FanDuel +110 and 6 more.\nFull breakdow
+ n: https://ajur21.github.io/edgeline-ai/picks.html#13517b835c-totals-Over
 LOCATION:Canadian Tire Centre\, Ottawa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#13517b835c-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261229T140644Z
+LAST-MODIFIED:20261229T203059Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2761,8 +2694,73 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:0e023bf1f7-h2h-Oklahoma-City-Thunder@edgeline
+DTSTAMP:20261229T203059Z
+DTSTART:20261230T011000Z
+DTEND:20261230T041000Z
+SUMMARY:Lean of the day: Oklahoma City Thunder ML -590 at BetOnline.ag · M
+ edium
+DESCRIPTION:NBA · Milwaukee Bucks @ Oklahoma City Thunder · Tue Dec 29\, 
+ 8:10 PM ET\nMoneyline: Oklahoma City Thunder ML at -590 (BetOnline.ag). Ou
+ r probability 92.3% from game data\, the price implies 85.5%\, edge +6.8 p
+ ts\, EV +7.9% per unit. Confidence: Medium.\nOur probability is 92.3%\, fr
+ om the game data: this season's results and margins\, recent form\, rest\,
+  the injury report and home edge (projected margin +17.9 for the home side
+ ). BetOnline.ag offers -590\, which implies only 85.5%. Its bar is 3.5 poi
+ nts: the model's own margin of error on this side\, with 32 games behind t
+ he thinner team (±3.1 points on the margin). It clears it by 3.2. Not gra
+ ded against other books' prices\; for reference the market makes it 82.3%.
+ \nWhat supports it:\n- Oklahoma City Thunder rate +4.2 a game over 32 (18-
+ 14)\, Milwaukee Bucks -9.5 over 33 (5-28)\; last season +11.1 and -6.2 a g
+ ame.\n- Oklahoma City Thunder trending: last five +6.8 vs +3 on the season
+ .\n- Home edge +1.9 for Oklahoma City Thunder.\n- Milwaukee Bucks without 
+ Jaime Jaquez Jr. (F)\, Kyle Kuzma (F)\, Ryan Rollins (G) and 1 more (+4.5)
+ \, out per the 3:30 PM ET official report.\n- Projected margin +17.9 for O
+ klahoma City Thunder.\nWhat could go wrong:\n- Oklahoma City Thunder witho
+ ut Ajay Mitchell (G)\, Jaylin Williams (F) (-2.1)\, out per the 3:30 PM ET
+  official report.\nVerdict: The game data lines up behind this side at thi
+ s price.\nPrices: BetOnline.ag -590\, DraftKings -620\, Bovada -625\, BetM
+ GM -625\, PointsBet -625 and 6 more.\nFull breakdown: https://ajur21.githu
+ b.io/edgeline-ai/picks.html#0e023bf1f7-h2h-Oklahoma-City-Thunder
+LOCATION:Paycom Center\, Oklahoma City
+URL:https://ajur21.github.io/edgeline-ai/picks.html#0e023bf1f7-h2h-Oklahoma
+ -City-Thunder
+CATEGORIES:NBA
+LAST-MODIFIED:20261229T203059Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lean of the day: Oklahoma City Thunder ML -590 at BetOnline.ag 
+ · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-29@edgeline
+DTSTAMP:20261229T203059Z
+DTSTART:20261230T011000Z
+DTEND:20261230T051000Z
+SUMMARY:Parlay lean of the day: 2 legs -102 at DraftKings
+DESCRIPTION:All legs priced at DraftKings. Fair 59.9%\, implied 50.5%\, EV 
+ +18.5% per unit.\n- NBA: Oklahoma City Thunder ML -620 · Milwaukee Bucks 
+ @ Oklahoma City Thunder\n- NHL: St Louis Blues +1.5 -142 · St Louis Blues
+  @ Colorado Avalanche\n\nEvery parlay: https://ajur21.github.io/edgeline-a
+ i/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261229T203059Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs -102 at DraftKings
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3082078e6a-spreads-St-Louis-Blues@edgeline
-DTSTAMP:20261229T140644Z
+DTSTAMP:20261229T203059Z
 DTSTART:20261230T021000Z
 DTEND:20261230T051000Z
 SUMMARY:St Louis Blues +1.5 -135 at theScore Bet · Low
@@ -2791,12 +2789,166 @@ LOCATION:Ball Arena\, Denver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3082078e6a-spreads-St-L
  ouis-Blues
 CATEGORIES:NHL
-LAST-MODIFIED:20261229T140644Z
+LAST-MODIFIED:20261229T203059Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:St Louis Blues +1.5 -135 at theScore Bet · Low
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f75d58e41a-h2h-Sunderland@edgeline
+DTSTAMP:20261229T203059Z
+DTSTART:20261230T193000Z
+DTEND:20261230T223000Z
+SUMMARY:Sunderland ML +470 at BetOnline.ag · Medium
+DESCRIPTION:Soccer · Manchester United vs. Sunderland · Wed Dec 30\, 2:30
+  PM ET\nMoneyline: Sunderland ML at +470 (BetOnline.ag). Our probability 3
+ 0.4% from game data\, the price implies 17.5%\, edge +12.8 pts\, EV +73.2%
+  per unit. Confidence: Medium.\nOur probability is 30.4%\, from the game d
+ ata: this season's results and margins\, recent form\, rest\, the injury r
+ eport and home edge (projected margin +0.4 for the home side). BetOnline.a
+ g offers +470\, which implies only 17.5%. Its bar is 8.2 points: the model
+ 's own margin of error on this side\, with 17 games behind the thinner tea
+ m (±0.43 goals on the margin). It clears it by 4.6. Not graded against ot
+ her books' prices\; for reference the market makes it 17.9%.\nWhat support
+ s it:\n- Sunderland trending: last five +0.4 vs -0.5 on the season.\n- Sun
+ derland are rested (4 days).\nWhat could go wrong:\n- Manchester United ra
+ te -0.2 a game over 17 (3-9)\, Sunderland -0.3 over 17 (4-8)\; last season
+  +0.5 and -0.2 a game.\n- Manchester United trending: last five +0.2 vs -0
+ .7 on the season.\n- Home edge +0.2 for Manchester United.\n- Manchester U
+ nited are rested (3 days).\n- Projected margin -0.4 for Sunderland.\n- Wea
+ ther at kickoff: Drizzle\, 39°F\, wind 6 mph\, 89% rain. Rough conditions
+  add variance.\nVerdict: More working against this one than for it\; size 
+ down.\nPrices: BetOnline.ag +470\, BetRivers +450\, FanDuel +440\, DraftKi
+ ngs +425\, theScore Bet +425 and 2 more.\nFull breakdown: https://ajur21.g
+ ithub.io/edgeline-ai/picks.html#f75d58e41a-h2h-Sunderland
+LOCATION:Old Trafford\, Manchester
+URL:https://ajur21.github.io/edgeline-ai/picks.html#f75d58e41a-h2h-Sunderla
+ nd
+CATEGORIES:Soccer
+LAST-MODIFIED:20261229T203059Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunderland ML +470 at BetOnline.ag · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a22512dcc-totals-Under@edgeline
+DTSTAMP:20261229T203059Z
+DTSTART:20261230T201500Z
+DTEND:20261230T231500Z
+SUMMARY:Under 3.5 goals -130 at Bovada · High
+DESCRIPTION:Soccer · Aston Villa vs. Liverpool · Wed Dec 30\, 3:15 PM ET\
+ nTotal: Under 3.5 goals at -130 (Bovada). Our probability 68.5% from game 
+ data\, the price implies 56.5%\, edge +12.0 pts\, EV +21.3% per unit. Conf
+ idence: High.\nOur probability at 3.5 is 68.5%\, from the game data: this 
+ season's results and margins\, recent form\, rest\, the injury report and 
+ home edge (projected total 2.8). Bovada offers -130\, which implies only 5
+ 6.5%. Its bar is 3.9 points: the model's own margin of error on this side\
+ , with 17 games behind the thinner team (±0.17 goals on the total). It cl
+ ears it by 8.1. Not graded against other books' prices\; for reference the
+  market makes it 54.2%.\nWhat supports it:\n- Combined scoring 3.2 a game 
+ in Aston Villa's games\, 2.4 in Liverpool's (league average 2.8).\n- Proje
+ cted total 2.8 against 3.5.\nVerdict: The game data lines up behind this s
+ ide at this price.\nPrices: Bovada -130\, BetRivers -132\, BetOnline.ag -1
+ 36\, BetMGM -140.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pi
+ cks.html#3a22512dcc-totals-Under
+LOCATION:Villa Park\, Birmingham
+URL:https://ajur21.github.io/edgeline-ai/picks.html#3a22512dcc-totals-Under
+CATEGORIES:Soccer
+LAST-MODIFIED:20261229T203059Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Under 3.5 goals -130 at Bovada · High
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b27e75fa0-h2h-Seattle-Kraken@edgeline
+DTSTAMP:20261229T203059Z
+DTSTART:20261231T024000Z
+DTEND:20261231T054000Z
+SUMMARY:Seattle Kraken ML -107 at BetOnline.ag · Medium
+DESCRIPTION:NHL · Seattle Kraken @ Vancouver Canucks · Wed Dec 30\, 9:40 
+ PM ET\nMoneyline: Seattle Kraken ML at -107 (BetOnline.ag). Our probabilit
+ y 61.0% from game data\, the price implies 51.7%\, edge +9.3 pts\, EV +18.
+ 0% per unit. Confidence: Medium.\nOur probability is 61.0%\, from the game
+  data: this season's results and margins\, recent form\, rest\, the injury
+  report and home edge (projected margin -0.7 for the home side). BetOnline
+ .ag offers -107\, which implies only 51.7%. Its bar is 6.2 points: the mod
+ el's own margin of error on this side\, with 36 games behind the thinner t
+ eam (±0.38 goals on the margin). It clears it by 3.1. Not graded against 
+ other books' prices\; for reference the market makes it 50.3%.\nWhat suppo
+ rts it:\n- Vancouver Canucks rate -0.9 a game over 41 (8-33)\, Seattle Kra
+ ken -0.2 over 36 (15-21)\; last season -1.2 and -0.5 a game.\n- Seattle Kr
+ aken are rested (8 days).\n- Vancouver Canucks without Elias Pettersson (C
+ )\, Jake DeBrusk (LW)\, Zeev Buium (D) and 1 more (-0.4).\n- Vancouver Can
+ ucks have Arshdeep Bains (LW) listed day-to-day or questionable.\n- Projec
+ ted margin +0.7 for Seattle Kraken.\nWhat could go wrong:\n- Vancouver Can
+ ucks trending: last five -0.2 vs -1.6 on the season.\n- Home edge +0.2 for
+  Vancouver Canucks.\n- Seattle Kraken without Ryker Evans (D)\, Berkly Cat
+ ton (C) (+0.2).\nVerdict: The game data lines up behind this side at this 
+ price.\nPrices: BetOnline.ag -107\, BetRivers -109\, BetMGM -110\, Caesars
+  -110\, DraftKings -112 and 1 more.\nFull breakdown: https://ajur21.github
+ .io/edgeline-ai/picks.html#0b27e75fa0-h2h-Seattle-Kraken
+LOCATION:Rogers Arena\, Vancouver
+URL:https://ajur21.github.io/edgeline-ai/picks.html#0b27e75fa0-h2h-Seattle-
+ Kraken
+CATEGORIES:NHL
+LAST-MODIFIED:20261229T203059Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Seattle Kraken ML -107 at BetOnline.ag · Medium
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0fd3f9821-h2h-Toronto-Maple-Leafs@edgeline
+DTSTAMP:20261229T203059Z
+DTSTART:20261231T031000Z
+DTEND:20261231T061000Z
+SUMMARY:Toronto Maple Leafs ML +163 at BetRivers · Low
+DESCRIPTION:NHL · Toronto Maple Leafs @ Los Angeles Kings · Wed Dec 30\, 
+ 10:10 PM ET\nMoneyline: Toronto Maple Leafs ML at +163 (BetRivers). Our pr
+ obability 45.2% from game data\, the price implies 38.0%\, edge +7.2 pts\,
+  EV +19.0% per unit. Confidence: Lean.\nOur probability is 45.2%\, from th
+ e game data: this season's results and margins\, recent form\, rest\, the 
+ injury report and home edge (projected margin +0.3 for the home side). Bet
+ Rivers offers +163\, which implies only 38.0%. Its bar is 6.3 points: the 
+ model's own margin of error on this side\, with 37 games behind the thinne
+ r team (±0.38 goals on the margin). It clears it by 0.9. Not graded again
+ st other books' prices\; for reference the market makes it 37.0%.\nWhat su
+ pports it:\n- Toronto Maple Leafs are rested (4 days).\n- Los Angeles King
+ s without Mikey Anderson (D)\, Darcy Kuemper (G) (-0.4).\nWhat could go wr
+ ong:\n- Los Angeles Kings rate +0 a game over 37 (17-20)\, Toronto Maple L
+ eafs -0.5 over 40 (12-28)\; last season -0.3 and -0.6 a game.\n- Los Angel
+ es Kings trending: last five +1.4 vs -0.1 on the season.\n- Toronto Maple 
+ Leafs trending: last five -2.4 vs -0.6 on the season.\n- Home edge +0.2 fo
+ r Los Angeles Kings.\n- Projected margin -0.3 for Toronto Maple Leafs.\nVe
+ rdict: More working against this one than for it\; size down.\nPrices: Bet
+ Rivers +163\, DraftKings +160\, FanDuel +158\, BetMGM +154\, Caesars +150.
+ \nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#a0fd3f98
+ 21-h2h-Toronto-Maple-Leafs
+LOCATION:crypto.com Arena\, Los Angeles
+URL:https://ajur21.github.io/edgeline-ai/picks.html#a0fd3f9821-h2h-Toronto-
+ Maple-Leafs
+CATEGORIES:NHL
+LAST-MODIFIED:20261229T203059Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Toronto Maple Leafs ML +163 at BetRivers · Low
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
