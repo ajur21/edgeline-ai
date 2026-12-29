@@ -104792,8 +104792,8 @@
    "Edge 8.9 points over the price, 3.2 past its bar of 5.7",
    "Market reference 63.4%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.57,
   "loggedAt": "2026-12-27T20:30:50.714Z",
   "availability": null,
   "current": {
@@ -105157,7 +105157,30 @@
      "fair": 0.6796
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-6",
+  "finalScore": {
+   "home": 6,
+   "away": 2
+  },
+  "gradedAt": "2026-12-29T06:32:20.446Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893016",
+   "line": null,
+   "odds": -250,
+   "fair": 0.6854,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -170,
+    "fair": 0.6038
+   },
+   "samples": 3
+  },
+  "clv": 0.049,
+  "lineMove": null
  },
  {
   "key": "48793bcb274ba526dc7fcec8f236566c|h2h|Edmonton Oilers|null",
@@ -105255,8 +105278,8 @@
    "Edge 9.1 points over the price, 2.7 past its bar of 6.4",
    "Market reference 41.5%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-27T20:30:50.714Z",
   "availability": null,
   "current": {
@@ -105644,7 +105667,30 @@
      "fair": 0.3901
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "2-4",
+  "finalScore": {
+   "home": 4,
+   "away": 2
+  },
+  "gradedAt": "2026-12-29T06:32:20.446Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893015",
+   "line": null,
+   "odds": 142,
+   "fair": 0.3962,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 130,
+    "fair": 0.417
+   },
+   "samples": 3
+  },
+  "clv": -0.0293,
+  "lineMove": null
  },
  {
   "key": "f6dae664b09deb354075b57032fdf18c|h2h|San Antonio Spurs|null",
@@ -106900,8 +106946,8 @@
    "Edge 6.5 points over the price, 0.8 past its bar of 5.8",
    "Market reference 53.3%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.82,
   "loggedAt": "2026-12-28T14:06:57.932Z",
   "availability": null,
   "current": {
@@ -107310,7 +107356,30 @@
    ]
   },
   "potd": "2026-12-28",
-  "potdAt": "2026-12-28T20:33:29.833Z"
+  "potdAt": "2026-12-28T20:33:29.833Z",
+  "result": "Win",
+  "score": "3-2",
+  "finalScore": {
+   "home": 2,
+   "away": 3
+  },
+  "gradedAt": "2026-12-29T06:32:20.446Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893018",
+   "line": 1.5,
+   "odds": -130,
+   "fair": 0.5427,
+   "moved": null,
+   "open": {
+    "line": 1.5,
+    "odds": -130,
+    "fair": 0.5427
+   },
+   "samples": 2
+  },
+  "clv": -0.0068,
+  "lineMove": null
  },
  {
   "type": "day",
@@ -107484,7 +107553,7 @@
      "spread": 0.5,
      "spreadOdds": {
       "home": -110,
-      "away": -125
+      "away": -130
      },
      "total": 2.5,
      "totalOdds": {
@@ -107492,8 +107561,8 @@
       "under": -130
      },
      "ml": {
-      "home": 330,
-      "away": -115
+      "home": 350,
+      "away": -120
      },
      "draw": 255
     },
@@ -107522,6 +107591,12 @@
     "line": null,
     "odds": 330,
     "fair": 0.2217
+   },
+   {
+    "at": "2026-12-29T06:32:20.446Z",
+    "line": null,
+    "odds": 350,
+    "fair": 0.2118
    }
   ],
   "dk": {
@@ -107533,11 +107608,11 @@
    },
    "now": {
     "line": null,
-    "odds": 330,
-    "fair": 0.2216671870121761
+    "odds": 350,
+    "fair": 0.21176789587852496
    },
    "moved": "toward",
-   "label": "DraftKings opened +370, now +330"
+   "label": "DraftKings opened +370, now +350"
   },
   "mkt": null,
   "breakdown": {
@@ -107556,7 +107631,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 21.4% (-0.6 points against the best price). For reference only.",
-    "Market: DraftKings opened +370, now +330, moving toward this side since the open.",
+    "Market: DraftKings opened +370, now +350, moving toward this side since the open.",
     "Weather at kickoff: Light rain, 46°F, wind 7 mph, 47% rain.",
     "Records: Leeds United 7-6-4 · Hull City 6-7-4 · The MKM Stadium, Hull."
    ],
@@ -107793,8 +107868,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 150,
-      "away": -180
+      "home": 164,
+      "away": -198
      },
      "total": 6.5,
      "totalOdds": {
@@ -108096,17 +108171,17 @@
     "now": {
      "spread": 0.5,
      "spreadOdds": {
-      "home": -190,
-      "away": 135
+      "home": -160,
+      "away": 115
      },
      "total": 2.5,
      "totalOdds": {
-      "over": -120,
+      "over": -125,
       "under": 100
      },
      "ml": {
-      "home": 190,
-      "away": 145
+      "home": 215,
+      "away": 130
      },
      "draw": 240
     },
@@ -108135,6 +108210,12 @@
     "line": null,
     "odds": 145,
     "fair": 0.3898
+   },
+   {
+    "at": "2026-12-29T06:32:20.446Z",
+    "line": null,
+    "odds": 130,
+    "fair": 0.4155
    }
   ],
   "dk": {
@@ -108146,11 +108227,11 @@
    },
    "now": {
     "line": null,
-    "odds": 145,
-    "fair": 0.38980035580154176
+    "odds": 130,
+    "fair": 0.41551891367604266
    },
    "moved": "toward",
-   "label": "DraftKings opened +160, now +145"
+   "label": "DraftKings opened +160, now +130"
   },
   "mkt": null,
   "breakdown": {
@@ -108169,7 +108250,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 38.8% (-0.9 points against the best price). For reference only.",
-    "Market: DraftKings opened +160, now +145, moving toward this side since the open.",
+    "Market: DraftKings opened +160, now +130, moving toward this side since the open.",
     "Weather at kickoff: Overcast, 51°F, wind 13 mph, 14% rain.",
     "Records: Brighton and Hove Albion 10-3-4 · Tottenham Hotspur 6-5-6 · Tottenham Hotspur Stadium, London."
    ],
@@ -108803,12 +108884,12 @@
      },
      "total": 5.5,
      "totalOdds": {
-      "over": -108,
-      "under": -112
+      "over": 105,
+      "under": -125
      },
      "ml": {
-      "home": -142,
-      "away": 120
+      "home": -148,
+      "away": 124
      },
      "draw": null
     },
@@ -108837,6 +108918,12 @@
     "line": 5.5,
     "odds": -108,
     "fair": 0.4957
+   },
+   {
+    "at": "2026-12-29T06:32:20.446Z",
+    "line": 5.5,
+    "odds": 105,
+    "fair": 0.4675
    }
   ],
   "dk": {
@@ -108848,11 +108935,11 @@
    },
    "now": {
     "line": 5.5,
-    "odds": -108,
-    "fair": 0.4956702459300312
+    "odds": 105,
+    "fair": 0.4675324675324675
    },
-   "moved": null,
-   "label": "DraftKings opened 5.5 (-108), now 5.5 (-108)"
+   "moved": "away",
+   "label": "DraftKings opened 5.5 (-108), now 5.5 (+105)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -108881,6 +108968,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 49.4% (-1.6 points against the best price). For reference only.",
+    "Market: DraftKings opened 5.5 (-108), now 5.5 (+105), moving against this side since the open.",
     "Market: The market (5 books) opened 5.5 (+103), now 5.5 (+102), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Senators Linus Ullmark · Stars Jake Oettinger.",
@@ -109033,8 +109121,8 @@
    "Edge 11.0 points over the price, 1.5 past its bar of 9.5",
    "Market reference 24.8%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-28T20:31:01.750Z",
   "availability": {
    "posted": {
@@ -109545,7 +109633,30 @@
     "best": 300,
     "n": 8
    }
-  ]
+  ],
+  "result": "Loss",
+  "score": "107-110",
+  "finalScore": {
+   "home": 110,
+   "away": 107
+  },
+  "gradedAt": "2026-12-29T06:32:20.446Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401910209",
+   "line": null,
+   "odds": 263,
+   "fair": 0.2647,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 291,
+    "fair": 0.2458
+   },
+   "samples": 1
+  },
+  "clv": 0.0147,
+  "lineMove": null
  },
  {
   "key": "1aeb9d5e195d1cea9881837f6ec2f450|h2h|Detroit Red Wings|null",
@@ -109821,8 +109932,8 @@
      },
      "total": 5.5,
      "totalOdds": {
-      "over": -125,
-      "under": 105
+      "over": -130,
+      "under": 110
      },
      "ml": {
       "home": -155,
@@ -110201,8 +110312,8 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -148,
-      "away": 124
+      "home": -135,
+      "away": 114
      },
      "total": 6.5,
      "totalOdds": {
@@ -110210,8 +110321,8 @@
       "under": -115
      },
      "ml": {
-      "home": 170,
-      "away": -205
+      "home": 180,
+      "away": -218
      },
      "draw": null
     },
@@ -110246,6 +110357,12 @@
     "line": null,
     "odds": -205,
     "fair": 0.6447
+   },
+   {
+    "at": "2026-12-29T06:32:20.446Z",
+    "line": null,
+    "odds": -218,
+    "fair": 0.6575
    }
   ],
   "dk": {
@@ -110257,11 +110374,11 @@
    },
    "now": {
     "line": null,
-    "odds": -205,
-    "fair": 0.644729178800233
+    "odds": -218,
+    "fair": 0.6574752261956054
    },
    "moved": "toward",
-   "label": "DraftKings opened -198, now -205"
+   "label": "DraftKings opened -198, now -218"
   },
   "mkt": {
    "book": "Market consensus",
@@ -110293,7 +110410,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 64.7% (-1.8 points against the best price). For reference only.",
-    "Market: DraftKings opened -198, now -205, moving toward this side since the open.",
+    "Market: DraftKings opened -198, now -218, moving toward this side since the open.",
     "Market: The market (5 books) opened -187, now -182, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Penguins Arturs Silovs · Hurricanes Brandon Bussi.",
@@ -110406,18 +110523,19 @@
   ],
   "proj": 18.7,
   "linesAt": "2026-12-28T20:32:51.891Z",
-  "status": "pending",
-  "actual": null,
-  "result": null,
-  "units": 0,
-  "lockedAt": "2026-12-28T20:33:29.833Z"
+  "status": "graded",
+  "actual": 27,
+  "result": "Loss",
+  "units": -1,
+  "lockedAt": "2026-12-28T20:33:29.833Z",
+  "gradedAt": "2026-12-29T06:32:20.446Z"
  },
  {
   "type": "parlay",
   "id": "parlay-2026-12-28",
   "date": "2026-12-28",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-28T20:33:29.833Z",
   "book": "ESPN BET",
   "legs": [
@@ -110431,6 +110549,8 @@
   "decimal": 3.3,
   "odds": 230,
   "fairProb": 0.3454,
-  "ev": 0.1398
+  "ev": 0.1398,
+  "gradedAt": "2026-12-29T06:32:20.446Z",
+  "result": "Loss"
  }
 ]

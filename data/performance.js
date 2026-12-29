@@ -2,149 +2,144 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "windowDays": 30,
   "record": {
-    "wins": 72,
-    "losses": 66,
+    "wins": 68,
+    "losses": 64,
     "pushes": 2
   },
-  "units": 19.65,
-  "roi": 14,
-  "avgEdge": 8.8,
-  "graded": 140,
+  "units": 13.98,
+  "roi": 10.4,
+  "avgEdge": 8.9,
+  "graded": 134,
   "daily": [
     {
-      "date": "2026-11-28",
-      "units": 5.06
-    },
-    {
       "date": "2026-11-29",
-      "units": 6.32
+      "units": 1.26
     },
     {
       "date": "2026-11-30",
-      "units": 8.82
+      "units": 3.76
     },
     {
       "date": "2026-12-01",
-      "units": 9.54
+      "units": 4.48
     },
     {
       "date": "2026-12-02",
-      "units": 7.23
+      "units": 2.17
     },
     {
       "date": "2026-12-03",
-      "units": 7.02
+      "units": 1.96
     },
     {
       "date": "2026-12-04",
-      "units": 6.06
+      "units": 1
     },
     {
       "date": "2026-12-05",
-      "units": 13.25
+      "units": 8.19
     },
     {
       "date": "2026-12-06",
-      "units": 15.88
+      "units": 10.82
     },
     {
       "date": "2026-12-07",
-      "units": 16.24
+      "units": 11.18
     },
     {
       "date": "2026-12-08",
-      "units": 17.07
+      "units": 12.01
     },
     {
       "date": "2026-12-09",
-      "units": 18.14
+      "units": 13.08
     },
     {
       "date": "2026-12-10",
-      "units": 19.42
+      "units": 14.36
     },
     {
       "date": "2026-12-11",
-      "units": 18.42
+      "units": 13.36
     },
     {
       "date": "2026-12-12",
-      "units": 17.12
+      "units": 12.06
     },
     {
       "date": "2026-12-13",
-      "units": 12.88
+      "units": 7.82
     },
     {
       "date": "2026-12-14",
-      "units": 14.85
+      "units": 9.79
     },
     {
       "date": "2026-12-15",
-      "units": 14
+      "units": 8.94
     },
     {
       "date": "2026-12-16",
-      "units": 13.64
+      "units": 8.58
     },
     {
       "date": "2026-12-17",
-      "units": 12.37
+      "units": 7.31
     },
     {
       "date": "2026-12-18",
-      "units": 14.89
+      "units": 9.83
     },
     {
       "date": "2026-12-19",
-      "units": 17.39
+      "units": 12.33
     },
     {
       "date": "2026-12-20",
-      "units": 19.97
+      "units": 14.91
     },
     {
       "date": "2026-12-21",
-      "units": 20.98
+      "units": 15.92
     },
     {
       "date": "2026-12-22",
-      "units": 23.41
+      "units": 18.35
     },
     {
       "date": "2026-12-23",
-      "units": 24.16
+      "units": 19.1
     },
     {
       "date": "2026-12-24",
-      "units": 23.16
+      "units": 18.1
     },
     {
       "date": "2026-12-25",
-      "units": 22.16
+      "units": 17.1
     },
     {
       "date": "2026-12-26",
-      "units": 21.31
+      "units": 16.25
     },
     {
       "date": "2026-12-27",
-      "units": 19.65
+      "units": 14.59
+    },
+    {
+      "date": "2026-12-28",
+      "units": 13.98
     }
   ],
   "bySport": [
     {
       "sport": "Soccer",
-      "units": 9.21,
-      "record": "15-18"
-    },
-    {
-      "sport": "NHL",
-      "units": 14.39,
-      "record": "43-33"
+      "units": 8.33,
+      "record": "13-15"
     },
     {
       "sport": "NFL",
@@ -153,11 +148,76 @@ window.PERF_DATA = {
     },
     {
       "sport": "NBA",
-      "units": 3.11,
-      "record": "11-4"
+      "units": 2.11,
+      "record": "11-5"
+    },
+    {
+      "sport": "NHL",
+      "units": 10.6,
+      "record": "41-33"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-28",
+      "sport": "NHL",
+      "event": "Los Angeles Kings @ Vancouver Canucks",
+      "pick": "Vancouver Canucks +1.5",
+      "odds": -122,
+      "result": "Win",
+      "units": 0.82,
+      "clv": -0.0068,
+      "closeOdds": -130,
+      "closeLine": 1.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-28",
+      "sport": "NBA",
+      "event": "Golden State Warriors @ Phoenix Suns",
+      "pick": "Golden State Warriors ML",
+      "odds": 300,
+      "result": "Loss",
+      "units": -1,
+      "clv": 0.0147,
+      "closeOdds": 263,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-28",
+      "sport": "NHL",
+      "event": "Edmonton Oilers @ Washington Capitals",
+      "pick": "Edmonton Oilers ML",
+      "odds": 135,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0293,
+      "closeOdds": 142,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-28",
+      "sport": "NHL",
+      "event": "Tampa Bay Lightning @ Carolina Hurricanes",
+      "pick": "Carolina Hurricanes ML",
+      "odds": -175,
+      "result": "Win",
+      "units": 0.57,
+      "clv": 0.049,
+      "closeOdds": -250,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-27",
       "sport": "NHL",
@@ -276,66 +336,6 @@ window.PERF_DATA = {
       "closeLine": 1.5,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": "away",
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-26",
-      "sport": "NFL",
-      "event": "Cincinnati Bengals @ Indianapolis Colts",
-      "pick": "Indianapolis Colts ML",
-      "odds": 333,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0089,
-      "closeOdds": 333,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-26",
-      "sport": "Soccer",
-      "event": "Hull City vs. Liverpool",
-      "pick": "Hull City ML",
-      "odds": 575,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.035,
-      "closeOdds": 425,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-26",
-      "sport": "Soccer",
-      "event": "Everton vs. Sunderland",
-      "pick": "Over 2.5 goals",
-      "odds": 114,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0041,
-      "closeOdds": 105,
-      "closeLine": 2.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-25",
-      "sport": "NBA",
-      "event": "Philadelphia 76ers @ Los Angeles Lakers",
-      "pick": "Los Angeles Lakers ML",
-      "odds": -115,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0098,
-      "closeOdds": -131,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
       "basis": "game"
     }
   ],
@@ -696,16 +696,33 @@ window.PERF_DATA = {
       "wins": 3,
       "losses": 4,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-28",
+      "units": -0.61,
+      "wins": 2,
+      "losses": 2,
+      "pushes": 0
     }
   ],
   "potd": {
-    "wins": 17,
+    "wins": 18,
     "losses": 11,
     "pushes": 0,
-    "units": -0.01,
-    "n": 28,
+    "units": 0.81,
+    "n": 29,
     "props": 10,
     "recent": [
+      {
+        "date": "2026-12-28",
+        "kind": "lean",
+        "sport": "NHL",
+        "event": "Los Angeles Kings @ Vancouver Canucks",
+        "pick": "Vancouver Canucks +1.5",
+        "odds": -122,
+        "result": "Win",
+        "units": 0.82
+      },
       {
         "date": "2026-12-27",
         "kind": "lean",
@@ -795,16 +812,6 @@ window.PERF_DATA = {
         "odds": -128,
         "result": "Win",
         "units": 0.78
-      },
-      {
-        "date": "2026-12-18",
-        "kind": "lean",
-        "sport": "NBA",
-        "event": "Utah Jazz @ Boston Celtics",
-        "pick": "Boston Celtics ML",
-        "odds": -590,
-        "result": "Win",
-        "units": 0.17
       }
     ]
   },
@@ -816,25 +823,25 @@ window.PERF_DATA = {
     "n": 26
   },
   "clv": {
-    "n": 120,
-    "avg": -0.96,
-    "beat": 40,
-    "beatPct": 33.3,
-    "graded": 140,
-    "lineToward": 5,
+    "n": 115,
+    "avg": -0.95,
+    "beat": 37,
+    "beatPct": 32.2,
+    "graded": 134,
+    "lineToward": 4,
     "lineAway": 15,
-    "espnCloses": 140,
+    "espnCloses": 134,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 72,
-      "losses": 66,
+      "wins": 68,
+      "losses": 64,
       "pushes": 2,
-      "units": 19.65,
-      "n": 140,
-      "roi": 14,
-      "pending": 11,
+      "units": 13.98,
+      "n": 134,
+      "roi": 10.4,
+      "pending": 7,
       "since": "2026-11-05"
     },
     "price": {

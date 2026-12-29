@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-28T20:32:05.431Z",
- "checkedAt": null,
+ "checkedAt": "2026-12-29T06:32:23.709Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -53,20 +53,20 @@ window.NFL_WEEK_DATA = {
   },
   "week": {
    "label": "Week 16",
-   "w": 13,
+   "w": 14,
    "l": 2,
    "p": 0,
-   "pending": 1,
-   "pct": 0.8667,
-   "avgProb": 0.5875
+   "pending": 0,
+   "pct": 0.875,
+   "avgProb": 0.5967
   },
   "season": {
-   "w": 69,
+   "w": 70,
    "l": 33,
    "p": 1,
-   "pending": 1,
-   "pct": 0.6765,
-   "avgProb": 0.6448
+   "pending": 0,
+   "pct": 0.6796,
+   "avgProb": 0.6457
   }
  },
  "games": [
@@ -2850,10 +2850,13 @@ window.NFL_WEEK_DATA = {
    "week": 16,
    "kickoff": "2026-12-29T01:15Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "12/28 - 8:15 PM EST",
-   "score": null,
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
+   "score": {
+    "home": 17,
+    "away": 10
+   },
    "home": {
     "id": "8",
     "abbr": "DET",
@@ -2880,7 +2883,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-12-28T20:32:05.431Z",
-    "locked": false,
+    "locked": true,
     "margin": 9.09,
     "total": 47.6,
     "marginSd": 3.69,
@@ -3010,32 +3013,16 @@ window.NFL_WEEK_DATA = {
     }
    },
    "weather": null,
-   "leanFrom": {
-    "home": {
-     "prob": 0.7354,
-     "bar": 0.0831,
-     "price": -187
-    },
-    "away": {
-     "prob": 0.2646,
-     "bar": 0.0831,
-     "price": 451
-    }
-   },
-   "board": {
-    "eventId": "ca92c191ebf7361ea56f9bbc09a5f51b",
-    "pricedAt": "2026-12-28T20:31:01.750Z",
-    "home": {
-     "odds": -320,
-     "book": "BetOnline.ag"
-    },
-    "away": {
-     "odds": 280,
-     "book": "FanDuel"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": null,
-   "result": null
+   "result": {
+    "home": 17,
+    "away": 10,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2026-12-29T06:32:23.709Z"
+   }
   }
  ]
 };
