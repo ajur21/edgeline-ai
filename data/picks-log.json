@@ -111301,14 +111301,14 @@
      },
      "total": 3.5,
      "totalOdds": {
-      "over": 105,
-      "under": -135
+      "over": 100,
+      "under": -125
      },
      "ml": {
       "home": 150,
       "away": 155
      },
-     "draw": 290
+     "draw": 285
     },
     "open": {
      "spread": 0.5,
@@ -111335,6 +111335,12 @@
     "line": 3.5,
     "odds": -135,
     "fair": 0.5408
+   },
+   {
+    "at": "2026-12-30T13:52:59.755Z",
+    "line": 3.5,
+    "odds": -125,
+    "fair": 0.5263
    }
   ],
   "dk": {
@@ -111346,11 +111352,11 @@
    },
    "now": {
     "line": 3.5,
-    "odds": -135,
-    "fair": 0.5407914020517831
+    "odds": -125,
+    "fair": 0.5263157894736842
    },
-   "moved": null,
-   "label": "DraftKings opened 3.5 (-135), now 3.5 (-135)"
+   "moved": "away",
+   "label": "DraftKings opened 3.5 (-135), now 3.5 (-125)"
   },
   "mkt": null,
   "breakdown": {
@@ -111364,6 +111370,7 @@
    "risks": [],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 54.2% (-2.3 points against the best price). For reference only.",
+    "Market: DraftKings opened 3.5 (-135), now 3.5 (-125), moving against this side since the open.",
     "Weather at kickoff: Overcast, 39°F, wind 10 mph, 3% rain.",
     "Records: Liverpool 8-6-3 · Aston Villa 7-7-3 · Villa Park, Birmingham."
    ],
@@ -111532,19 +111539,19 @@
     "now": {
      "spread": -0.5,
      "spreadOdds": {
-      "home": -190,
-      "away": 135
+      "home": -200,
+      "away": 140
      },
      "total": 2.5,
      "totalOdds": {
-      "over": -155,
-      "under": 125
+      "over": -135,
+      "under": 110
      },
      "ml": {
-      "home": -170,
-      "away": 425
+      "home": -180,
+      "away": 475
      },
-     "draw": 330
+     "draw": 340
     },
     "open": {
      "spread": -0.5,
@@ -111571,6 +111578,12 @@
     "line": null,
     "odds": 425,
     "fair": 0.1816
+   },
+   {
+    "at": "2026-12-30T13:52:59.755Z",
+    "line": null,
+    "odds": 475,
+    "fair": 0.1666
    }
   ],
   "dk": {
@@ -111582,11 +111595,11 @@
    },
    "now": {
     "line": null,
-    "odds": 425,
-    "fair": 0.18094681472822907
+    "odds": 475,
+    "fair": 0.16657652785289345
    },
    "moved": "away",
-   "label": "DraftKings opened +360, now +425"
+   "label": "DraftKings opened +360, now +475"
   },
   "mkt": null,
   "breakdown": {
@@ -111607,7 +111620,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 17.9% (+0.3 points against the best price). For reference only.",
-    "Market: DraftKings opened +360, now +425, moving against this side since the open.",
+    "Market: DraftKings opened +360, now +475, moving against this side since the open.",
     "Records: Sunderland 4-5-8 · Manchester United 3-5-9 · Old Trafford, Manchester."
    ],
    "verdict": "More working against this one than for it; size down."
@@ -112546,10 +112559,10 @@
    "odds": {
     "provider": "DraftKings",
     "now": {
-     "spread": -1.5,
+     "spread": 1.5,
      "spreadOdds": {
-      "home": 225,
-      "away": -278
+      "home": -270,
+      "away": 220
      },
      "total": 6.5,
      "totalOdds": {
@@ -112943,8 +112956,8 @@
       "under": -130
      },
      "ml": {
-      "home": -180,
-      "away": 150
+      "home": -175,
+      "away": 145
      },
      "draw": null
     },
@@ -112979,6 +112992,12 @@
     "line": null,
     "odds": 150,
     "fair": 0.3836
+   },
+   {
+    "at": "2026-12-30T13:52:59.755Z",
+    "line": null,
+    "odds": 145,
+    "fair": 0.3908
    }
   ],
   "dk": {
@@ -112990,11 +113009,11 @@
    },
    "now": {
     "line": null,
-    "odds": 150,
-    "fair": 0.3835616438356164
+    "odds": 145,
+    "fair": 0.39076376554174075
    },
    "moved": "toward",
-   "label": "DraftKings opened +160, now +150"
+   "label": "DraftKings opened +160, now +145"
   },
   "mkt": {
    "book": "Market consensus",
@@ -113027,7 +113046,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 37.0% (-1.1 points against the best price). For reference only.",
-    "Market: DraftKings opened +160, now +150, moving toward this side since the open.",
+    "Market: DraftKings opened +160, now +145, moving toward this side since the open.",
     "Market: The market (4 books) opened +146, now +166, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Kings Anton Forsberg · Leafs Sergei Bobrovsky.",

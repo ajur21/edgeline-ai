@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-29T20:30:59.171Z",
-  "trackedAt": "2026-12-30T05:38:07.696Z",
+  "trackedAt": "2026-12-30T13:52:59.755Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -133,7 +133,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 17.9% (+0.3 points against the best price). For reference only.",
-          "Market: DraftKings opened +360, now +425, moving against this side since the open.",
+          "Market: DraftKings opened +360, now +475, moving against this side since the open.",
           "Records: Sunderland 4-5-8 · Manchester United 3-5-9 · Old Trafford, Manchester."
         ],
         "verdict": "More working against this one than for it; size down."
@@ -187,19 +187,19 @@ window.PICKS_DATA = {
           "now": {
             "spread": -0.5,
             "spreadOdds": {
-              "home": -190,
-              "away": 135
+              "home": -200,
+              "away": 140
             },
             "total": 2.5,
             "totalOdds": {
-              "over": -155,
-              "under": 125
+              "over": -135,
+              "under": 110
             },
             "ml": {
-              "home": -170,
-              "away": 425
+              "home": -180,
+              "away": 475
             },
-            "draw": 330
+            "draw": 340
           },
           "open": {
             "spread": -0.5,
@@ -230,11 +230,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 425,
-          "fair": 0.18094681472822907
+          "odds": 475,
+          "fair": 0.16657652785289345
         },
         "moved": "away",
-        "label": "DraftKings opened +360, now +425"
+        "label": "DraftKings opened +360, now +475"
       },
       "dkHistory": [
         {
@@ -242,6 +242,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 425,
           "fair": 0.1816
+        },
+        {
+          "at": "2026-12-30T13:52:59.755Z",
+          "line": null,
+          "odds": 475,
+          "fair": 0.1666
         }
       ],
       "mkt": null,
@@ -348,6 +354,7 @@ window.PICKS_DATA = {
         "risks": [],
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 54.2% (-2.3 points against the best price). For reference only.",
+          "Market: DraftKings opened 3.5 (-135), now 3.5 (-125), moving against this side since the open.",
           "Weather at kickoff: Overcast, 39°F, wind 10 mph, 3% rain.",
           "Records: Liverpool 8-6-3 · Aston Villa 7-7-3 · Villa Park, Birmingham."
         ],
@@ -407,14 +414,14 @@ window.PICKS_DATA = {
             },
             "total": 3.5,
             "totalOdds": {
-              "over": 105,
-              "under": -135
+              "over": 100,
+              "under": -125
             },
             "ml": {
               "home": 150,
               "away": 155
             },
-            "draw": 290
+            "draw": 285
           },
           "open": {
             "spread": 0.5,
@@ -445,11 +452,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 3.5,
-          "odds": -135,
-          "fair": 0.5407914020517831
+          "odds": -125,
+          "fair": 0.5263157894736842
         },
-        "moved": null,
-        "label": "DraftKings opened 3.5 (-135), now 3.5 (-135)"
+        "moved": "away",
+        "label": "DraftKings opened 3.5 (-135), now 3.5 (-125)"
       },
       "dkHistory": [
         {
@@ -457,6 +464,12 @@ window.PICKS_DATA = {
           "line": 3.5,
           "odds": -135,
           "fair": 0.5408
+        },
+        {
+          "at": "2026-12-30T13:52:59.755Z",
+          "line": 3.5,
+          "odds": -125,
+          "fair": 0.5263
         }
       ],
       "mkt": null,
@@ -764,10 +777,10 @@ window.PICKS_DATA = {
         "odds": {
           "provider": "DraftKings",
           "now": {
-            "spread": -1.5,
+            "spread": 1.5,
             "spreadOdds": {
-              "home": 225,
-              "away": -278
+              "home": -270,
+              "away": 220
             },
             "total": 6.5,
             "totalOdds": {
@@ -980,7 +993,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 37.0% (-1.1 points against the best price). For reference only.",
-          "Market: DraftKings opened +160, now +150, moving toward this side since the open.",
+          "Market: DraftKings opened +160, now +145, moving toward this side since the open.",
           "Market: The market (4 books) opened +146, now +166, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Kings Anton Forsberg · Leafs Sergei Bobrovsky.",
@@ -1128,8 +1141,8 @@ window.PICKS_DATA = {
               "under": -130
             },
             "ml": {
-              "home": -180,
-              "away": 150
+              "home": -175,
+              "away": 145
             },
             "draw": null
           },
@@ -1162,11 +1175,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 150,
-          "fair": 0.3835616438356164
+          "odds": 145,
+          "fair": 0.39076376554174075
         },
         "moved": "toward",
-        "label": "DraftKings opened +160, now +150"
+        "label": "DraftKings opened +160, now +145"
       },
       "dkHistory": [
         {
@@ -1180,6 +1193,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 150,
           "fair": 0.3836
+        },
+        {
+          "at": "2026-12-30T13:52:59.755Z",
+          "line": null,
+          "odds": 145,
+          "fair": 0.3908
         }
       ],
       "mkt": {
@@ -1239,488 +1258,6 @@ window.PICKS_DATA = {
         "units": 0.38,
         "unit": "goals",
         "gp": 37,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
-      "id": "11f8dde7b5-h2h-Hull-City",
-      "sport": "Soccer",
-      "league": "Premier League",
-      "sportKey": "soccer_epl",
-      "event": "Hull City vs. Leeds United",
-      "home": "Hull City",
-      "away": "Leeds United",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Hull City",
-        "point": null
-      },
-      "commence": "2026-12-29T19:30:00Z",
-      "start": "Yesterday 2:30 PM ET",
-      "market": "Moneyline",
-      "pick": "Hull City ML",
-      "odds": 355,
-      "book": "BetOnline.ag",
-      "prices": {
-        "Bovada": 320,
-        "FanDuel": 350,
-        "DraftKings": 330,
-        "BetRivers": 350,
-        "BetOnline.ag": 355,
-        "BetMGM": 310,
-        "theScore Bet": 320
-      },
-      "pricesAt": "2026-12-28T20:31:01.750Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.454,
-      "ev": 1.0657,
-      "confidence": "High",
-      "basis": "game",
-      "model": {
-        "margin": 0.3,
-        "total": 2.6,
-        "sd": 1.7,
-        "sdTotal": 1.6,
-        "gp": 17,
-        "gpHome": 17,
-        "gpAway": 17,
-        "thin": false,
-        "parts": {
-          "ratingHome": 0.3,
-          "ratingAway": 0.2,
-          "lastHome": null,
-          "lastAway": -0.2,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0,
-          "scoringOut": 0,
-          "pace": 2.2
-        },
-        "reasons": {
-          "for": [
-            "Hull City rate +0.3 a game over 17 (6-4), Leeds United +0.2 over 17 (7-4); last season none and -0.2 a game",
-            "Leeds United trending: last five 0 vs +0.5 on the season",
-            "Home edge +0.2 for Hull City",
-            "Hull City are rested (3 days)",
-            "Projected margin +0.3 for Hull City"
-          ],
-          "against": [
-            "Leeds United are rested (3 days)"
-          ]
-        }
-      },
-      "marketFair": 0.2139,
-      "marketEdge": -0.0059,
-      "rationale": "Our probability is 45.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.3 for the home side). BetOnline.ag offers +355, which implies only 22.0%. Its bar is 9.9 points: the model's own margin of error on this side, with 17 games behind the thinner team (±0.45 goals on the margin). It clears it by 13.5. Not graded against other books' prices; for reference the market makes it 21.4%.",
-      "factors": [
-        "Best price +355 at BetOnline.ag",
-        "Probability 45.4% from game data, not other books",
-        "Edge 23.4 points over the price, 13.5 past its bar of 9.9",
-        "Market reference 21.4%"
-      ],
-      "breakdown": {
-        "tier": "High",
-        "tierWhy": "Our probability for this side is 45.4%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 22.0%, so the edge is 23.4 points. Its bar is 9.9 points: the model's own margin of error on this side, with 17 games behind the thinner team (±0.45 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 13.5 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 45.4%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +0.3 for the home side). BetOnline.ag offers +355, which implies only 22.0%. Its bar is 9.9 points: the model's own margin of error on this side, with 17 games behind the thinner team (±0.45 goals on the margin). It clears it by 13.5. Not graded against other books' prices; for reference the market makes it 21.4%.",
-        "support": [
-          "Hull City rate +0.3 a game over 17 (6-4), Leeds United +0.2 over 17 (7-4); last season none and -0.2 a game.",
-          "Leeds United trending: last five 0 vs +0.5 on the season.",
-          "Home edge +0.2 for Hull City.",
-          "Hull City are rested (3 days).",
-          "Projected margin +0.3 for Hull City."
-        ],
-        "risks": [
-          "Leeds United are rested (3 days).",
-          "Weather at kickoff: Drizzle, 47°F, wind 8 mph, 76% rain. Rough conditions add variance."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 21.4% (-0.6 points against the best price). For reference only.",
-          "Market: DraftKings opened +370, now +360, moving toward this side since the open.",
-          "Records: Leeds United 7-6-4 · Hull City 6-7-4 · The MKM Stadium, Hull."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401879190",
-        "venue": "The MKM Stadium, Hull",
-        "indoor": false,
-        "records": {
-          "Hull City": {
-            "overall": "6-7-4",
-            "home": null,
-            "away": null
-          },
-          "Leeds United": {
-            "overall": "7-6-4",
-            "home": null,
-            "away": null
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Hull City": [],
-          "Leeds United": []
-        },
-        "rest": {
-          "Hull City": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-26",
-            "gamesLast7": 1
-          },
-          "Leeds United": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-26",
-            "gamesLast7": 1
-          }
-        },
-        "weather": {
-          "city": "Hull, England",
-          "tempF": 47,
-          "windMph": 8,
-          "precipPct": 76,
-          "summary": "Drizzle",
-          "source": "Open-Meteo"
-        },
-        "broadcast": "Peacock",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": -105,
-              "away": -130
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": 105,
-              "under": -130
-            },
-            "ml": {
-              "home": 360,
-              "away": -120
-            },
-            "draw": 255
-          },
-          "open": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": 100,
-              "away": -150
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": 100,
-              "under": -135
-            },
-            "ml": {
-              "home": 370,
-              "away": -135
-            },
-            "draw": 260
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": 370,
-          "fair": 0.1997780244173141
-        },
-        "now": {
-          "line": null,
-          "odds": 360,
-          "fair": 0.20812236849117946
-        },
-        "moved": "toward",
-        "label": "DraftKings opened +370, now +360"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-28T20:31:01.750Z",
-          "line": null,
-          "odds": 330,
-          "fair": 0.2217
-        },
-        {
-          "at": "2026-12-29T06:32:20.446Z",
-          "line": null,
-          "odds": 350,
-          "fair": 0.2118
-        },
-        {
-          "at": "2026-12-29T14:06:44.930Z",
-          "line": null,
-          "odds": 360,
-          "fair": 0.2081
-        }
-      ],
-      "mkt": null,
-      "sgo": null,
-      "sgoHistory": [],
-      "status": "graded",
-      "started": true,
-      "result": "Loss",
-      "units": -1,
-      "score": {
-        "home": 0,
-        "away": 5
-      },
-      "loggedAt": "2026-12-28T20:31:01.750Z",
-      "valueTo": 182,
-      "bar": 0.0991,
-      "past": 0.1351,
-      "barParts": {
-        "error": 0.0991,
-        "units": 0.45,
-        "unit": "goals",
-        "gp": 17,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": null
-    },
-    {
-      "id": "7b8e9fbe2e-h2h-Brighton-and-Hove-Albion",
-      "sport": "Soccer",
-      "league": "Premier League",
-      "sportKey": "soccer_epl",
-      "event": "Tottenham Hotspur vs. Brighton and Hove Albion",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton and Hove Albion",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Brighton and Hove Albion",
-        "point": null
-      },
-      "commence": "2026-12-29T19:30:00Z",
-      "start": "Yesterday 2:30 PM ET",
-      "market": "Moneyline",
-      "pick": "Brighton and Hove Albion ML",
-      "odds": 152,
-      "book": "BetOnline.ag",
-      "prices": {
-        "Bovada": 145,
-        "FanDuel": 145,
-        "DraftKings": 145,
-        "BetRivers": 145,
-        "BetOnline.ag": 152,
-        "BetMGM": 140,
-        "theScore Bet": 145
-      },
-      "pricesAt": "2026-12-28T20:31:01.750Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.5324,
-      "ev": 0.3416,
-      "confidence": "Medium",
-      "basis": "game",
-      "model": {
-        "margin": -0.7,
-        "total": 2.7,
-        "sd": 1.7,
-        "sdTotal": 1.6,
-        "gp": 17,
-        "gpHome": 17,
-        "gpAway": 17,
-        "thin": false,
-        "parts": {
-          "ratingHome": -0.1,
-          "ratingAway": 0.9,
-          "lastHome": -0.2,
-          "lastAway": 0.2,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0,
-          "scoringOut": 0,
-          "pace": 2.4
-        },
-        "reasons": {
-          "for": [
-            "Tottenham Hotspur rate -0.1 a game over 17 (6-6), Brighton and Hove Albion +0.9 over 17 (10-4); last season -0.2 and +0.2 a game",
-            "Tottenham Hotspur trending: last five -0.4 vs +0.1 on the season",
-            "Brighton and Hove Albion are rested (3 days)",
-            "Projected margin +0.7 for Brighton and Hove Albion"
-          ],
-          "against": [
-            "Home edge +0.2 for Tottenham Hotspur",
-            "Tottenham Hotspur are rested (3 days)"
-          ]
-        }
-      },
-      "marketFair": 0.3883,
-      "marketEdge": -0.0086,
-      "rationale": "Our probability is 53.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.7 for the home side). BetOnline.ag offers +152, which implies only 39.7%. Its bar is 9.3 points: the model's own margin of error on this side, with 17 games behind the thinner team (±0.43 goals on the margin). It clears it by 4.3. Not graded against other books' prices; for reference the market makes it 38.8%.",
-      "factors": [
-        "Best price +152 at BetOnline.ag",
-        "Probability 53.2% from game data, not other books",
-        "Edge 13.6 points over the price, 4.3 past its bar of 9.3",
-        "Market reference 38.8%"
-      ],
-      "breakdown": {
-        "tier": "Medium",
-        "tierWhy": "Our probability for this side is 53.2%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 39.7%, so the edge is 13.6 points. Its bar is 9.3 points: the model's own margin of error on this side, with 17 games behind the thinner team (±0.43 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 4.3 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 53.2%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.7 for the home side). BetOnline.ag offers +152, which implies only 39.7%. Its bar is 9.3 points: the model's own margin of error on this side, with 17 games behind the thinner team (±0.43 goals on the margin). It clears it by 4.3. Not graded against other books' prices; for reference the market makes it 38.8%.",
-        "support": [
-          "Tottenham Hotspur rate -0.1 a game over 17 (6-6), Brighton and Hove Albion +0.9 over 17 (10-4); last season -0.2 and +0.2 a game.",
-          "Tottenham Hotspur trending: last five -0.4 vs +0.1 on the season.",
-          "Brighton and Hove Albion are rested (3 days).",
-          "Projected margin +0.7 for Brighton and Hove Albion."
-        ],
-        "risks": [
-          "Home edge +0.2 for Tottenham Hotspur.",
-          "Tottenham Hotspur are rested (3 days)."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 38.8% (-0.9 points against the best price). For reference only.",
-          "Market: DraftKings opened +160, now +130, moving toward this side since the open.",
-          "Weather at kickoff: Overcast, 52°F, wind 12 mph, 0% rain.",
-          "Records: Brighton and Hove Albion 10-3-4 · Tottenham Hotspur 6-5-6 · Tottenham Hotspur Stadium, London."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401879186",
-        "venue": "Tottenham Hotspur Stadium, London",
-        "indoor": false,
-        "records": {
-          "Tottenham Hotspur": {
-            "overall": "6-5-6",
-            "home": null,
-            "away": null
-          },
-          "Brighton and Hove Albion": {
-            "overall": "10-3-4",
-            "home": null,
-            "away": null
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Tottenham Hotspur": [],
-          "Brighton and Hove Albion": []
-        },
-        "rest": {
-          "Tottenham Hotspur": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-26",
-            "gamesLast7": 1
-          },
-          "Brighton and Hove Albion": {
-            "restDays": 3,
-            "b2b": false,
-            "lastGame": "2026-12-26",
-            "gamesLast7": 1
-          }
-        },
-        "weather": {
-          "city": "London, England",
-          "tempF": 52,
-          "windMph": 12,
-          "precipPct": 0,
-          "summary": "Overcast",
-          "source": "Open-Meteo"
-        },
-        "broadcast": "Peacock",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 0.5,
-            "spreadOdds": {
-              "home": -160,
-              "away": 115
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": -130,
-              "under": 105
-            },
-            "ml": {
-              "home": 215,
-              "away": 130
-            },
-            "draw": 245
-          },
-          "open": {
-            "spread": -0.5,
-            "spreadOdds": {
-              "home": 130,
-              "away": -205
-            },
-            "total": 2.5,
-            "totalOdds": {
-              "over": -145,
-              "under": 105
-            },
-            "ml": {
-              "home": 150,
-              "away": 160
-            },
-            "draw": 255
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": 160,
-          "fair": 0.36069904490957116
-        },
-        "now": {
-          "line": null,
-          "odds": 130,
-          "fair": 0.41721854304635764
-        },
-        "moved": "toward",
-        "label": "DraftKings opened +160, now +130"
-      },
-      "dkHistory": [
-        {
-          "at": "2026-12-28T20:31:01.750Z",
-          "line": null,
-          "odds": 145,
-          "fair": 0.3898
-        },
-        {
-          "at": "2026-12-29T06:32:20.446Z",
-          "line": null,
-          "odds": 130,
-          "fair": 0.4155
-        }
-      ],
-      "mkt": null,
-      "sgo": null,
-      "sgoHistory": [],
-      "status": "graded",
-      "started": true,
-      "result": "Loss",
-      "units": -1,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "loggedAt": "2026-12-28T20:31:01.750Z",
-      "valueTo": 128,
-      "bar": 0.0928,
-      "past": 0.0428,
-      "barParts": {
-        "error": 0.0928,
-        "units": 0.43,
-        "unit": "goals",
-        "gp": 17,
         "floor": 0.03
       },
       "now": null,
