@@ -107761,8 +107761,8 @@
    "Edge 11.4 points over the price, 5.1 past its bar of 6.4",
    "Market reference 40.1%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.46,
   "loggedAt": "2026-12-28T20:31:01.750Z",
   "availability": null,
   "current": {
@@ -108167,7 +108167,30 @@
      "fair": 0.477
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "5-4",
+  "finalScore": {
+   "home": 4,
+   "away": 5
+  },
+  "gradedAt": "2026-12-30T05:38:07.696Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893021",
+   "line": null,
+   "odds": 100,
+   "fair": 0.4783,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 136,
+    "fair": 0.4066
+   },
+   "samples": 3
+  },
+  "clv": 0.0718,
+  "lineMove": null
  },
  {
   "key": "7b8e9fbe2e01f6d226912da50200056b|h2h|Brighton and Hove Albion|null",
@@ -108532,8 +108555,8 @@
    "Edge 7.4 points over the price, 1.9 past its bar of 5.5",
    "Market reference 55.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-28T20:31:01.750Z",
   "availability": null,
   "current": {
@@ -108864,7 +108887,30 @@
      "fair": 0.5701
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "3-5",
+  "finalScore": {
+   "home": 5,
+   "away": 3
+  },
+  "gradedAt": "2026-12-30T05:38:07.696Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893026",
+   "line": 1.5,
+   "odds": -142,
+   "fair": 0.5635,
+   "moved": null,
+   "open": {
+    "line": 1.5,
+    "odds": -142,
+    "fair": 0.5635
+   },
+   "samples": 3
+  },
+  "clv": -0.011,
+  "lineMove": null
  },
  {
   "key": "13517b835ce722c42b965a7fad917f75|totals|Over|5.5",
@@ -108957,8 +109003,8 @@
    "Edge 4.7 points over the price, 1.7 past its bar of 3.0",
    "Market reference 49.4%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.96,
   "loggedAt": "2026-12-28T20:31:01.750Z",
   "availability": null,
   "current": {
@@ -109345,7 +109391,30 @@
      "fair": 0.4633
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "2-5",
+  "finalScore": {
+   "home": 5,
+   "away": 2
+  },
+  "gradedAt": "2026-12-30T05:38:07.696Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893020",
+   "line": 5.5,
+   "odds": 120,
+   "fair": 0.4365,
+   "moved": null,
+   "open": {
+    "line": 5.5,
+    "odds": -108,
+    "fair": 0.4957
+   },
+   "samples": 3
+  },
+  "clv": -0.0733,
+  "lineMove": null
  },
  {
   "key": "df23cf6e2b3e81783be2f4e3a763b484|h2h|Golden State Warriors|null",
@@ -110076,8 +110145,8 @@
    "Edge 7.1 points over the price, 0.7 past its bar of 6.3",
    "Market reference 41.5%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-28T20:31:01.750Z",
   "availability": null,
   "current": {
@@ -110470,7 +110539,30 @@
      "fair": 0.4133
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "4-5",
+  "finalScore": {
+   "home": 5,
+   "away": 4
+  },
+  "gradedAt": "2026-12-30T05:38:07.696Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893022",
+   "line": null,
+   "odds": 130,
+   "fair": 0.417,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 130,
+    "fair": 0.417
+   },
+   "samples": 3
+  },
+  "clv": -0.0067,
+  "lineMove": null
  },
  {
   "key": "798ea98ccb0a87fbaea66490a44c118d|h2h|Carolina Hurricanes|null",
@@ -110566,8 +110658,8 @@
    "Edge 6.1 points over the price, 0.4 past its bar of 5.7",
    "Market reference 64.7%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.51,
   "loggedAt": "2026-12-28T20:31:01.750Z",
   "availability": null,
   "current": {
@@ -110930,7 +111022,30 @@
      "fair": 0.6644
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "7-4",
+  "finalScore": {
+   "home": 4,
+   "away": 7
+  },
+  "gradedAt": "2026-12-30T05:38:07.696Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893023",
+   "line": null,
+   "odds": -218,
+   "fair": 0.6575,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -198,
+    "fair": 0.6369
+   },
+   "samples": 3
+  },
+  "clv": -0.0069,
+  "lineMove": null
  },
  {
   "type": "prop",
@@ -111417,13 +111532,13 @@
     "now": {
      "spread": -0.5,
      "spreadOdds": {
-      "home": -185,
+      "home": -190,
       "away": 135
      },
      "total": 2.5,
      "totalOdds": {
-      "over": -150,
-      "under": 120
+      "over": -155,
+      "under": 125
      },
      "ml": {
       "home": -170,
@@ -111594,8 +111709,8 @@
    "Edge 6.8 points over the price, 3.2 past its bar of 3.5",
    "Market reference 82.3%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 0.17,
   "loggedAt": "2026-12-29T20:30:59.171Z",
   "availability": {
    "posted": {
@@ -112116,7 +112231,30 @@
    }
   ],
   "potd": "2026-12-29",
-  "potdAt": "2026-12-29T20:34:27.036Z"
+  "potdAt": "2026-12-29T20:34:27.036Z",
+  "result": "Win",
+  "score": "104-116",
+  "finalScore": {
+   "home": 116,
+   "away": 104
+  },
+  "gradedAt": "2026-12-30T05:38:07.696Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401910216",
+   "line": null,
+   "odds": -593,
+   "fair": 0.8224,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -610,
+    "fair": 0.8253
+   },
+   "samples": 1
+  },
+  "clv": -0.0327,
+  "lineMove": null
  },
  {
   "key": "0b27e75fa01799a7ccb12fc471360ca3|h2h|Seattle Kraken|null",
@@ -112410,8 +112548,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 205,
-      "away": -250
+      "home": 225,
+      "away": -278
      },
      "total": 6.5,
      "totalOdds": {
@@ -112949,8 +113087,8 @@
   "type": "parlay",
   "id": "parlay-2026-12-29",
   "date": "2026-12-29",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-29T20:34:27.036Z",
   "book": "DraftKings",
   "legs": [
@@ -112964,6 +113102,8 @@
   "decimal": 1.9791,
   "odds": -102,
   "fairProb": 0.5986,
-  "ev": 0.1848
+  "ev": 0.1848,
+  "gradedAt": "2026-12-30T05:38:07.696Z",
+  "result": "Loss"
  }
 ]

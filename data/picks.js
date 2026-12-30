@@ -3,563 +3,32 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-29T20:30:59.171Z",
-  "trackedAt": "2026-12-30T02:32:50.339Z",
-  "playOfDay": {
-    "id": "0e023bf1f7-h2h-Oklahoma-City-Thunder",
-    "sport": "NBA",
-    "league": "NBA",
-    "sportKey": "basketball_nba",
-    "event": "Milwaukee Bucks @ Oklahoma City Thunder",
-    "home": "Oklahoma City Thunder",
-    "away": "Milwaukee Bucks",
-    "marketKey": "h2h",
-    "outcome": {
-      "name": "Oklahoma City Thunder",
-      "point": null
-    },
-    "commence": "2026-12-30T01:10:00Z",
-    "start": "Today 8:10 PM ET",
-    "market": "Moneyline",
-    "pick": "Oklahoma City Thunder ML",
-    "odds": -590,
-    "book": "BetOnline.ag",
-    "prices": {
-      "FanDuel": -650,
-      "BetRivers": -670,
-      "DraftKings": -620,
-      "theScore Bet": -750,
-      "Bovada": -625,
-      "BetOnline.ag": -590,
-      "BetMGM": -650,
-      "Unibet": -667,
-      "PointsBet": -625,
-      "Caesars": -650,
-      "ESPN BET": -750
-    },
-    "pricesAt": "2026-12-29T21:46:02.429Z",
-    "books": 8,
-    "anchor": "Pinnacle",
-    "modelProb": 0.9227,
-    "ev": 0.0791,
-    "confidence": "Medium",
-    "basis": "game",
-    "model": {
-      "margin": 17.9,
-      "total": 226.1,
-      "sd": 14.3,
-      "sdTotal": 19,
-      "gp": 32,
-      "gpHome": 32,
-      "gpAway": 33,
-      "thin": false,
-      "parts": {
-        "ratingHome": 4.2,
-        "ratingAway": -9.5,
-        "lastHome": 11.1,
-        "lastAway": -6.2,
-        "homeEdge": 1.9,
-        "rest": 0,
-        "injuriesHome": -2.1,
-        "injuriesAway": 4.5,
-        "scoringOut": 0,
-        "pace": 226.1
-      },
-      "reasons": {
-        "for": [
-          "Oklahoma City Thunder rate +4.2 a game over 32 (18-14), Milwaukee Bucks -9.5 over 33 (5-28); last season +11.1 and -6.2 a game",
-          "Oklahoma City Thunder trending: last five +6.8 vs +3 on the season",
-          "Home edge +1.9 for Oklahoma City Thunder",
-          "Milwaukee Bucks without Jaime Jaquez Jr. (F), Kyle Kuzma (F), Ryan Rollins (G) and 1 more (+4.5), out per the 3:30 PM ET official report",
-          "Projected margin +17.9 for Oklahoma City Thunder"
-        ],
-        "against": [
-          "Oklahoma City Thunder without Ajay Mitchell (G), Jaylin Williams (F) (-2.1), out per the 3:30 PM ET official report"
-        ]
-      }
-    },
-    "marketFair": 0.8232,
-    "marketEdge": -0.0319,
-    "rationale": "Our probability is 92.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +17.9 for the home side). BetOnline.ag offers -590, which implies only 85.5%. Its bar is 3.5 points: the model's own margin of error on this side, with 32 games behind the thinner team (±3.1 points on the margin). It clears it by 3.2. Not graded against other books' prices; for reference the market makes it 82.3%.",
-    "factors": [
-      "Best price -590 at BetOnline.ag",
-      "Probability 92.3% from game data, not other books",
-      "Edge 6.8 points over the price, 3.2 past its bar of 3.5",
-      "Market reference 82.3%"
-    ],
-    "breakdown": {
-      "tier": "Medium",
-      "tierWhy": "Our probability for this side is 92.3%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 85.5%, so the edge is 6.8 points. Its bar is 3.5 points: the model's own margin of error on this side, with 32 games behind the thinner team (±3.1 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 3.2 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-      "price": "Our probability is 92.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +17.9 for the home side). BetOnline.ag offers -590, which implies only 85.5%. Its bar is 3.5 points: the model's own margin of error on this side, with 32 games behind the thinner team (±3.1 points on the margin). It clears it by 3.2. Not graded against other books' prices; for reference the market makes it 82.3%.",
-      "support": [
-        "Oklahoma City Thunder rate +4.2 a game over 32 (18-14), Milwaukee Bucks -9.5 over 33 (5-28); last season +11.1 and -6.2 a game.",
-        "Oklahoma City Thunder trending: last five +6.8 vs +3 on the season.",
-        "Home edge +1.9 for Oklahoma City Thunder.",
-        "Milwaukee Bucks without Jaime Jaquez Jr. (F), Kyle Kuzma (F), Ryan Rollins (G) and 1 more (+4.5), out per the 3:30 PM ET official report.",
-        "Projected margin +17.9 for Oklahoma City Thunder."
-      ],
-      "risks": [
-        "Oklahoma City Thunder without Ajay Mitchell (G), Jaylin Williams (F) (-2.1), out per the 3:30 PM ET official report."
-      ],
-      "notes": [
-        "Where the market sits: Pinnacle's de-vigged price makes this side 82.3% (-3.2 points against the best price). For reference only.",
-        "Market: DraftKings opened -610, now -620, moving toward this side since the open.",
-        "Market: The market (8 books) opened -667, now -487, the consensus moving against this side since the open.",
-        "Indoor venue; weather is not a factor.",
-        "Records: Milwaukee Bucks 5-28 · Oklahoma City Thunder 18-14 · Paycom Center, Oklahoma City."
-      ],
-      "verdict": "The game data lines up behind this side at this price."
-    },
-    "context": {
-      "espnEventId": "401910216",
-      "venue": "Paycom Center, Oklahoma City",
-      "indoor": true,
-      "records": {
-        "Oklahoma City Thunder": {
-          "overall": "18-14",
-          "home": "8-5",
-          "away": "10-9"
-        },
-        "Milwaukee Bucks": {
-          "overall": "5-28",
-          "home": "4-13",
-          "away": "1-15"
-        }
-      },
-      "probables": {},
-      "injuries": {
-        "Oklahoma City Thunder": [
-          {
-            "name": "Jaylin Williams",
-            "pos": "F",
-            "athleteId": "4432823",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432823.png",
-            "status": "Out",
-            "type": "Illness",
-            "detail": "",
-            "returnDate": "2027-01-06",
-            "date": "2026-12-28T23:19Z",
-            "note": "Williams (illness) is out for Tuesday's game against the Bucks."
-          },
-          {
-            "name": "Ajay Mitchell",
-            "pos": "G",
-            "athleteId": "4900671",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4900671.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "",
-            "returnDate": "2027-10-01",
-            "date": "2026-12-19T19:23Z",
-            "note": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
-          },
-          {
-            "name": "Jalen Williams",
-            "pos": "G",
-            "athleteId": "4593803",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593803.png",
-            "status": "Out",
-            "type": "Leg",
-            "detail": "Fracture",
-            "returnDate": "2027-03-02",
-            "date": "2026-11-23T18:43Z",
-            "note": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
-          },
-          {
-            "name": "Thomas Sorber",
-            "pos": "C",
-            "athleteId": "5061603",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061603.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "",
-            "returnDate": "2027-01-31",
-            "date": "2026-11-18T00:01Z",
-            "note": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on"
-          },
-          {
-            "name": "Cason Wallace",
-            "pos": "G",
-            "athleteId": "4683692",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683692.png",
-            "status": "Out",
-            "type": "Shoulder",
-            "detail": "Surgery",
-            "returnDate": "2027-03-02",
-            "date": "2026-10-31T01:16Z",
-            "note": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of"
-          },
-          {
-            "name": "Chet Holmgren",
-            "pos": "C",
-            "athleteId": "4433255",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433255.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "",
-            "returnDate": "2027-01-02",
-            "date": "2026-10-31T01:02Z",
-            "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
-          }
-        ],
-        "Milwaukee Bucks": [
-          {
-            "name": "Ryan Rollins",
-            "pos": "G",
-            "athleteId": "4591725",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png",
-            "status": "Out",
-            "type": "Back",
-            "detail": "",
-            "returnDate": "2026-12-31",
-            "date": "2026-12-29T18:08Z",
-            "note": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
-          },
-          {
-            "name": "Jaime Jaquez Jr.",
-            "pos": "F",
-            "athleteId": "4432848",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432848.png",
-            "status": "Out",
-            "type": "Ankle",
-            "detail": "Inflammation",
-            "returnDate": "2027-01-05",
-            "date": "2026-12-28T20:51Z",
-            "note": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder."
-          },
-          {
-            "name": "Kyle Kuzma",
-            "pos": "F",
-            "athleteId": "3134907",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134907.png",
-            "status": "Out",
-            "type": "Abdomen",
-            "detail": "Soreness",
-            "returnDate": "2026-12-31",
-            "date": "2026-12-28T20:49Z",
-            "note": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
-          },
-          {
-            "name": "Myles Turner",
-            "pos": "C",
-            "athleteId": "3133628",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133628.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "Sprain",
-            "returnDate": "2027-01-12",
-            "date": "2026-11-30T19:18Z",
-            "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma"
-          }
-        ]
-      },
-      "rest": {
-        "Oklahoma City Thunder": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-27",
-          "gamesLast7": 3
-        },
-        "Milwaukee Bucks": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-27",
-          "gamesLast7": 2
-        }
-      },
-      "weather": null,
-      "broadcast": "NBA League Pass, MyMi, Bucks App",
-      "odds": {
-        "provider": "DraftKings",
-        "now": {
-          "spread": -12.5,
-          "spreadOdds": {
-            "home": -112,
-            "away": -108
-          },
-          "total": 226.5,
-          "totalOdds": {
-            "over": -108,
-            "under": -112
-          },
-          "ml": {
-            "home": -620,
-            "away": 454
-          },
-          "draw": null
-        },
-        "open": {
-          "spread": -12.5,
-          "spreadOdds": {
-            "home": -105,
-            "away": -115
-          },
-          "total": 224.5,
-          "totalOdds": {
-            "over": -110,
-            "under": -110
-          },
-          "ml": {
-            "home": -610,
-            "away": 450
-          },
-          "draw": null
-        }
-      }
-    },
-    "movement": null,
-    "dk": {
-      "book": "DraftKings",
-      "open": {
-        "line": null,
-        "odds": -610,
-        "fair": 0.8253382533825337
-      },
-      "now": {
-        "line": null,
-        "odds": -620,
-        "fair": 0.8267064599980746
-      },
-      "moved": "toward",
-      "label": "DraftKings opened -610, now -620"
-    },
-    "dkHistory": [
-      {
-        "at": "2026-12-29T20:30:59.171Z",
-        "line": null,
-        "odds": -620,
-        "fair": 0.8267
-      }
-    ],
-    "mkt": {
-      "book": "Market consensus",
-      "n": 8,
-      "open": {
-        "line": null,
-        "odds": -667
-      },
-      "now": {
-        "line": null,
-        "odds": -487
-      },
-      "moved": "away",
-      "label": "The market (8 books) opened -667, now -487"
-    },
-    "sgo": {
-      "at": "2026-12-29T21:46:02.429Z",
-      "n": 8,
-      "best": {
-        "book": "DraftKings",
-        "odds": -620
-      },
-      "fair": 0.8284,
-      "vendorFair": 0.8296,
-      "open": {
-        "line": null,
-        "odds": -667
-      },
-      "now": {
-        "line": null,
-        "odds": -487
-      }
-    },
-    "sgoHistory": [
-      {
-        "at": "2026-12-29T20:30:59.171Z",
-        "fair": 0.8288,
-        "vendorFair": 0.8296,
-        "line": null,
-        "odds": -487,
-        "best": -620,
-        "n": 8
-      },
-      {
-        "at": "2026-12-29T21:46:02.429Z",
-        "fair": 0.8284,
-        "vendorFair": 0.8296,
-        "line": null,
-        "odds": -487,
-        "best": -620,
-        "n": 8
-      }
-    ],
-    "status": "pending",
-    "started": true,
-    "result": null,
-    "units": null,
-    "score": null,
-    "loggedAt": "2026-12-29T20:30:59.171Z",
-    "valueTo": -786,
-    "bar": 0.0355,
-    "past": 0.0321,
-    "barParts": {
-      "error": 0.0355,
-      "units": 3.1,
-      "unit": "points",
-      "gp": 32,
-      "floor": 0.03
-    },
-    "now": null,
-    "standing": null,
-    "availability": {
-      "changed": false,
-      "note": null,
-      "swing": null,
-      "changes": [],
-      "checkedAt": "2026-12-29T21:46:02.429Z",
-      "posted": {
-        "read": "2026-12-29T20:30:59.171Z",
-        "report": {
-          "source": "NBA official injury report",
-          "label": "3:30 PM ET",
-          "at": "2026-12-29T20:30:00.000Z",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_03_30PM.pdf"
-        },
-        "players": [
-          {
-            "side": "home",
-            "name": "Chet Holmgren",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Ajay Mitchell",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Thomas Sorber",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Cason Wallace",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Jalen Williams",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Jaylin Williams",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Jaime Jaquez Jr.",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Kam Jones",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Kyle Kuzma",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Ryan Rollins",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Myles Turner",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-29T20:30:00.000Z"
-          }
-        ]
-      }
-    },
-    "kind": "lean",
-    "lockedAt": "2026-12-29T20:34:27.036Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-29",
-    "date": "2026-12-29",
-    "book": "DraftKings",
-    "odds": -102,
-    "decimal": 1.9791,
-    "fairProb": 0.5986,
-    "ev": 0.1848,
-    "status": "pending",
-    "result": null,
-    "units": null,
-    "lockedAt": "2026-12-29T20:34:27.036Z",
-    "legs": [
-      {
-        "id": "0e023bf1f7-h2h-Oklahoma-City-Thunder",
-        "kind": "lean",
-        "pick": "Oklahoma City Thunder ML",
-        "event": "Milwaukee Bucks @ Oklahoma City Thunder",
-        "sport": "NBA",
-        "price": -620,
-        "commence": "2026-12-30T01:10:00Z",
-        "started": true,
-        "result": null,
-        "void": false
-      },
-      {
-        "id": "3082078e6a-spreads-St-Louis-Blues",
-        "kind": "lean",
-        "pick": "St Louis Blues +1.5",
-        "event": "St Louis Blues @ Colorado Avalanche",
-        "sport": "NHL",
-        "price": -142,
-        "commence": "2026-12-30T02:10:00Z",
-        "started": true,
-        "result": null,
-        "void": false
-      }
-    ]
-  },
+  "trackedAt": "2026-12-30T05:38:07.696Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-29",
-    "lockAt": "2026-12-29T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-29T20:34:27.036Z",
+    "date": "2026-12-30",
+    "lockAt": "2026-12-30T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "kind": "lean",
-        "sport": "NHL",
-        "event": "Los Angeles Kings @ Vancouver Canucks",
-        "pick": "Vancouver Canucks +1.5",
-        "odds": -122,
+        "sport": "NBA",
+        "event": "Milwaukee Bucks @ Oklahoma City Thunder",
+        "pick": "Oklahoma City Thunder ML",
+        "odds": -590,
         "status": "graded",
         "result": "Win",
-        "units": 0.82
+        "units": 0.17
       },
       "parlay": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "legs": 2,
-        "odds": 230,
+        "odds": -102,
         "status": "graded",
         "result": "Loss",
         "units": -1
@@ -581,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-30T19:30:00Z",
-      "start": "Tomorrow 2:30 PM ET",
+      "start": "Today 2:30 PM ET",
       "market": "Moneyline",
       "pick": "Sunderland ML",
       "odds": 470,
@@ -718,13 +187,13 @@ window.PICKS_DATA = {
           "now": {
             "spread": -0.5,
             "spreadOdds": {
-              "home": -185,
+              "home": -190,
               "away": 135
             },
             "total": 2.5,
             "totalOdds": {
-              "over": -150,
-              "under": 120
+              "over": -155,
+              "under": 125
             },
             "ml": {
               "home": -170,
@@ -812,7 +281,7 @@ window.PICKS_DATA = {
         "point": 3.5
       },
       "commence": "2026-12-30T20:15:00Z",
-      "start": "Tomorrow 3:15 PM ET",
+      "start": "Today 3:15 PM ET",
       "market": "Total",
       "pick": "Under 3.5 goals",
       "odds": -130,
@@ -1027,7 +496,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-31T02:40:00Z",
-      "start": "Tomorrow 9:40 PM ET",
+      "start": "Today 9:40 PM ET",
       "market": "Moneyline",
       "pick": "Seattle Kraken ML",
       "odds": -107,
@@ -1297,8 +766,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": 205,
-              "away": -250
+              "home": 225,
+              "away": -278
             },
             "total": 6.5,
             "totalOdds": {
@@ -1431,7 +900,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-31T03:10:00Z",
-      "start": "Tomorrow 10:10 PM ET",
+      "start": "Today 10:10 PM ET",
       "market": "Moneyline",
       "pick": "Toronto Maple Leafs ML",
       "odds": 163,
@@ -1790,7 +1259,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-29T19:30:00Z",
-      "start": "Today 2:30 PM ET",
+      "start": "Yesterday 2:30 PM ET",
       "market": "Moneyline",
       "pick": "Hull City ML",
       "odds": 355,
@@ -2034,7 +1503,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-29T19:30:00Z",
-      "start": "Today 2:30 PM ET",
+      "start": "Yesterday 2:30 PM ET",
       "market": "Moneyline",
       "pick": "Brighton and Hove Albion ML",
       "odds": 152,
@@ -2272,7 +1741,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-30T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Nashville Predators ML",
       "odds": 146,
@@ -2694,11 +2163,14 @@ window.PICKS_DATA = {
           "n": 7
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 1.46,
+      "score": {
+        "home": 4,
+        "away": 5
+      },
       "loggedAt": "2026-12-28T20:31:01.750Z",
       "valueTo": 119,
       "bar": 0.0636,
@@ -2735,7 +2207,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-30T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Detroit Red Wings ML",
       "odds": 136,
@@ -3147,11 +2619,14 @@ window.PICKS_DATA = {
           "n": 7
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 5,
+        "away": 4
+      },
       "loggedAt": "2026-12-28T20:31:01.750Z",
       "valueTo": 132,
       "bar": 0.0635,
@@ -3188,7 +2663,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-30T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Moneyline",
       "pick": "Carolina Hurricanes ML",
       "odds": -198,
@@ -3568,11 +3043,14 @@ window.PICKS_DATA = {
           "n": 7
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.51,
+      "score": {
+        "home": 4,
+        "away": 7
+      },
       "loggedAt": "2026-12-28T20:31:01.750Z",
       "valueTo": -201,
       "bar": 0.0568,
@@ -3609,7 +3087,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2026-12-30T00:10:00Z",
-      "start": "Today 7:10 PM ET",
+      "start": "Yesterday 7:10 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -104,
@@ -4009,11 +3487,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.96,
+      "score": {
+        "home": 5,
+        "away": 2
+      },
       "loggedAt": "2026-12-28T20:31:01.750Z",
       "valueTo": -111,
       "bar": 0.03,
@@ -4050,7 +3531,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-30T01:10:00Z",
-      "start": "Today 8:10 PM ET",
+      "start": "Yesterday 8:10 PM ET",
       "market": "Moneyline",
       "pick": "Oklahoma City Thunder ML",
       "odds": -590,
@@ -4414,11 +3895,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.17,
+      "score": {
+        "home": 116,
+        "away": 104
+      },
       "loggedAt": "2026-12-29T20:30:59.171Z",
       "valueTo": -786,
       "bar": 0.0355,
@@ -4542,7 +4026,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2026-12-30T02:10:00Z",
-      "start": "Today 9:10 PM ET",
+      "start": "Yesterday 9:10 PM ET",
       "market": "Puck line",
       "pick": "St Louis Blues +1.5",
       "odds": -135,
@@ -4890,11 +4374,14 @@ window.PICKS_DATA = {
           "n": 6
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 5,
+        "away": 3
+      },
       "loggedAt": "2026-12-28T20:31:01.750Z",
       "valueTo": -145,
       "bar": 0.0555,
