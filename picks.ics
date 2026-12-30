@@ -13,24 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:99e180a053-h2h-Minnesota-Timberwolves@edgeline
-DTSTAMP:20261130T071250Z
-DTSTART:20261130T021000Z
-DTEND:20261130T051000Z
-SUMMARY:Minnesota Timberwolves ML -350 at Bovada · Won +0.29u
-DESCRIPTION:NBA · Minnesota Timberwolves @ Sacramento Kings · Sun Nov 29\
- , 9:10 PM ET\nMoneyline: Minnesota Timberwolves ML at -350 (Bovada). Won +
- 0.29u.\nFinal: 116-98\nClosing line value: -1.1 pts (closed -396\, DraftKi
- ngs close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io
- /edgeline-ai/performance.html
-LOCATION:Golden 1 Center\, Sacramento
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NBA
-LAST-MODIFIED:20261130T071250Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e50f9ea415-h2h-Chicago-Blackhawks@edgeline
 DTSTAMP:20261201T053833Z
 DTSTART:20261201T003000Z
@@ -2490,7 +2472,7 @@ UID:7403b7533f-h2h-Nashville-Predators@edgeline
 DTSTAMP:20261229T214602Z
 DTSTART:20261230T001000Z
 DTEND:20261230T031000Z
-SUMMARY:Nashville Predators ML +146 at FanDuel · High
+SUMMARY:Nashville Predators ML +146 at FanDuel · in play
 DESCRIPTION:NHL · Nashville Predators @ Tampa Bay Lightning · Tue Dec 29\
  , 7:10 PM ET\nMoneyline: Nashville Predators ML at +146 (FanDuel). Our pro
  bability 52.1% from game data\, the price implies 40.7%\, edge +11.4 pts\,
@@ -2518,18 +2500,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261229T214602Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Nashville Predators ML +146 at FanDuel · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1aeb9d5e19-h2h-Detroit-Red-Wings@edgeline
 DTSTAMP:20261229T214602Z
 DTSTART:20261230T001000Z
 DTEND:20261230T031000Z
-SUMMARY:Detroit Red Wings ML +136 at BetOnline.ag · Low
+SUMMARY:Detroit Red Wings ML +136 at BetOnline.ag · in play
 DESCRIPTION:NHL · Detroit Red Wings @ New York Rangers · Tue Dec 29\, 7:1
  0 PM ET\nMoneyline: Detroit Red Wings ML at +136 (BetOnline.ag). Our proba
  bility 49.5% from game data\, the price implies 42.4%\, edge +7.1 pts\, EV
@@ -2560,18 +2537,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261229T214602Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Detroit Red Wings ML +136 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:798ea98ccb-h2h-Carolina-Hurricanes@edgeline
 DTSTAMP:20261229T214602Z
 DTSTART:20261230T001000Z
 DTEND:20261230T031000Z
-SUMMARY:Carolina Hurricanes ML -198 at DraftKings · Low
+SUMMARY:Carolina Hurricanes ML -198 at DraftKings · in play
 DESCRIPTION:NHL · Carolina Hurricanes @ Pittsburgh Penguins · Tue Dec 29\
  , 7:10 PM ET\nMoneyline: Carolina Hurricanes ML at -198 (DraftKings). Our 
  probability 72.5% from game data\, the price implies 66.4%\, edge +6.1 pts
@@ -2601,18 +2573,13 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261229T214602Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Carolina Hurricanes ML -198 at DraftKings · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:13517b835c-totals-Over@edgeline
 DTSTAMP:20261229T214602Z
 DTSTART:20261230T001000Z
 DTEND:20261230T031000Z
-SUMMARY:Over 5.5 -104 at BetOnline.ag · Low
+SUMMARY:Over 5.5 -104 at BetOnline.ag · in play
 DESCRIPTION:NHL · Dallas Stars @ Ottawa Senators · Tue Dec 29\, 7:10 PM E
  T\nTotal: Over 5.5 at -104 (BetOnline.ag). Our probability 55.6% from game
   data\, the price implies 51.0%\, edge +4.7 pts\, EV +9.1% per unit. Confi
@@ -2638,9 +2605,26 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261229T214602Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-29@edgeline
+DTSTAMP:20261230T023250Z
+DTSTART:20261230T011000Z
+DTEND:20261230T051000Z
+SUMMARY:Parlay lean of the day: 2 legs -102 at DraftKings
+DESCRIPTION:All legs priced at DraftKings. Fair 59.9%\, implied 50.5%\, EV 
+ +18.5% per unit.\n- NBA: Oklahoma City Thunder ML -620 · Milwaukee Bucks 
+ @ Oklahoma City Thunder\n- NHL: St Louis Blues +1.5 -142 · St Louis Blues
+  @ Colorado Avalanche\n\nEvery parlay: https://ajur21.github.io/edgeline-a
+ i/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261230T023250Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Over 5.5 -104 at BetOnline.ag · Low
+DESCRIPTION:Parlay lean of the day: 2 legs -102 at DraftKings
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -2649,8 +2633,7 @@ UID:0e023bf1f7-h2h-Oklahoma-City-Thunder@edgeline
 DTSTAMP:20261229T214602Z
 DTSTART:20261230T011000Z
 DTEND:20261230T041000Z
-SUMMARY:Lean of the day: Oklahoma City Thunder ML -590 at BetOnline.ag · M
- edium
+SUMMARY:Oklahoma City Thunder ML -590 at BetOnline.ag · in play
 DESCRIPTION:NBA · Milwaukee Bucks @ Oklahoma City Thunder · Tue Dec 29\, 
  8:10 PM ET\nMoneyline: Oklahoma City Thunder ML at -590 (BetOnline.ag). Ou
  r probability 92.3% from game data\, the price implies 85.5%\, edge +6.8 p
@@ -2680,41 +2663,13 @@ CATEGORIES:NBA
 LAST-MODIFIED:20261229T214602Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Oklahoma City Thunder ML -590 at BetOnline.ag 
- · Medium
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-12-29@edgeline
-DTSTAMP:20261229T214602Z
-DTSTART:20261230T011000Z
-DTEND:20261230T051000Z
-SUMMARY:Parlay lean of the day: 2 legs -102 at DraftKings
-DESCRIPTION:All legs priced at DraftKings. Fair 59.9%\, implied 50.5%\, EV 
- +18.5% per unit.\n- NBA: Oklahoma City Thunder ML -620 · Milwaukee Bucks 
- @ Oklahoma City Thunder\n- NHL: St Louis Blues +1.5 -142 · St Louis Blues
-  @ Colorado Avalanche\n\nEvery parlay: https://ajur21.github.io/edgeline-a
- i/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261229T214602Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs -102 at DraftKings
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3082078e6a-spreads-St-Louis-Blues@edgeline
 DTSTAMP:20261229T214602Z
 DTSTART:20261230T021000Z
 DTEND:20261230T051000Z
-SUMMARY:St Louis Blues +1.5 -135 at theScore Bet · Low
+SUMMARY:St Louis Blues +1.5 -135 at theScore Bet · in play
 DESCRIPTION:NHL · St Louis Blues @ Colorado Avalanche · Tue Dec 29\, 9:10
   PM ET\nPuck line: St Louis Blues +1.5 at -135 (theScore Bet). Our probabi
  lity 64.9% from game data\, the price implies 57.4%\, edge +7.4 pts\, EV +
@@ -2743,11 +2698,6 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261229T214602Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:St Louis Blues +1.5 -135 at theScore Bet · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f75d58e41a-h2h-Sunderland@edgeline

@@ -111417,7 +111417,7 @@
     "now": {
      "spread": -0.5,
      "spreadOdds": {
-      "home": -190,
+      "home": -185,
       "away": 135
      },
      "total": 2.5,
@@ -111426,10 +111426,10 @@
       "under": 120
      },
      "ml": {
-      "home": -175,
+      "home": -170,
       "away": 425
      },
-     "draw": 350
+     "draw": 330
     },
     "open": {
      "spread": -0.5,
@@ -111468,7 +111468,7 @@
    "now": {
     "line": null,
     "odds": 425,
-    "fair": 0.1815680880330124
+    "fair": 0.18094681472822907
    },
    "moved": "away",
    "label": "DraftKings opened +360, now +425"
@@ -112796,8 +112796,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 130,
-      "away": -155
+      "home": 136,
+      "away": -162
      },
      "total": 6.5,
      "totalOdds": {
@@ -112805,8 +112805,8 @@
       "under": -130
      },
      "ml": {
-      "home": -192,
-      "away": 160
+      "home": -180,
+      "away": 150
      },
      "draw": null
     },
@@ -112835,6 +112835,12 @@
     "line": null,
     "odds": 160,
     "fair": 0.3691
+   },
+   {
+    "at": "2026-12-30T02:32:50.339Z",
+    "line": null,
+    "odds": 150,
+    "fair": 0.3836
    }
   ],
   "dk": {
@@ -112846,11 +112852,11 @@
    },
    "now": {
     "line": null,
-    "odds": 160,
-    "fair": 0.3690596562184025
+    "odds": 150,
+    "fair": 0.3835616438356164
    },
-   "moved": null,
-   "label": "DraftKings opened +160, now +160"
+   "moved": "toward",
+   "label": "DraftKings opened +160, now +150"
   },
   "mkt": {
    "book": "Market consensus",
@@ -112883,6 +112889,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 37.0% (-1.1 points against the best price). For reference only.",
+    "Market: DraftKings opened +160, now +150, moving toward this side since the open.",
     "Market: The market (4 books) opened +146, now +166, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Kings Anton Forsberg · Leafs Sergei Bobrovsky.",
