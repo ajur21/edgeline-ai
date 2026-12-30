@@ -111284,9 +111284,9 @@
    },
    "weather": {
     "city": "Birmingham, England",
-    "tempF": 39,
-    "windMph": 10,
-    "precipPct": 3,
+    "tempF": 40,
+    "windMph": 9,
+    "precipPct": 12,
     "summary": "Overcast",
     "source": "Open-Meteo"
    },
@@ -111371,11 +111371,13 @@
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 54.2% (-2.3 points against the best price). For reference only.",
     "Market: DraftKings opened 3.5 (-135), now 3.5 (-125), moving against this side since the open.",
-    "Weather at kickoff: Overcast, 39°F, wind 10 mph, 3% rain.",
+    "Weather at kickoff: Overcast, 40°F, wind 9 mph, 12% rain.",
     "Records: Liverpool 8-6-3 · Aston Villa 7-7-3 · Villa Park, Birmingham."
    ],
    "verdict": "The game data lines up behind this side at this price."
-  }
+  },
+  "potd": "2026-12-30",
+  "potdAt": "2026-12-30T14:08:50.140Z"
  },
  {
   "key": "f75d58e41afc77de7f5e1fbf892a579d|h2h|Sunderland|null",
@@ -111527,10 +111529,10 @@
    },
    "weather": {
     "city": "Manchester, England",
-    "tempF": 39,
-    "windMph": 6,
-    "precipPct": 89,
-    "summary": "Drizzle",
+    "tempF": 40,
+    "windMph": 8,
+    "precipPct": 93,
+    "summary": "Overcast",
     "source": "Open-Meteo"
    },
    "broadcast": "Peacock",
@@ -111616,7 +111618,7 @@
     "Home edge +0.2 for Manchester United.",
     "Manchester United are rested (3 days).",
     "Projected margin -0.4 for Sunderland.",
-    "Weather at kickoff: Drizzle, 39°F, wind 6 mph, 89% rain. Rough conditions add variance."
+    "Weather at kickoff: Overcast, 40°F, wind 8 mph, 93% rain. Rough conditions add variance."
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 17.9% (+0.3 points against the best price). For reference only.",
@@ -112295,9 +112297,12 @@
    "DraftKings": -112,
    "BetMGM": -110,
    "BetRivers": -109,
-   "FanDuel": -114,
+   "FanDuel": -113,
    "BetOnline.ag": -107,
-   "Caesars": -110
+   "Caesars": -110,
+   "Bovada": -115,
+   "ESPN BET": -115,
+   "PointsBet": -111
   },
   "books": 5,
   "anchor": null,
@@ -112367,19 +112372,24 @@
   "loggedAt": "2026-12-29T20:30:59.171Z",
   "availability": null,
   "current": {
-   "at": "2026-12-29T20:30:59.171Z",
+   "at": "2026-12-30T14:06:53.018Z",
    "odds": -107,
    "book": "BetOnline.ag",
-   "fair": 0.5028,
-   "edge": 0.0931,
-   "modelProb": 0.61,
-   "bar": 0.062
+   "fair": 0.5093,
+   "edge": 0.0428,
+   "modelProb": 0.5597,
+   "bar": 0.0628
   },
   "history": [
    {
     "at": "2026-12-29T20:30:59.171Z",
     "odds": -107,
     "fair": 0.5028
+   },
+   {
+    "at": "2026-12-30T14:06:53.018Z",
+    "odds": -107,
+    "fair": 0.5093
    }
   ],
   "context": {
@@ -112393,8 +112403,8 @@
      "away": "5-15-2"
     },
     "Seattle Kraken": {
-     "overall": "15-14-7",
-     "home": "9-8-2",
+     "overall": "16-14-7",
+     "home": "10-8-2",
      "away": "6-6-5"
     }
    },
@@ -112496,7 +112506,7 @@
       "status": "Injured Reserve",
       "type": "Undisclosed",
       "detail": "",
-      "returnDate": "2026-12-30",
+      "returnDate": "2027-01-30",
       "date": "2026-09-29T17:03Z",
       "note": "ir-nr"
      },
@@ -112548,10 +112558,10 @@
      "gamesLast7": 2
     },
     "Seattle Kraken": {
-     "restDays": 8,
-     "b2b": false,
-     "lastGame": "2026-12-23",
-     "gamesLast7": 0
+     "restDays": 1,
+     "b2b": true,
+     "lastGame": "2026-12-30",
+     "gamesLast7": 1
     }
    },
    "weather": null,
@@ -112561,8 +112571,8 @@
     "now": {
      "spread": 1.5,
      "spreadOdds": {
-      "home": -270,
-      "away": 220
+      "home": -278,
+      "away": 225
      },
      "total": 6.5,
      "totalOdds": {
@@ -112619,17 +112629,17 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 4,
+   "n": 7,
    "open": {
     "line": null,
     "odds": -102
    },
    "now": {
     "line": null,
-    "odds": 100
+    "odds": -102
    },
-   "moved": "away",
-   "label": "The market (4 books) opened -102, now +100"
+   "moved": null,
+   "label": "The market (7 books) opened -102, now -102"
   },
   "breakdown": {
    "tier": "Medium",
@@ -112645,15 +112655,15 @@
    "risks": [
     "Vancouver Canucks trending: last five -0.2 vs -1.6 on the season.",
     "Home edge +0.2 for Vancouver Canucks.",
-    "Seattle Kraken without Ryker Evans (D), Berkly Catton (C) (+0.2)."
+    "Seattle Kraken without Ryker Evans (D), Berkly Catton (C) (+0.2).",
+    "At current prices our edge is 4.3 points, under its bar of 6.3 points; the pick stays posted and is graded at the price it was posted at."
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 50.3% (-1.4 points against the best price). For reference only.",
     "Market: DraftKings opened -118, now -112, moving against this side since the open.",
-    "Market: The market (4 books) opened -102, now +100, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Canucks Leevi Merilainen · Kraken Joey Daccord.",
-    "Records: Seattle Kraken 15-14-7 · Vancouver Canucks 8-31-2 · Rogers Arena, Vancouver."
+    "Records: Seattle Kraken 16-14-7 · Vancouver Canucks 8-31-2 · Rogers Arena, Vancouver."
    ],
    "verdict": "The game data lines up behind this side at this price."
   },
@@ -112661,24 +112671,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "LnQZIZegJ0ZYfIRQ7Kg5",
-   "at": "2026-12-29T20:30:59.171Z",
+   "at": "2026-12-30T14:06:53.018Z",
    "books": {
     "DraftKings": -112,
     "Caesars": -110,
     "BetMGM": -110,
-    "FanDuel": -114
+    "FanDuel": -113,
+    "Bovada": -115,
+    "ESPN BET": -115,
+    "PointsBet": -111
    },
-   "n": 4,
+   "n": 7,
    "best": {
     "book": "Caesars",
     "odds": -110
    },
-   "fair": 0.5035,
-   "fairBooks": 4,
+   "fair": 0.5048,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 100,
-    "fair": 0.5,
+    "odds": -102,
+    "fair": 0.505,
     "sameLine": true
    },
    "open": {
@@ -112687,12 +112700,12 @@
    },
    "now": {
     "line": null,
-    "odds": 100
+    "odds": -102
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-29T20:30:59.171Z",
+  "pricesAt": "2026-12-30T14:06:53.018Z",
   "sgoHistory": [
    {
     "at": "2026-12-29T20:30:59.171Z",
@@ -112702,8 +112715,38 @@
     "odds": 100,
     "best": -110,
     "n": 4
+   },
+   {
+    "at": "2026-12-30T14:06:53.018Z",
+    "fair": 0.5048,
+    "vendorFair": 0.505,
+    "line": null,
+    "odds": -102,
+    "best": -110,
+    "n": 7
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": -107,
+   "loggedFair": 0.61,
+   "currentOdds": -107,
+   "currentBook": "BetOnline.ag",
+   "currentFair": 0.5093,
+   "currentEdge": 0.0428,
+   "checkedAt": "2026-12-30T14:06:53.018Z",
+   "history": [
+    {
+     "at": "2026-12-29T20:30:59.171Z",
+     "odds": -107,
+     "fair": 0.5028
+    },
+    {
+     "at": "2026-12-30T14:06:53.018Z",
+     "odds": -107,
+     "fair": 0.5093
+    }
+   ]
+  }
  },
  {
   "key": "a0fd3f9821500a51ecf57afc386f6547|h2h|Toronto Maple Leafs|null",
@@ -112728,11 +112771,14 @@
   "odds": 163,
   "book": "BetRivers",
   "prices": {
-   "DraftKings": 160,
-   "BetMGM": 154,
+   "DraftKings": 145,
+   "BetMGM": 140,
    "BetRivers": 163,
-   "FanDuel": 158,
-   "Caesars": 150
+   "FanDuel": 150,
+   "Caesars": 138,
+   "Bovada": 155,
+   "ESPN BET": 145,
+   "PointsBet": 150
   },
   "books": 4,
   "anchor": null,
@@ -112801,19 +112847,24 @@
   "loggedAt": "2026-12-29T20:30:59.171Z",
   "availability": null,
   "current": {
-   "at": "2026-12-29T20:30:59.171Z",
-   "odds": 163,
+   "at": "2026-12-30T14:06:53.018Z",
+   "odds": 155,
    "book": "BetRivers",
-   "fair": 0.3696,
-   "edge": 0.0722,
-   "modelProb": 0.4524,
-   "bar": 0.0632
+   "fair": 0.3794,
+   "edge": 0.0235,
+   "modelProb": 0.4157,
+   "bar": 0.0624
   },
   "history": [
    {
     "at": "2026-12-29T20:30:59.171Z",
     "odds": 163,
     "fair": 0.3696
+   },
+   {
+    "at": "2026-12-30T14:06:53.018Z",
+    "odds": 155,
+    "fair": 0.3794
    }
   ],
   "context": {
@@ -112827,9 +112878,9 @@
      "away": "10-7-3"
     },
     "Toronto Maple Leafs": {
-     "overall": "12-21-7",
+     "overall": "13-21-7",
      "home": "6-14-2",
-     "away": "6-7-5"
+     "away": "7-7-5"
     }
    },
    "probables": {
@@ -112934,10 +112985,10 @@
      "gamesLast7": 2
     },
     "Toronto Maple Leafs": {
-     "restDays": 4,
-     "b2b": false,
-     "lastGame": "2026-12-27",
-     "gamesLast7": 1
+     "restDays": 1,
+     "b2b": true,
+     "lastGame": "2026-12-30",
+     "gamesLast7": 2
     }
    },
    "weather": null,
@@ -113017,17 +113068,17 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 4,
+   "n": 7,
    "open": {
     "line": null,
     "odds": 146
    },
    "now": {
     "line": null,
-    "odds": 166
+    "odds": 158
    },
    "moved": "away",
-   "label": "The market (4 books) opened +146, now +166"
+   "label": "The market (7 books) opened +146, now +158"
   },
   "breakdown": {
    "tier": "Lean",
@@ -113042,15 +113093,16 @@
     "Los Angeles Kings trending: last five +1.4 vs -0.1 on the season.",
     "Toronto Maple Leafs trending: last five -2.4 vs -0.6 on the season.",
     "Home edge +0.2 for Los Angeles Kings.",
-    "Projected margin -0.3 for Toronto Maple Leafs."
+    "Projected margin -0.3 for Toronto Maple Leafs.",
+    "At current prices our edge is 2.4 points, under its bar of 6.2 points; the pick stays posted and is graded at the price it was posted at."
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 37.0% (-1.1 points against the best price). For reference only.",
     "Market: DraftKings opened +160, now +145, moving toward this side since the open.",
-    "Market: The market (4 books) opened +146, now +166, the consensus moving against this side since the open.",
+    "Market: The market (7 books) opened +146, now +158, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Kings Anton Forsberg · Leafs Sergei Bobrovsky.",
-    "Records: Toronto Maple Leafs 12-21-7 · Los Angeles Kings 17-17-3 · crypto.com Arena, Los Angeles."
+    "Records: Toronto Maple Leafs 13-21-7 · Los Angeles Kings 17-17-3 · crypto.com Arena, Los Angeles."
    ],
    "verdict": "More working against this one than for it; size down."
   },
@@ -113058,24 +113110,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "BBZ0LV83sbJz84wxxcWB",
-   "at": "2026-12-29T20:30:59.171Z",
+   "at": "2026-12-30T14:06:53.018Z",
    "books": {
-    "DraftKings": 160,
-    "Caesars": 150,
-    "BetMGM": 154,
-    "FanDuel": 158
+    "DraftKings": 145,
+    "Caesars": 138,
+    "BetMGM": 140,
+    "FanDuel": 150,
+    "Bovada": 155,
+    "ESPN BET": 145,
+    "PointsBet": 150
    },
-   "n": 4,
+   "n": 7,
    "best": {
-    "book": "DraftKings",
-    "odds": 160
+    "book": "Bovada",
+    "odds": 155
    },
-   "fair": 0.3738,
-   "fairBooks": 4,
+   "fair": 0.3894,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 166,
-    "fair": 0.3759,
+    "odds": 158,
+    "fair": 0.3876,
     "sameLine": true
    },
    "open": {
@@ -113084,12 +113139,12 @@
    },
    "now": {
     "line": null,
-    "odds": 166
+    "odds": 158
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-29T20:30:59.171Z",
+  "pricesAt": "2026-12-30T14:06:53.018Z",
   "sgoHistory": [
    {
     "at": "2026-12-29T20:30:59.171Z",
@@ -113099,8 +113154,38 @@
     "odds": 166,
     "best": 160,
     "n": 4
+   },
+   {
+    "at": "2026-12-30T14:06:53.018Z",
+    "fair": 0.3894,
+    "vendorFair": 0.3876,
+    "line": null,
+    "odds": 158,
+    "best": 155,
+    "n": 7
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": 163,
+   "loggedFair": 0.4524,
+   "currentOdds": 155,
+   "currentBook": "BetRivers",
+   "currentFair": 0.3794,
+   "currentEdge": 0.0235,
+   "checkedAt": "2026-12-30T14:06:53.018Z",
+   "history": [
+    {
+     "at": "2026-12-29T20:30:59.171Z",
+     "odds": 163,
+     "fair": 0.3696
+    },
+    {
+     "at": "2026-12-30T14:06:53.018Z",
+     "odds": 155,
+     "fair": 0.3794
+    }
+   ]
+  }
  },
  {
   "type": "parlay",
@@ -113124,5 +113209,36 @@
   "ev": 0.1848,
   "gradedAt": "2026-12-30T05:38:07.696Z",
   "result": "Loss"
+ },
+ {
+  "type": "parlay",
+  "id": "parlay-2026-12-30",
+  "date": "2026-12-30",
+  "status": "pending",
+  "units": 0,
+  "loggedAt": "2026-12-30T14:08:50.140Z",
+  "book": "BetOnline.ag",
+  "legs": [
+   "3a22512dcc-totals-Under",
+   "f75d58e41a-h2h-Sunderland"
+  ],
+  "legPrices": [
+   -136,
+   470
+  ],
+  "decimal": 9.8912,
+  "odds": 889,
+  "fairProb": 0.2083,
+  "ev": 1.0606
+ },
+ {
+  "type": "day",
+  "id": "day-2026-12-30",
+  "date": "2026-12-30",
+  "checkedAt": "2026-12-30T14:08:50.140Z",
+  "closedAt": null,
+  "candidates": 2,
+  "leans": 2,
+  "props": 0
  }
 ]

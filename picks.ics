@@ -2596,11 +2596,11 @@ DESCRIPTION:Soccer · Manchester United vs. Sunderland · Wed Dec 30\, 2:30
   +0.5 and -0.2 a game.\n- Manchester United trending: last five +0.2 vs -0
  .7 on the season.\n- Home edge +0.2 for Manchester United.\n- Manchester U
  nited are rested (3 days).\n- Projected margin -0.4 for Sunderland.\n- Wea
- ther at kickoff: Drizzle\, 39°F\, wind 6 mph\, 89% rain. Rough conditions
-  add variance.\nVerdict: More working against this one than for it\; size 
- down.\nPrices: BetOnline.ag +470\, BetRivers +450\, FanDuel +440\, DraftKi
- ngs +425\, theScore Bet +425 and 2 more.\nFull breakdown: https://ajur21.g
- ithub.io/edgeline-ai/picks.html#f75d58e41a-h2h-Sunderland
+ ther at kickoff: Overcast\, 40°F\, wind 8 mph\, 93% rain. Rough condition
+ s add variance.\nVerdict: More working against this one than for it\; size
+  down.\nPrices: BetOnline.ag +470\, BetRivers +450\, FanDuel +440\, DraftK
+ ings +425\, theScore Bet +425 and 2 more.\nFull breakdown: https://ajur21.
+ github.io/edgeline-ai/picks.html#f75d58e41a-h2h-Sunderland
 LOCATION:Old Trafford\, Manchester
 URL:https://ajur21.github.io/edgeline-ai/picks.html#f75d58e41a-h2h-Sunderla
  nd
@@ -2615,11 +2615,32 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:parlay-2026-12-30@edgeline
+DTSTAMP:20261230T140653Z
+DTSTART:20261230T193000Z
+DTEND:20261230T231500Z
+SUMMARY:Parlay lean of the day: 2 legs +889 at BetOnline.ag
+DESCRIPTION:All legs priced at BetOnline.ag. Fair 20.8%\, implied 10.1%\, E
+ V +106.1% per unit.\n- Soccer: Under 3.5 goals -136 · Aston Villa vs. Liv
+ erpool\n- Soccer: Sunderland ML +470 · Manchester United vs. Sunderland\n
+ \nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20261230T140653Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +889 at BetOnline.ag
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3a22512dcc-totals-Under@edgeline
 DTSTAMP:20261229T203059Z
 DTSTART:20261230T201500Z
 DTEND:20261230T231500Z
-SUMMARY:Under 3.5 goals -130 at Bovada · High
+SUMMARY:Lean of the day: Under 3.5 goals -130 at Bovada · High
 DESCRIPTION:Soccer · Aston Villa vs. Liverpool · Wed Dec 30\, 3:15 PM ET\
  nTotal: Under 3.5 goals at -130 (Bovada). Our probability 68.5% from game 
  data\, the price implies 56.5%\, edge +12.0 pts\, EV +21.3% per unit. Conf
@@ -2643,13 +2664,13 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Under 3.5 goals -130 at Bovada · High
+DESCRIPTION:Lean of the day: Under 3.5 goals -130 at Bovada · High
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b27e75fa0-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261229T203059Z
+DTSTAMP:20261230T140653Z
 DTSTART:20261231T024000Z
 DTEND:20261231T054000Z
 SUMMARY:Seattle Kraken ML -107 at BetOnline.ag · Medium
@@ -2671,15 +2692,17 @@ DESCRIPTION:NHL · Seattle Kraken @ Vancouver Canucks · Wed Dec 30\, 9:40
  ted margin +0.7 for Seattle Kraken.\nWhat could go wrong:\n- Vancouver Can
  ucks trending: last five -0.2 vs -1.6 on the season.\n- Home edge +0.2 for
   Vancouver Canucks.\n- Seattle Kraken without Ryker Evans (D)\, Berkly Cat
- ton (C) (+0.2).\nVerdict: The game data lines up behind this side at this 
- price.\nPrices: BetOnline.ag -107\, BetRivers -109\, BetMGM -110\, Caesars
-  -110\, DraftKings -112 and 1 more.\nFull breakdown: https://ajur21.github
- .io/edgeline-ai/picks.html#0b27e75fa0-h2h-Seattle-Kraken
+ ton (C) (+0.2).\n- At current prices our edge is 4.3 points\, under its ba
+ r of 6.3 points\; the pick stays posted and is graded at the price it was 
+ posted at.\nVerdict: The game data lines up behind this side at this price
+ .\nPrices: BetOnline.ag -107\, BetRivers -109\, BetMGM -110\, Caesars -110
+ \, PointsBet -111 and 4 more.\nFull breakdown: https://ajur21.github.io/ed
+ geline-ai/picks.html#0b27e75fa0-h2h-Seattle-Kraken
 LOCATION:Rogers Arena\, Vancouver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#0b27e75fa0-h2h-Seattle-
  Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261229T203059Z
+LAST-MODIFIED:20261230T140653Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2690,7 +2713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0fd3f9821-h2h-Toronto-Maple-Leafs@edgeline
-DTSTAMP:20261229T203059Z
+DTSTAMP:20261230T140653Z
 DTSTART:20261231T031000Z
 DTEND:20261231T061000Z
 SUMMARY:Toronto Maple Leafs ML +163 at BetRivers · Low
@@ -2710,16 +2733,18 @@ DESCRIPTION:NHL · Toronto Maple Leafs @ Los Angeles Kings · Wed Dec 30\,
  eafs -0.5 over 40 (12-28)\; last season -0.3 and -0.6 a game.\n- Los Angel
  es Kings trending: last five +1.4 vs -0.1 on the season.\n- Toronto Maple 
  Leafs trending: last five -2.4 vs -0.6 on the season.\n- Home edge +0.2 fo
- r Los Angeles Kings.\n- Projected margin -0.3 for Toronto Maple Leafs.\nVe
- rdict: More working against this one than for it\; size down.\nPrices: Bet
- Rivers +163\, DraftKings +160\, FanDuel +158\, BetMGM +154\, Caesars +150.
- \nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#a0fd3f98
- 21-h2h-Toronto-Maple-Leafs
+ r Los Angeles Kings.\n- Projected margin -0.3 for Toronto Maple Leafs.\n- 
+ At current prices our edge is 2.4 points\, under its bar of 6.2 points\; t
+ he pick stays posted and is graded at the price it was posted at.\nVerdict
+ : More working against this one than for it\; size down.\nPrices: BetRiver
+ s +163\, Bovada +155\, FanDuel +150\, PointsBet +150\, DraftKings +145 and
+  3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#
+ a0fd3f9821-h2h-Toronto-Maple-Leafs
 LOCATION:crypto.com Arena\, Los Angeles
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a0fd3f9821-h2h-Toronto-
  Maple-Leafs
 CATEGORIES:NHL
-LAST-MODIFIED:20261229T203059Z
+LAST-MODIFIED:20261230T140653Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

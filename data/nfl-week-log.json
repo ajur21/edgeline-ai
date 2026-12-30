@@ -3140,16 +3140,16 @@
    "home": "CIN",
    "away": "BAL",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "home",
     "team": "CIN",
-    "prob": 0.7099,
-    "margin": 7.99,
+    "prob": 0.7409,
+    "margin": 9.33,
     "total": 47.7,
-    "home": 27.8,
-    "away": 19.8,
+    "home": 28.5,
+    "away": 19.2,
     "model": "nflverse",
-    "marginSd": 3.6
+    "marginSd": 3.54
    },
    "locked": false,
    "result": null
@@ -3163,16 +3163,16 @@
    "home": "NE",
    "away": "DEN",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "away",
     "team": "DEN",
-    "prob": 0.5858,
-    "margin": -3.13,
+    "prob": 0.6221,
+    "margin": -4.49,
     "total": 43.4,
-    "home": 20.2,
-    "away": 23.3,
+    "home": 19.5,
+    "away": 24,
     "model": "nflverse",
-    "marginSd": 3.67
+    "marginSd": 3.61
    },
    "locked": false,
    "result": null
@@ -3186,16 +3186,16 @@
    "home": "LAC",
    "away": "KC",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "away",
     "team": "KC",
-    "prob": 0.6952,
-    "margin": -7.37,
+    "prob": 0.7083,
+    "margin": -7.92,
     "total": 43.2,
-    "home": 17.9,
-    "away": 25.3,
+    "home": 17.6,
+    "away": 25.5,
     "model": "nflverse",
-    "marginSd": 3.6
+    "marginSd": 3.54
    },
    "locked": false,
    "result": null
@@ -3209,16 +3209,16 @@
    "home": "TB",
    "away": "LAR",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "away",
     "team": "LAR",
-    "prob": 0.6206,
-    "margin": -4.43,
+    "prob": 0.5823,
+    "margin": -3,
     "total": 43.9,
-    "home": 19.7,
-    "away": 24.2,
+    "home": 20.5,
+    "away": 23.5,
     "model": "nflverse",
-    "marginSd": 3.69
+    "marginSd": 3.63
    },
    "locked": false,
    "result": null
@@ -3232,16 +3232,16 @@
    "home": "JAX",
    "away": "WSH",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "home",
     "team": "JAX",
-    "prob": 0.7579,
-    "margin": 10.11,
+    "prob": 0.7605,
+    "margin": 10.23,
     "total": 44.6,
-    "home": 27.3,
+    "home": 27.4,
     "away": 17.2,
     "model": "nflverse",
-    "marginSd": 3.68
+    "marginSd": 3.61
    },
    "locked": false,
    "result": null
@@ -3255,16 +3255,16 @@
    "home": "MIA",
    "away": "BUF",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "away",
     "team": "BUF",
-    "prob": 0.8471,
-    "margin": -14.75,
+    "prob": 0.8476,
+    "margin": -14.77,
     "total": 45.1,
-    "home": 15.2,
+    "home": 15.1,
     "away": 29.9,
     "model": "nflverse",
-    "marginSd": 3.6
+    "marginSd": 3.54
    },
    "locked": false,
    "result": null
@@ -3278,16 +3278,16 @@
    "home": "CLE",
    "away": "IND",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "home",
     "team": "CLE",
-    "prob": 0.5753,
-    "margin": 2.74,
+    "prob": 0.5936,
+    "margin": 3.41,
     "total": 43.6,
-    "home": 23.2,
-    "away": 20.4,
+    "home": 23.5,
+    "away": 20.1,
     "model": "nflverse",
-    "marginSd": 3.67
+    "marginSd": 3.61
    },
    "locked": false,
    "result": null
@@ -3301,16 +3301,16 @@
    "home": "NYJ",
    "away": "MIN",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "away",
     "team": "MIN",
-    "prob": 0.6194,
-    "margin": -4.38,
+    "prob": 0.5714,
+    "margin": -2.59,
     "total": 40.3,
-    "home": 18,
-    "away": 22.4,
+    "home": 18.9,
+    "away": 21.5,
     "model": "nflverse",
-    "marginSd": 3.68
+    "marginSd": 3.61
    },
    "locked": false,
    "result": null
@@ -3324,16 +3324,16 @@
    "home": "ATL",
    "away": "NO",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "home",
     "team": "ATL",
-    "prob": 0.5763,
-    "margin": 2.78,
+    "prob": 0.5223,
+    "margin": 0.81,
     "total": 43.6,
-    "home": 23.2,
-    "away": 20.4,
+    "home": 22.2,
+    "away": 21.4,
     "model": "nflverse",
-    "marginSd": 3.6
+    "marginSd": 3.54
    },
    "locked": false,
    "result": null
@@ -3347,16 +3347,16 @@
    "home": "DAL",
    "away": "NYG",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "home",
     "team": "DAL",
-    "prob": 0.5511,
-    "margin": 1.85,
+    "prob": 0.5465,
+    "margin": 1.68,
     "total": 48.7,
-    "home": 25.3,
-    "away": 23.4,
+    "home": 25.2,
+    "away": 23.5,
     "model": "nflverse",
-    "marginSd": 3.6
+    "marginSd": 3.54
    },
    "locked": false,
    "result": null
@@ -3370,16 +3370,16 @@
    "home": "TEN",
    "away": "PIT",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "away",
     "team": "PIT",
-    "prob": 0.5481,
-    "margin": -1.74,
+    "prob": 0.5242,
+    "margin": -0.87,
     "total": 41.6,
-    "home": 19.9,
-    "away": 21.7,
+    "home": 20.4,
+    "away": 21.2,
     "model": "nflverse",
-    "marginSd": 3.67
+    "marginSd": 3.61
    },
    "locked": false,
    "result": null
@@ -3393,16 +3393,16 @@
    "home": "CAR",
    "away": "SEA",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "away",
     "team": "SEA",
-    "prob": 0.626,
-    "margin": -4.64,
+    "prob": 0.6145,
+    "margin": -4.2,
     "total": 46.6,
-    "home": 21,
-    "away": 25.6,
+    "home": 21.2,
+    "away": 25.4,
     "model": "nflverse",
-    "marginSd": 3.7
+    "marginSd": 3.63
    },
    "locked": false,
    "result": null
@@ -3416,16 +3416,16 @@
    "home": "ARI",
    "away": "LV",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "home",
     "team": "ARI",
-    "prob": 0.5056,
-    "margin": 0.2,
+    "prob": 0.5087,
+    "margin": 0.32,
     "total": 49.2,
     "home": 24.7,
-    "away": 24.5,
+    "away": 24.4,
     "model": "nflverse",
-    "marginSd": 3.67
+    "marginSd": 3.61
    },
    "locked": false,
    "result": null
@@ -3439,16 +3439,16 @@
    "home": "CHI",
    "away": "DET",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "home",
     "team": "CHI",
-    "prob": 0.5571,
-    "margin": 2.07,
+    "prob": 0.5572,
+    "margin": 2.08,
     "total": 48.2,
     "home": 25.1,
     "away": 23,
     "model": "nflverse",
-    "marginSd": 3.59
+    "marginSd": 3.53
    },
    "locked": false,
    "result": null
@@ -3462,16 +3462,16 @@
    "home": "SF",
    "away": "PHI",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "home",
     "team": "SF",
-    "prob": 0.8721,
-    "margin": 16.31,
+    "prob": 0.8609,
+    "margin": 15.59,
     "total": 46.2,
-    "home": 31.3,
-    "away": 15,
+    "home": 30.9,
+    "away": 15.3,
     "model": "nflverse",
-    "marginSd": 3.68
+    "marginSd": 3.62
    },
    "locked": false,
    "result": null
@@ -3485,16 +3485,16 @@
    "home": "GB",
    "away": "HOU",
    "forecast": {
-    "at": "2026-12-29T20:32:05.476Z",
+    "at": "2026-12-30T14:07:08.908Z",
     "winner": "home",
     "team": "GB",
-    "prob": 0.5732,
-    "margin": 2.66,
+    "prob": 0.5753,
+    "margin": 2.74,
     "total": 44.9,
     "home": 23.8,
     "away": 21.1,
     "model": "nflverse",
-    "marginSd": 3.7
+    "marginSd": 3.63
    },
    "locked": false,
    "result": null
