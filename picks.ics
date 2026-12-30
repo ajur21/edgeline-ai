@@ -2576,7 +2576,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-30@edgeline
-DTSTAMP:20261230T203107Z
+DTSTAMP:20261230T210901Z
 DTSTART:20261230T193000Z
 DTEND:20261230T231500Z
 SUMMARY:Parlay lean of the day: 2 legs +889 at BetOnline.ag
@@ -2586,7 +2586,7 @@ DESCRIPTION:All legs priced at BetOnline.ag. Fair 20.8%\, implied 10.1%\, E
  \nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261230T203107Z
+LAST-MODIFIED:20261230T210901Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2597,7 +2597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f75d58e41a-h2h-Sunderland@edgeline
-DTSTAMP:20261230T203107Z
+DTSTAMP:20261230T210901Z
 DTSTART:20261230T193000Z
 DTEND:20261230T223000Z
 SUMMARY:Sunderland ML +470 at BetOnline.ag · in play
@@ -2626,13 +2626,13 @@ LOCATION:Old Trafford\, Manchester
 URL:https://ajur21.github.io/edgeline-ai/picks.html#f75d58e41a-h2h-Sunderla
  nd
 CATEGORIES:Soccer
-LAST-MODIFIED:20261230T203107Z
+LAST-MODIFIED:20261230T210901Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3a22512dcc-totals-Under@edgeline
-DTSTAMP:20261230T203107Z
+DTSTAMP:20261230T210901Z
 DTSTART:20261230T201500Z
 DTEND:20261230T231500Z
 SUMMARY:Under 3.5 goals -130 at Bovada · in play
@@ -2654,13 +2654,13 @@ DESCRIPTION:Soccer · Aston Villa vs. Liverpool · Wed Dec 30\, 3:15 PM ET\
 LOCATION:Villa Park\, Birmingham
 URL:https://ajur21.github.io/edgeline-ai/picks.html#3a22512dcc-totals-Under
 CATEGORIES:Soccer
-LAST-MODIFIED:20261230T203107Z
+LAST-MODIFIED:20261230T210901Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:82accebb69-totals-Over@edgeline
-DTSTAMP:20261230T203107Z
+DTSTAMP:20261230T210901Z
 DTSTART:20261230T211000Z
 DTEND:20261231T001000Z
 SUMMARY:Over 6 -102 at BetOnline.ag · Low
@@ -2684,7 +2684,7 @@ DESCRIPTION:NHL · Washington Capitals @ New York Islanders · Wed Dec 30\,
 LOCATION:UBS Arena\, Elmont
 URL:https://ajur21.github.io/edgeline-ai/picks.html#82accebb69-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261230T203107Z
+LAST-MODIFIED:20261230T210901Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2695,7 +2695,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b27e75fa0-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261230T203107Z
+DTSTAMP:20261230T210901Z
 DTSTART:20261231T024000Z
 DTEND:20261231T054000Z
 SUMMARY:Seattle Kraken ML -107 at BetOnline.ag · Medium
@@ -2720,14 +2720,14 @@ DESCRIPTION:NHL · Seattle Kraken @ Vancouver Canucks · Wed Dec 30\, 9:40
  ton (C) (+0.2).\n- At current prices our edge is 3.1 points\, under its ba
  r of 6.3 points\; the pick stays posted and is graded at the price it was 
  posted at.\nVerdict: The game data lines up behind this side at this price
- .\nPrices: BetOnline.ag -107\, BetRivers -109\, Caesars -110\, DraftKings 
- -112\, FanDuel -114 and 4 more.\nFull breakdown: https://ajur21.github.io/
- edgeline-ai/picks.html#0b27e75fa0-h2h-Seattle-Kraken
+ .\nPrices: BetOnline.ag -107\, BetRivers -109\, Caesars -110\, BetMGM -115
+ \, FanDuel -115 and 4 more.\nFull breakdown: https://ajur21.github.io/edge
+ line-ai/picks.html#0b27e75fa0-h2h-Seattle-Kraken
 LOCATION:Rogers Arena\, Vancouver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#0b27e75fa0-h2h-Seattle-
  Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261230T203107Z
+LAST-MODIFIED:20261230T210901Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2738,7 +2738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0fd3f9821-h2h-Toronto-Maple-Leafs@edgeline
-DTSTAMP:20261230T203107Z
+DTSTAMP:20261230T210901Z
 DTSTART:20261231T031000Z
 DTEND:20261231T061000Z
 SUMMARY:Toronto Maple Leafs ML +163 at BetRivers · Low
@@ -2762,14 +2762,14 @@ DESCRIPTION:NHL · Toronto Maple Leafs @ Los Angeles Kings · Wed Dec 30\,
  At current prices our edge is -0.1 points\, under its bar of 6.2 points\; 
  the pick stays posted and is graded at the price it was posted at.\nVerdic
  t: More working against this one than for it\; size down.\nPrices: BetRive
- rs +163\, FanDuel +136\, PointsBet +135\, Bovada +133\, DraftKings +130 an
+ rs +163\, FanDuel +136\, Bovada +135\, PointsBet +135\, DraftKings +130 an
  d 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html
  #a0fd3f9821-h2h-Toronto-Maple-Leafs
 LOCATION:crypto.com Arena\, Los Angeles
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a0fd3f9821-h2h-Toronto-
  Maple-Leafs
 CATEGORIES:NHL
-LAST-MODIFIED:20261230T203107Z
+LAST-MODIFIED:20261230T210901Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
