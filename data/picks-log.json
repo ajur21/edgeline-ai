@@ -113650,13 +113650,13 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 160,
-      "away": -192
+      "home": 170,
+      "away": -205
      },
      "total": 5.5,
      "totalOdds": {
-      "over": -118,
-      "under": -102
+      "over": -122,
+      "under": 102
      },
      "ml": {
       "home": -162,
@@ -113689,6 +113689,12 @@
     "line": 5.5,
     "odds": -118,
     "fair": 0.5174
+   },
+   {
+    "at": "2026-12-31T14:06:29.091Z",
+    "line": 5.5,
+    "odds": -122,
+    "fair": 0.5261
    }
   ],
   "dk": {
@@ -113700,11 +113706,11 @@
    },
    "now": {
     "line": 5.5,
-    "odds": -118,
-    "fair": 0.5173641257162701
+    "odds": -122,
+    "fair": 0.5260865852617197
    },
    "moved": "toward",
-   "label": "DraftKings opened 5.5 (-115), now 5.5 (-118)"
+   "label": "DraftKings opened 5.5 (-115), now 5.5 (-122)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -113733,7 +113739,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 51.9% (-0.0 points against the best price). For reference only.",
-    "Market: DraftKings opened 5.5 (-115), now 5.5 (-118), moving toward this side since the open.",
+    "Market: DraftKings opened 5.5 (-115), now 5.5 (-122), moving toward this side since the open.",
     "Market: The market (6 books) opened 5.5 (-108), now 6 (+124), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Stars Jake Oettinger · Rangers Joonas Korpisalo.",
@@ -113814,17 +113820,17 @@
   "odds": 490,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 400,
-   "FanDuel": 490,
+   "DraftKings": 462,
+   "FanDuel": 530,
    "BetOnline.ag": 406,
    "BetRivers": 430,
-   "BetMGM": 425,
+   "BetMGM": 450,
    "theScore Bet": 425,
    "Bovada": 435,
-   "Caesars": 390,
-   "PointsBet": 400,
-   "Unibet": 430,
-   "ESPN BET": 425
+   "Caesars": 420,
+   "PointsBet": 450,
+   "Unibet": 420,
+   "ESPN BET": 450
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -114140,12 +114146,12 @@
      },
      "total": 51.5,
      "totalOdds": {
-      "over": -112,
-      "under": -107
+      "over": -114,
+      "under": -105
      },
      "ml": {
-      "home": -581,
-      "away": 435
+      "home": -630,
+      "away": 462
      },
      "draw": null
     },
@@ -114192,6 +114198,12 @@
     "line": null,
     "odds": 435,
     "fair": 0.1797
+   },
+   {
+    "at": "2026-12-31T14:06:29.091Z",
+    "line": null,
+    "odds": 462,
+    "fair": 0.1709
    }
   ],
   "dk": {
@@ -114203,11 +114215,11 @@
    },
    "now": {
     "line": null,
-    "odds": 435,
-    "fair": 0.1797141990051064
+    "odds": 462,
+    "fair": 0.17093616821992227
    },
    "moved": "away",
-   "label": "DraftKings opened +110, now +435"
+   "label": "DraftKings opened +110, now +462"
   },
   "mkt": {
    "book": "Market consensus",
@@ -114218,17 +114230,18 @@
    },
    "now": {
     "line": null,
-    "odds": 444
+    "odds": 474
    },
    "moved": "away",
-   "label": "The market (8 books) opened +108, now +444"
+   "label": "The market (8 books) opened +108, now +474"
   },
   "breakdown": {
    "tier": "Lean",
    "tierWhy": "Our probability for this side is 25.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 16.9%, so the edge is 8.5 points. Its bar is 7.8 points: the model's own margin of error on this side, with 15 games behind the thinner team (±3.54 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 0.7 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
    "price": "Our probability is 25.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +9.5 for the home side). FanDuel offers +490, which implies only 16.9%. Its bar is 7.8 points: the model's own margin of error on this side, with 15 games behind the thinner team (±3.54 points on the margin). It clears it by 0.7. Not graded against other books' prices; for reference the market makes it 19.1%.",
    "support": [
-    "Cincinnati Bengals without Dalton Risner (G), Shemar Stewart (DE), Cedric Johnson (DE) and 3 more (-2.3)."
+    "Cincinnati Bengals without Dalton Risner (G), Shemar Stewart (DE), Cedric Johnson (DE) and 3 more (-2.3).",
+    "A better price is available now: +530 at FanDuel."
    ],
    "risks": [
     "Cincinnati Bengals rate +1.8 and Baltimore Ravens -1.3 points a game against their schedules (this season's results, last season carried over); EPA a play +0.06 and -0.01 net of defence (nflverse).",
@@ -114240,8 +114253,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 19.1% (+2.2 points against the best price). For reference only.",
-    "Market: DraftKings opened +110, now +435, moving against this side since the open.",
-    "Market: The market (8 books) opened +108, now +444, the consensus moving against this side since the open.",
+    "Market: DraftKings opened +110, now +462, moving against this side since the open.",
+    "Market: The market (8 books) opened +108, now +474, the consensus moving against this side since the open.",
     "Weather at kickoff: Overcast, 33°F, wind 4 mph, 1% rain.",
     "Records: Baltimore Ravens 5-9-1 · Cincinnati Bengals 10-5 · Paycor Stadium, Cincinnati."
    ],
@@ -114251,28 +114264,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "nGdAgK87SrvI0T0S2dJE",
-   "at": "2026-12-30T20:31:07.810Z",
+   "at": "2026-12-31T14:06:29.091Z",
    "books": {
-    "DraftKings": 400,
-    "Caesars": 390,
-    "FanDuel": 490,
-    "PointsBet": 400,
-    "Unibet": 430,
-    "BetMGM": 425,
-    "ESPN BET": 425,
+    "DraftKings": 462,
+    "Caesars": 420,
+    "FanDuel": 530,
+    "PointsBet": 450,
+    "Unibet": 420,
+    "BetMGM": 450,
+    "ESPN BET": 450,
     "Bovada": 435
    },
    "n": 8,
    "best": {
     "book": "FanDuel",
-    "odds": 490
+    "odds": 530
    },
-   "fair": 0.1831,
+   "fair": 0.1737,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": 444,
-    "fair": 0.1838,
+    "odds": 474,
+    "fair": 0.1742,
     "sameLine": true
    },
    "open": {
@@ -114281,12 +114294,12 @@
    },
    "now": {
     "line": null,
-    "odds": 444
+    "odds": 474
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-30T20:31:07.810Z",
+  "pricesAt": "2026-12-31T14:06:29.091Z",
   "sgoHistory": [
    {
     "at": "2026-12-30T20:31:07.810Z",
@@ -114295,6 +114308,15 @@
     "line": null,
     "odds": 444,
     "best": 490,
+    "n": 8
+   },
+   {
+    "at": "2026-12-31T14:06:29.091Z",
+    "fair": 0.1737,
+    "vendorFair": 0.1742,
+    "line": null,
+    "odds": 474,
+    "best": 530,
     "n": 8
    }
   ]
@@ -114322,15 +114344,16 @@
   "odds": 115,
   "book": "BetOnline.ag",
   "prices": {
-   "DraftKings": 114,
+   "DraftKings": -112,
    "BetOnline.ag": 115,
    "BetRivers": 110,
-   "BetMGM": 110,
-   "FanDuel": 114,
+   "BetMGM": -115,
+   "FanDuel": -113,
    "theScore Bet": 110,
-   "Caesars": 110,
-   "ESPN BET": 110,
-   "PointsBet": 115
+   "Caesars": -110,
+   "ESPN BET": -115,
+   "PointsBet": -111,
+   "Bovada": -115
   },
   "books": 7,
   "anchor": "Pinnacle",
@@ -114604,8 +114627,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 215,
-      "away": -265
+      "home": 225,
+      "away": -278
      },
      "total": 5.5,
      "totalOdds": {
@@ -114613,8 +114636,8 @@
       "under": -115
      },
      "ml": {
-      "home": -115,
-      "away": -105
+      "home": -108,
+      "away": -112
      },
      "draw": null
     },
@@ -114655,6 +114678,12 @@
     "line": null,
     "odds": -105,
     "fair": 0.4892
+   },
+   {
+    "at": "2026-12-31T14:06:29.091Z",
+    "line": null,
+    "odds": -112,
+    "fair": 0.5043
    }
   ],
   "dk": {
@@ -114666,25 +114695,25 @@
    },
    "now": {
     "line": null,
-    "odds": -105,
-    "fair": 0.4891657638136511
+    "odds": -112,
+    "fair": 0.5043297540699688
    },
    "moved": "toward",
-   "label": "DraftKings opened +120, now -105"
+   "label": "DraftKings opened +120, now -112"
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 6,
+   "n": 7,
    "open": {
     "line": null,
     "odds": 106
    },
    "now": {
     "line": null,
-    "odds": 120
+    "odds": -104
    },
-   "moved": "away",
-   "label": "The market (6 books) opened +106, now +120"
+   "moved": "toward",
+   "label": "The market (7 books) opened +106, now -104"
   },
   "breakdown": {
    "tier": "Lean",
@@ -114702,8 +114731,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 45.2% (-1.3 points against the best price). For reference only.",
-    "Market: DraftKings opened +120, now -105, moving toward this side since the open.",
-    "Market: The market (6 books) opened +106, now +120, the consensus moving against this side since the open.",
+    "Market: DraftKings opened +120, now -112, moving toward this side since the open.",
+    "Market: The market (7 books) opened +106, now -104, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Lightning Andrei Vasilevskiy · Canadiens Jacob Fowler.",
     "Records: Montréal Canadiens 20-13-8 · Tampa Bay Lightning 20-14-6 · Benchmark International Arena, Tampa."
@@ -114714,26 +114743,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "a7j2wtKCQDfMffMkvEK3",
-   "at": "2026-12-30T20:31:07.810Z",
+   "at": "2026-12-31T14:06:29.091Z",
    "books": {
-    "DraftKings": 114,
-    "Caesars": 110,
-    "BetMGM": 110,
-    "FanDuel": 114,
-    "ESPN BET": 110,
-    "PointsBet": 115
+    "DraftKings": -112,
+    "Caesars": -110,
+    "BetMGM": -115,
+    "FanDuel": -113,
+    "ESPN BET": -115,
+    "PointsBet": -111,
+    "Bovada": -115
    },
-   "n": 6,
+   "n": 7,
    "best": {
-    "book": "PointsBet",
-    "odds": 115
+    "book": "Caesars",
+    "odds": -110
    },
-   "fair": 0.4507,
-   "fairBooks": 6,
+   "fair": 0.5064,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 120,
-    "fair": 0.4545,
+    "odds": -104,
+    "fair": 0.5098,
     "sameLine": true
    },
    "open": {
@@ -114742,12 +114772,12 @@
    },
    "now": {
     "line": null,
-    "odds": 120
+    "odds": -104
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-30T20:31:07.810Z",
+  "pricesAt": "2026-12-31T14:06:29.091Z",
   "sgoHistory": [
    {
     "at": "2026-12-30T20:31:07.810Z",
@@ -114757,6 +114787,15 @@
     "odds": 120,
     "best": 115,
     "n": 6
+   },
+   {
+    "at": "2026-12-31T14:06:29.091Z",
+    "fair": 0.5064,
+    "vendorFair": 0.5098,
+    "line": null,
+    "odds": -104,
+    "best": -110,
+    "n": 7
    }
   ]
  },
