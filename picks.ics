@@ -2537,29 +2537,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-12-30@edgeline
-DTSTAMP:20261231T022034Z
-DTSTART:20261230T193000Z
-DTEND:20261230T231500Z
-SUMMARY:Parlay lean of the day: 2 legs +889 at BetOnline.ag · Lost -1.00u
-DESCRIPTION:All legs priced at BetOnline.ag. Fair 20.8%\, implied 10.1%\, E
- V +106.1% per unit.\n- Soccer: Under 3.5 goals -136 · Aston Villa vs. Liv
- erpool\n- Soccer: Sunderland ML +470 · Manchester United vs. Sunderland\n
- Result: Lost -1.00u\nEvery parlay: https://ajur21.github.io/edgeline-ai/pi
- cks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261231T022034Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +889 at BetOnline.ag · Lost -1.
- 00u
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:f75d58e41a-h2h-Sunderland@edgeline
 DTSTAMP:20261231T022034Z
 DTSTART:20261230T193000Z
@@ -2613,88 +2590,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0b27e75fa0-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261231T022034Z
+DTSTAMP:20261231T053925Z
 DTSTART:20261231T024000Z
 DTEND:20261231T054000Z
-SUMMARY:Seattle Kraken ML -107 at BetOnline.ag · Medium
+SUMMARY:Seattle Kraken ML -107 at BetOnline.ag · Lost -1.00u
 DESCRIPTION:NHL · Seattle Kraken @ Vancouver Canucks · Wed Dec 30\, 9:40 
- PM ET\nMoneyline: Seattle Kraken ML at -107 (BetOnline.ag). Our probabilit
- y 61.0% from game data\, the price implies 51.7%\, edge +9.3 pts\, EV +18.
- 0% per unit. Confidence: Medium.\nOur probability is 61.0%\, from the game
-  data: this season's results and margins\, recent form\, rest\, the injury
-  report and home edge (projected margin -0.7 for the home side). BetOnline
- .ag offers -107\, which implies only 51.7%. Its bar is 6.2 points: the mod
- el's own margin of error on this side\, with 36 games behind the thinner t
- eam (±0.38 goals on the margin). It clears it by 3.1. Not graded against 
- other books' prices\; for reference the market makes it 50.3%.\nWhat suppo
- rts it:\n- Vancouver Canucks rate -0.9 a game over 41 (8-33)\, Seattle Kra
- ken -0.2 over 36 (15-21)\; last season -1.2 and -0.5 a game.\n- Seattle Kr
- aken are rested (8 days).\n- Vancouver Canucks without Elias Pettersson (C
- )\, Jake DeBrusk (LW)\, Zeev Buium (D) and 1 more (-0.4).\n- Vancouver Can
- ucks have Arshdeep Bains (LW) listed day-to-day or questionable.\n- Projec
- ted margin +0.7 for Seattle Kraken.\nWhat could go wrong:\n- Vancouver Can
- ucks trending: last five -0.2 vs -1.6 on the season.\n- Home edge +0.2 for
-  Vancouver Canucks.\n- Seattle Kraken without Ryker Evans (D)\, Berkly Cat
- ton (C) (+0.2).\n- At current prices our edge is 3.1 points\, under its ba
- r of 6.3 points\; the pick stays posted and is graded at the price it was 
- posted at.\nVerdict: The game data lines up behind this side at this price
- .\nPrices: BetOnline.ag -107\, BetRivers -109\, BetMGM -115\, FanDuel -115
- \, PointsBet -115 and 4 more.\nFull breakdown: https://ajur21.github.io/ed
- geline-ai/picks.html#0b27e75fa0-h2h-Seattle-Kraken
+ PM ET\nMoneyline: Seattle Kraken ML at -107 (BetOnline.ag). Lost -1.00u.\n
+ Final: 1-3\nClosing line value: +0.1 pts (closed -118\, DraftKings close (
+ ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-a
+ i/performance.html
 LOCATION:Rogers Arena\, Vancouver
-URL:https://ajur21.github.io/edgeline-ai/picks.html#0b27e75fa0-h2h-Seattle-
- Kraken
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261231T022034Z
+LAST-MODIFIED:20261231T053925Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Seattle Kraken ML -107 at BetOnline.ag · Medium
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0fd3f9821-h2h-Toronto-Maple-Leafs@edgeline
-DTSTAMP:20261231T022034Z
+DTSTAMP:20261231T053925Z
 DTSTART:20261231T031000Z
 DTEND:20261231T061000Z
-SUMMARY:Toronto Maple Leafs ML +163 at BetRivers · Low
+SUMMARY:Toronto Maple Leafs ML +163 at BetRivers · Lost -1.00u
 DESCRIPTION:NHL · Toronto Maple Leafs @ Los Angeles Kings · Wed Dec 30\, 
- 10:10 PM ET\nMoneyline: Toronto Maple Leafs ML at +163 (BetRivers). Our pr
- obability 45.2% from game data\, the price implies 38.0%\, edge +7.2 pts\,
-  EV +19.0% per unit. Confidence: Lean.\nOur probability is 45.2%\, from th
- e game data: this season's results and margins\, recent form\, rest\, the 
- injury report and home edge (projected margin +0.3 for the home side). Bet
- Rivers offers +163\, which implies only 38.0%. Its bar is 6.3 points: the 
- model's own margin of error on this side\, with 37 games behind the thinne
- r team (±0.38 goals on the margin). It clears it by 0.9. Not graded again
- st other books' prices\; for reference the market makes it 37.0%.\nWhat su
- pports it:\n- Toronto Maple Leafs are rested (4 days).\n- Los Angeles King
- s without Mikey Anderson (D)\, Darcy Kuemper (G) (-0.4).\nWhat could go wr
- ong:\n- Los Angeles Kings rate +0 a game over 37 (17-20)\, Toronto Maple L
- eafs -0.5 over 40 (12-28)\; last season -0.3 and -0.6 a game.\n- Los Angel
- es Kings trending: last five +1.4 vs -0.1 on the season.\n- Toronto Maple 
- Leafs trending: last five -2.4 vs -0.6 on the season.\n- Home edge +0.2 fo
- r Los Angeles Kings.\n- Projected margin -0.3 for Toronto Maple Leafs.\n- 
- At current prices our edge is -0.1 points\, under its bar of 6.2 points\; 
- the pick stays posted and is graded at the price it was posted at.\nVerdic
- t: More working against this one than for it\; size down.\nPrices: BetRive
- rs +163\, FanDuel +136\, Bovada +135\, PointsBet +135\, DraftKings +130 an
- d 3 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html
- #a0fd3f9821-h2h-Toronto-Maple-Leafs
+ 10:10 PM ET\nMoneyline: Toronto Maple Leafs ML at +163 (BetRivers). Lost -
+ 1.00u.\nFinal: 2-3\nClosing line value: +3.7 pts (closed +130\, DraftKings
+  close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/ed
+ geline-ai/performance.html
 LOCATION:crypto.com Arena\, Los Angeles
-URL:https://ajur21.github.io/edgeline-ai/picks.html#a0fd3f9821-h2h-Toronto-
- Maple-Leafs
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261231T022034Z
+LAST-MODIFIED:20261231T053925Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Toronto Maple Leafs ML +163 at BetRivers · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:302ea8c335-h2h-Montr-al-Canadiens@edgeline

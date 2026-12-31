@@ -112413,8 +112413,8 @@
    "Edge 9.3 points over the price, 3.1 past its bar of 6.2",
    "Market reference 50.3%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-29T20:30:59.171Z",
   "availability": null,
   "current": {
@@ -112823,7 +112823,30 @@
      "fair": 0.5046
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "1-3",
+  "finalScore": {
+   "home": 3,
+   "away": 1
+  },
+  "gradedAt": "2026-12-31T05:39:25.482Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893033",
+   "line": null,
+   "odds": -118,
+   "fair": 0.5174,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": -118,
+    "fair": 0.5174
+   },
+   "samples": 3
+  },
+  "clv": 0.0005,
+  "lineMove": null
  },
  {
   "key": "a0fd3f9821500a51ecf57afc386f6547|h2h|Toronto Maple Leafs|null",
@@ -112919,8 +112942,8 @@
    "Edge 7.2 points over the price, 0.9 past its bar of 6.3",
    "Market reference 37.0%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-29T20:30:59.171Z",
   "availability": null,
   "current": {
@@ -113282,7 +113305,30 @@
      "fair": 0.4133
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "2-3",
+  "finalScore": {
+   "home": 3,
+   "away": 2
+  },
+  "gradedAt": "2026-12-31T05:39:25.482Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893034",
+   "line": null,
+   "odds": 130,
+   "fair": 0.417,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 160,
+    "fair": 0.3691
+   },
+   "samples": 3
+  },
+  "clv": 0.0368,
+  "lineMove": null
  },
  {
   "type": "parlay",
@@ -114098,8 +114144,8 @@
       "under": -107
      },
      "ml": {
-      "home": -579,
-      "away": 433
+      "home": -581,
+      "away": 435
      },
      "draw": null
     },
@@ -114140,6 +114186,12 @@
     "line": null,
     "odds": 433,
     "fair": 0.1803
+   },
+   {
+    "at": "2026-12-31T05:39:25.482Z",
+    "line": null,
+    "odds": 435,
+    "fair": 0.1797
    }
   ],
   "dk": {
@@ -114151,11 +114203,11 @@
    },
    "now": {
     "line": null,
-    "odds": 433,
-    "fair": 0.1803419325537108
+    "odds": 435,
+    "fair": 0.1797141990051064
    },
    "moved": "away",
-   "label": "DraftKings opened +110, now +433"
+   "label": "DraftKings opened +110, now +435"
   },
   "mkt": {
    "book": "Market consensus",
@@ -114188,7 +114240,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 19.1% (+2.2 points against the best price). For reference only.",
-    "Market: DraftKings opened +110, now +433, moving against this side since the open.",
+    "Market: DraftKings opened +110, now +435, moving against this side since the open.",
     "Market: The market (8 books) opened +108, now +444, the consensus moving against this side since the open.",
     "Weather at kickoff: Overcast, 33°F, wind 4 mph, 1% rain.",
     "Records: Baltimore Ravens 5-9-1 · Cincinnati Bengals 10-5 · Paycor Stadium, Cincinnati."
@@ -114561,8 +114613,8 @@
       "under": -115
      },
      "ml": {
-      "home": -118,
-      "away": -102
+      "home": -115,
+      "away": -105
      },
      "draw": null
     },
@@ -114597,6 +114649,12 @@
     "line": null,
     "odds": -102,
     "fair": 0.4826
+   },
+   {
+    "at": "2026-12-31T05:39:25.482Z",
+    "line": null,
+    "odds": -105,
+    "fair": 0.4892
    }
   ],
   "dk": {
@@ -114608,11 +114666,11 @@
    },
    "now": {
     "line": null,
-    "odds": -102,
-    "fair": 0.4826358742837298
+    "odds": -105,
+    "fair": 0.4891657638136511
    },
    "moved": "toward",
-   "label": "DraftKings opened +120, now -102"
+   "label": "DraftKings opened +120, now -105"
   },
   "mkt": {
    "book": "Market consensus",
@@ -114644,7 +114702,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 45.2% (-1.3 points against the best price). For reference only.",
-    "Market: DraftKings opened +120, now -102, moving toward this side since the open.",
+    "Market: DraftKings opened +120, now -105, moving toward this side since the open.",
     "Market: The market (6 books) opened +106, now +120, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Lightning Andrei Vasilevskiy · Canadiens Jacob Fowler.",
