@@ -111227,8 +111227,8 @@
    "Edge 12.0 points over the price, 8.1 past its bar of 3.9",
    "Market reference 54.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-29T20:30:59.171Z",
   "availability": null,
   "current": {
@@ -111377,7 +111377,30 @@
    "verdict": "The game data lines up behind this side at this price."
   },
   "potd": "2026-12-30",
-  "potdAt": "2026-12-30T14:08:50.140Z"
+  "potdAt": "2026-12-30T14:08:50.140Z",
+  "result": "Loss",
+  "score": "5-2",
+  "finalScore": {
+   "home": 2,
+   "away": 5
+  },
+  "gradedAt": "2026-12-31T02:20:34.334Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401879194",
+   "line": 3.5,
+   "odds": -130,
+   "fair": 0.5368,
+   "moved": null,
+   "open": {
+    "line": 3.5,
+    "odds": -135,
+    "fair": 0.5347
+   },
+   "samples": 1
+  },
+  "clv": -0.0284,
+  "lineMove": null
  },
  {
   "key": "f75d58e41afc77de7f5e1fbf892a579d|h2h|Sunderland|null",
@@ -111472,8 +111495,8 @@
    "Edge 12.8 points over the price, 4.6 past its bar of 8.2",
    "Market reference 17.9%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-29T20:30:59.171Z",
   "availability": null,
   "current": {
@@ -111626,7 +111649,30 @@
     "Records: Sunderland 4-5-8 · Manchester United 3-5-9 · Old Trafford, Manchester."
    ],
    "verdict": "More working against this one than for it; size down."
-  }
+  },
+  "result": "Loss",
+  "score": "0-2",
+  "finalScore": {
+   "home": 2,
+   "away": 0
+  },
+  "gradedAt": "2026-12-31T02:20:34.334Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401879188",
+   "line": null,
+   "odds": 550,
+   "fair": 0.1476,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 360,
+    "fair": 0.2025
+   },
+   "samples": 1
+  },
+  "clv": -0.0278,
+  "lineMove": null
  },
  {
   "key": "0e023bf1f7ff2a61820cef4bd15c82ba|h2h|Oklahoma City Thunder|null",
@@ -112299,9 +112345,9 @@
    "BetRivers": -109,
    "FanDuel": -115,
    "BetOnline.ag": -107,
-   "Caesars": -110,
-   "Bovada": -120,
-   "ESPN BET": -115,
+   "Caesars": -125,
+   "Bovada": -125,
+   "ESPN BET": -120,
    "PointsBet": -115
   },
   "books": 5,
@@ -112573,8 +112619,8 @@
       "under": -105
      },
      "ml": {
-      "home": -108,
-      "away": -112
+      "home": -102,
+      "away": -118
      },
      "draw": null
     },
@@ -112603,6 +112649,12 @@
     "line": null,
     "odds": -112,
     "fair": 0.5043
+   },
+   {
+    "at": "2026-12-31T02:20:34.334Z",
+    "line": null,
+    "odds": -118,
+    "fair": 0.5174
    }
   ],
   "dk": {
@@ -112614,11 +112666,11 @@
    },
    "now": {
     "line": null,
-    "odds": -112,
-    "fair": 0.5043297540699688
+    "odds": -118,
+    "fair": 0.5173641257162701
    },
-   "moved": "away",
-   "label": "DraftKings opened -118, now -112"
+   "moved": null,
+   "label": "DraftKings opened -118, now -118"
   },
   "mkt": {
    "book": "Market consensus",
@@ -112629,10 +112681,10 @@
    },
    "now": {
     "line": null,
-    "odds": -105
+    "odds": -107
    },
    "moved": "toward",
-   "label": "The market (7 books) opened -102, now -105"
+   "label": "The market (7 books) opened -102, now -107"
   },
   "breakdown": {
    "tier": "Medium",
@@ -112653,8 +112705,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 50.3% (-1.4 points against the best price). For reference only.",
-    "Market: DraftKings opened -118, now -112, moving against this side since the open.",
-    "Market: The market (7 books) opened -102, now -105, the consensus moving toward this side since the open.",
+    "Market: The market (7 books) opened -102, now -107, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Canucks Leevi Merilainen · Kraken Joey Daccord.",
     "Records: Seattle Kraken 16-14-7 · Vancouver Canucks 8-31-2 · Rogers Arena, Vancouver."
@@ -112665,27 +112716,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "LnQZIZegJ0ZYfIRQ7Kg5",
-   "at": "2026-12-30T21:09:01.332Z",
+   "at": "2026-12-31T02:20:34.334Z",
    "books": {
     "DraftKings": -118,
-    "Caesars": -110,
+    "Caesars": -125,
     "BetMGM": -115,
     "FanDuel": -115,
-    "Bovada": -120,
-    "ESPN BET": -115,
+    "Bovada": -125,
+    "ESPN BET": -120,
     "PointsBet": -115
    },
    "n": 7,
    "best": {
-    "book": "Caesars",
-    "odds": -110
+    "book": "BetMGM",
+    "odds": -115
    },
-   "fair": 0.5119,
+   "fair": 0.5188,
    "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": -105,
-    "fair": 0.5122,
+    "odds": -107,
+    "fair": 0.5169,
     "sameLine": true
    },
    "open": {
@@ -112694,12 +112745,12 @@
    },
    "now": {
     "line": null,
-    "odds": -105
+    "odds": -107
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-30T21:09:01.332Z",
+  "pricesAt": "2026-12-31T02:20:34.334Z",
   "sgoHistory": [
    {
     "at": "2026-12-29T20:30:59.171Z",
@@ -112735,6 +112786,15 @@
     "line": null,
     "odds": -105,
     "best": -110,
+    "n": 7
+   },
+   {
+    "at": "2026-12-31T02:20:34.334Z",
+    "fair": 0.5188,
+    "vendorFair": 0.5169,
+    "line": null,
+    "odds": -107,
+    "best": -115,
     "n": 7
    }
   ],
@@ -113001,8 +113061,8 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": 105,
-      "under": -125
+      "over": 100,
+      "under": -120
      },
      "ml": {
       "home": -155,
@@ -113079,10 +113139,10 @@
    },
    "now": {
     "line": null,
-    "odds": 144
+    "odds": 142
    },
    "moved": "toward",
-   "label": "The market (7 books) opened +146, now +144"
+   "label": "The market (7 books) opened +146, now +142"
   },
   "breakdown": {
    "tier": "Lean",
@@ -113104,7 +113164,7 @@
     "Where the market sits: the de-vigged consensus of 4 books makes this side 37.0% (-1.1 points against the best price). For reference only.",
     "Market: the sharp line has moved toward this side since it was logged (37.0% → 41.3%).",
     "Market: DraftKings opened +160, now +130, moving toward this side since the open.",
-    "Market: The market (7 books) opened +146, now +144, the consensus moving toward this side since the open.",
+    "Market: The market (7 books) opened +146, now +142, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Kings Anton Forsberg · Leafs Sergei Bobrovsky.",
     "Records: Toronto Maple Leafs 13-21-7 · Los Angeles Kings 17-17-3 · crypto.com Arena, Los Angeles."
@@ -113115,7 +113175,7 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "BBZ0LV83sbJz84wxxcWB",
-   "at": "2026-12-30T21:09:01.332Z",
+   "at": "2026-12-31T02:20:34.334Z",
    "books": {
     "DraftKings": 130,
     "Caesars": 130,
@@ -113134,8 +113194,8 @@
    "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 144,
-    "fair": 0.4098,
+    "odds": 142,
+    "fair": 0.4132,
     "sameLine": true
    },
    "open": {
@@ -113144,12 +113204,12 @@
    },
    "now": {
     "line": null,
-    "odds": 144
+    "odds": 142
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-30T21:09:01.332Z",
+  "pricesAt": "2026-12-31T02:20:34.334Z",
   "sgoHistory": [
    {
     "at": "2026-12-29T20:30:59.171Z",
@@ -113184,6 +113244,15 @@
     "vendorFair": 0.4098,
     "line": null,
     "odds": 144,
+    "best": 136,
+    "n": 7
+   },
+   {
+    "at": "2026-12-31T02:20:34.334Z",
+    "fair": 0.413,
+    "vendorFair": 0.4132,
+    "line": null,
+    "odds": 142,
     "best": 136,
     "n": 7
    }
@@ -113242,8 +113311,8 @@
   "type": "parlay",
   "id": "parlay-2026-12-30",
   "date": "2026-12-30",
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-30T14:08:50.140Z",
   "book": "BetOnline.ag",
   "legs": [
@@ -113257,7 +113326,9 @@
   "decimal": 9.8912,
   "odds": 889,
   "fairProb": 0.2083,
-  "ev": 1.0606
+  "ev": 1.0606,
+  "gradedAt": "2026-12-31T02:20:34.334Z",
+  "result": "Loss"
  },
  {
   "type": "day",
@@ -114023,12 +114094,12 @@
      },
      "total": 51.5,
      "totalOdds": {
-      "over": -115,
-      "under": -104
+      "over": -112,
+      "under": -107
      },
      "ml": {
-      "home": -564,
-      "away": 424
+      "home": -579,
+      "away": 433
      },
      "draw": null
     },
@@ -114063,6 +114134,12 @@
     "line": null,
     "odds": 424,
     "fair": 0.1835
+   },
+   {
+    "at": "2026-12-31T02:20:34.334Z",
+    "line": null,
+    "odds": 433,
+    "fair": 0.1803
    }
   ],
   "dk": {
@@ -114074,11 +114151,11 @@
    },
    "now": {
     "line": null,
-    "odds": 424,
-    "fair": 0.18345784890146324
+    "odds": 433,
+    "fair": 0.1803419325537108
    },
    "moved": "away",
-   "label": "DraftKings opened +110, now +424"
+   "label": "DraftKings opened +110, now +433"
   },
   "mkt": {
    "book": "Market consensus",
@@ -114111,7 +114188,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 19.1% (+2.2 points against the best price). For reference only.",
-    "Market: DraftKings opened +110, now +424, moving against this side since the open.",
+    "Market: DraftKings opened +110, now +433, moving against this side since the open.",
     "Market: The market (8 books) opened +108, now +444, the consensus moving against this side since the open.",
     "Weather at kickoff: Overcast, 33°F, wind 4 mph, 1% rain.",
     "Records: Baltimore Ravens 5-9-1 · Cincinnati Bengals 10-5 · Paycor Stadium, Cincinnati."
@@ -114475,13 +114552,13 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": 210,
-      "away": -258
+      "home": 215,
+      "away": -265
      },
      "total": 5.5,
      "totalOdds": {
-      "over": -110,
-      "under": -110
+      "over": -105,
+      "under": -115
      },
      "ml": {
       "home": -118,
@@ -114709,7 +114786,7 @@
    "Edge 3.0 points over the price, 0.0 past its bar of 3.0",
    "Market reference 48.3%"
   ],
-  "status": "pending",
+  "status": "graded",
   "units": 0,
   "loggedAt": "2026-12-30T20:31:07.810Z",
   "availability": null,
@@ -114992,6 +115069,29 @@
     "best": -104,
     "n": 2
    }
-  ]
+  ],
+  "result": "Push",
+  "score": "4-2",
+  "finalScore": {
+   "home": 2,
+   "away": 4
+  },
+  "gradedAt": "2026-12-31T02:20:34.334Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893030",
+   "line": 5.5,
+   "odds": -130,
+   "fair": null,
+   "moved": "away",
+   "open": {
+    "line": 6.5,
+    "odds": 102,
+    "fair": 0.4739
+   },
+   "samples": 1
+  },
+  "clv": null,
+  "lineMove": "away"
  }
 ]

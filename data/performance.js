@@ -6,13 +6,13 @@ window.PERF_DATA = {
   "windowDays": 30,
   "record": {
     "wins": 68,
-    "losses": 64,
-    "pushes": 2
+    "losses": 66,
+    "pushes": 3
   },
-  "units": 11.82,
-  "roi": 8.8,
+  "units": 9.82,
+  "roi": 7.2,
   "avgEdge": 8.7,
-  "graded": 134,
+  "graded": 137,
   "daily": [
     {
       "date": "2026-11-30",
@@ -133,6 +133,10 @@ window.PERF_DATA = {
     {
       "date": "2026-12-29",
       "units": 11.82
+    },
+    {
+      "date": "2026-12-30",
+      "units": 9.82
     }
   ],
   "bySport": [
@@ -143,8 +147,8 @@ window.PERF_DATA = {
     },
     {
       "sport": "Soccer",
-      "units": 2.36,
-      "record": "10-16"
+      "units": 0.36,
+      "record": "10-18"
     },
     {
       "sport": "NFL",
@@ -158,6 +162,51 @@ window.PERF_DATA = {
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-30",
+      "sport": "NHL",
+      "event": "Washington Capitals @ New York Islanders",
+      "pick": "Over 6",
+      "odds": -102,
+      "result": "Push",
+      "units": 0,
+      "clv": null,
+      "closeOdds": -130,
+      "closeLine": 5.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": "away",
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-30",
+      "sport": "Soccer",
+      "event": "Aston Villa vs. Liverpool",
+      "pick": "Under 3.5 goals",
+      "odds": -130,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0284,
+      "closeOdds": -130,
+      "closeLine": 3.5,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
+    {
+      "date": "2026-12-30",
+      "sport": "Soccer",
+      "event": "Manchester United vs. Sunderland",
+      "pick": "Sunderland ML",
+      "odds": 470,
+      "result": "Loss",
+      "units": -1,
+      "clv": -0.0278,
+      "closeOdds": 550,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2026-12-29",
       "sport": "NHL",
@@ -289,51 +338,6 @@ window.PERF_DATA = {
       "clv": -0.0068,
       "closeOdds": -130,
       "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-28",
-      "sport": "NBA",
-      "event": "Golden State Warriors @ Phoenix Suns",
-      "pick": "Golden State Warriors ML",
-      "odds": 300,
-      "result": "Loss",
-      "units": -1,
-      "clv": 0.0147,
-      "closeOdds": 263,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-28",
-      "sport": "NHL",
-      "event": "Edmonton Oilers @ Washington Capitals",
-      "pick": "Edmonton Oilers ML",
-      "odds": 135,
-      "result": "Loss",
-      "units": -1,
-      "clv": -0.0293,
-      "closeOdds": 142,
-      "closeLine": null,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-28",
-      "sport": "NHL",
-      "event": "Tampa Bay Lightning @ Carolina Hurricanes",
-      "pick": "Carolina Hurricanes ML",
-      "odds": -175,
-      "result": "Win",
-      "units": 0.57,
-      "clv": 0.049,
-      "closeOdds": -250,
-      "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -710,16 +714,33 @@ window.PERF_DATA = {
       "wins": 4,
       "losses": 4,
       "pushes": 0
+    },
+    {
+      "date": "2026-12-30",
+      "units": -2,
+      "wins": 0,
+      "losses": 2,
+      "pushes": 1
     }
   ],
   "potd": {
     "wins": 18,
-    "losses": 11,
+    "losses": 12,
     "pushes": 0,
-    "units": 0.19,
-    "n": 29,
+    "units": -0.81,
+    "n": 30,
     "props": 9,
     "recent": [
+      {
+        "date": "2026-12-30",
+        "kind": "lean",
+        "sport": "Soccer",
+        "event": "Aston Villa vs. Liverpool",
+        "pick": "Under 3.5 goals",
+        "odds": -130,
+        "result": "Loss",
+        "units": -1
+      },
       {
         "date": "2026-12-29",
         "kind": "lean",
@@ -809,46 +830,36 @@ window.PERF_DATA = {
         "odds": -467,
         "result": "Win",
         "units": 0.21
-      },
-      {
-        "date": "2026-12-20",
-        "kind": "lean",
-        "sport": "Soccer",
-        "event": "Arsenal vs. Manchester United",
-        "pick": "Under 3.5 goals",
-        "odds": -138,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
   "parlays": {
     "wins": 8,
-    "losses": 18,
+    "losses": 19,
     "pushes": 0,
-    "units": 0.84,
-    "n": 26
+    "units": -0.16,
+    "n": 27
   },
   "clv": {
-    "n": 117,
-    "avg": -0.99,
+    "n": 119,
+    "avg": -1.02,
     "beat": 36,
-    "beatPct": 30.8,
-    "graded": 134,
+    "beatPct": 30.3,
+    "graded": 137,
     "lineToward": 4,
-    "lineAway": 13,
-    "espnCloses": 134,
+    "lineAway": 14,
+    "espnCloses": 137,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
       "wins": 68,
-      "losses": 64,
-      "pushes": 2,
-      "units": 11.82,
-      "n": 134,
-      "roi": 8.8,
-      "pending": 8,
+      "losses": 66,
+      "pushes": 3,
+      "units": 9.82,
+      "n": 137,
+      "roi": 7.2,
+      "pending": 5,
       "since": "2026-11-05"
     },
     "price": {

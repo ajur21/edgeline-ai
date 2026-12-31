@@ -13,44 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:e50f9ea415-h2h-Chicago-Blackhawks@edgeline
-DTSTAMP:20261201T053833Z
-DTSTART:20261201T003000Z
-DTEND:20261201T033000Z
-SUMMARY:Chicago Blackhawks ML +250 at Bovada · Won +2.50u
-DESCRIPTION:NHL · Chicago Blackhawks @ Winnipeg Jets · Mon Nov 30\, 7:30 
- PM ET\nMoneyline: Chicago Blackhawks ML at +250 (Bovada). Won +2.50u.\nFin
- al: 3-2\nClosing line value: -0.4 pts (closed +240\, DraftKings close (ESP
- N)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/p
- erformance.html
-LOCATION:Canada Life Centre\, Winnipeg
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261201T053833Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:prop-NBA-401910066-4066259-pts-under-16.5@edgeline
-DTSTAMP:20261201T053833Z
-DTSTART:20261201T010000Z
-DTEND:20261201T040000Z
-SUMMARY:Lean of the day: De'Aaron Fox under 16.5 points -114 at DraftKings 
- · Lost -1.00u
-DESCRIPTION:NBA · San Antonio Spurs @ Milwaukee Bucks · Mon Nov 30\, 8:00
-  PM ET\nPlayer prop: De'Aaron Fox under 16.5 points at -114 (DraftKings). 
- Our chance 55.5% (the model's own 82.2%\, cut to the 17% of an edge that g
- raded props have borne out)\, the price implies 53.3%\, EV +4.1% per unit.
-  Grade: High.\nLost -1.00u: finished on 17 points\, graded on the box scor
- e.\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/per
- formance.html
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NBA,Prop
-LAST-MODIFIED:20261201T053833Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:prop-NBA-401910068-3133603-pts-over-10.5@edgeline
 DTSTAMP:20261202T130011Z
 DTSTART:20261202T000000Z
@@ -2576,126 +2538,82 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-30@edgeline
-DTSTAMP:20261230T210901Z
+DTSTAMP:20261231T022034Z
 DTSTART:20261230T193000Z
 DTEND:20261230T231500Z
-SUMMARY:Parlay lean of the day: 2 legs +889 at BetOnline.ag
+SUMMARY:Parlay lean of the day: 2 legs +889 at BetOnline.ag · Lost -1.00u
 DESCRIPTION:All legs priced at BetOnline.ag. Fair 20.8%\, implied 10.1%\, E
  V +106.1% per unit.\n- Soccer: Under 3.5 goals -136 · Aston Villa vs. Liv
  erpool\n- Soccer: Sunderland ML +470 · Manchester United vs. Sunderland\n
- \nEvery parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays
+ Result: Lost -1.00u\nEvery parlay: https://ajur21.github.io/edgeline-ai/pi
+ cks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261230T210901Z
+LAST-MODIFIED:20261231T022034Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +889 at BetOnline.ag
+DESCRIPTION:Parlay lean of the day: 2 legs +889 at BetOnline.ag · Lost -1.
+ 00u
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f75d58e41a-h2h-Sunderland@edgeline
-DTSTAMP:20261230T210901Z
+DTSTAMP:20261231T022034Z
 DTSTART:20261230T193000Z
 DTEND:20261230T223000Z
-SUMMARY:Sunderland ML +470 at BetOnline.ag · in play
+SUMMARY:Sunderland ML +470 at BetOnline.ag · Lost -1.00u
 DESCRIPTION:Soccer · Manchester United vs. Sunderland · Wed Dec 30\, 2:30
-  PM ET\nMoneyline: Sunderland ML at +470 (BetOnline.ag). Our probability 3
- 0.4% from game data\, the price implies 17.5%\, edge +12.8 pts\, EV +73.2%
-  per unit. Confidence: Medium.\nOur probability is 30.4%\, from the game d
- ata: this season's results and margins\, recent form\, rest\, the injury r
- eport and home edge (projected margin +0.4 for the home side). BetOnline.a
- g offers +470\, which implies only 17.5%. Its bar is 8.2 points: the model
- 's own margin of error on this side\, with 17 games behind the thinner tea
- m (±0.43 goals on the margin). It clears it by 4.6. Not graded against ot
- her books' prices\; for reference the market makes it 17.9%.\nWhat support
- s it:\n- Sunderland trending: last five +0.4 vs -0.5 on the season.\n- Sun
- derland are rested (4 days).\nWhat could go wrong:\n- Manchester United ra
- te -0.2 a game over 17 (3-9)\, Sunderland -0.3 over 17 (4-8)\; last season
-  +0.5 and -0.2 a game.\n- Manchester United trending: last five +0.2 vs -0
- .7 on the season.\n- Home edge +0.2 for Manchester United.\n- Manchester U
- nited are rested (3 days).\n- Projected margin -0.4 for Sunderland.\n- Wea
- ther at kickoff: Overcast\, 40°F\, wind 8 mph\, 93% rain. Rough condition
- s add variance.\nVerdict: More working against this one than for it\; size
-  down.\nPrices: BetOnline.ag +470\, BetRivers +450\, FanDuel +440\, DraftK
- ings +425\, theScore Bet +425 and 2 more.\nFull breakdown: https://ajur21.
- github.io/edgeline-ai/picks.html#f75d58e41a-h2h-Sunderland
+  PM ET\nMoneyline: Sunderland ML at +470 (BetOnline.ag). Lost -1.00u.\nFin
+ al: 0-2\nClosing line value: -2.8 pts (closed +550\, DraftKings close (ESP
+ N)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/p
+ erformance.html
 LOCATION:Old Trafford\, Manchester
-URL:https://ajur21.github.io/edgeline-ai/picks.html#f75d58e41a-h2h-Sunderla
- nd
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261230T210901Z
+LAST-MODIFIED:20261231T022034Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3a22512dcc-totals-Under@edgeline
-DTSTAMP:20261230T210901Z
+DTSTAMP:20261231T022034Z
 DTSTART:20261230T201500Z
 DTEND:20261230T231500Z
-SUMMARY:Under 3.5 goals -130 at Bovada · in play
+SUMMARY:Under 3.5 goals -130 at Bovada · Lost -1.00u
 DESCRIPTION:Soccer · Aston Villa vs. Liverpool · Wed Dec 30\, 3:15 PM ET\
- nTotal: Under 3.5 goals at -130 (Bovada). Our probability 68.5% from game 
- data\, the price implies 56.5%\, edge +12.0 pts\, EV +21.3% per unit. Conf
- idence: High.\nOur probability at 3.5 is 68.5%\, from the game data: this 
- season's results and margins\, recent form\, rest\, the injury report and 
- home edge (projected total 2.8). Bovada offers -130\, which implies only 5
- 6.5%. Its bar is 3.9 points: the model's own margin of error on this side\
- , with 17 games behind the thinner team (±0.17 goals on the total). It cl
- ears it by 8.1. Not graded against other books' prices\; for reference the
-  market makes it 54.2%.\nWhat supports it:\n- Combined scoring 3.2 a game 
- in Aston Villa's games\, 2.4 in Liverpool's (league average 2.8).\n- Proje
- cted total 2.8 against 3.5.\nVerdict: The game data lines up behind this s
- ide at this price.\nPrices: Bovada -130\, BetRivers -132\, BetOnline.ag -1
- 36\, BetMGM -140.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pi
- cks.html#3a22512dcc-totals-Under
+ nTotal: Under 3.5 goals at -130 (Bovada). Lost -1.00u.\nFinal: 5-2\nClosin
+ g line value: -2.8 pts (closed -130\, DraftKings close (ESPN)).\nRecord an
+ d every graded lean: https://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:Villa Park\, Birmingham
-URL:https://ajur21.github.io/edgeline-ai/picks.html#3a22512dcc-totals-Under
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:Soccer
-LAST-MODIFIED:20261230T210901Z
+LAST-MODIFIED:20261231T022034Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:82accebb69-totals-Over@edgeline
-DTSTAMP:20261230T210901Z
+DTSTAMP:20261231T022034Z
 DTSTART:20261230T211000Z
 DTEND:20261231T001000Z
-SUMMARY:Over 6 -102 at BetOnline.ag · Low
+SUMMARY:Over 6 -102 at BetOnline.ag · Push
 DESCRIPTION:NHL · Washington Capitals @ New York Islanders · Wed Dec 30\,
-  4:10 PM ET\nTotal: Over 6 at -102 (BetOnline.ag). Our probability 53.5% f
- rom game data\, the price implies 50.5%\, edge +3.0 pts\, EV +6.0% per uni
- t. Confidence: Lean.\nOur probability at 6 is 53.5%\, from the game data: 
- this season's results and margins\, recent form\, rest\, the injury report
-  and home edge (projected total 6.3). BetOnline.ag offers -102\, which imp
- lies only 50.5%. Its bar is 3.0 points (the floor: the model's own margin 
- of error here is smaller). It clears it by 0.0. Not graded against other b
- ooks' prices\; for reference the market makes it 48.3%.\nWhat supports it:
- \n- Combined scoring 5.8 a game in New York Islanders's games\, 6.9 in Was
- hington Capitals's (league average 6.4).\n- Projected total 6.3 against 6.
- \nWhat could go wrong:\n- Scorers out: Bo Horvat (C)\, lower body\; Mitche
- ll Chaffee (RW)\, lower body\; Anthony Duclair (LW)\, lower body and 2 mor
- e. Fewer healthy scorers leans under.\nVerdict: The game data lines up beh
- ind this side at this price.\nPrices: BetOnline.ag -102\, Caesars -104\, B
- etMGM -105\, Bovada -108.\nFull breakdown: https://ajur21.github.io/edgeli
- ne-ai/picks.html#82accebb69-totals-Over
+  4:10 PM ET\nTotal: Over 6 at -102 (BetOnline.ag). Push.\nFinal: 4-2\nThe 
+ line moved away the lean before close.\nRecord and every graded lean: http
+ s://ajur21.github.io/edgeline-ai/performance.html
 LOCATION:UBS Arena\, Elmont
-URL:https://ajur21.github.io/edgeline-ai/picks.html#82accebb69-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261230T210901Z
+LAST-MODIFIED:20261231T022034Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 6 -102 at BetOnline.ag · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b27e75fa0-h2h-Seattle-Kraken@edgeline
-DTSTAMP:20261230T210901Z
+DTSTAMP:20261231T022034Z
 DTSTART:20261231T024000Z
 DTEND:20261231T054000Z
 SUMMARY:Seattle Kraken ML -107 at BetOnline.ag · Medium
@@ -2720,14 +2638,14 @@ DESCRIPTION:NHL · Seattle Kraken @ Vancouver Canucks · Wed Dec 30\, 9:40
  ton (C) (+0.2).\n- At current prices our edge is 3.1 points\, under its ba
  r of 6.3 points\; the pick stays posted and is graded at the price it was 
  posted at.\nVerdict: The game data lines up behind this side at this price
- .\nPrices: BetOnline.ag -107\, BetRivers -109\, Caesars -110\, BetMGM -115
- \, FanDuel -115 and 4 more.\nFull breakdown: https://ajur21.github.io/edge
- line-ai/picks.html#0b27e75fa0-h2h-Seattle-Kraken
+ .\nPrices: BetOnline.ag -107\, BetRivers -109\, BetMGM -115\, FanDuel -115
+ \, PointsBet -115 and 4 more.\nFull breakdown: https://ajur21.github.io/ed
+ geline-ai/picks.html#0b27e75fa0-h2h-Seattle-Kraken
 LOCATION:Rogers Arena\, Vancouver
 URL:https://ajur21.github.io/edgeline-ai/picks.html#0b27e75fa0-h2h-Seattle-
  Kraken
 CATEGORIES:NHL
-LAST-MODIFIED:20261230T210901Z
+LAST-MODIFIED:20261231T022034Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2738,7 +2656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0fd3f9821-h2h-Toronto-Maple-Leafs@edgeline
-DTSTAMP:20261230T210901Z
+DTSTAMP:20261231T022034Z
 DTSTART:20261231T031000Z
 DTEND:20261231T061000Z
 SUMMARY:Toronto Maple Leafs ML +163 at BetRivers · Low
@@ -2769,7 +2687,7 @@ LOCATION:crypto.com Arena\, Los Angeles
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a0fd3f9821-h2h-Toronto-
  Maple-Leafs
 CATEGORIES:NHL
-LAST-MODIFIED:20261230T210901Z
+LAST-MODIFIED:20261231T022034Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
