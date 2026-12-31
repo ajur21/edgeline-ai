@@ -113418,7 +113418,7 @@
    "Caesars": -120,
    "Unibet": -135,
    "ESPN BET": -145,
-   "PointsBet": -120
+   "PointsBet": -135
   },
   "books": 7,
   "anchor": "Pinnacle",
@@ -113743,7 +113743,7 @@
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 3,
+   "n": 4,
    "open": {
     "line": 5.5,
     "odds": -108
@@ -113753,7 +113753,7 @@
     "odds": -101
    },
    "moved": "toward",
-   "label": "The market (3 books) opened 5.5 (-108), now 6 (-101)"
+   "label": "The market (4 books) opened 5.5 (-108), now 6 (-101)"
   },
   "breakdown": {
    "tier": "Lean",
@@ -113771,7 +113771,7 @@
     "Where the market sits: Pinnacle's de-vigged price makes this side 51.9% (-0.0 points against the best price). For reference only.",
     "Market: the sharp line has moved toward this side since it was logged (51.9% → 55.1%).",
     "Market: DraftKings opened 5.5 (-115), now 6.5 (+114), moving toward this side since the open.",
-    "Market: The market (3 books) opened 5.5 (-108), now 6 (-101), the consensus moving toward this side since the open.",
+    "Market: The market (4 books) opened 5.5 (-108), now 6 (-101), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Stars Casey DeSmith · Rangers Joonas Korpisalo.",
     "Records: New York Rangers 21-16-3 · Dallas Stars 22-13-3 · American Airlines Center, Dallas."
@@ -113782,19 +113782,20 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "rxacTvMcqkUQvsAesQrh",
-   "at": "2026-12-31T20:30:48.205Z",
+   "at": "2026-12-31T21:16:06.097Z",
    "books": {
     "Unibet": -135,
     "FanDuel": -140,
-    "ESPN BET": -145
+    "ESPN BET": -145,
+    "PointsBet": -135
    },
-   "n": 3,
+   "n": 4,
    "best": {
     "book": "Unibet",
     "odds": -135
    },
-   "fair": 0.5559,
-   "fairBooks": 3,
+   "fair": 0.555,
+   "fairBooks": 4,
    "vendor": {
     "line": 6,
     "odds": -101,
@@ -113812,7 +113813,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-31T20:30:48.205Z",
+  "pricesAt": "2026-12-31T21:16:06.097Z",
   "sgoHistory": [
    {
     "at": "2026-12-30T20:31:07.810Z",
@@ -113840,6 +113841,15 @@
     "odds": -101,
     "best": -135,
     "n": 3
+   },
+   {
+    "at": "2026-12-31T21:16:06.097Z",
+    "fair": 0.555,
+    "vendorFair": 0.5025,
+    "line": 6,
+    "odds": -101,
+    "best": -135,
+    "n": 4
    }
   ],
   "movement": {
@@ -113892,11 +113902,11 @@
   "odds": 490,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 454,
+   "DraftKings": 439,
    "FanDuel": 500,
    "BetOnline.ag": 406,
    "BetRivers": 430,
-   "BetMGM": 475,
+   "BetMGM": 450,
    "theScore Bet": 425,
    "Bovada": 425,
    "Caesars": 450,
@@ -114223,12 +114233,12 @@
      },
      "total": 51.5,
      "totalOdds": {
-      "over": -113,
-      "under": -106
+      "over": -110,
+      "under": -109
      },
      "ml": {
-      "home": -610,
-      "away": 454
+      "home": -589,
+      "away": 439
      },
      "draw": null
     },
@@ -114287,6 +114297,12 @@
     "line": null,
     "odds": 454,
     "fair": 0.1736
+   },
+   {
+    "at": "2026-12-31T21:16:06.097Z",
+    "line": null,
+    "odds": 439,
+    "fair": 0.1783
    }
   ],
   "dk": {
@@ -114298,11 +114314,11 @@
    },
    "now": {
     "line": null,
-    "odds": 454,
-    "fair": 0.17361960189758888
+    "odds": 439,
+    "fair": 0.17832601308069185
    },
    "moved": "away",
-   "label": "DraftKings opened +110, now +454"
+   "label": "DraftKings opened +110, now +439"
   },
   "mkt": {
    "book": "Market consensus",
@@ -114338,7 +114354,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 19.1% (+2.2 points against the best price). For reference only.",
-    "Market: DraftKings opened +110, now +454, moving against this side since the open.",
+    "Market: DraftKings opened +110, now +439, moving against this side since the open.",
     "Market: The market (8 books) opened +108, now +477, the consensus moving against this side since the open.",
     "Records: Baltimore Ravens 5-9-1 · Cincinnati Bengals 10-5 · Paycor Stadium, Cincinnati."
    ],
@@ -114348,14 +114364,14 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "nGdAgK87SrvI0T0S2dJE",
-   "at": "2026-12-31T20:30:48.205Z",
+   "at": "2026-12-31T21:16:06.097Z",
    "books": {
-    "DraftKings": 454,
+    "DraftKings": 439,
     "Caesars": 450,
     "FanDuel": 500,
     "PointsBet": 450,
     "Unibet": 450,
-    "BetMGM": 475,
+    "BetMGM": 450,
     "ESPN BET": 425,
     "Bovada": 425
    },
@@ -114364,7 +114380,7 @@
     "book": "FanDuel",
     "odds": 500
    },
-   "fair": 0.1731,
+   "fair": 0.1746,
    "fairBooks": 8,
    "vendor": {
     "line": null,
@@ -114383,7 +114399,7 @@
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-31T20:30:48.205Z",
+  "pricesAt": "2026-12-31T21:16:06.097Z",
   "sgoHistory": [
    {
     "at": "2026-12-30T20:31:07.810Z",
@@ -114415,6 +114431,15 @@
    {
     "at": "2026-12-31T20:30:48.205Z",
     "fair": 0.1731,
+    "vendorFair": 0.1733,
+    "line": null,
+    "odds": 477,
+    "best": 500,
+    "n": 8
+   },
+   {
+    "at": "2026-12-31T21:16:06.097Z",
+    "fair": 0.1746,
     "vendorFair": 0.1733,
     "line": null,
     "odds": 477,
@@ -115387,13 +115412,13 @@
   "odds": -128,
   "book": "BetOnline.ag",
   "prices": {
-   "FanDuel": -136,
+   "FanDuel": -134,
    "DraftKings": -130,
    "BetOnline.ag": -128,
    "BetRivers": -132,
    "theScore Bet": -130,
    "BetMGM": -135,
-   "Bovada": -135,
+   "Bovada": -130,
    "Unibet": -130,
    "Caesars": -143,
    "ESPN BET": -130,
@@ -115598,7 +115623,14 @@
    "note": null,
    "swing": null,
    "changes": [],
-   "checkedAt": null
+   "checkedAt": "2026-12-31T21:16:06.097Z",
+   "read": {
+    "at": "2026-12-31T21:16:06.097Z",
+    "report": {
+     "label": "4:15 PM ET",
+     "at": "2026-12-31T21:15:00.000Z"
+    }
+   }
   },
   "current": {
    "at": "2026-12-31T20:30:48.205Z",
@@ -115737,8 +115769,8 @@
      },
      "total": 226.5,
      "totalOdds": {
-      "over": -108,
-      "under": -112
+      "over": -115,
+      "under": -106
      },
      "ml": {
       "home": -130,
@@ -115797,10 +115829,10 @@
    },
    "now": {
     "line": null,
-    "odds": -120
+    "odds": -119
    },
    "moved": "toward",
-   "label": "The market (8 books) opened +115, now -120"
+   "label": "The market (8 books) opened +115, now -119"
   },
   "breakdown": {
    "tier": "Medium",
@@ -115821,7 +115853,7 @@
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 55.0% (-1.1 points against the best price). For reference only.",
     "Market: DraftKings opened -126, now -130, moving toward this side since the open.",
-    "Market: The market (8 books) opened +115, now -120, the consensus moving toward this side since the open.",
+    "Market: The market (8 books) opened +115, now -119, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: Miami Heat 20-13 · Oklahoma City Thunder 19-14 · Paycom Center, Oklahoma City."
    ],
@@ -115831,28 +115863,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "NjfsEbNXjbTESU9hxocg",
-   "at": "2026-12-31T20:30:48.205Z",
+   "at": "2026-12-31T21:16:06.097Z",
    "books": {
-    "FanDuel": -136,
+    "FanDuel": -134,
     "Unibet": -130,
     "Caesars": -143,
     "DraftKings": -130,
     "ESPN BET": -130,
     "BetMGM": -135,
     "PointsBet": -125,
-    "Bovada": -135
+    "Bovada": -130
    },
    "n": 8,
    "best": {
     "book": "PointsBet",
     "odds": -125
    },
-   "fair": 0.5466,
+   "fair": 0.5449,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": -120,
-    "fair": 0.5455,
+    "odds": -119,
+    "fair": 0.5434,
     "sameLine": true
    },
    "open": {
@@ -115861,12 +115893,12 @@
    },
    "now": {
     "line": null,
-    "odds": -120
+    "odds": -119
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-31T20:30:48.205Z",
+  "pricesAt": "2026-12-31T21:16:06.097Z",
   "sgoHistory": [
    {
     "at": "2026-12-31T20:30:48.205Z",
@@ -115874,6 +115906,15 @@
     "vendorFair": 0.5455,
     "line": null,
     "odds": -120,
+    "best": -125,
+    "n": 8
+   },
+   {
+    "at": "2026-12-31T21:16:06.097Z",
+    "fair": 0.5449,
+    "vendorFair": 0.5434,
+    "line": null,
+    "odds": -119,
     "best": -125,
     "n": 8
    }

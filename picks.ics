@@ -2663,7 +2663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8d621fd7ab-h2h-Oklahoma-City-Thunder@edgeline
-DTSTAMP:20261231T203048Z
+DTSTAMP:20261231T211606Z
 DTSTART:20270101T011000Z
 DTEND:20270101T041000Z
 SUMMARY:Lean of the day: Oklahoma City Thunder ML -128 at BetOnline.ag · M
@@ -2688,14 +2688,14 @@ DESCRIPTION:NBA · Miami Heat @ Oklahoma City Thunder · Thu Dec 31\, 8:10
  What could go wrong:\n- Oklahoma City Thunder without Ajay Mitchell (G) (-
  1.9)\, out per the 3:30 PM ET official report.\nVerdict: The game data lin
  es up behind this side at this price.\nPrices: PointsBet -125\, BetOnline.
- ag -128\, DraftKings -130\, theScore Bet -130\, Unibet -130 and 6 more.\nF
+ ag -128\, DraftKings -130\, theScore Bet -130\, Bovada -130 and 6 more.\nF
  ull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8d621fd7ab-
  h2h-Oklahoma-City-Thunder
 LOCATION:Paycom Center\, Oklahoma City
 URL:https://ajur21.github.io/edgeline-ai/picks.html#8d621fd7ab-h2h-Oklahoma
  -City-Thunder
 CATEGORIES:NBA
-LAST-MODIFIED:20261231T203048Z
+LAST-MODIFIED:20261231T211606Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2707,7 +2707,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2026-12-31@edgeline
-DTSTAMP:20261231T203048Z
+DTSTAMP:20261231T211606Z
 DTSTART:20270101T011000Z
 DTEND:20270101T041500Z
 SUMMARY:Parlay lean of the day: 2 legs +233 at DraftKings
@@ -2718,7 +2718,7 @@ DESCRIPTION:All legs priced at DraftKings. Fair 40.3%\, implied 30.0%\, EV
  .io/edgeline-ai/picks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20261231T203048Z
+LAST-MODIFIED:20261231T211606Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2729,7 +2729,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be268ce293-h2h-Baltimore-Ravens@edgeline
-DTSTAMP:20261231T203048Z
+DTSTAMP:20261231T211606Z
 DTSTART:20270101T011600Z
 DTEND:20270101T041600Z
 SUMMARY:Baltimore Ravens ML +490 at FanDuel · Low
@@ -2757,14 +2757,14 @@ DESCRIPTION:NFL · Baltimore Ravens @ Cincinnati Bengals · Thu Dec 31\, 8:
   4 more (+3.1).\n- Projected margin -9.5 for Baltimore Ravens.\n- Weather 
  at kickoff: Overcast\, 30°F\, wind 5 mph\, 0% rain. Rough conditions add 
  variance.\nVerdict: More working against this one than for it\; size down.
- \nPrices: FanDuel +500\, BetMGM +475\, DraftKings +454\, Caesars +450\, Po
- intsBet +450 and 6 more.\nFull breakdown: https://ajur21.github.io/edgelin
- e-ai/picks.html#be268ce293-h2h-Baltimore-Ravens
+ \nPrices: FanDuel +500\, BetMGM +450\, Caesars +450\, PointsBet +450\, Uni
+ bet +450 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai
+ /picks.html#be268ce293-h2h-Baltimore-Ravens
 LOCATION:Paycor Stadium\, Cincinnati
 URL:https://ajur21.github.io/edgeline-ai/picks.html#be268ce293-h2h-Baltimor
  e-Ravens
 CATEGORIES:NFL
-LAST-MODIFIED:20261231T203048Z
+LAST-MODIFIED:20261231T211606Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2775,7 +2775,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a2c4b2d6dc-totals-Over@edgeline
-DTSTAMP:20261231T203048Z
+DTSTAMP:20261231T211606Z
 DTSTART:20270101T021000Z
 DTEND:20270101T051000Z
 SUMMARY:Over 5.5 -108 at FanDuel · Low
@@ -2801,7 +2801,7 @@ DESCRIPTION:NHL · New York Rangers @ Dallas Stars · Thu Dec 31\, 9:10 PM
 LOCATION:American Airlines Center\, Dallas
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a2c4b2d6dc-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261231T203048Z
+LAST-MODIFIED:20261231T211606Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
