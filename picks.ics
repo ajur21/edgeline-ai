@@ -2626,7 +2626,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:302ea8c335-h2h-Montr-al-Canadiens@edgeline
-DTSTAMP:20261231T140629Z
+DTSTAMP:20261231T140727Z
 DTSTART:20261231T191000Z
 DTEND:20261231T221000Z
 SUMMARY:Montréal Canadiens ML +115 at BetOnline.ag · Low
@@ -2647,16 +2647,17 @@ DESCRIPTION:NHL · Montréal Canadiens @ Tampa Bay Lightning · Thu Dec 31\
  nni Gourde (C) and 5 more (-0.6).\n- Projected margin +0.2 for Montréal C
  anadiens.\nWhat could go wrong:\n- Home edge +0.2 for Tampa Bay Lightning.
  \n- Montréal Canadiens without Dylan Larkin (C)\, Juraj Slafkovsky (LW)\,
-  Kaiden Guhle (D) (+0.2).\nVerdict: The game data lines up behind this sid
- e at this price.\nPrices: BetOnline.ag +115\, BetRivers +110\, theScore Be
- t +110\, Caesars -110\, PointsBet -111 and 5 more.\nFull breakdown: https:
- //ajur21.github.io/edgeline-ai/picks.html#302ea8c335-h2h-Montr-al-Canadien
- s
+  Kaiden Guhle (D) (+0.2).\n- At current prices our edge is -2.3 points\, u
+ nder its bar of 6.3 points\; the pick stays posted and is graded at the pr
+ ice it was posted at.\nVerdict: The game data lines up behind this side at
+  this price.\nPrices: BetOnline.ag +115\, BetRivers +110\, theScore Bet +1
+ 10\, Caesars -110\, PointsBet -111 and 5 more.\nFull breakdown: https://aj
+ ur21.github.io/edgeline-ai/picks.html#302ea8c335-h2h-Montr-al-Canadiens
 LOCATION:Benchmark International Arena\, Tampa
 URL:https://ajur21.github.io/edgeline-ai/picks.html#302ea8c335-h2h-Montr-al
  -Canadiens
 CATEGORIES:NHL
-LAST-MODIFIED:20261231T140629Z
+LAST-MODIFIED:20261231T140727Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2667,7 +2668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be268ce293-h2h-Baltimore-Ravens@edgeline
-DTSTAMP:20261231T140629Z
+DTSTAMP:20261231T140727Z
 DTSTART:20270101T011600Z
 DTEND:20270101T041600Z
 SUMMARY:Baltimore Ravens ML +490 at FanDuel · Low
@@ -2692,15 +2693,16 @@ DESCRIPTION:NFL · Baltimore Ravens @ Cincinnati Bengals · Thu Dec 31\, 8:
  ind their numbers (-1.6 points).\n- Home edge +2.1 for Cincinnati Bengals.
  \n- Baltimore Ravens without Chidobe Awuzie (CB)\, Kyle Hamilton (S)\, Mar
  lon Humphrey (CB) and 4 more (+3.1).\n- Projected margin -9.5 for Baltimor
- e Ravens.\nVerdict: More working against this one than for it\; size down.
- \nPrices: FanDuel +530\, DraftKings +462\, BetMGM +450\, PointsBet +450\, 
- ESPN BET +450 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeli
- ne-ai/picks.html#be268ce293-h2h-Baltimore-Ravens
+ e Ravens.\n- Weather at kickoff: Overcast\, 29°F\, wind 5 mph\, 0% rain. 
+ Rough conditions add variance.\nVerdict: More working against this one tha
+ n for it\; size down.\nPrices: FanDuel +530\, DraftKings +462\, BetMGM +45
+ 0\, PointsBet +450\, ESPN BET +450 and 6 more.\nFull breakdown: https://aj
+ ur21.github.io/edgeline-ai/picks.html#be268ce293-h2h-Baltimore-Ravens
 LOCATION:Paycor Stadium\, Cincinnati
 URL:https://ajur21.github.io/edgeline-ai/picks.html#be268ce293-h2h-Baltimor
  e-Ravens
 CATEGORIES:NFL
-LAST-MODIFIED:20261231T140629Z
+LAST-MODIFIED:20261231T140727Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2711,7 +2713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a2c4b2d6dc-totals-Over@edgeline
-DTSTAMP:20261230T203107Z
+DTSTAMP:20261231T140727Z
 DTSTART:20270101T021000Z
 DTEND:20270101T051000Z
 SUMMARY:Over 5.5 -108 at FanDuel · Low
@@ -2726,16 +2728,18 @@ DESCRIPTION:NHL · New York Rangers @ Dallas Stars · Thu Dec 31\, 9:10 PM
  for reference the market makes it 51.9%.\nWhat supports it:\n- Combined sc
  oring 5.8 a game in Dallas Stars's games\, 6 in New York Rangers's (league
   average 6.4).\n- Projected total 6.2 against 5.5.\nWhat could go wrong:\n
- - Scorers out: Casey DeSmith (G)\, personal\; Jason Robertson (LW)\, lower
-  body\; Tyler Seguin (C)\, lower body and 6 more. Fewer healthy scorers le
- ans under.\nVerdict: The game data lines up behind this side at this price
- .\nPrices: FanDuel -108\, Caesars -114\, BetOnline.ag -115\, BetMGM -115\,
-  theScore Bet -115 and 4 more.\nFull breakdown: https://ajur21.github.io/e
- dgeline-ai/picks.html#a2c4b2d6dc-totals-Over
+ - At current prices our edge is 2.1 points\, under its bar of 3.0 points\;
+  the pick stays posted and is graded at the price it was posted at.\n- Sco
+ rers out: Jason Robertson (LW)\, lower body\; Tyler Seguin (C)\, lower bod
+ y\; Mikko Rantanen (RW)\, finger and 5 more. Fewer healthy scorers leans u
+ nder.\nVerdict: The game data lines up behind this side at this price.\nPr
+ ices: BetOnline.ag -115\, theScore Bet -115\, Unibet -119\, BetRivers -120
+ \, BetMGM -120 and 5 more.\nFull breakdown: https://ajur21.github.io/edgel
+ ine-ai/picks.html#a2c4b2d6dc-totals-Over
 LOCATION:American Airlines Center\, Dallas
 URL:https://ajur21.github.io/edgeline-ai/picks.html#a2c4b2d6dc-totals-Over
 CATEGORIES:NHL
-LAST-MODIFIED:20261230T203107Z
+LAST-MODIFIED:20261231T140727Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -2,8 +2,7 @@
 window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "generatedAt": "2026-12-30T20:31:07.810Z",
-  "trackedAt": "2026-12-31T14:06:29.091Z",
+  "generatedAt": "2026-12-31T14:07:27.852Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -12,7 +11,7 @@ window.PICKS_DATA = {
     "playLocked": false,
     "parlayLocked": false,
     "closed": false,
-    "checkedAt": null,
+    "checkedAt": "2026-12-31T14:10:10.003Z",
     "last": {
       "play": {
         "date": "2026-12-30",
@@ -68,7 +67,7 @@ window.PICKS_DATA = {
         "Unibet": 420,
         "ESPN BET": 450
       },
-      "pricesAt": "2026-12-31T14:06:29.091Z",
+      "pricesAt": "2026-12-31T14:07:27.852Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.2547,
@@ -141,13 +140,13 @@ window.PICKS_DATA = {
           "Jacoby Brissett starts for Baltimore Ravens: -0.04 EPA a dropback against +0.01 behind their numbers (-1.6 points).",
           "Home edge +2.1 for Cincinnati Bengals.",
           "Baltimore Ravens without Chidobe Awuzie (CB), Kyle Hamilton (S), Marlon Humphrey (CB) and 4 more (+3.1).",
-          "Projected margin -9.5 for Baltimore Ravens."
+          "Projected margin -9.5 for Baltimore Ravens.",
+          "Weather at kickoff: Overcast, 29°F, wind 5 mph, 0% rain. Rough conditions add variance."
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 19.1% (+2.2 points against the best price). For reference only.",
           "Market: DraftKings opened +110, now +462, moving against this side since the open.",
           "Market: The market (8 books) opened +108, now +474, the consensus moving against this side since the open.",
-          "Weather at kickoff: Overcast, 33°F, wind 4 mph, 1% rain.",
           "Records: Baltimore Ravens 5-9-1 · Cincinnati Bengals 10-5 · Paycor Stadium, Cincinnati."
         ],
         "verdict": "More working against this one than for it; size down."
@@ -180,20 +179,8 @@ window.PICKS_DATA = {
               "type": "Knee",
               "detail": "Not Specified",
               "returnDate": "2027-01-10",
-              "date": "2026-12-30T20:14Z",
-              "note": "out"
-            },
-            {
-              "name": "Shemar Stewart",
-              "pos": "DE",
-              "athleteId": "4685562",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685562.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "Not Specified",
-              "returnDate": "2027-01-10",
-              "date": "2026-12-30T20:14Z",
-              "note": "out"
+              "date": "2026-12-31T03:11Z",
+              "note": "Risner was hospitalized Tuesday to treat an infection in his knee, Charlie Clifford of WLWT News 5 Cincinnati reports."
             },
             {
               "name": "Cedric Johnson",
@@ -204,20 +191,20 @@ window.PICKS_DATA = {
               "type": "Shoulder",
               "detail": "Not Specified",
               "returnDate": "2027-01-10",
-              "date": "2026-12-30T20:13Z",
-              "note": "out"
+              "date": "2026-12-31T00:49Z",
+              "note": "Johnson (shoulder) has been ruled out ahead of Thursday night's game against the Ravens."
             },
             {
-              "name": "Dax Hill",
-              "pos": "CB",
-              "athleteId": "4426422",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426422.png",
+              "name": "Shemar Stewart",
+              "pos": "DE",
+              "athleteId": "4685562",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685562.png",
               "status": "Out",
-              "type": "Concussion",
-              "detail": "Concussion",
+              "type": "Knee",
+              "detail": "Not Specified",
               "returnDate": "2027-01-10",
-              "date": "2026-12-30T20:12Z",
-              "note": "out"
+              "date": "2026-12-31T00:46Z",
+              "note": "Stewart (knee) has been ruled out for Thursday's game against the Ravens."
             },
             {
               "name": "Swayze Bozeman",
@@ -228,8 +215,20 @@ window.PICKS_DATA = {
               "type": "Neck",
               "detail": "Not Specified",
               "returnDate": "2027-01-10",
-              "date": "2026-12-30T20:10Z",
-              "note": "out"
+              "date": "2026-12-31T00:42Z",
+              "note": "Bozeman (neck) has been ruled out ahead of Thursday night's game against the Ravens."
+            },
+            {
+              "name": "Dax Hill",
+              "pos": "CB",
+              "athleteId": "4426422",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426422.png",
+              "status": "Out",
+              "type": "Concussion",
+              "detail": "Concussion",
+              "returnDate": "2027-01-10",
+              "date": "2026-12-30T20:38Z",
+              "note": "The Bengals ruled out Hill (concussion/shoulder) for Thursday's game versus the Ravens."
             },
             {
               "name": "Cashius Howell",
@@ -253,33 +252,9 @@ window.PICKS_DATA = {
               "status": "Out",
               "type": "Neck",
               "detail": "Not Specified",
-              "returnDate": "2026-01-10",
-              "date": "2026-12-30T20:16Z",
-              "note": "out"
-            },
-            {
-              "name": "Kyle Hamilton",
-              "pos": "S",
-              "athleteId": "4575517",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575517.png",
-              "status": "Out",
-              "type": "Groin",
-              "detail": "Not Specified",
               "returnDate": "2027-01-10",
-              "date": "2026-12-30T20:07Z",
-              "note": "out"
-            },
-            {
-              "name": "Marlon Humphrey",
-              "pos": "CB",
-              "athleteId": "3126356",
-              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126356.png",
-              "status": "Out",
-              "type": "Neck",
-              "detail": "Stinger",
-              "returnDate": "2027-01-10",
-              "date": "2026-12-30T20:07Z",
-              "note": "out"
+              "date": "2026-12-31T00:59Z",
+              "note": "Awuzie (neck) has been ruled out ahead of Thursday night's game against the Bengals."
             },
             {
               "name": "Ronnie Stanley",
@@ -290,8 +265,32 @@ window.PICKS_DATA = {
               "type": "Ankle",
               "detail": "Not Specified",
               "returnDate": "2027-01-10",
-              "date": "2026-12-30T00:36Z",
-              "note": "Stanley (ankle) was listed as a non-participant at the Ravens' walkthrough practice Tuesday."
+              "date": "2026-12-31T00:35Z",
+              "note": "Stanley (ankle) has been ruled out for Thursday's game against the Bengals."
+            },
+            {
+              "name": "Kyle Hamilton",
+              "pos": "S",
+              "athleteId": "4575517",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575517.png",
+              "status": "Out",
+              "type": "Groin",
+              "detail": "Not Specified",
+              "returnDate": "2027-01-10",
+              "date": "2026-12-30T20:25Z",
+              "note": "The Ravens ruled out Hamilton (groin) for Thursday night's matchup versus the Bengals."
+            },
+            {
+              "name": "Marlon Humphrey",
+              "pos": "CB",
+              "athleteId": "3126356",
+              "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126356.png",
+              "status": "Out",
+              "type": "Neck",
+              "detail": "Stinger",
+              "returnDate": "2027-01-10",
+              "date": "2026-12-30T20:18Z",
+              "note": "Humphrey (neck) has been ruled out for Thursday's matchup against Cincinnati."
             },
             {
               "name": "Mike Green",
@@ -359,11 +358,11 @@ window.PICKS_DATA = {
         },
         "weather": {
           "summary": "Overcast",
-          "tempF": 33,
+          "tempF": 29,
           "source": "Open-Meteo",
           "city": "Cincinnati, OH, USA",
-          "windMph": 4,
-          "precipPct": 1
+          "windMph": 5,
+          "precipPct": 0
         },
         "broadcast": "Prime Video",
         "odds": {
@@ -467,13 +466,13 @@ window.PICKS_DATA = {
         "label": "The market (8 books) opened +108, now +474"
       },
       "sgo": {
-        "at": "2026-12-31T14:06:29.091Z",
+        "at": "2026-12-31T14:07:27.852Z",
         "n": 8,
         "best": {
           "book": "FanDuel",
           "odds": 530
         },
-        "fair": 0.1737,
+        "fair": 0.1736,
         "vendorFair": 0.1742,
         "open": {
           "line": null,
@@ -497,6 +496,15 @@ window.PICKS_DATA = {
         {
           "at": "2026-12-31T14:06:29.091Z",
           "fair": 0.1737,
+          "vendorFair": 0.1742,
+          "line": null,
+          "odds": 474,
+          "best": 530,
+          "n": 8
+        },
+        {
+          "at": "2026-12-31T14:07:27.852Z",
+          "fair": 0.1736,
           "vendorFair": 0.1742,
           "line": null,
           "odds": 474,
@@ -555,7 +563,7 @@ window.PICKS_DATA = {
         "PointsBet": -111,
         "Bovada": -115
       },
-      "pricesAt": "2026-12-31T14:06:29.091Z",
+      "pricesAt": "2026-12-31T14:07:27.852Z",
       "books": 7,
       "anchor": "Pinnacle",
       "modelProb": 0.5298,
@@ -617,10 +625,12 @@ window.PICKS_DATA = {
         ],
         "risks": [
           "Home edge +0.2 for Tampa Bay Lightning.",
-          "Montréal Canadiens without Dylan Larkin (C), Juraj Slafkovsky (LW), Kaiden Guhle (D) (+0.2)."
+          "Montréal Canadiens without Dylan Larkin (C), Juraj Slafkovsky (LW), Kaiden Guhle (D) (+0.2).",
+          "At current prices our edge is -2.3 points, under its bar of 6.3 points; the pick stays posted and is graded at the price it was posted at."
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 45.2% (-1.3 points against the best price). For reference only.",
+          "Market: the sharp line has moved toward this side since it was logged (45.2% → 51.2%).",
           "Market: DraftKings opened +120, now -112, moving toward this side since the open.",
           "Market: The market (7 books) opened +106, now -104, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
@@ -652,16 +662,52 @@ window.PICKS_DATA = {
         "injuries": {
           "Tampa Bay Lightning": [
             {
+              "name": "Jake Guentzel",
+              "pos": "C",
+              "athleteId": "3042083",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042083.png",
+              "status": "Day-To-Day",
+              "type": "Head",
+              "detail": "",
+              "returnDate": "2026-12-31",
+              "date": "2026-12-30T21:41Z",
+              "note": "day-to-day"
+            },
+            {
               "name": "Brandon Hagel",
               "pos": "LW",
               "athleteId": "4065019",
               "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4065019.png",
-              "status": "Out",
+              "status": "Day-To-Day",
               "type": "Lower Body",
               "detail": "",
               "returnDate": "2026-12-31",
-              "date": "2026-12-29T23:44Z",
-              "note": "Hagel (lower body) won't play against Nashville on Tuesday, according to Benjamin Pierce of the Lightning's official site."
+              "date": "2026-12-30T21:41Z",
+              "note": "day-to-day"
+            },
+            {
+              "name": "Charle-Edouard D'Astous",
+              "pos": "D",
+              "athleteId": "4588175",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4588175.png",
+              "status": "Day-To-Day",
+              "type": "Undisclosed",
+              "detail": "",
+              "returnDate": "2026-12-31",
+              "date": "2026-12-30T21:41Z",
+              "note": "day-to-day"
+            },
+            {
+              "name": "Nikita Kucherov",
+              "pos": "RW",
+              "athleteId": "2563060",
+              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/2563060.png",
+              "status": "Suspension",
+              "type": "Suspension",
+              "detail": "",
+              "returnDate": "2027-01-30",
+              "date": "2026-12-30T21:01Z",
+              "note": "suspension"
             },
             {
               "name": "Sam O'Reilly",
@@ -686,30 +732,6 @@ window.PICKS_DATA = {
               "returnDate": "2027-01-09",
               "date": "2026-12-29T21:12Z",
               "note": "ir"
-            },
-            {
-              "name": "Charle-Edouard D'Astous",
-              "pos": "D",
-              "athleteId": "4588175",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4588175.png",
-              "status": "Out",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2026-12-31",
-              "date": "2026-12-29T17:34Z",
-              "note": "out"
-            },
-            {
-              "name": "Jake Guentzel",
-              "pos": "C",
-              "athleteId": "3042083",
-              "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042083.png",
-              "status": "Out",
-              "type": "Head",
-              "detail": "",
-              "returnDate": "2026-12-31",
-              "date": "2026-12-29T03:36Z",
-              "note": "Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's home matchup versus "
             },
             {
               "name": "Emil Lilleberg",
@@ -793,7 +815,7 @@ window.PICKS_DATA = {
               "status": "Injured Reserve",
               "type": "Upper Body",
               "detail": "Not Specified",
-              "returnDate": "2026-12-31",
+              "returnDate": "2027-01-02",
               "date": "2026-12-17T17:46Z",
               "note": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
             }
@@ -853,7 +875,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": 115,
+        "loggedFair": 0.5298,
+        "currentOdds": -112,
+        "currentBook": "DraftKings",
+        "currentFair": 0.5116,
+        "currentEdge": -0.0234,
+        "checkedAt": "2026-12-31T14:07:27.852Z",
+        "history": [
+          {
+            "at": "2026-12-30T20:31:07.810Z",
+            "odds": 115,
+            "fair": 0.452
+          },
+          {
+            "at": "2026-12-31T14:07:27.852Z",
+            "odds": -112,
+            "fair": 0.5116
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -910,7 +952,7 @@ window.PICKS_DATA = {
         "label": "The market (7 books) opened +106, now -104"
       },
       "sgo": {
-        "at": "2026-12-31T14:06:29.091Z",
+        "at": "2026-12-31T14:07:27.852Z",
         "n": 7,
         "best": {
           "book": "Caesars",
@@ -963,8 +1005,15 @@ window.PICKS_DATA = {
         "gp": 40,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-31T14:07:27.852Z",
+        "odds": -112,
+        "book": "DraftKings",
+        "modelProb": 0.5049,
+        "edge": -0.0234,
+        "bar": 0.0627
+      },
+      "standing": "gone",
       "availability": null
     },
     {
@@ -987,17 +1036,18 @@ window.PICKS_DATA = {
       "odds": -108,
       "book": "FanDuel",
       "prices": {
-        "DraftKings": -118,
+        "DraftKings": -122,
         "BetOnline.ag": -115,
         "BetRivers": -120,
-        "BetMGM": -115,
-        "FanDuel": -108,
+        "BetMGM": -120,
+        "FanDuel": -120,
         "theScore Bet": -115,
-        "Caesars": -114,
+        "Caesars": -120,
         "Unibet": -119,
-        "ESPN BET": -115
+        "ESPN BET": -125,
+        "PointsBet": -120
       },
-      "pricesAt": "2026-12-30T20:31:07.810Z",
+      "pricesAt": "2026-12-31T14:07:27.852Z",
       "books": 7,
       "anchor": "Pinnacle",
       "modelProb": 0.5626,
@@ -1051,12 +1101,13 @@ window.PICKS_DATA = {
           "Projected total 6.2 against 5.5."
         ],
         "risks": [
-          "Scorers out: Casey DeSmith (G), personal; Jason Robertson (LW), lower body; Tyler Seguin (C), lower body and 6 more. Fewer healthy scorers leans under."
+          "At current prices our edge is 2.1 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.",
+          "Scorers out: Jason Robertson (LW), lower body; Tyler Seguin (C), lower body; Mikko Rantanen (RW), finger and 5 more. Fewer healthy scorers leans under."
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 51.9% (-0.0 points against the best price). For reference only.",
           "Market: DraftKings opened 5.5 (-115), now 5.5 (-122), moving toward this side since the open.",
-          "Market: The market (6 books) opened 5.5 (-108), now 6 (+124), the consensus moving toward this side since the open.",
+          "Market: The market (7 books) opened 5.5 (-108), now 6 (+112), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Stars Jake Oettinger · Rangers Joonas Korpisalo.",
           "Records: New York Rangers 21-16-3 · Dallas Stars 22-13-3 · American Airlines Center, Dallas."
@@ -1090,12 +1141,12 @@ window.PICKS_DATA = {
               "pos": "G",
               "athleteId": "3025540",
               "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3025540.png",
-              "status": "Out",
+              "status": "Day-To-Day",
               "type": "Personal",
               "detail": "",
               "returnDate": "2026-12-31",
-              "date": "2026-12-27T17:46Z",
-              "note": "DeSmith (personal) Robert Tiffin of NHL.com in Sunday's road clash against the Canadiens and is expected to miss the Stars' two-game road trip, per Robert Tiffi"
+              "date": "2026-12-30T21:41Z",
+              "note": "day-to-day"
             },
             {
               "name": "Jason Robertson",
@@ -1191,7 +1242,7 @@ window.PICKS_DATA = {
               "status": "Injured Reserve",
               "type": "Undisclosed",
               "detail": "Not Specified",
-              "returnDate": "2026-12-31",
+              "returnDate": "2027-01-17",
               "date": "2026-09-29T16:39Z",
               "note": "ir-nr"
             }
@@ -1251,7 +1302,27 @@ window.PICKS_DATA = {
           }
         }
       },
-      "movement": null,
+      "movement": {
+        "loggedOdds": -108,
+        "loggedFair": 0.5626,
+        "currentOdds": -118,
+        "currentBook": "BetOnline.ag",
+        "currentFair": 0.5229,
+        "currentEdge": 0.0205,
+        "checkedAt": "2026-12-31T14:07:27.852Z",
+        "history": [
+          {
+            "at": "2026-12-30T20:31:07.810Z",
+            "odds": -108,
+            "fair": 0.5191
+          },
+          {
+            "at": "2026-12-31T14:07:27.852Z",
+            "odds": -118,
+            "fair": 0.5229
+          }
+        ]
+      },
       "dk": {
         "book": "DraftKings",
         "open": {
@@ -1283,34 +1354,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 6,
+        "n": 7,
         "open": {
           "line": 5.5,
           "odds": -108
         },
         "now": {
           "line": 6,
-          "odds": 124
+          "odds": 112
         },
         "moved": "toward",
-        "label": "The market (6 books) opened 5.5 (-108), now 6 (+124)"
+        "label": "The market (7 books) opened 5.5 (-108), now 6 (+112)"
       },
       "sgo": {
-        "at": "2026-12-30T20:31:07.810Z",
-        "n": 6,
+        "at": "2026-12-31T14:07:27.852Z",
+        "n": 7,
         "best": {
-          "book": "FanDuel",
-          "odds": -108
+          "book": "Unibet",
+          "odds": -119
         },
-        "fair": 0.5105,
-        "vendorFair": 0.4464,
+        "fair": 0.5227,
+        "vendorFair": 0.4717,
         "open": {
           "line": 5.5,
           "odds": -108
         },
         "now": {
           "line": 6,
-          "odds": 124
+          "odds": 112
         }
       },
       "sgoHistory": [
@@ -1322,6 +1393,15 @@ window.PICKS_DATA = {
           "odds": 124,
           "best": -108,
           "n": 6
+        },
+        {
+          "at": "2026-12-31T14:07:27.852Z",
+          "fair": 0.5227,
+          "vendorFair": 0.4717,
+          "line": 6,
+          "odds": 112,
+          "best": -119,
+          "n": 7
         }
       ],
       "status": "pending",
@@ -1340,8 +1420,15 @@ window.PICKS_DATA = {
         "gp": 38,
         "floor": 0.03
       },
-      "now": null,
-      "standing": null,
+      "now": {
+        "at": "2026-12-31T14:07:27.852Z",
+        "odds": -118,
+        "book": "BetOnline.ag",
+        "modelProb": 0.5618,
+        "edge": 0.0205,
+        "bar": 0.03
+      },
+      "standing": "below",
       "availability": null
     },
     {
