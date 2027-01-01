@@ -13,61 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:prop-NBA-401910068-3133603-pts-over-10.5@edgeline
-DTSTAMP:20261202T130011Z
-DTSTART:20261202T000000Z
-DTEND:20261202T030000Z
-SUMMARY:Lean of the day: Kelly Oubre Jr. over 10.5 points -120 at FanDuel 
- · Won +0.83u
-DESCRIPTION:NBA · Indiana Pacers @ Cleveland Cavaliers · Tue Dec 1\, 7:00
-  PM ET\nPlayer prop: Kelly Oubre Jr. over 10.5 points at -120 (FanDuel). O
- ur chance 54.7% (the model's own 77.3%\, cut to the 17% of an edge that gr
- aded props have borne out)\, the price implies 54.5%\, EV +0.3% per unit. 
- Grade: High.\nWon +0.83u: finished on 17 points\, graded on the box score.
- \nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/perfo
- rmance.html
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NBA,Prop
-LAST-MODIFIED:20261202T130011Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:8cc194f857-totals-Over@edgeline
-DTSTAMP:20261202T130011Z
-DTSTART:20261202T001000Z
-DTEND:20261202T031000Z
-SUMMARY:Over 5.5 -115 at BetOnline.ag · Won +0.87u
-DESCRIPTION:NHL · Florida Panthers @ New York Islanders · Tue Dec 1\, 7:1
- 0 PM ET\nTotal: Over 5.5 at -115 (BetOnline.ag). Won +0.87u.\nFinal: 6-3\n
- Closing line value: -1.8 pts (closed -118\, DraftKings close (ESPN)).\nRec
- ord and every graded lean: https://ajur21.github.io/edgeline-ai/performanc
- e.html
-LOCATION:UBS Arena\, Elmont
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261202T130011Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:73f5b6d092-spreads-Vancouver-Canucks@edgeline
-DTSTAMP:20261202T130011Z
-DTSTART:20261202T001000Z
-DTEND:20261202T031000Z
-SUMMARY:Vancouver Canucks +1.5 +130 at DraftKings · Lost -1.00u
-DESCRIPTION:NHL · Vancouver Canucks @ Washington Capitals · Tue Dec 1\, 7
- :10 PM ET\nPuck line: Vancouver Canucks +1.5 at +130 (DraftKings). Lost -1
- .00u.\nFinal: 0-3\nThe line moved away the lean before close.\nRecord and 
- every graded lean: https://ajur21.github.io/edgeline-ai/performance.html
-LOCATION:Capital One Arena\, Washington
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261202T130011Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f20ffee436-totals-Over@edgeline
 DTSTAMP:20261202T130011Z
 DTSTART:20261202T025000Z
@@ -2626,48 +2571,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:302ea8c335-h2h-Montr-al-Canadiens@edgeline
-DTSTAMP:20261231T140727Z
+DTSTAMP:20270101T023301Z
 DTSTART:20261231T191000Z
 DTEND:20261231T221000Z
-SUMMARY:Montréal Canadiens ML +115 at BetOnline.ag · in play
+SUMMARY:Montréal Canadiens ML +115 at BetOnline.ag · Won +1.15u
 DESCRIPTION:NHL · Montréal Canadiens @ Tampa Bay Lightning · Thu Dec 31\
- , 2:10 PM ET\nMoneyline: Montréal Canadiens ML at +115 (BetOnline.ag). Ou
- r probability 53.0% from game data\, the price implies 46.5%\, edge +6.5 p
- ts\, EV +13.9% per unit. Confidence: Lean.\nOur probability is 53.0%\, fro
- m the game data: this season's results and margins\, recent form\, rest\, 
- the injury report and home edge (projected margin -0.2 for the home side).
-  BetOnline.ag offers +115\, which implies only 46.5%. Its bar is 6.3 point
- s: the model's own margin of error on this side\, with 40 games behind the
-  thinner team (±0.38 goals on the margin). It clears it by 0.2. Not grade
- d against other books' prices\; for reference the market makes it 45.2%.\n
- What supports it:\n- Tampa Bay Lightning rate -0.1 a game over 40 (20-20)\
- , Montréal Canadiens +0 over 41 (20-21)\; last season +0.7 and +0.3 a gam
- e.\n- Tampa Bay Lightning trending: last five -2.4 vs -0.1 on the season.\
- n- Tampa Bay Lightning without Brandon Hagel (LW)\, Sam O'Reilly (RW)\, Ya
- nni Gourde (C) and 5 more (-0.6).\n- Projected margin +0.2 for Montréal C
- anadiens.\nWhat could go wrong:\n- Home edge +0.2 for Tampa Bay Lightning.
- \n- Montréal Canadiens without Dylan Larkin (C)\, Juraj Slafkovsky (LW)\,
-  Kaiden Guhle (D) (+0.2).\n- At current prices our edge is -2.3 points\, u
- nder its bar of 6.3 points\; the pick stays posted and is graded at the pr
- ice it was posted at.\nVerdict: The game data lines up behind this side at
-  this price.\nPrices: BetOnline.ag +115\, BetRivers +110\, theScore Bet +1
- 10\, Caesars -110\, PointsBet -111 and 5 more.\nFull breakdown: https://aj
- ur21.github.io/edgeline-ai/picks.html#302ea8c335-h2h-Montr-al-Canadiens
+ , 2:10 PM ET\nMoneyline: Montréal Canadiens ML at +115 (BetOnline.ag). Wo
+ n +1.15u.\nFinal: 4-1\nClosing line value: +3.9 pts (closed -112\, DraftKi
+ ngs close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io
+ /edgeline-ai/performance.html
 LOCATION:Benchmark International Arena\, Tampa
-URL:https://ajur21.github.io/edgeline-ai/picks.html#302ea8c335-h2h-Montr-al
- -Canadiens
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261231T140727Z
+LAST-MODIFIED:20270101T023301Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parlay-2026-12-31@edgeline
+DTSTAMP:20270101T023301Z
+DTSTART:20270101T011000Z
+DTEND:20270101T041500Z
+SUMMARY:Parlay lean of the day: 2 legs +233 at DraftKings
+DESCRIPTION:All legs priced at DraftKings. Fair 40.3%\, implied 30.0%\, EV 
+ +34.4% per unit.\n- NBA: Oklahoma City Thunder ML -130 · Miami Heat @ Okl
+ ahoma City Thunder\n- NFL: Josh Cuevas over 7.5 receiving yards -113 · Ba
+ ltimore Ravens @ Cincinnati Bengals\n\nEvery parlay: https://ajur21.github
+ .io/edgeline-ai/picks.html#parlays
+URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
+CATEGORIES:Parlay
+LAST-MODIFIED:20270101T023301Z
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parlay lean of the day: 2 legs +233 at DraftKings
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8d621fd7ab-h2h-Oklahoma-City-Thunder@edgeline
 DTSTAMP:20261231T211606Z
 DTSTART:20270101T011000Z
 DTEND:20270101T041000Z
-SUMMARY:Lean of the day: Oklahoma City Thunder ML -128 at BetOnline.ag · M
- edium
+SUMMARY:Oklahoma City Thunder ML -128 at BetOnline.ag · in play
 DESCRIPTION:NBA · Miami Heat @ Oklahoma City Thunder · Thu Dec 31\, 8:10 
  PM ET\nMoneyline: Oklahoma City Thunder ML at -128 (BetOnline.ag). Our pro
  bability 68.1% from game data\, the price implies 56.1%\, edge +11.9 pts\,
@@ -2698,41 +2645,13 @@ CATEGORIES:NBA
 LAST-MODIFIED:20261231T211606Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Oklahoma City Thunder ML -128 at BetOnline.ag 
- · Medium
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:parlay-2026-12-31@edgeline
-DTSTAMP:20261231T211606Z
-DTSTART:20270101T011000Z
-DTEND:20270101T041500Z
-SUMMARY:Parlay lean of the day: 2 legs +233 at DraftKings
-DESCRIPTION:All legs priced at DraftKings. Fair 40.3%\, implied 30.0%\, EV 
- +34.4% per unit.\n- NBA: Oklahoma City Thunder ML -130 · Miami Heat @ Okl
- ahoma City Thunder\n- NFL: Josh Cuevas over 7.5 receiving yards -113 · Ba
- ltimore Ravens @ Cincinnati Bengals\n\nEvery parlay: https://ajur21.github
- .io/edgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20261231T211606Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +233 at DraftKings
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be268ce293-h2h-Baltimore-Ravens@edgeline
 DTSTAMP:20261231T211606Z
 DTSTART:20270101T011600Z
 DTEND:20270101T041600Z
-SUMMARY:Baltimore Ravens ML +490 at FanDuel · Low
+SUMMARY:Baltimore Ravens ML +490 at FanDuel · in play
 DESCRIPTION:NFL · Baltimore Ravens @ Cincinnati Bengals · Thu Dec 31\, 8:
  16 PM ET\nMoneyline: Baltimore Ravens ML at +490 (FanDuel). Our probabilit
  y 25.5% from game data\, the price implies 16.9%\, edge +8.5 pts\, EV +50.
@@ -2767,18 +2686,13 @@ CATEGORIES:NFL
 LAST-MODIFIED:20261231T211606Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Baltimore Ravens ML +490 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a2c4b2d6dc-totals-Over@edgeline
 DTSTAMP:20261231T211606Z
 DTSTART:20270101T021000Z
 DTEND:20270101T051000Z
-SUMMARY:Over 5.5 -108 at FanDuel · Low
+SUMMARY:Over 5.5 -108 at FanDuel · in play
 DESCRIPTION:NHL · New York Rangers @ Dallas Stars · Thu Dec 31\, 9:10 PM 
  ET\nTotal: Over 5.5 at -108 (FanDuel). Our probability 56.3% from game dat
  a\, the price implies 51.9%\, edge +4.3 pts\, EV +8.3% per unit. Confidenc
@@ -2804,11 +2718,6 @@ CATEGORIES:NHL
 LAST-MODIFIED:20261231T211606Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Over 5.5 -108 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea45dd769f-h2h-Pittsburgh-Penguins@edgeline

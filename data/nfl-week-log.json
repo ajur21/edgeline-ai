@@ -3151,8 +3151,9 @@
     "model": "nflverse",
     "marginSd": 3.54
    },
-   "locked": false,
-   "result": null
+   "locked": true,
+   "result": null,
+   "lockedAt": "2027-01-01T01:15Z"
   },
   "401873157": {
    "id": "401873157",

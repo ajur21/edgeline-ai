@@ -114564,8 +114564,8 @@
    "Edge 6.5 points over the price, 0.2 past its bar of 6.3",
    "Market reference 45.2%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": 1.15,
   "loggedAt": "2026-12-30T20:31:07.810Z",
   "availability": null,
   "current": {
@@ -114985,7 +114985,30 @@
      "fair": 0.5116
     }
    ]
-  }
+  },
+  "result": "Win",
+  "score": "4-1",
+  "finalScore": {
+   "home": 1,
+   "away": 4
+  },
+  "gradedAt": "2027-01-01T02:33:01.676Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893037",
+   "line": null,
+   "odds": -112,
+   "fair": 0.5043,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 120,
+    "fair": 0.4365
+   },
+   "samples": 2
+  },
+  "clv": 0.0392,
+  "lineMove": null
  },
  {
   "key": "82accebb69088402498766087ab25628|totals|Over|6",

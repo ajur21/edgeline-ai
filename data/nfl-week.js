@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-31T20:31:35.816Z",
- "checkedAt": null,
+ "checkedAt": "2027-01-01T02:33:03.942Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -75,10 +75,13 @@ window.NFL_WEEK_DATA = {
    "week": 17,
    "kickoff": "2027-01-01T01:15Z",
    "timeValid": true,
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "12/31 - 8:15 PM EST",
-   "score": null,
+   "state": "in",
+   "status": "STATUS_IN_PROGRESS",
+   "detail": "1:48 - 2nd",
+   "score": {
+    "home": 10,
+    "away": 17
+   },
    "home": {
     "id": "4",
     "abbr": "CIN",
@@ -105,7 +108,7 @@ window.NFL_WEEK_DATA = {
    "projection": {
     "model": "nflverse",
     "at": "2026-12-31T20:31:35.816Z",
-    "locked": false,
+    "locked": true,
     "margin": 9.53,
     "total": 47.7,
     "marginSd": 3.54,
@@ -244,30 +247,8 @@ window.NFL_WEEK_DATA = {
     "at": "2026-12-31T20:00:00-05:00",
     "source": "National Weather Service"
    },
-   "leanFrom": {
-    "home": {
-     "prob": 0.7453,
-     "bar": 0.0782,
-     "price": -200
-    },
-    "away": {
-     "prob": 0.2547,
-     "bar": 0.0782,
-     "price": 467
-    }
-   },
-   "board": {
-    "eventId": "be268ce293cf4fad1c0c867a3ca4c257",
-    "pricedAt": "2026-12-31T20:30:48.205Z",
-    "home": {
-     "odds": -575,
-     "book": "Bovada"
-    },
-    "away": {
-     "odds": 500,
-     "book": "FanDuel"
-    }
-   },
+   "leanFrom": null,
+   "board": null,
    "posted": {
     "id": "be268ce293-h2h-Baltimore-Ravens",
     "pick": "Baltimore Ravens ML",
