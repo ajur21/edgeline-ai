@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2027-01-01T14:06:36.580Z",
+  "trackedAt": "2027-01-01T14:50:33.933Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -58,15 +59,15 @@ window.PICKS_DATA = {
         "DraftKings": 180,
         "BetOnline.ag": 166,
         "BetRivers": 155,
-        "FanDuel": 176,
-        "BetMGM": 180,
+        "FanDuel": 180,
+        "BetMGM": 185,
         "theScore Bet": 170,
         "Caesars": 160,
-        "ESPN BET": 170,
+        "ESPN BET": 175,
         "PointsBet": 175,
-        "Bovada": 178
+        "Bovada": 185
       },
-      "pricesAt": "2027-01-01T14:06:36.580Z",
+      "pricesAt": "2027-01-01T14:50:33.933Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.4299,
@@ -127,7 +128,8 @@ window.PICKS_DATA = {
           "Minnesota Wild trending: last five -1.2 vs +0.7 on the season.",
           "Home edge +0.2 for Pittsburgh Penguins.",
           "Pittsburgh Penguins are rested (3 days).",
-          "Minnesota Wild without Zach Bogosian (D), Yakov Trenin (C) (+0.2)."
+          "Minnesota Wild without Zach Bogosian (D), Yakov Trenin (C) (+0.2).",
+          "A better price is available now: +185 at BetMGM."
         ],
         "risks": [
           "Pittsburgh Penguins rate -0.3 a game over 39 (15-24), Minnesota Wild +0.3 over 41 (25-16); last season +0.3 and +0.4 a game.",
@@ -141,7 +143,7 @@ window.PICKS_DATA = {
           "Where the market sits: the de-vigged consensus of 6 books makes this side 36.0% (+0.3 points against the best price). For reference only.",
           "Market: the sharp line has moved away since it was logged (36.0% → 34.4%).",
           "Market: DraftKings opened +145, now +180, moving against this side since the open.",
-          "Market: The market (7 books) opened +169, now +187, the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened +169, now +192, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Penguins Sergei Murashov · Wild Jesper Wallstedt.",
           "Records: Minnesota Wild 25-9-7 · Pittsburgh Penguins 15-22-3 · PPG Paints Arena, Pittsburgh."
@@ -359,27 +361,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 187
+          "odds": 192
         },
         "moved": "away",
-        "label": "The market (7 books) opened +169, now +187"
+        "label": "The market (7 books) opened +169, now +192"
       },
       "sgo": {
-        "at": "2027-01-01T14:06:36.580Z",
+        "at": "2027-01-01T14:50:33.933Z",
         "n": 7,
         "best": {
-          "book": "DraftKings",
-          "odds": 180
+          "book": "BetMGM",
+          "odds": 185
         },
-        "fair": 0.3499,
-        "vendorFair": 0.3484,
+        "fair": 0.346,
+        "vendorFair": 0.3425,
         "open": {
           "line": null,
           "odds": 169
         },
         "now": {
           "line": null,
-          "odds": 187
+          "odds": 192
         }
       },
       "sgoHistory": [
@@ -399,6 +401,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 187,
           "best": 180,
+          "n": 7
+        },
+        {
+          "at": "2027-01-01T14:50:33.933Z",
+          "fair": 0.346,
+          "vendorFair": 0.3425,
+          "line": null,
+          "odds": 192,
+          "best": 185,
           "n": 7
         }
       ],
