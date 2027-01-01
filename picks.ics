@@ -2573,7 +2573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea45dd769f-h2h-Pittsburgh-Penguins@edgeline
-DTSTAMP:20270101T203043Z
+DTSTAMP:20270101T213843Z
 DTSTART:20270101T231000Z
 DTEND:20270102T021000Z
 SUMMARY:Pittsburgh Penguins ML +180 at FanDuel · Low
@@ -2599,14 +2599,14 @@ DESCRIPTION:NHL · Minnesota Wild @ Pittsburgh Penguins · Fri Jan 1\, 6:10
  or Pittsburgh Penguins.\n- At current prices our edge is 4.0 points\, unde
  r its bar of 6.1 points\; the pick stays posted and is graded at the price
   it was posted at.\nVerdict: More working against this one than for it\; s
- ize down.\nPrices: Bovada +200\, BetMGM +195\, DraftKings +190\, FanDuel +
- 190\, ESPN BET +190 and 5 more.\nFull breakdown: https://ajur21.github.io/
+ ize down.\nPrices: Bovada +200\, FanDuel +198\, BetMGM +195\, ESPN BET +19
+ 5\, DraftKings +190 and 5 more.\nFull breakdown: https://ajur21.github.io/
  edgeline-ai/picks.html#ea45dd769f-h2h-Pittsburgh-Penguins
 LOCATION:PPG Paints Arena\, Pittsburgh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ea45dd769f-h2h-Pittsbur
  gh-Penguins
 CATEGORIES:NHL
-LAST-MODIFIED:20270101T203043Z
+LAST-MODIFIED:20270101T213843Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2617,7 +2617,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2027-01-01@edgeline
-DTSTAMP:20270101T203043Z
+DTSTAMP:20270101T213843Z
 DTSTART:20270102T013000Z
 DTEND:20270102T054000Z
 SUMMARY:Parlay lean of the day: 2 legs +156 at Caesars
@@ -2628,7 +2628,7 @@ DESCRIPTION:All legs priced at Caesars. Fair 50.9%\, implied 39.1%\, EV +30
  icks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20270101T203043Z
+LAST-MODIFIED:20270101T213843Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2639,7 +2639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1ab2241c43-h2h-Boston-Celtics@edgeline
-DTSTAMP:20270101T203043Z
+DTSTAMP:20270101T213843Z
 DTSTART:20270102T024000Z
 DTEND:20270102T054000Z
 SUMMARY:Lean of the day: Boston Celtics ML -295 at BetOnline.ag · High
@@ -2657,21 +2657,21 @@ DESCRIPTION:NBA · Boston Celtics @ Utah Jazz · Fri Jan 1\, 9:40 PM ET\nMo
  26-8)\; last season -8.4 and +7.7 a game.\n- Boston Celtics trending: last
   five +16.2 vs +10.5 on the season.\n- Utah Jazz without Ace Bailey (G)\, 
  Josh Green (G)\, Jaxson Hayes (C) and 2 more (-4.9)\, out per the 3:30 PM 
- ET official report.\n- Projected margin +14 for Boston Celtics.\n- A bette
- r price is available now: -275 at Caesars.\nWhat could go wrong:\n- Utah J
- azz trending: last five +1.2 vs -5.5 on the season.\n- Home edge +1.9 for 
- Utah Jazz.\n- Utah Jazz have Chucky Hepburn (G) available per the 3:30 PM 
- ET official report (ESPN still lists him day-to-day).\n- Boston Celtics wi
- thout Mitchell Robinson (C)\, Jayson Tatum (F) (+3.5)\, out per the 3:30 P
- M ET official report.\nVerdict: The game data lines up behind this side at
-  this price.\nPrices: Caesars -275\, BetOnline.ag -295\, DraftKings -298\,
-  FanDuel -300\, BetMGM -300 and 6 more.\nFull breakdown: https://ajur21.gi
- thub.io/edgeline-ai/picks.html#1ab2241c43-h2h-Boston-Celtics
+ ET official report.\n- Projected margin +14 for Boston Celtics.\nWhat coul
+ d go wrong:\n- Utah Jazz trending: last five +1.2 vs -5.5 on the season.\n
+ - Home edge +1.9 for Utah Jazz.\n- Utah Jazz have Chucky Hepburn (G) avail
+ able per the 3:30 PM ET official report (ESPN still lists him day-to-day).
+ \n- Boston Celtics without Mitchell Robinson (C)\, Jayson Tatum (F) (+3.5)
+ \, out per the 3:30 PM ET official report.\nVerdict: The game data lines u
+ p behind this side at this price.\nPrices: BetOnline.ag -295\, BetMGM -300
+ \, theScore Bet -300\, ESPN BET -300\, DraftKings -309 and 6 more.\nFull b
+ reakdown: https://ajur21.github.io/edgeline-ai/picks.html#1ab2241c43-h2h-B
+ oston-Celtics
 LOCATION:Delta Center\, Salt Lake City
 URL:https://ajur21.github.io/edgeline-ai/picks.html#1ab2241c43-h2h-Boston-C
  eltics
 CATEGORIES:NBA
-LAST-MODIFIED:20270101T203043Z
+LAST-MODIFIED:20270101T213843Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

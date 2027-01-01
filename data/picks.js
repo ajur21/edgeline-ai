@@ -3,6 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2027-01-01T20:30:43.713Z",
+  "trackedAt": "2027-01-01T21:38:43.345Z",
   "playOfDay": {
     "id": "1ab2241c43-h2h-Boston-Celtics",
     "sport": "NBA",
@@ -23,19 +24,19 @@ window.PICKS_DATA = {
     "odds": -295,
     "book": "BetOnline.ag",
     "prices": {
-      "FanDuel": -300,
+      "FanDuel": -330,
       "BetRivers": -315,
-      "DraftKings": -298,
+      "DraftKings": -309,
       "BetMGM": -300,
       "BetOnline.ag": -295,
       "theScore Bet": -300,
       "Bovada": -310,
-      "Unibet": -303,
-      "Caesars": -275,
+      "Unibet": -333,
+      "Caesars": -333,
       "ESPN BET": -300,
-      "PointsBet": -303
+      "PointsBet": -323
     },
-    "pricesAt": "2027-01-01T20:30:43.713Z",
+    "pricesAt": "2027-01-01T21:38:43.345Z",
     "books": 8,
     "anchor": "Pinnacle",
     "modelProb": 0.8748,
@@ -95,8 +96,7 @@ window.PICKS_DATA = {
         "Utah Jazz rate -4.9 a game over 34 (9-25), Boston Celtics +9.6 over 34 (26-8); last season -8.4 and +7.7 a game.",
         "Boston Celtics trending: last five +16.2 vs +10.5 on the season.",
         "Utah Jazz without Ace Bailey (G), Josh Green (G), Jaxson Hayes (C) and 2 more (-4.9), out per the 3:30 PM ET official report.",
-        "Projected margin +14 for Boston Celtics.",
-        "A better price is available now: -275 at Caesars."
+        "Projected margin +14 for Boston Celtics."
       ],
       "risks": [
         "Utah Jazz trending: last five +1.2 vs -5.5 on the season.",
@@ -107,7 +107,7 @@ window.PICKS_DATA = {
       "notes": [
         "Where the market sits: Pinnacle's de-vigged price makes this side 72.6% (-2.1 points against the best price). For reference only.",
         "Market: DraftKings opened -290, now -298, moving toward this side since the open.",
-        "Market: The market (8 books) opened -177, now -255, the consensus moving toward this side since the open.",
+        "Market: The market (8 books) opened -177, now -267, the consensus moving toward this side since the open.",
         "Indoor venue; weather is not a factor.",
         "Records: Boston Celtics 25-8 · Utah Jazz 9-25 · Delta Center, Salt Lake City."
       ],
@@ -343,27 +343,27 @@ window.PICKS_DATA = {
       },
       "now": {
         "line": null,
-        "odds": -255
+        "odds": -267
       },
       "moved": "toward",
-      "label": "The market (8 books) opened -177, now -255"
+      "label": "The market (8 books) opened -177, now -267"
     },
     "sgo": {
-      "at": "2027-01-01T20:30:43.713Z",
+      "at": "2027-01-01T21:38:43.345Z",
       "n": 8,
       "best": {
-        "book": "Caesars",
-        "odds": -275
+        "book": "BetMGM",
+        "odds": -300
       },
-      "fair": 0.719,
-      "vendorFair": 0.7183,
+      "fair": 0.7295,
+      "vendorFair": 0.7275,
       "open": {
         "line": null,
         "odds": -177
       },
       "now": {
         "line": null,
-        "odds": -255
+        "odds": -267
       }
     },
     "sgoHistory": [
@@ -374,6 +374,15 @@ window.PICKS_DATA = {
         "line": null,
         "odds": -255,
         "best": -275,
+        "n": 8
+      },
+      {
+        "at": "2027-01-01T21:38:43.345Z",
+        "fair": 0.7295,
+        "vendorFair": 0.7275,
+        "line": null,
+        "odds": -267,
+        "best": -300,
         "n": 8
       }
     ],
@@ -400,7 +409,7 @@ window.PICKS_DATA = {
       "note": null,
       "swing": null,
       "changes": [],
-      "checkedAt": null,
+      "checkedAt": "2027-01-01T21:38:43.345Z",
       "posted": {
         "read": "2027-01-01T20:30:43.713Z",
         "report": {
@@ -1034,19 +1043,19 @@ window.PICKS_DATA = {
       "odds": -295,
       "book": "BetOnline.ag",
       "prices": {
-        "FanDuel": -300,
+        "FanDuel": -330,
         "BetRivers": -315,
-        "DraftKings": -298,
+        "DraftKings": -309,
         "BetMGM": -300,
         "BetOnline.ag": -295,
         "theScore Bet": -300,
         "Bovada": -310,
-        "Unibet": -303,
-        "Caesars": -275,
+        "Unibet": -333,
+        "Caesars": -333,
         "ESPN BET": -300,
-        "PointsBet": -303
+        "PointsBet": -323
       },
-      "pricesAt": "2027-01-01T20:30:43.713Z",
+      "pricesAt": "2027-01-01T21:38:43.345Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.8748,
@@ -1106,8 +1115,7 @@ window.PICKS_DATA = {
           "Utah Jazz rate -4.9 a game over 34 (9-25), Boston Celtics +9.6 over 34 (26-8); last season -8.4 and +7.7 a game.",
           "Boston Celtics trending: last five +16.2 vs +10.5 on the season.",
           "Utah Jazz without Ace Bailey (G), Josh Green (G), Jaxson Hayes (C) and 2 more (-4.9), out per the 3:30 PM ET official report.",
-          "Projected margin +14 for Boston Celtics.",
-          "A better price is available now: -275 at Caesars."
+          "Projected margin +14 for Boston Celtics."
         ],
         "risks": [
           "Utah Jazz trending: last five +1.2 vs -5.5 on the season.",
@@ -1118,7 +1126,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 72.6% (-2.1 points against the best price). For reference only.",
           "Market: DraftKings opened -290, now -298, moving toward this side since the open.",
-          "Market: The market (8 books) opened -177, now -255, the consensus moving toward this side since the open.",
+          "Market: The market (8 books) opened -177, now -267, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: Boston Celtics 25-8 · Utah Jazz 9-25 · Delta Center, Salt Lake City."
         ],
@@ -1354,27 +1362,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -255
+          "odds": -267
         },
         "moved": "toward",
-        "label": "The market (8 books) opened -177, now -255"
+        "label": "The market (8 books) opened -177, now -267"
       },
       "sgo": {
-        "at": "2027-01-01T20:30:43.713Z",
+        "at": "2027-01-01T21:38:43.345Z",
         "n": 8,
         "best": {
-          "book": "Caesars",
-          "odds": -275
+          "book": "BetMGM",
+          "odds": -300
         },
-        "fair": 0.719,
-        "vendorFair": 0.7183,
+        "fair": 0.7295,
+        "vendorFair": 0.7275,
         "open": {
           "line": null,
           "odds": -177
         },
         "now": {
           "line": null,
-          "odds": -255
+          "odds": -267
         }
       },
       "sgoHistory": [
@@ -1385,6 +1393,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -255,
           "best": -275,
+          "n": 8
+        },
+        {
+          "at": "2027-01-01T21:38:43.345Z",
+          "fair": 0.7295,
+          "vendorFair": 0.7275,
+          "line": null,
+          "odds": -267,
+          "best": -300,
           "n": 8
         }
       ],
@@ -1411,7 +1428,7 @@ window.PICKS_DATA = {
         "note": null,
         "swing": null,
         "changes": [],
-        "checkedAt": null,
+        "checkedAt": "2027-01-01T21:38:43.345Z",
         "posted": {
           "read": "2027-01-01T20:30:43.713Z",
           "report": {
@@ -2937,7 +2954,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 24.3% (+0.4 points against the best price). For reference only.",
-          "Market: DraftKings opened -125, now +312, moving against this side since the open.",
+          "Market: DraftKings opened -125, now +311, moving against this side since the open.",
           "Market: The market (8 books) opened +432, now +320, the consensus moving toward this side since the open.",
           "Weather at kickoff: Clear, 52°F, wind 5 mph, 0% rain.",
           "Records: Kansas City Chiefs 10-5 · Los Angeles Chargers 3-12 · SoFi Stadium, Inglewood."
@@ -3220,8 +3237,8 @@ window.PICKS_DATA = {
               "under": 102
             },
             "ml": {
-              "home": 312,
-              "away": -393
+              "home": 311,
+              "away": -392
             },
             "draw": null
           },
@@ -3254,11 +3271,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 312,
-          "fair": 0.23341034770093175
+          "odds": 311,
+          "fair": 0.23393814903571836
         },
         "moved": "away",
-        "label": "DraftKings opened -125, now +312"
+        "label": "DraftKings opened -125, now +311"
       },
       "dkHistory": [
         {
@@ -3266,6 +3283,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 312,
           "fair": 0.2334
+        },
+        {
+          "at": "2027-01-01T21:38:43.345Z",
+          "line": null,
+          "odds": 311,
+          "fair": 0.2339
         }
       ],
       "mkt": {
@@ -3354,15 +3377,15 @@ window.PICKS_DATA = {
         "DraftKings": 190,
         "BetOnline.ag": 166,
         "BetRivers": 155,
-        "FanDuel": 190,
+        "FanDuel": 198,
         "BetMGM": 195,
         "theScore Bet": 170,
         "Caesars": 175,
-        "ESPN BET": 190,
-        "PointsBet": 185,
+        "ESPN BET": 195,
+        "PointsBet": 190,
         "Bovada": 200
       },
-      "pricesAt": "2027-01-01T20:30:43.713Z",
+      "pricesAt": "2027-01-01T21:38:43.345Z",
       "books": 6,
       "anchor": null,
       "modelProb": 0.4299,
@@ -3438,7 +3461,7 @@ window.PICKS_DATA = {
           "Where the market sits: the de-vigged consensus of 6 books makes this side 36.0% (+0.3 points against the best price). For reference only.",
           "Market: the sharp line has moved away since it was logged (36.0% → 32.7%).",
           "Market: DraftKings opened +145, now +190, moving against this side since the open.",
-          "Market: The market (7 books) opened +169, now +201, the consensus moving against this side since the open.",
+          "Market: The market (7 books) opened +169, now +207, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Penguins Sergei Murashov · Wild Jesper Wallstedt.",
           "Records: Minnesota Wild 25-9-7 · Pittsburgh Penguins 15-22-3 · PPG Paints Arena, Pittsburgh."
@@ -3679,27 +3702,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 201
+          "odds": 207
         },
         "moved": "away",
-        "label": "The market (7 books) opened +169, now +201"
+        "label": "The market (7 books) opened +169, now +207"
       },
       "sgo": {
-        "at": "2027-01-01T20:30:43.713Z",
+        "at": "2027-01-01T21:38:43.345Z",
         "n": 7,
         "best": {
           "book": "Bovada",
           "odds": 200
         },
-        "fair": 0.3314,
-        "vendorFair": 0.3322,
+        "fair": 0.3284,
+        "vendorFair": 0.3257,
         "open": {
           "line": null,
           "odds": 169
         },
         "now": {
           "line": null,
-          "odds": 201
+          "odds": 207
         }
       },
       "sgoHistory": [
@@ -3736,6 +3759,15 @@ window.PICKS_DATA = {
           "vendorFair": 0.3322,
           "line": null,
           "odds": 201,
+          "best": 200,
+          "n": 7
+        },
+        {
+          "at": "2027-01-01T21:38:43.345Z",
+          "fair": 0.3284,
+          "vendorFair": 0.3257,
+          "line": null,
+          "odds": 207,
           "best": 200,
           "n": 7
         }
