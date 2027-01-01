@@ -116037,14 +116037,16 @@
   "odds": 180,
   "book": "FanDuel",
   "prices": {
-   "DraftKings": 160,
+   "DraftKings": 180,
    "BetOnline.ag": 166,
    "BetRivers": 155,
-   "FanDuel": 180,
-   "BetMGM": 170,
+   "FanDuel": 176,
+   "BetMGM": 180,
    "theScore Bet": 170,
    "Caesars": 160,
-   "ESPN BET": 170
+   "ESPN BET": 170,
+   "PointsBet": 175,
+   "Bovada": 178
   },
   "books": 6,
   "anchor": null,
@@ -116115,19 +116117,24 @@
   "loggedAt": "2026-12-31T20:30:48.205Z",
   "availability": null,
   "current": {
-   "at": "2026-12-31T20:30:48.205Z",
-   "odds": 180,
-   "book": "FanDuel",
-   "fair": 0.3601,
-   "edge": 0.0728,
-   "modelProb": 0.4299,
-   "bar": 0.0623
+   "at": "2027-01-01T14:06:36.580Z",
+   "odds": 182,
+   "book": "BetOnline.ag",
+   "fair": 0.3442,
+   "edge": 0.019,
+   "modelProb": 0.3736,
+   "bar": 0.0606
   },
   "history": [
    {
     "at": "2026-12-31T20:30:48.205Z",
     "odds": 180,
     "fair": 0.3601
+   },
+   {
+    "at": "2027-01-01T14:06:36.580Z",
+    "odds": 182,
+    "fair": 0.3442
    }
   ],
   "context": {
@@ -116136,9 +116143,9 @@
    "indoor": true,
    "records": {
     "Pittsburgh Penguins": {
-     "overall": "15-21-3",
+     "overall": "15-22-3",
      "home": "9-10-2",
-     "away": "6-11-1"
+     "away": "6-12-1"
     },
     "Minnesota Wild": {
      "overall": "25-9-7",
@@ -116199,18 +116206,6 @@
       "returnDate": "2027-01-03",
       "date": "2026-12-16T16:58Z",
       "note": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas."
-     },
-     {
-      "name": "Ryan Graves",
-      "pos": "D",
-      "athleteId": "3042122",
-      "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/3042122.png",
-      "status": "Injured Reserve",
-      "type": "Knee",
-      "detail": "",
-      "returnDate": "2027-01-31",
-      "date": "2026-09-27T15:21Z",
-      "note": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
      }
     ],
     "Minnesota Wild": [
@@ -116242,10 +116237,10 @@
    },
    "rest": {
     "Pittsburgh Penguins": {
-     "restDays": 3,
-     "b2b": false,
-     "lastGame": "2026-12-30",
-     "gamesLast7": 2
+     "restDays": 1,
+     "b2b": true,
+     "lastGame": "2026-12-31",
+     "gamesLast7": 3
     },
     "Minnesota Wild": {
      "restDays": 4,
@@ -116266,12 +116261,12 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -108,
-      "under": -112
+      "over": -112,
+      "under": -108
      },
      "ml": {
-      "home": 160,
-      "away": -192
+      "home": 180,
+      "away": -218
      },
      "draw": null
     },
@@ -116300,6 +116295,12 @@
     "line": null,
     "odds": 160,
     "fair": 0.3691
+   },
+   {
+    "at": "2027-01-01T14:06:36.580Z",
+    "line": null,
+    "odds": 180,
+    "fair": 0.3425
    }
   ],
   "dk": {
@@ -116311,25 +116312,25 @@
    },
    "now": {
     "line": null,
-    "odds": 160,
-    "fair": 0.3690596562184025
+    "odds": 180,
+    "fair": 0.34252477380439467
    },
    "moved": "away",
-   "label": "DraftKings opened +145, now +160"
+   "label": "DraftKings opened +145, now +180"
   },
   "mkt": {
    "book": "Market consensus",
-   "n": 5,
+   "n": 7,
    "open": {
     "line": null,
     "odds": 169
    },
    "now": {
     "line": null,
-    "odds": 176
+    "odds": 187
    },
    "moved": "away",
-   "label": "The market (5 books) opened +169, now +176"
+   "label": "The market (7 books) opened +169, now +187"
   },
   "breakdown": {
    "tier": "Lean",
@@ -116346,15 +116347,17 @@
     "Pittsburgh Penguins trending: last five -2 vs -0.5 on the season.",
     "Minnesota Wild are rested (4 days).",
     "Pittsburgh Penguins without Rickard Rakell (RW), Blake Lizotte (C), Egor Chinakhov (RW) (-0.3).",
-    "Projected margin -0.4 for Pittsburgh Penguins."
+    "Projected margin -0.4 for Pittsburgh Penguins.",
+    "At current prices our edge is 1.9 points, under its bar of 6.1 points; the pick stays posted and is graded at the price it was posted at."
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 6 books makes this side 36.0% (+0.3 points against the best price). For reference only.",
-    "Market: DraftKings opened +145, now +160, moving against this side since the open.",
-    "Market: The market (5 books) opened +169, now +176, the consensus moving against this side since the open.",
+    "Market: the sharp line has moved away since it was logged (36.0% → 34.4%).",
+    "Market: DraftKings opened +145, now +180, moving against this side since the open.",
+    "Market: The market (7 books) opened +169, now +187, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Penguins Sergei Murashov · Wild Jesper Wallstedt.",
-    "Records: Minnesota Wild 25-9-7 · Pittsburgh Penguins 15-21-3 · PPG Paints Arena, Pittsburgh."
+    "Records: Minnesota Wild 25-9-7 · Pittsburgh Penguins 15-22-3 · PPG Paints Arena, Pittsburgh."
    ],
    "verdict": "More working against this one than for it; size down."
   },
@@ -116362,25 +116365,27 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "KbAyS7Lt0yef0ADpAaUO",
-   "at": "2026-12-31T20:30:48.205Z",
+   "at": "2027-01-01T14:06:36.580Z",
    "books": {
-    "DraftKings": 160,
+    "DraftKings": 180,
     "Caesars": 160,
-    "FanDuel": 180,
-    "BetMGM": 170,
-    "ESPN BET": 170
+    "FanDuel": 176,
+    "BetMGM": 180,
+    "ESPN BET": 170,
+    "PointsBet": 175,
+    "Bovada": 178
    },
-   "n": 5,
+   "n": 7,
    "best": {
-    "book": "FanDuel",
+    "book": "DraftKings",
     "odds": 180
    },
-   "fair": 0.3572,
-   "fairBooks": 5,
+   "fair": 0.3499,
+   "fairBooks": 7,
    "vendor": {
     "line": null,
-    "odds": 176,
-    "fair": 0.3623,
+    "odds": 187,
+    "fair": 0.3484,
     "sameLine": true
    },
    "open": {
@@ -116389,12 +116394,12 @@
    },
    "now": {
     "line": null,
-    "odds": 176
+    "odds": 187
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2026-12-31T20:30:48.205Z",
+  "pricesAt": "2027-01-01T14:06:36.580Z",
   "sgoHistory": [
    {
     "at": "2026-12-31T20:30:48.205Z",
@@ -116404,8 +116409,38 @@
     "odds": 176,
     "best": 180,
     "n": 5
+   },
+   {
+    "at": "2027-01-01T14:06:36.580Z",
+    "fair": 0.3499,
+    "vendorFair": 0.3484,
+    "line": null,
+    "odds": 187,
+    "best": 180,
+    "n": 7
    }
-  ]
+  ],
+  "movement": {
+   "loggedOdds": 180,
+   "loggedFair": 0.4299,
+   "currentOdds": 182,
+   "currentBook": "BetOnline.ag",
+   "currentFair": 0.3442,
+   "currentEdge": 0.019,
+   "checkedAt": "2027-01-01T14:06:36.580Z",
+   "history": [
+    {
+     "at": "2026-12-31T20:30:48.205Z",
+     "odds": 180,
+     "fair": 0.3601
+    },
+    {
+     "at": "2027-01-01T14:06:36.580Z",
+     "odds": 182,
+     "fair": 0.3442
+    }
+   ]
+  }
  },
  {
   "type": "prop",
@@ -116489,5 +116524,15 @@
   "ev": 0.3439,
   "gradedAt": "2027-01-01T05:58:19.049Z",
   "result": "Win"
+ },
+ {
+  "type": "day",
+  "id": "day-2027-01-01",
+  "date": "2027-01-01",
+  "checkedAt": "2027-01-01T14:09:01.912Z",
+  "closedAt": null,
+  "candidates": 0,
+  "leans": 0,
+  "props": 0
  }
 ]

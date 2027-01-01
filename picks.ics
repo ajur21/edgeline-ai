@@ -2625,7 +2625,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea45dd769f-h2h-Pittsburgh-Penguins@edgeline
-DTSTAMP:20261231T203048Z
+DTSTAMP:20270101T140636Z
 DTSTART:20270101T231000Z
 DTEND:20270102T021000Z
 SUMMARY:Pittsburgh Penguins ML +180 at FanDuel · Low
@@ -2647,16 +2647,18 @@ DESCRIPTION:NHL · Minnesota Wild @ Pittsburgh Penguins · Fri Jan 1\, 6:10
   a game.\n- Pittsburgh Penguins trending: last five -2 vs -0.5 on the seas
  on.\n- Minnesota Wild are rested (4 days).\n- Pittsburgh Penguins without 
  Rickard Rakell (RW)\, Blake Lizotte (C)\, Egor Chinakhov (RW) (-0.3).\n- P
- rojected margin -0.4 for Pittsburgh Penguins.\nVerdict: More working again
- st this one than for it\; size down.\nPrices: FanDuel +180\, BetMGM +170\,
-  theScore Bet +170\, ESPN BET +170\, BetOnline.ag +166 and 3 more.\nFull b
- reakdown: https://ajur21.github.io/edgeline-ai/picks.html#ea45dd769f-h2h-P
- ittsburgh-Penguins
+ rojected margin -0.4 for Pittsburgh Penguins.\n- At current prices our edg
+ e is 1.9 points\, under its bar of 6.1 points\; the pick stays posted and 
+ is graded at the price it was posted at.\nVerdict: More working against th
+ is one than for it\; size down.\nPrices: DraftKings +180\, BetMGM +180\, B
+ ovada +178\, FanDuel +176\, PointsBet +175 and 5 more.\nFull breakdown: ht
+ tps://ajur21.github.io/edgeline-ai/picks.html#ea45dd769f-h2h-Pittsburgh-Pe
+ nguins
 LOCATION:PPG Paints Arena\, Pittsburgh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#ea45dd769f-h2h-Pittsbur
  gh-Penguins
 CATEGORIES:NHL
-LAST-MODIFIED:20261231T203048Z
+LAST-MODIFIED:20270101T140636Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
