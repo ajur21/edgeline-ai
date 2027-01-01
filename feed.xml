@@ -5,9 +5,33 @@
 <link>https://ajur21.github.io/edgeline-ai/</link>
 <description>Sports betting leans from a game-data model: every lean with our probability and its edge over the price, every grade, every slate. In a replay of past seasons these leans did not beat the closing price (NHL −4.8%, NBA −7.9%, NFL −9.5% ROI at the close). They become picks when the live record beats the close. Informational only; 21+.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 01 Jan 2027 02:33:01 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 05:58:19 GMT</lastBuildDate>
 <ttl>60</ttl>
 <atom:link href="https://ajur21.github.io/edgeline-ai/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Graded: Oklahoma City Thunder ML -128 · Won +0.78u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">8d621fd7ab-h2h-Oklahoma-City-Thunder#graded</guid>
+<pubDate>Fri, 01 Jan 2027 05:58:19 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Miami Heat @ Oklahoma City Thunder · Thu Dec 31, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Oklahoma City Thunder ML at -128 (BetOnline.ag). Won +0.78u.&lt;/p&gt;&lt;p&gt;Final: 109-114&lt;/p&gt;&lt;p&gt;Closing line value: 0.0 pts (closed -141, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Baltimore Ravens ML +490 · Lost -1.00u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">be268ce293-h2h-Baltimore-Ravens#graded</guid>
+<pubDate>Fri, 01 Jan 2027 05:58:19 GMT</pubDate>
+<category>NFL</category>
+<description>&lt;p&gt;NFL · Baltimore Ravens @ Cincinnati Bengals · Thu Dec 31, 8:16 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Baltimore Ravens ML at +490 (FanDuel). Lost -1.00u.&lt;/p&gt;&lt;p&gt;Final: 30-37&lt;/p&gt;&lt;p&gt;Closing line value: -0.5 pts (closed +486, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Over 5.5 -108 · Won +0.93u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">a2c4b2d6dc-totals-Over#graded</guid>
+<pubDate>Fri, 01 Jan 2027 05:58:19 GMT</pubDate>
+<category>NHL</category>
+<description>&lt;p&gt;NHL · New York Rangers @ Dallas Stars · Thu Dec 31, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -108 (FanDuel). Won +0.93u.&lt;/p&gt;&lt;p&gt;Final: 5-4&lt;/p&gt;&lt;p&gt;The line moved toward the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
 <item>
 <title>Graded: Montréal Canadiens ML +115 · Won +1.15u</title>
 <link>https://ajur21.github.io/edgeline-ai/performance.html</link>
@@ -15,14 +39,6 @@
 <pubDate>Fri, 01 Jan 2027 02:33:01 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Montréal Canadiens @ Tampa Bay Lightning · Thu Dec 31, 2:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Montréal Canadiens ML at +115 (BetOnline.ag). Won +1.15u.&lt;/p&gt;&lt;p&gt;Final: 4-1&lt;/p&gt;&lt;p&gt;Closing line value: +3.9 pts (closed -112, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parlay lean of the day: 2 legs +233 at DraftKings</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#parlays</link>
-<guid isPermaLink="false">parlay-2026-12-31</guid>
-<pubDate>Thu, 31 Dec 2026 20:34:12 GMT</pubDate>
-<category>Parlay</category>
-<description>&lt;p&gt;All legs priced at DraftKings. Fair 40.3%, implied 30.0%, EV +34.4% per unit.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;NBA: Oklahoma City Thunder ML -130 · Miami Heat @ Oklahoma City Thunder&lt;/li&gt;&lt;li&gt;NFL: Josh Cuevas over 7.5 receiving yards -113 · Baltimore Ravens @ Cincinnati Bengals&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every parlay: https://ajur21.github.io/edgeline-ai/picks.html#parlays&lt;/p&gt;</description>
 </item>
 <item>
 <title>Thu Dec 31 slate: 4 leans tonight from 119 priced sides</title>
@@ -39,14 +55,6 @@
 <pubDate>Thu, 31 Dec 2026 20:30:48 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Minnesota Wild @ Pittsburgh Penguins · Fri Jan 1, 6:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Pittsburgh Penguins ML at +180 (FanDuel). Our probability 43.0% from game data, the price implies 35.7%, edge +7.3 pts, EV +20.4% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability is 43.0%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -0.4 for the home side). FanDuel offers +180, which implies only 35.7%. Its bar is 6.2 points: the model's own margin of error on this side, with 39 games behind the thinner team (±0.38 goals on the margin). It clears it by 1.0. Not graded against other books' prices; for reference the market makes it 36.0%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Minnesota Wild trending: last five -1.2 vs +0.7 on the season.&lt;/li&gt;&lt;li&gt;Home edge +0.2 for Pittsburgh Penguins.&lt;/li&gt;&lt;li&gt;Pittsburgh Penguins are rested (3 days).&lt;/li&gt;&lt;li&gt;Minnesota Wild without Zach Bogosian (D), Yakov Trenin (C) (+0.2).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Pittsburgh Penguins rate -0.3 a game over 39 (15-24), Minnesota Wild +0.3 over 41 (25-16); last season +0.3 and +0.4 a game.&lt;/li&gt;&lt;li&gt;Pittsburgh Penguins trending: last five -2 vs -0.5 on the season.&lt;/li&gt;&lt;li&gt;Minnesota Wild are rested (4 days).&lt;/li&gt;&lt;li&gt;Pittsburgh Penguins without Rickard Rakell (RW), Blake Lizotte (C), Egor Chinakhov (RW) (-0.3).&lt;/li&gt;&lt;li&gt;Projected margin -0.4 for Pittsburgh Penguins.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: FanDuel +180, BetMGM +170, theScore Bet +170, ESPN BET +170, BetOnline.ag +166 and 3 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#ea45dd769f-h2h-Pittsburgh-Penguins&lt;/p&gt;</description>
-</item>
-<item>
-<title>Lean of the day: Oklahoma City Thunder ML -128 at BetOnline.ag (Medium, +11.9 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#8d621fd7ab-h2h-Oklahoma-City-Thunder</link>
-<guid isPermaLink="false">8d621fd7ab-h2h-Oklahoma-City-Thunder</guid>
-<pubDate>Thu, 31 Dec 2026 20:30:48 GMT</pubDate>
-<category>NBA</category>
-<description>&lt;p&gt;NBA · Miami Heat @ Oklahoma City Thunder · Thu Dec 31, 8:10 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Oklahoma City Thunder ML at -128 (BetOnline.ag). Our probability 68.1% from game data, the price implies 56.1%, edge +11.9 pts, EV +21.3% per unit. Confidence: Medium.&lt;/p&gt;&lt;p&gt;Our probability is 68.1%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +6 for the home side). BetOnline.ag offers -128, which implies only 56.1%. Its bar is 8.9 points: the model's own margin of error on this side, with 33 games behind the thinner team (±3.08 points on the margin). It clears it by 3.1. Not graded against other books' prices; for reference the market makes it 55.0%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Oklahoma City Thunder rate +4.4 a game over 33 (19-14), Miami Heat -1.5 over 33 (20-13); last season +11.1 and +2.3 a game.&lt;/li&gt;&lt;li&gt;Oklahoma City Thunder trending: last five +7.2 vs +3.3 on the season.&lt;/li&gt;&lt;li&gt;Miami Heat trending: last five -19 vs -0.5 on the season.&lt;/li&gt;&lt;li&gt;Home edge +1.9 for Oklahoma City Thunder.&lt;/li&gt;&lt;li&gt;Miami Heat have Tim Hardaway Jr. (G) questionable per the 3:30 PM ET official report.&lt;/li&gt;&lt;li&gt;Projected margin +6 for Oklahoma City Thunder.&lt;/li&gt;&lt;li&gt;A better price is available now: -125 at PointsBet.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Oklahoma City Thunder without Ajay Mitchell (G) (-1.9), out per the 3:30 PM ET official report.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: PointsBet -125, BetOnline.ag -128, DraftKings -130, theScore Bet -130, Bovada -130 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8d621fd7ab-h2h-Oklahoma-City-Thunder&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Seattle Kraken ML -107 · Lost -1.00u</title>
@@ -87,22 +95,6 @@
 <pubDate>Thu, 31 Dec 2026 02:20:34 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Washington Capitals @ New York Islanders · Wed Dec 30, 4:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 6 at -102 (BetOnline.ag). Push.&lt;/p&gt;&lt;p&gt;Final: 4-2&lt;/p&gt;&lt;p&gt;The line moved away the lean before close.&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
-</item>
-<item>
-<title>NFL: Baltimore Ravens ML +490 at FanDuel (Low, +8.5 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#be268ce293-h2h-Baltimore-Ravens</link>
-<guid isPermaLink="false">be268ce293-h2h-Baltimore-Ravens</guid>
-<pubDate>Wed, 30 Dec 2026 20:31:07 GMT</pubDate>
-<category>NFL</category>
-<description>&lt;p&gt;NFL · Baltimore Ravens @ Cincinnati Bengals · Thu Dec 31, 8:16 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Baltimore Ravens ML at +490 (FanDuel). Our probability 25.5% from game data, the price implies 16.9%, edge +8.5 pts, EV +50.3% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability is 25.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +9.5 for the home side). FanDuel offers +490, which implies only 16.9%. Its bar is 7.8 points: the model's own margin of error on this side, with 15 games behind the thinner team (±3.54 points on the margin). It clears it by 0.7. Not graded against other books' prices; for reference the market makes it 19.1%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Cincinnati Bengals without Dalton Risner (G), Shemar Stewart (DE), Cedric Johnson (DE) and 3 more (-2.3).&lt;/li&gt;&lt;li&gt;A better price is now available: +500 at FanDuel.&lt;/li&gt;&lt;li&gt;A better price is available now: +500 at FanDuel.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Cincinnati Bengals rate +1.8 and Baltimore Ravens -1.3 points a game against their schedules (this season's results, last season carried over); EPA a play +0.06 and -0.01 net of defence (nflverse).&lt;/li&gt;&lt;li&gt;Joe Burrow starts for Cincinnati Bengals: +0.1 EPA a dropback against +0.07 behind their numbers (+1.1 points).&lt;/li&gt;&lt;li&gt;Jacoby Brissett starts for Baltimore Ravens: -0.04 EPA a dropback against +0.01 behind their numbers (-1.6 points).&lt;/li&gt;&lt;li&gt;Home edge +2.1 for Cincinnati Bengals.&lt;/li&gt;&lt;li&gt;Baltimore Ravens without Chidobe Awuzie (CB), Kyle Hamilton (S), Marlon Humphrey (CB) and 4 more (+3.1).&lt;/li&gt;&lt;li&gt;Projected margin -9.5 for Baltimore Ravens.&lt;/li&gt;&lt;li&gt;Weather at kickoff: Overcast, 30°F, wind 5 mph, 0% rain. Rough conditions add variance.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: More working against this one than for it; size down.&lt;/p&gt;&lt;p&gt;Prices: FanDuel +500, BetMGM +450, Caesars +450, PointsBet +450, Unibet +450 and 6 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#be268ce293-h2h-Baltimore-Ravens&lt;/p&gt;</description>
-</item>
-<item>
-<title>NHL: Over 5.5 -108 at FanDuel (Low, +4.3 pts) · in play</title>
-<link>https://ajur21.github.io/edgeline-ai/picks.html#a2c4b2d6dc-totals-Over</link>
-<guid isPermaLink="false">a2c4b2d6dc-totals-Over</guid>
-<pubDate>Wed, 30 Dec 2026 20:31:07 GMT</pubDate>
-<category>NHL</category>
-<description>&lt;p&gt;NHL · New York Rangers @ Dallas Stars · Thu Dec 31, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Over 5.5 at -108 (FanDuel). Our probability 56.3% from game data, the price implies 51.9%, edge +4.3 pts, EV +8.3% per unit. Confidence: Lean.&lt;/p&gt;&lt;p&gt;Our probability at 5.5 is 56.3%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected total 6.2). FanDuel offers -108, which implies only 51.9%. Its bar is 3.0 points (the floor: the model's own margin of error here is smaller). It clears it by 1.3. Not graded against other books' prices; for reference the market makes it 51.9%.&lt;/p&gt;&lt;p&gt;What supports it:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Combined scoring 5.8 a game in Dallas Stars's games, 6 in New York Rangers's (league average 6.4).&lt;/li&gt;&lt;li&gt;Projected total 6.2 against 5.5.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;What could go wrong:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;At current prices our edge is -1.5 points, under its bar of 3.0 points; the pick stays posted and is graded at the price it was posted at.&lt;/li&gt;&lt;li&gt;Scorers out: Jason Robertson (LW), lower body; Mikko Rantanen (RW), finger; Radek Faksa (C), lower body and 6 more. Fewer healthy scorers leans under.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Verdict: The game data lines up behind this side at this price.&lt;/p&gt;&lt;p&gt;Prices: BetOnline.ag -115, theScore Bet -115, BetRivers -120, BetMGM -120, Caesars -120 and 5 more.&lt;/p&gt;&lt;p&gt;Full breakdown: https://ajur21.github.io/edgeline-ai/picks.html#a2c4b2d6dc-totals-Over&lt;/p&gt;</description>
 </item>
 <item>
 <title>Graded: Nashville Predators ML +146 · Won +1.46u</title>
@@ -647,6 +639,14 @@
 <pubDate>Thu, 17 Dec 2026 05:13:11 GMT</pubDate>
 <category>NHL</category>
 <description>&lt;p&gt;NHL · Vancouver Canucks @ Anaheim Ducks · Wed Dec 16, 9:10 PM ET&lt;/p&gt;&lt;p&gt;Total: Under 6.5 at +134 (FanDuel). Won +1.34u.&lt;/p&gt;&lt;p&gt;Final: 2-4&lt;/p&gt;&lt;p&gt;Closing line value: +0.1 pts (closed +124, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
+</item>
+<item>
+<title>Graded: Houston Rockets ML -920 · Won +0.11u</title>
+<link>https://ajur21.github.io/edgeline-ai/performance.html</link>
+<guid isPermaLink="false">7e166451c3-h2h-Houston-Rockets#graded</guid>
+<pubDate>Thu, 17 Dec 2026 05:13:11 GMT</pubDate>
+<category>NBA</category>
+<description>&lt;p&gt;NBA · Milwaukee Bucks @ Houston Rockets · Wed Dec 16, 8:40 PM ET&lt;/p&gt;&lt;p&gt;Moneyline: Houston Rockets ML at -920 (DraftKings). Won +0.11u.&lt;/p&gt;&lt;p&gt;Final: 111-122&lt;/p&gt;&lt;p&gt;Closing line value: -2.8 pts (closed -1020, DraftKings close (ESPN)).&lt;/p&gt;&lt;p&gt;Record and every graded lean: https://ajur21.github.io/edgeline-ai/performance.html&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

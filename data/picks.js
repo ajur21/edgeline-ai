@@ -3,521 +3,35 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2026-12-31T20:30:48.205Z",
-  "trackedAt": "2027-01-01T02:33:01.676Z",
-  "playOfDay": {
-    "id": "8d621fd7ab-h2h-Oklahoma-City-Thunder",
-    "sport": "NBA",
-    "league": "NBA",
-    "sportKey": "basketball_nba",
-    "event": "Miami Heat @ Oklahoma City Thunder",
-    "home": "Oklahoma City Thunder",
-    "away": "Miami Heat",
-    "marketKey": "h2h",
-    "outcome": {
-      "name": "Oklahoma City Thunder",
-      "point": null
-    },
-    "commence": "2027-01-01T01:10:00Z",
-    "start": "Today 8:10 PM ET",
-    "market": "Moneyline",
-    "pick": "Oklahoma City Thunder ML",
-    "odds": -128,
-    "book": "BetOnline.ag",
-    "prices": {
-      "FanDuel": -134,
-      "DraftKings": -130,
-      "BetOnline.ag": -128,
-      "BetRivers": -132,
-      "theScore Bet": -130,
-      "BetMGM": -135,
-      "Bovada": -130,
-      "Unibet": -130,
-      "Caesars": -143,
-      "ESPN BET": -130,
-      "PointsBet": -125
-    },
-    "pricesAt": "2026-12-31T21:16:06.097Z",
-    "books": 8,
-    "anchor": "Pinnacle",
-    "modelProb": 0.6808,
-    "ev": 0.2127,
-    "confidence": "Medium",
-    "basis": "game",
-    "model": {
-      "margin": 6,
-      "total": 229.2,
-      "sd": 14.3,
-      "sdTotal": 19,
-      "gp": 33,
-      "gpHome": 33,
-      "gpAway": 33,
-      "thin": false,
-      "parts": {
-        "ratingHome": 4.4,
-        "ratingAway": -1.5,
-        "lastHome": 11.1,
-        "lastAway": 2.3,
-        "homeEdge": 1.9,
-        "rest": 0,
-        "injuriesHome": -1.9,
-        "injuriesAway": 0.2,
-        "scoringOut": 0,
-        "pace": 229.2
-      },
-      "reasons": {
-        "for": [
-          "Oklahoma City Thunder rate +4.4 a game over 33 (19-14), Miami Heat -1.5 over 33 (20-13); last season +11.1 and +2.3 a game",
-          "Oklahoma City Thunder trending: last five +7.2 vs +3.3 on the season",
-          "Miami Heat trending: last five -19 vs -0.5 on the season",
-          "Home edge +1.9 for Oklahoma City Thunder",
-          "Miami Heat have Tim Hardaway Jr. (G) questionable per the 3:30 PM ET official report",
-          "Projected margin +6 for Oklahoma City Thunder"
-        ],
-        "against": [
-          "Oklahoma City Thunder without Ajay Mitchell (G) (-1.9), out per the 3:30 PM ET official report"
-        ]
-      }
-    },
-    "marketFair": 0.55,
-    "marketEdge": -0.0114,
-    "rationale": "Our probability is 68.1%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +6 for the home side). BetOnline.ag offers -128, which implies only 56.1%. Its bar is 8.9 points: the model's own margin of error on this side, with 33 games behind the thinner team (±3.08 points on the margin). It clears it by 3.1. Not graded against other books' prices; for reference the market makes it 55.0%.",
-    "factors": [
-      "Best price -128 at BetOnline.ag",
-      "Probability 68.1% from game data, not other books",
-      "Edge 11.9 points over the price, 3.1 past its bar of 8.9",
-      "Market reference 55.0%"
-    ],
-    "breakdown": {
-      "tier": "Medium",
-      "tierWhy": "Our probability for this side is 68.1%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 56.1%, so the edge is 11.9 points. Its bar is 8.9 points: the model's own margin of error on this side, with 33 games behind the thinner team (±3.08 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 3.1 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-      "price": "Our probability is 68.1%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +6 for the home side). BetOnline.ag offers -128, which implies only 56.1%. Its bar is 8.9 points: the model's own margin of error on this side, with 33 games behind the thinner team (±3.08 points on the margin). It clears it by 3.1. Not graded against other books' prices; for reference the market makes it 55.0%.",
-      "support": [
-        "Oklahoma City Thunder rate +4.4 a game over 33 (19-14), Miami Heat -1.5 over 33 (20-13); last season +11.1 and +2.3 a game.",
-        "Oklahoma City Thunder trending: last five +7.2 vs +3.3 on the season.",
-        "Miami Heat trending: last five -19 vs -0.5 on the season.",
-        "Home edge +1.9 for Oklahoma City Thunder.",
-        "Miami Heat have Tim Hardaway Jr. (G) questionable per the 3:30 PM ET official report.",
-        "Projected margin +6 for Oklahoma City Thunder.",
-        "A better price is available now: -125 at PointsBet."
-      ],
-      "risks": [
-        "Oklahoma City Thunder without Ajay Mitchell (G) (-1.9), out per the 3:30 PM ET official report."
-      ],
-      "notes": [
-        "Where the market sits: Pinnacle's de-vigged price makes this side 55.0% (-1.1 points against the best price). For reference only.",
-        "Market: DraftKings opened -126, now -130, moving toward this side since the open.",
-        "Market: The market (8 books) opened +115, now -119, the consensus moving toward this side since the open.",
-        "Indoor venue; weather is not a factor.",
-        "Records: Miami Heat 20-13 · Oklahoma City Thunder 19-14 · Paycom Center, Oklahoma City."
-      ],
-      "verdict": "The game data lines up behind this side at this price."
-    },
-    "context": {
-      "espnEventId": "401910233",
-      "venue": "Paycom Center, Oklahoma City",
-      "indoor": true,
-      "records": {
-        "Oklahoma City Thunder": {
-          "overall": "19-14",
-          "home": "9-5",
-          "away": "10-9"
-        },
-        "Miami Heat": {
-          "overall": "20-13",
-          "home": "13-5",
-          "away": "7-8"
-        }
-      },
-      "probables": {},
-      "injuries": {
-        "Oklahoma City Thunder": [
-          {
-            "name": "Chet Holmgren",
-            "pos": "C",
-            "athleteId": "4433255",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433255.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "",
-            "returnDate": "2027-01-07",
-            "date": "2026-12-30T23:29Z",
-            "note": "Holmgren (knee) is out for Thursday's game against the Heat."
-          },
-          {
-            "name": "Ajay Mitchell",
-            "pos": "G",
-            "athleteId": "4900671",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4900671.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "",
-            "returnDate": "2027-10-01",
-            "date": "2026-12-19T19:23Z",
-            "note": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
-          },
-          {
-            "name": "Jalen Williams",
-            "pos": "G",
-            "athleteId": "4593803",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593803.png",
-            "status": "Out",
-            "type": "Leg",
-            "detail": "Fracture",
-            "returnDate": "2027-03-02",
-            "date": "2026-11-23T18:43Z",
-            "note": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
-          },
-          {
-            "name": "Thomas Sorber",
-            "pos": "C",
-            "athleteId": "5061603",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061603.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "",
-            "returnDate": "2027-01-31",
-            "date": "2026-11-18T00:01Z",
-            "note": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on"
-          },
-          {
-            "name": "Cason Wallace",
-            "pos": "G",
-            "athleteId": "4683692",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683692.png",
-            "status": "Out",
-            "type": "Shoulder",
-            "detail": "Surgery",
-            "returnDate": "2027-03-02",
-            "date": "2026-10-31T01:16Z",
-            "note": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of"
-          }
-        ],
-        "Miami Heat": [
-          {
-            "name": "Tim Hardaway Jr.",
-            "pos": "G",
-            "athleteId": "2528210",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2528210.png",
-            "status": "Day-To-Day",
-            "type": "Illness",
-            "detail": "",
-            "returnDate": "2026-12-31",
-            "date": "2026-12-31T18:21Z",
-            "note": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City."
-          }
-        ]
-      },
-      "rest": {
-        "Oklahoma City Thunder": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-30",
-          "gamesLast7": 3
-        },
-        "Miami Heat": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-30",
-          "gamesLast7": 3
-        }
-      },
-      "weather": null,
-      "broadcast": "NBA League Pass",
-      "odds": {
-        "provider": "DraftKings",
-        "now": {
-          "spread": -2.5,
-          "spreadOdds": {
-            "home": -106,
-            "away": -114
-          },
-          "total": 226.5,
-          "totalOdds": {
-            "over": -115,
-            "under": -106
-          },
-          "ml": {
-            "home": -130,
-            "away": 110
-          },
-          "draw": null
-        },
-        "open": {
-          "spread": -1.5,
-          "spreadOdds": {
-            "home": -115,
-            "away": -105
-          },
-          "total": 230.5,
-          "totalOdds": {
-            "over": -112,
-            "under": -108
-          },
-          "ml": {
-            "home": -126,
-            "away": 106
-          },
-          "draw": null
-        }
-      }
-    },
-    "movement": null,
-    "dk": {
-      "book": "DraftKings",
-      "open": {
-        "line": null,
-        "odds": -126,
-        "fair": 0.5345580360820495
-      },
-      "now": {
-        "line": null,
-        "odds": -130,
-        "fair": 0.5427435387673957
-      },
-      "moved": "toward",
-      "label": "DraftKings opened -126, now -130"
-    },
-    "dkHistory": [
-      {
-        "at": "2026-12-31T20:30:48.205Z",
-        "line": null,
-        "odds": -130,
-        "fair": 0.5427
-      }
-    ],
-    "mkt": {
-      "book": "Market consensus",
-      "n": 8,
-      "open": {
-        "line": null,
-        "odds": 115
-      },
-      "now": {
-        "line": null,
-        "odds": -119
-      },
-      "moved": "toward",
-      "label": "The market (8 books) opened +115, now -119"
-    },
-    "sgo": {
-      "at": "2026-12-31T21:16:06.097Z",
-      "n": 8,
-      "best": {
-        "book": "PointsBet",
-        "odds": -125
-      },
-      "fair": 0.5449,
-      "vendorFair": 0.5434,
-      "open": {
-        "line": null,
-        "odds": 115
-      },
-      "now": {
-        "line": null,
-        "odds": -119
-      }
-    },
-    "sgoHistory": [
-      {
-        "at": "2026-12-31T20:30:48.205Z",
-        "fair": 0.5466,
-        "vendorFair": 0.5455,
-        "line": null,
-        "odds": -120,
-        "best": -125,
-        "n": 8
-      },
-      {
-        "at": "2026-12-31T21:16:06.097Z",
-        "fair": 0.5449,
-        "vendorFair": 0.5434,
-        "line": null,
-        "odds": -119,
-        "best": -125,
-        "n": 8
-      }
-    ],
-    "status": "pending",
-    "started": true,
-    "result": null,
-    "units": null,
-    "score": null,
-    "loggedAt": "2026-12-31T20:30:48.205Z",
-    "valueTo": -145,
-    "bar": 0.0888,
-    "past": 0.0306,
-    "barParts": {
-      "error": 0.0888,
-      "units": 3.08,
-      "unit": "points",
-      "gp": 33,
-      "floor": 0.03
-    },
-    "now": null,
-    "standing": null,
-    "availability": {
-      "changed": false,
-      "note": null,
-      "swing": null,
-      "changes": [],
-      "checkedAt": "2026-12-31T21:16:06.097Z",
-      "posted": {
-        "read": "2026-12-31T20:30:48.205Z",
-        "report": {
-          "source": "NBA official injury report",
-          "label": "3:30 PM ET",
-          "at": "2026-12-31T20:30:00.000Z",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_30PM.pdf"
-        },
-        "players": [
-          {
-            "side": "home",
-            "name": "Chet Holmgren",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-31T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Ajay Mitchell",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-31T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Thomas Sorber",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-31T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Cason Wallace",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-31T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Jalen Williams",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-31T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Tre Donaldson",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-31T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Vladislav Goldin",
-            "status": "Out",
-            "source": "official",
-            "at": "2026-12-31T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Tim Hardaway Jr.",
-            "status": "Questionable",
-            "source": "official",
-            "at": "2026-12-31T20:30:00.000Z"
-          }
-        ]
-      }
-    },
-    "kind": "lean",
-    "lockedAt": "2026-12-31T20:34:12.108Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2026-12-31",
-    "date": "2026-12-31",
-    "book": "DraftKings",
-    "odds": 233,
-    "decimal": 3.3349,
-    "fairProb": 0.403,
-    "ev": 0.3439,
-    "status": "pending",
-    "result": null,
-    "units": null,
-    "lockedAt": "2026-12-31T20:34:12.108Z",
-    "legs": [
-      {
-        "id": "8d621fd7ab-h2h-Oklahoma-City-Thunder",
-        "kind": "lean",
-        "pick": "Oklahoma City Thunder ML",
-        "event": "Miami Heat @ Oklahoma City Thunder",
-        "sport": "NBA",
-        "price": -130,
-        "commence": "2027-01-01T01:10:00Z",
-        "started": true,
-        "result": null,
-        "void": false
-      },
-      {
-        "id": "prop-NFL-401873156-4876132-recYds-over-7.5",
-        "kind": "prop",
-        "pick": "Josh Cuevas over 7.5 receiving yards",
-        "event": "Baltimore Ravens @ Cincinnati Bengals",
-        "sport": "NFL",
-        "price": -113,
-        "commence": "2027-01-01T01:15:00.000Z",
-        "started": true,
-        "result": null,
-        "void": false,
-        "league": "NFL",
-        "sportKey": "americanfootball_nfl",
-        "home": "Cincinnati Bengals",
-        "away": "Baltimore Ravens",
-        "gameId": "401873156",
-        "player": {
-          "id": "4876132",
-          "name": "Josh Cuevas",
-          "pos": "TE",
-          "teamId": "33",
-          "teamAbbr": "BAL",
-          "oppAbbr": "CIN",
-          "home": false,
-          "headshot": null
-        },
-        "stat": "recYds",
-        "statShort": "REC YDS",
-        "side": "over",
-        "line": 7.5,
-        "modelProb": 0.5919,
-        "actual": null
-      }
-    ]
-  },
+  "trackedAt": "2027-01-01T05:58:19.049Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2026-12-31",
-    "lockAt": "2026-12-31T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2026-12-31T20:34:12.108Z",
+    "date": "2027-01-01",
+    "lockAt": "2027-01-01T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "kind": "lean",
-        "sport": "Soccer",
-        "event": "Aston Villa vs. Liverpool",
-        "pick": "Under 3.5 goals",
-        "odds": -130,
+        "sport": "NBA",
+        "event": "Miami Heat @ Oklahoma City Thunder",
+        "pick": "Oklahoma City Thunder ML",
+        "odds": -128,
         "status": "graded",
-        "result": "Loss",
-        "units": -1
+        "result": "Win",
+        "units": 0.78
       },
       "parlay": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "legs": 2,
-        "odds": 889,
+        "odds": 233,
         "status": "graded",
-        "result": "Loss",
-        "units": -1
+        "result": "Win",
+        "units": 2.33
       }
     }
   },
@@ -536,7 +50,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2027-01-01T23:10:00Z",
-      "start": "Tomorrow 6:10 PM ET",
+      "start": "Today 6:10 PM ET",
       "market": "Moneyline",
       "pick": "Pittsburgh Penguins ML",
       "odds": 180,
@@ -896,7 +410,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2026-12-31T19:10:00Z",
-      "start": "Today 2:10 PM ET",
+      "start": "Yesterday 2:10 PM ET",
       "market": "Moneyline",
       "pick": "Montréal Canadiens ML",
       "odds": 115,
@@ -1383,7 +897,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2027-01-01T01:10:00Z",
-      "start": "Today 8:10 PM ET",
+      "start": "Yesterday 8:10 PM ET",
       "market": "Moneyline",
       "pick": "Oklahoma City Thunder ML",
       "odds": -128,
@@ -1702,11 +1216,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.78,
+      "score": {
+        "home": 114,
+        "away": 109
+      },
       "loggedAt": "2026-12-31T20:30:48.205Z",
       "valueTo": -145,
       "bar": 0.0888,
@@ -1809,7 +1326,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2027-01-01T01:16:00Z",
-      "start": "Today 8:16 PM ET",
+      "start": "Yesterday 8:16 PM ET",
       "market": "Moneyline",
       "pick": "Baltimore Ravens ML",
       "odds": 490,
@@ -2323,11 +1840,14 @@ window.PICKS_DATA = {
           "n": 8
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 37,
+        "away": 30
+      },
       "loggedAt": "2026-12-30T20:31:07.810Z",
       "valueTo": 467,
       "bar": 0.0782,
@@ -2364,7 +1884,7 @@ window.PICKS_DATA = {
         "point": 5.5
       },
       "commence": "2027-01-01T02:10:00Z",
-      "start": "Today 9:10 PM ET",
+      "start": "Yesterday 9:10 PM ET",
       "market": "Total",
       "pick": "Over 5.5",
       "odds": -108,
@@ -2780,11 +2300,14 @@ window.PICKS_DATA = {
           "n": 4
         }
       ],
-      "status": "pending",
+      "status": "graded",
       "started": true,
-      "result": null,
-      "units": null,
-      "score": null,
+      "result": "Win",
+      "units": 0.93,
+      "score": {
+        "home": 4,
+        "away": 5
+      },
       "loggedAt": "2026-12-30T20:31:07.810Z",
       "valueTo": -113,
       "bar": 0.03,

@@ -3152,7 +3152,13 @@
     "marginSd": 3.54
    },
    "locked": true,
-   "result": null,
+   "result": {
+    "home": 37,
+    "away": 30,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2027-01-01T05:58:21.891Z"
+   },
    "lockedAt": "2027-01-01T01:15Z"
   },
   "401873157": {

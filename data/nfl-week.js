@@ -4,7 +4,7 @@ window.NFL_WEEK_DATA = {
  "source": "ESPN public scoreboard, schedules and injury report; nflverse; National Weather Service",
  "attribution": "NFL schedules, results, EPA and starting quarterbacks from nflverse (github.com/nflverse/nflverse-data), CC BY 4.0. Weather: National Weather Service. Scores, schedules and injuries: ESPN.",
  "generatedAt": "2026-12-31T20:31:35.816Z",
- "checkedAt": "2027-01-01T02:33:03.942Z",
+ "checkedAt": "2027-01-01T05:58:21.891Z",
  "season": 2026,
  "week": {
   "type": 2,
@@ -53,20 +53,20 @@ window.NFL_WEEK_DATA = {
   },
   "week": {
    "label": "Week 17",
-   "w": 0,
+   "w": 1,
    "l": 0,
    "p": 0,
-   "pending": 16,
-   "pct": null,
-   "avgProb": null
+   "pending": 15,
+   "pct": 1,
+   "avgProb": 0.7453
   },
   "season": {
-   "w": 70,
+   "w": 71,
    "l": 33,
    "p": 1,
-   "pending": 16,
-   "pct": 0.6796,
-   "avgProb": 0.6457
+   "pending": 15,
+   "pct": 0.6827,
+   "avgProb": 0.6466
   }
  },
  "games": [
@@ -75,12 +75,12 @@ window.NFL_WEEK_DATA = {
    "week": 17,
    "kickoff": "2027-01-01T01:15Z",
    "timeValid": true,
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "1:48 - 2nd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final/OT",
    "score": {
-    "home": 10,
-    "away": 17
+    "home": 37,
+    "away": 30
    },
    "home": {
     "id": "4",
@@ -256,10 +256,16 @@ window.NFL_WEEK_DATA = {
     "marketKey": "h2h",
     "odds": 490,
     "book": "FanDuel",
-    "status": "pending",
-    "result": null
+    "status": "graded",
+    "result": "Loss"
    },
-   "result": null
+   "result": {
+    "home": 37,
+    "away": 30,
+    "winner": "home",
+    "call": "Win",
+    "gradedAt": "2027-01-01T05:58:21.891Z"
+   }
   },
   {
    "id": "401873160",

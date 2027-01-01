@@ -13,23 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:f20ffee436-totals-Over@edgeline
-DTSTAMP:20261202T130011Z
-DTSTART:20261202T025000Z
-DTEND:20261202T055000Z
-SUMMARY:Over 5.5 -118 at FanDuel · Won +0.85u
-DESCRIPTION:NHL · Dallas Stars @ Seattle Kraken · Tue Dec 1\, 9:50 PM ET\
- nTotal: Over 5.5 at -118 (FanDuel). Won +0.85u.\nFinal: 4-2\nClosing line 
- value: +0.1 pts (closed -130\, DraftKings close (ESPN)).\nRecord and every
-  graded lean: https://ajur21.github.io/edgeline-ai/performance.html
-LOCATION:Climate Pledge Arena\, Seattle
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261202T130011Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:4bd9a6fe4a-h2h-Hull-City@edgeline
 DTSTAMP:20261203T140729Z
 DTSTART:20261202T193000Z
@@ -2588,134 +2571,55 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2026-12-31@edgeline
-DTSTAMP:20270101T023301Z
-DTSTART:20270101T011000Z
-DTEND:20270101T041500Z
-SUMMARY:Parlay lean of the day: 2 legs +233 at DraftKings
-DESCRIPTION:All legs priced at DraftKings. Fair 40.3%\, implied 30.0%\, EV 
- +34.4% per unit.\n- NBA: Oklahoma City Thunder ML -130 · Miami Heat @ Okl
- ahoma City Thunder\n- NFL: Josh Cuevas over 7.5 receiving yards -113 · Ba
- ltimore Ravens @ Cincinnati Bengals\n\nEvery parlay: https://ajur21.github
- .io/edgeline-ai/picks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20270101T023301Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +233 at DraftKings
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:8d621fd7ab-h2h-Oklahoma-City-Thunder@edgeline
-DTSTAMP:20261231T211606Z
+DTSTAMP:20270101T055819Z
 DTSTART:20270101T011000Z
 DTEND:20270101T041000Z
-SUMMARY:Oklahoma City Thunder ML -128 at BetOnline.ag · in play
+SUMMARY:Oklahoma City Thunder ML -128 at BetOnline.ag · Won +0.78u
 DESCRIPTION:NBA · Miami Heat @ Oklahoma City Thunder · Thu Dec 31\, 8:10 
- PM ET\nMoneyline: Oklahoma City Thunder ML at -128 (BetOnline.ag). Our pro
- bability 68.1% from game data\, the price implies 56.1%\, edge +11.9 pts\,
-  EV +21.3% per unit. Confidence: Medium.\nOur probability is 68.1%\, from 
- the game data: this season's results and margins\, recent form\, rest\, th
- e injury report and home edge (projected margin +6 for the home side). Bet
- Online.ag offers -128\, which implies only 56.1%. Its bar is 8.9 points: t
- he model's own margin of error on this side\, with 33 games behind the thi
- nner team (±3.08 points on the margin). It clears it by 3.1. Not graded a
- gainst other books' prices\; for reference the market makes it 55.0%.\nWha
- t supports it:\n- Oklahoma City Thunder rate +4.4 a game over 33 (19-14)\,
-  Miami Heat -1.5 over 33 (20-13)\; last season +11.1 and +2.3 a game.\n- O
- klahoma City Thunder trending: last five +7.2 vs +3.3 on the season.\n- Mi
- ami Heat trending: last five -19 vs -0.5 on the season.\n- Home edge +1.9 
- for Oklahoma City Thunder.\n- Miami Heat have Tim Hardaway Jr. (G) questio
- nable per the 3:30 PM ET official report.\n- Projected margin +6 for Oklah
- oma City Thunder.\n- A better price is available now: -125 at PointsBet.\n
- What could go wrong:\n- Oklahoma City Thunder without Ajay Mitchell (G) (-
- 1.9)\, out per the 3:30 PM ET official report.\nVerdict: The game data lin
- es up behind this side at this price.\nPrices: PointsBet -125\, BetOnline.
- ag -128\, DraftKings -130\, theScore Bet -130\, Bovada -130 and 6 more.\nF
- ull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#8d621fd7ab-
- h2h-Oklahoma-City-Thunder
+ PM ET\nMoneyline: Oklahoma City Thunder ML at -128 (BetOnline.ag). Won +0.
+ 78u.\nFinal: 109-114\nClosing line value: 0.0 pts (closed -141\, DraftKing
+ s close (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/e
+ dgeline-ai/performance.html
 LOCATION:Paycom Center\, Oklahoma City
-URL:https://ajur21.github.io/edgeline-ai/picks.html#8d621fd7ab-h2h-Oklahoma
- -City-Thunder
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NBA
-LAST-MODIFIED:20261231T211606Z
+LAST-MODIFIED:20270101T055819Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be268ce293-h2h-Baltimore-Ravens@edgeline
-DTSTAMP:20261231T211606Z
+DTSTAMP:20270101T055819Z
 DTSTART:20270101T011600Z
 DTEND:20270101T041600Z
-SUMMARY:Baltimore Ravens ML +490 at FanDuel · in play
+SUMMARY:Baltimore Ravens ML +490 at FanDuel · Lost -1.00u
 DESCRIPTION:NFL · Baltimore Ravens @ Cincinnati Bengals · Thu Dec 31\, 8:
- 16 PM ET\nMoneyline: Baltimore Ravens ML at +490 (FanDuel). Our probabilit
- y 25.5% from game data\, the price implies 16.9%\, edge +8.5 pts\, EV +50.
- 3% per unit. Confidence: Lean.\nOur probability is 25.5%\, from the game d
- ata: this season's results and margins\, recent form\, rest\, the injury r
- eport and home edge (projected margin +9.5 for the home side). FanDuel off
- ers +490\, which implies only 16.9%. Its bar is 7.8 points: the model's ow
- n margin of error on this side\, with 15 games behind the thinner team (±
- 3.54 points on the margin). It clears it by 0.7. Not graded against other 
- books' prices\; for reference the market makes it 19.1%.\nWhat supports it
- :\n- Cincinnati Bengals without Dalton Risner (G)\, Shemar Stewart (DE)\, 
- Cedric Johnson (DE) and 3 more (-2.3).\n- A better price is now available:
-  +500 at FanDuel.\n- A better price is available now: +500 at FanDuel.\nWh
- at could go wrong:\n- Cincinnati Bengals rate +1.8 and Baltimore Ravens -1
- .3 points a game against their schedules (this season's results\, last sea
- son carried over)\; EPA a play +0.06 and -0.01 net of defence (nflverse).\
- n- Joe Burrow starts for Cincinnati Bengals: +0.1 EPA a dropback against +
- 0.07 behind their numbers (+1.1 points).\n- Jacoby Brissett starts for Bal
- timore Ravens: -0.04 EPA a dropback against +0.01 behind their numbers (-1
- .6 points).\n- Home edge +2.1 for Cincinnati Bengals.\n- Baltimore Ravens 
- without Chidobe Awuzie (CB)\, Kyle Hamilton (S)\, Marlon Humphrey (CB) and
-  4 more (+3.1).\n- Projected margin -9.5 for Baltimore Ravens.\n- Weather 
- at kickoff: Overcast\, 30°F\, wind 5 mph\, 0% rain. Rough conditions add 
- variance.\nVerdict: More working against this one than for it\; size down.
- \nPrices: FanDuel +500\, BetMGM +450\, Caesars +450\, PointsBet +450\, Uni
- bet +450 and 6 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai
- /picks.html#be268ce293-h2h-Baltimore-Ravens
+ 16 PM ET\nMoneyline: Baltimore Ravens ML at +490 (FanDuel). Lost -1.00u.\n
+ Final: 30-37\nClosing line value: -0.5 pts (closed +486\, DraftKings close
+  (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline
+ -ai/performance.html
 LOCATION:Paycor Stadium\, Cincinnati
-URL:https://ajur21.github.io/edgeline-ai/picks.html#be268ce293-h2h-Baltimor
- e-Ravens
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NFL
-LAST-MODIFIED:20261231T211606Z
+LAST-MODIFIED:20270101T055819Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a2c4b2d6dc-totals-Over@edgeline
-DTSTAMP:20261231T211606Z
+DTSTAMP:20270101T055819Z
 DTSTART:20270101T021000Z
 DTEND:20270101T051000Z
-SUMMARY:Over 5.5 -108 at FanDuel · in play
+SUMMARY:Over 5.5 -108 at FanDuel · Won +0.93u
 DESCRIPTION:NHL · New York Rangers @ Dallas Stars · Thu Dec 31\, 9:10 PM 
- ET\nTotal: Over 5.5 at -108 (FanDuel). Our probability 56.3% from game dat
- a\, the price implies 51.9%\, edge +4.3 pts\, EV +8.3% per unit. Confidenc
- e: Lean.\nOur probability at 5.5 is 56.3%\, from the game data: this seaso
- n's results and margins\, recent form\, rest\, the injury report and home 
- edge (projected total 6.2). FanDuel offers -108\, which implies only 51.9%
- . Its bar is 3.0 points (the floor: the model's own margin of error here i
- s smaller). It clears it by 1.3. Not graded against other books' prices\; 
- for reference the market makes it 51.9%.\nWhat supports it:\n- Combined sc
- oring 5.8 a game in Dallas Stars's games\, 6 in New York Rangers's (league
-  average 6.4).\n- Projected total 6.2 against 5.5.\nWhat could go wrong:\n
- - At current prices our edge is -1.5 points\, under its bar of 3.0 points\
- ; the pick stays posted and is graded at the price it was posted at.\n- Sc
- orers out: Jason Robertson (LW)\, lower body\; Mikko Rantanen (RW)\, finge
- r\; Radek Faksa (C)\, lower body and 6 more. Fewer healthy scorers leans u
- nder.\nVerdict: The game data lines up behind this side at this price.\nPr
- ices: BetOnline.ag -115\, theScore Bet -115\, BetRivers -120\, BetMGM -120
- \, Caesars -120 and 5 more.\nFull breakdown: https://ajur21.github.io/edge
- line-ai/picks.html#a2c4b2d6dc-totals-Over
+ ET\nTotal: Over 5.5 at -108 (FanDuel). Won +0.93u.\nFinal: 5-4\nThe line m
+ oved toward the lean before close.\nRecord and every graded lean: https://
+ ajur21.github.io/edgeline-ai/performance.html
 LOCATION:American Airlines Center\, Dallas
-URL:https://ajur21.github.io/edgeline-ai/picks.html#a2c4b2d6dc-totals-Over
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20261231T211606Z
+LAST-MODIFIED:20270101T055819Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
