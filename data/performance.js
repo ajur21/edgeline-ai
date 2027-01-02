@@ -2,153 +2,149 @@
 window.PERF_DATA = {
   "sample": false,
   "source": "The Odds API",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "windowDays": 30,
   "record": {
-    "wins": 68,
-    "losses": 69,
+    "wins": 67,
+    "losses": 65,
     "pushes": 3
   },
-  "units": 5.46,
-  "roi": 3.9,
-  "avgEdge": 8.7,
-  "graded": 140,
+  "units": 8.11,
+  "roi": 6,
+  "avgEdge": 8.6,
+  "graded": 135,
   "daily": [
     {
-      "date": "2026-12-02",
-      "units": -2.31
-    },
-    {
       "date": "2026-12-03",
-      "units": -2.52
+      "units": -0.21
     },
     {
       "date": "2026-12-04",
-      "units": -3.48
+      "units": -1.17
     },
     {
       "date": "2026-12-05",
-      "units": 3.71
+      "units": 6.02
     },
     {
       "date": "2026-12-06",
-      "units": 6.34
+      "units": 8.65
     },
     {
       "date": "2026-12-07",
-      "units": 6.7
+      "units": 9.01
     },
     {
       "date": "2026-12-08",
-      "units": 7.53
+      "units": 9.84
     },
     {
       "date": "2026-12-09",
-      "units": 8.6
+      "units": 10.91
     },
     {
       "date": "2026-12-10",
-      "units": 9.88
+      "units": 12.19
     },
     {
       "date": "2026-12-11",
-      "units": 8.88
+      "units": 11.19
     },
     {
       "date": "2026-12-12",
-      "units": 7.58
+      "units": 9.89
     },
     {
       "date": "2026-12-13",
-      "units": 3.34
+      "units": 5.65
     },
     {
       "date": "2026-12-14",
-      "units": 5.31
+      "units": 7.62
     },
     {
       "date": "2026-12-15",
-      "units": 4.46
+      "units": 6.77
     },
     {
       "date": "2026-12-16",
-      "units": 4.1
+      "units": 6.41
     },
     {
       "date": "2026-12-17",
-      "units": 2.83
+      "units": 5.14
     },
     {
       "date": "2026-12-18",
-      "units": 5.35
+      "units": 7.66
     },
     {
       "date": "2026-12-19",
-      "units": 7.85
+      "units": 10.16
     },
     {
       "date": "2026-12-20",
-      "units": 10.43
+      "units": 12.74
     },
     {
       "date": "2026-12-21",
-      "units": 11.44
+      "units": 13.75
     },
     {
       "date": "2026-12-22",
-      "units": 13.87
+      "units": 16.18
     },
     {
       "date": "2026-12-23",
-      "units": 14.62
+      "units": 16.93
     },
     {
       "date": "2026-12-24",
-      "units": 13.62
+      "units": 15.93
     },
     {
       "date": "2026-12-25",
-      "units": 12.62
+      "units": 14.93
     },
     {
       "date": "2026-12-26",
-      "units": 11.77
+      "units": 14.08
     },
     {
       "date": "2026-12-27",
-      "units": 10.11
+      "units": 12.42
     },
     {
       "date": "2026-12-28",
-      "units": 9.5
+      "units": 11.81
     },
     {
       "date": "2026-12-29",
-      "units": 8.6
+      "units": 10.91
     },
     {
       "date": "2026-12-30",
-      "units": 4.6
+      "units": 6.91
     },
     {
       "date": "2026-12-31",
-      "units": 6.46
+      "units": 8.77
     },
     {
       "date": "2027-01-01",
-      "units": 5.46
+      "units": 8.11
     }
   ],
   "bySport": [
     {
-      "sport": "Soccer",
-      "units": 0.36,
-      "record": "10-18"
+      "sport": "NHL",
+      "units": 8.39,
+      "record": "43-36"
     },
     {
-      "sport": "NHL",
-      "units": 7.39,
-      "record": "43-37"
+      "sport": "Soccer",
+      "units": 1.67,
+      "record": "8-15"
     },
     {
       "sport": "NFL",
@@ -157,11 +153,26 @@ window.PERF_DATA = {
     },
     {
       "sport": "NBA",
-      "units": 2.77,
-      "record": "12-5"
+      "units": 3.11,
+      "record": "13-5"
     }
   ],
   "recent": [
+    {
+      "date": "2027-01-01",
+      "sport": "NBA",
+      "event": "Boston Celtics @ Utah Jazz",
+      "pick": "Boston Celtics ML",
+      "odds": -295,
+      "result": "Win",
+      "units": 0.34,
+      "clv": 0.0088,
+      "closeOdds": -369,
+      "closeLine": null,
+      "closeSource": "DraftKings close (ESPN)",
+      "lineMove": null,
+      "basis": "game"
+    },
     {
       "date": "2027-01-01",
       "sport": "NHL",
@@ -323,21 +334,6 @@ window.PERF_DATA = {
       "clv": -0.011,
       "closeOdds": -142,
       "closeLine": 1.5,
-      "closeSource": "DraftKings close (ESPN)",
-      "lineMove": null,
-      "basis": "game"
-    },
-    {
-      "date": "2026-12-29",
-      "sport": "NBA",
-      "event": "Milwaukee Bucks @ Oklahoma City Thunder",
-      "pick": "Oklahoma City Thunder ML",
-      "odds": -590,
-      "result": "Win",
-      "units": 0.17,
-      "clv": -0.0327,
-      "closeOdds": -593,
-      "closeLine": null,
       "closeSource": "DraftKings close (ESPN)",
       "lineMove": null,
       "basis": "game"
@@ -731,8 +727,8 @@ window.PERF_DATA = {
     },
     {
       "date": "2027-01-01",
-      "units": -1,
-      "wins": 0,
+      "units": -0.66,
+      "wins": 1,
       "losses": 1,
       "pushes": 0
     }
@@ -741,10 +737,20 @@ window.PERF_DATA = {
     "wins": 18,
     "losses": 11,
     "pushes": 0,
-    "units": 0.14,
+    "units": -0.43,
     "n": 29,
     "props": 7,
     "recent": [
+      {
+        "date": "2027-01-01",
+        "kind": "lean",
+        "sport": "NBA",
+        "event": "Boston Celtics @ Utah Jazz",
+        "pick": "Boston Celtics ML",
+        "odds": -295,
+        "result": "Win",
+        "units": 0.34
+      },
       {
         "date": "2026-12-31",
         "kind": "lean",
@@ -834,16 +840,6 @@ window.PERF_DATA = {
         "odds": -134,
         "result": "Win",
         "units": 0.75
-      },
-      {
-        "date": "2026-12-22",
-        "kind": "lean",
-        "sport": "NHL",
-        "event": "San Jose Sharks @ Seattle Kraken",
-        "pick": "Seattle Kraken ML",
-        "odds": 107,
-        "result": "Loss",
-        "units": -1
       }
     ]
   },
@@ -851,29 +847,29 @@ window.PERF_DATA = {
     "wins": 8,
     "losses": 18,
     "pushes": 0,
-    "units": 0.64,
+    "units": -0.05,
     "n": 26
   },
   "clv": {
-    "n": 122,
-    "avg": -0.96,
-    "beat": 39,
-    "beatPct": 32,
-    "graded": 140,
+    "n": 119,
+    "avg": -0.89,
+    "beat": 38,
+    "beatPct": 31.9,
+    "graded": 135,
     "lineToward": 5,
-    "lineAway": 13,
-    "espnCloses": 140,
+    "lineAway": 11,
+    "espnCloses": 135,
     "sgoCloses": 0
   },
   "byBasis": {
     "game": {
-      "wins": 68,
-      "losses": 69,
+      "wins": 67,
+      "losses": 65,
       "pushes": 3,
-      "units": 5.46,
-      "n": 140,
-      "roi": 3.9,
-      "pending": 9,
+      "units": 8.11,
+      "n": 135,
+      "roi": 6,
+      "pending": 8,
       "since": "2026-11-05"
     },
     "price": {

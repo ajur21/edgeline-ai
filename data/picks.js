@@ -3,592 +3,35 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2027-01-01T20:30:43.713Z",
-  "trackedAt": "2027-01-02T02:31:33.126Z",
-  "playOfDay": {
-    "id": "1ab2241c43-h2h-Boston-Celtics",
-    "sport": "NBA",
-    "league": "NBA",
-    "sportKey": "basketball_nba",
-    "event": "Boston Celtics @ Utah Jazz",
-    "home": "Utah Jazz",
-    "away": "Boston Celtics",
-    "marketKey": "h2h",
-    "outcome": {
-      "name": "Boston Celtics",
-      "point": null
-    },
-    "commence": "2027-01-02T02:40:00Z",
-    "start": "Today 9:40 PM ET",
-    "market": "Moneyline",
-    "pick": "Boston Celtics ML",
-    "odds": -295,
-    "book": "BetOnline.ag",
-    "prices": {
-      "FanDuel": -390,
-      "BetRivers": -315,
-      "DraftKings": -369,
-      "BetMGM": -350,
-      "BetOnline.ag": -295,
-      "theScore Bet": -300,
-      "Bovada": -340,
-      "Unibet": -385,
-      "Caesars": -350,
-      "ESPN BET": -400,
-      "PointsBet": -345
-    },
-    "pricesAt": "2027-01-02T02:31:33.126Z",
-    "books": 8,
-    "anchor": "Pinnacle",
-    "modelProb": 0.8748,
-    "ev": 0.1713,
-    "confidence": "High",
-    "basis": "game",
-    "model": {
-      "margin": -14,
-      "total": 223.4,
-      "sd": 14.3,
-      "sdTotal": 19,
-      "gp": 34,
-      "gpHome": 34,
-      "gpAway": 34,
-      "thin": false,
-      "parts": {
-        "ratingHome": -4.9,
-        "ratingAway": 9.6,
-        "lastHome": -8.4,
-        "lastAway": 7.7,
-        "homeEdge": 1.9,
-        "rest": 0,
-        "injuriesHome": -4.9,
-        "injuriesAway": 3.5,
-        "scoringOut": 0,
-        "pace": 223.4
-      },
-      "reasons": {
-        "for": [
-          "Utah Jazz rate -4.9 a game over 34 (9-25), Boston Celtics +9.6 over 34 (26-8); last season -8.4 and +7.7 a game",
-          "Boston Celtics trending: last five +16.2 vs +10.5 on the season",
-          "Utah Jazz without Ace Bailey (G), Josh Green (G), Jaxson Hayes (C) and 2 more (-4.9), out per the 3:30 PM ET official report",
-          "Projected margin +14 for Boston Celtics"
-        ],
-        "against": [
-          "Utah Jazz trending: last five +1.2 vs -5.5 on the season",
-          "Home edge +1.9 for Utah Jazz",
-          "Utah Jazz have Chucky Hepburn (G) available per the 3:30 PM ET official report (ESPN still lists him day-to-day)",
-          "Boston Celtics without Mitchell Robinson (C), Jayson Tatum (F) (+3.5), out per the 3:30 PM ET official report"
-        ]
-      }
-    },
-    "marketFair": 0.7256,
-    "marketEdge": -0.0213,
-    "rationale": "Our probability is 87.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -14 for the home side). BetOnline.ag offers -295, which implies only 74.7%. Its bar is 5.0 points: the model's own margin of error on this side, with 34 games behind the thinner team (±3.05 points on the margin). It clears it by 7.8. Not graded against other books' prices; for reference the market makes it 72.6%.",
-    "factors": [
-      "Best price -295 at BetOnline.ag",
-      "Probability 87.5% from game data, not other books",
-      "Edge 12.8 points over the price, 7.8 past its bar of 5.0",
-      "Market reference 72.6%"
-    ],
-    "breakdown": {
-      "tier": "High",
-      "tierWhy": "Our probability for this side is 87.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 74.7%, so the edge is 12.8 points. Its bar is 5.0 points: the model's own margin of error on this side, with 34 games behind the thinner team (±3.05 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 7.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-      "price": "Our probability is 87.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -14 for the home side). BetOnline.ag offers -295, which implies only 74.7%. Its bar is 5.0 points: the model's own margin of error on this side, with 34 games behind the thinner team (±3.05 points on the margin). It clears it by 7.8. Not graded against other books' prices; for reference the market makes it 72.6%.",
-      "support": [
-        "Utah Jazz rate -4.9 a game over 34 (9-25), Boston Celtics +9.6 over 34 (26-8); last season -8.4 and +7.7 a game.",
-        "Boston Celtics trending: last five +16.2 vs +10.5 on the season.",
-        "Utah Jazz without Ace Bailey (G), Josh Green (G), Jaxson Hayes (C) and 2 more (-4.9), out per the 3:30 PM ET official report.",
-        "Projected margin +14 for Boston Celtics."
-      ],
-      "risks": [
-        "Utah Jazz trending: last five +1.2 vs -5.5 on the season.",
-        "Home edge +1.9 for Utah Jazz.",
-        "Utah Jazz have Chucky Hepburn (G) available per the 3:30 PM ET official report (ESPN still lists him day-to-day).",
-        "Boston Celtics without Mitchell Robinson (C), Jayson Tatum (F) (+3.5), out per the 3:30 PM ET official report."
-      ],
-      "notes": [
-        "Where the market sits: Pinnacle's de-vigged price makes this side 72.6% (-2.1 points against the best price). For reference only.",
-        "Market: DraftKings opened -290, now -336, moving toward this side since the open.",
-        "Market: The market (8 books) opened -177, now -305, the consensus moving toward this side since the open.",
-        "Indoor venue; weather is not a factor.",
-        "Records: Boston Celtics 25-8 · Utah Jazz 9-25 · Delta Center, Salt Lake City."
-      ],
-      "verdict": "The game data lines up behind this side at this price."
-    },
-    "context": {
-      "espnEventId": "401910240",
-      "venue": "Delta Center, Salt Lake City",
-      "indoor": true,
-      "records": {
-        "Utah Jazz": {
-          "overall": "9-25",
-          "home": "3-14",
-          "away": "6-11"
-        },
-        "Boston Celtics": {
-          "overall": "25-8",
-          "home": "14-2",
-          "away": "11-6"
-        }
-      },
-      "probables": {},
-      "injuries": {
-        "Utah Jazz": [
-          {
-            "name": "Josh Green",
-            "pos": "G",
-            "athleteId": "4432811",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png",
-            "status": "Out",
-            "type": "Ankle",
-            "detail": "Sprain",
-            "returnDate": "2027-01-04",
-            "date": "2027-01-01T00:13Z",
-            "note": "Green (ankle) has been ruled out for Friday's game against the Celtics."
-          },
-          {
-            "name": "Ace Bailey",
-            "pos": "G",
-            "athleteId": "4873138",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
-            "status": "Out",
-            "type": "Hip",
-            "detail": "Soreness",
-            "returnDate": "2027-01-02",
-            "date": "2027-01-01T00:09Z",
-            "note": "Bailey (hip) won't play in Friday's game against the Celtics."
-          },
-          {
-            "name": "Jaxson Hayes",
-            "pos": "C",
-            "athleteId": "4397077",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png",
-            "status": "Out",
-            "type": "Knee",
-            "detail": "Tendinitis",
-            "returnDate": "2027-01-02",
-            "date": "2027-01-01T00:06Z",
-            "note": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
-          },
-          {
-            "name": "Jusuf Nurkic",
-            "pos": "C",
-            "athleteId": "3102530",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png",
-            "status": "Out",
-            "type": "Foot",
-            "detail": "",
-            "returnDate": "2027-01-02",
-            "date": "2027-01-01T00:02Z",
-            "note": "Nurkic (foot) has been ruled out for Friday's game against the Celtics."
-          },
-          {
-            "name": "Chucky Hepburn",
-            "pos": "G",
-            "athleteId": "4590360",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4590360.png",
-            "status": "Day-To-Day",
-            "type": "Undisclosed",
-            "detail": "",
-            "returnDate": "2027-01-02",
-            "date": "2026-12-31T16:39Z",
-            "note": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun."
-          },
-          {
-            "name": "Harrison Ingram",
-            "pos": "F",
-            "athleteId": "4433618",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433618.png",
-            "status": "Day-To-Day",
-            "type": "Undisclosed",
-            "detail": "",
-            "returnDate": "2027-01-02",
-            "date": "2026-12-31T16:25Z",
-            "note": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports."
-          },
-          {
-            "name": "Darryn Peterson",
-            "pos": "G",
-            "athleteId": "5041955",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041955.png",
-            "status": "Out",
-            "type": "Groin",
-            "detail": "Strain",
-            "returnDate": "2027-01-04",
-            "date": "2026-12-26T20:06Z",
-            "note": "Peterson (adductor) will be re-evaluated in one week."
-          }
-        ],
-        "Boston Celtics": [
-          {
-            "name": "Devin Carter",
-            "pos": "G",
-            "athleteId": "4433188",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433188.png",
-            "status": "Out",
-            "type": "Wrist",
-            "detail": "Sprain",
-            "returnDate": "2027-01-02",
-            "date": "2027-01-01T19:15Z",
-            "note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports."
-          },
-          {
-            "name": "Mitchell Robinson",
-            "pos": "C",
-            "athleteId": "4351852",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4351852.png",
-            "status": "Out",
-            "type": "Rest",
-            "detail": "",
-            "returnDate": "2027-01-02",
-            "date": "2027-01-01T19:13Z",
-            "note": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
-          },
-          {
-            "name": "Jayson Tatum",
-            "pos": "F",
-            "athleteId": "4065648",
-            "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
-            "status": "Out",
-            "type": "Rest",
-            "detail": "",
-            "returnDate": "2027-01-02",
-            "date": "2027-01-01T19:11Z",
-            "note": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
-          }
-        ]
-      },
-      "rest": {
-        "Utah Jazz": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-31",
-          "gamesLast7": 3
-        },
-        "Boston Celtics": {
-          "restDays": 2,
-          "b2b": false,
-          "lastGame": "2026-12-31",
-          "gamesLast7": 2
-        }
-      },
-      "weather": null,
-      "broadcast": "NBA League Pass",
-      "odds": {
-        "provider": "DraftKings",
-        "now": {
-          "spread": 8.5,
-          "spreadOdds": {
-            "home": -109,
-            "away": -111
-          },
-          "total": 224.5,
-          "totalOdds": {
-            "over": -113,
-            "under": -107
-          },
-          "ml": {
-            "home": 270,
-            "away": -336
-          },
-          "draw": null
-        },
-        "open": {
-          "spread": 7.5,
-          "spreadOdds": {
-            "home": -110,
-            "away": -110
-          },
-          "total": 223.5,
-          "totalOdds": {
-            "over": -110,
-            "under": -110
-          },
-          "ml": {
-            "home": 236,
-            "away": -290
-          },
-          "draw": null
-        }
-      }
-    },
-    "movement": null,
-    "dk": {
-      "book": "DraftKings",
-      "open": {
-        "line": null,
-        "odds": -290,
-        "fair": 0.714160070360598
-      },
-      "now": {
-        "line": null,
-        "odds": -336,
-        "fair": 0.7403525488327775
-      },
-      "moved": "toward",
-      "label": "DraftKings opened -290, now -336"
-    },
-    "dkHistory": [
-      {
-        "at": "2027-01-01T20:30:43.713Z",
-        "line": null,
-        "odds": -298,
-        "fair": 0.7192
-      },
-      {
-        "at": "2027-01-02T02:31:33.126Z",
-        "line": null,
-        "odds": -336,
-        "fair": 0.7404
-      }
-    ],
-    "mkt": {
-      "book": "Market consensus",
-      "n": 8,
-      "open": {
-        "line": null,
-        "odds": -177
-      },
-      "now": {
-        "line": null,
-        "odds": -305
-      },
-      "moved": "toward",
-      "label": "The market (8 books) opened -177, now -305"
-    },
-    "sgo": {
-      "at": "2027-01-02T02:31:33.126Z",
-      "n": 8,
-      "best": {
-        "book": "Bovada",
-        "odds": -340
-      },
-      "fair": 0.7524,
-      "vendorFair": 0.7531,
-      "open": {
-        "line": null,
-        "odds": -177
-      },
-      "now": {
-        "line": null,
-        "odds": -305
-      }
-    },
-    "sgoHistory": [
-      {
-        "at": "2027-01-01T20:30:43.713Z",
-        "fair": 0.719,
-        "vendorFair": 0.7183,
-        "line": null,
-        "odds": -255,
-        "best": -275,
-        "n": 8
-      },
-      {
-        "at": "2027-01-01T21:38:43.345Z",
-        "fair": 0.7295,
-        "vendorFair": 0.7275,
-        "line": null,
-        "odds": -267,
-        "best": -300,
-        "n": 8
-      },
-      {
-        "at": "2027-01-02T02:31:33.126Z",
-        "fair": 0.7524,
-        "vendorFair": 0.7531,
-        "line": null,
-        "odds": -305,
-        "best": -340,
-        "n": 8
-      }
-    ],
-    "status": "pending",
-    "started": false,
-    "result": null,
-    "units": null,
-    "score": null,
-    "loggedAt": "2027-01-01T20:30:43.713Z",
-    "valueTo": -472,
-    "bar": 0.0495,
-    "past": 0.0785,
-    "barParts": {
-      "error": 0.0495,
-      "units": 3.05,
-      "unit": "points",
-      "gp": 34,
-      "floor": 0.03
-    },
-    "now": null,
-    "standing": null,
-    "availability": {
-      "changed": false,
-      "note": null,
-      "swing": null,
-      "changes": [],
-      "checkedAt": "2027-01-02T02:31:33.126Z",
-      "posted": {
-        "read": "2027-01-01T20:30:43.713Z",
-        "report": {
-          "source": "NBA official injury report",
-          "label": "3:30 PM ET",
-          "at": "2027-01-01T20:30:00.000Z",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30PM.pdf"
-        },
-        "players": [
-          {
-            "side": "home",
-            "name": "Ace Bailey",
-            "status": "Out",
-            "source": "official",
-            "at": "2027-01-01T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Josh Green",
-            "status": "Out",
-            "source": "official",
-            "at": "2027-01-01T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Jaxson Hayes",
-            "status": "Out",
-            "source": "official",
-            "at": "2027-01-01T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Harrison Ingram",
-            "status": "Questionable",
-            "source": "official",
-            "at": "2027-01-01T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Jusuf Nurkic",
-            "status": "Out",
-            "source": "official",
-            "at": "2027-01-01T20:30:00.000Z"
-          },
-          {
-            "side": "home",
-            "name": "Darryn Peterson",
-            "status": "Out",
-            "source": "official",
-            "at": "2027-01-01T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Devin Carter",
-            "status": "Out",
-            "source": "official",
-            "at": "2027-01-01T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Mitchell Robinson",
-            "status": "Out",
-            "source": "official",
-            "at": "2027-01-01T20:30:00.000Z"
-          },
-          {
-            "side": "away",
-            "name": "Jayson Tatum",
-            "status": "Out",
-            "source": "official",
-            "at": "2027-01-01T20:30:00.000Z"
-          }
-        ]
-      }
-    },
-    "kind": "lean",
-    "lockedAt": "2027-01-01T20:34:39.712Z"
-  },
-  "parlayOfDay": {
-    "id": "parlay-2027-01-01",
-    "date": "2027-01-01",
-    "book": "Caesars",
-    "odds": 156,
-    "decimal": 2.5598,
-    "fairProb": 0.509,
-    "ev": 0.3031,
-    "status": "pending",
-    "result": null,
-    "units": null,
-    "lockedAt": "2027-01-01T20:34:39.712Z",
-    "legs": [
-      {
-        "id": "1ab2241c43-h2h-Boston-Celtics",
-        "kind": "lean",
-        "pick": "Boston Celtics ML",
-        "event": "Boston Celtics @ Utah Jazz",
-        "sport": "NBA",
-        "price": -275,
-        "commence": "2027-01-02T02:40:00Z",
-        "started": false,
-        "result": null,
-        "void": false
-      },
-      {
-        "id": "prop-NBA-401910239-4278594-pra-under-23.5",
-        "kind": "prop",
-        "pick": "Naji Marshall under 23.5 pts + reb + ast",
-        "event": "Dallas Mavericks @ Houston Rockets",
-        "sport": "NBA",
-        "price": -114,
-        "commence": "2027-01-02T01:30:00.000Z",
-        "started": true,
-        "result": null,
-        "void": false,
-        "league": "NBA",
-        "sportKey": "basketball_nba",
-        "home": "Houston Rockets",
-        "away": "Dallas Mavericks",
-        "gameId": "401910239",
-        "player": {
-          "id": "4278594",
-          "name": "Naji Marshall",
-          "pos": "F",
-          "teamId": "6",
-          "teamAbbr": "DAL",
-          "oppAbbr": "HOU",
-          "home": false,
-          "headshot": null
-        },
-        "stat": "pra",
-        "statShort": "PRA",
-        "side": "under",
-        "line": 23.5,
-        "modelProb": 0.5819,
-        "actual": null
-      }
-    ]
-  },
+  "trackedAt": "2027-01-02T05:28:45.100Z",
+  "playOfDay": null,
+  "parlayOfDay": null,
   "ofDay": {
-    "date": "2027-01-01",
-    "lockAt": "2027-01-01T20:30:00.000Z",
-    "playLocked": true,
-    "parlayLocked": true,
-    "closed": true,
-    "checkedAt": "2027-01-01T20:34:39.712Z",
+    "date": "2027-01-02",
+    "lockAt": "2027-01-02T20:30:00.000Z",
+    "playLocked": false,
+    "parlayLocked": false,
+    "closed": false,
+    "checkedAt": null,
     "last": {
       "play": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "kind": "lean",
         "sport": "NBA",
-        "event": "Miami Heat @ Oklahoma City Thunder",
-        "pick": "Oklahoma City Thunder ML",
-        "odds": -128,
+        "event": "Boston Celtics @ Utah Jazz",
+        "pick": "Boston Celtics ML",
+        "odds": -295,
         "status": "graded",
         "result": "Win",
-        "units": 0.78
+        "units": 0.34
       },
       "parlay": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "legs": 2,
-        "odds": 233,
+        "odds": 156,
         "status": "graded",
         "result": "Win",
-        "units": 2.33
+        "units": 1.56
       }
     }
   },
@@ -607,7 +50,7 @@ window.PICKS_DATA = {
         "point": 3.5
       },
       "commence": "2027-01-02T15:00:00Z",
-      "start": "Tomorrow 10:00 AM ET",
+      "start": "Today 10:00 AM ET",
       "market": "Total",
       "pick": "Under 3.5 goals",
       "odds": 104,
@@ -673,7 +116,7 @@ window.PICKS_DATA = {
         "risks": [],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 48.4% (-0.6 points against the best price). For reference only.",
-          "Market: DraftKings opened 3.5 (-115), now 3.5 (-105), moving against this side since the open.",
+          "Market: DraftKings opened 3.5 (-115), now 3.5 (-110), moving against this side since the open.",
           "Weather at kickoff: Overcast, 42°F, wind 11 mph, 0% rain.",
           "Records: Coventry City 5-1-12 · Liverpool 9-6-3 · Anfield, Liverpool."
         ],
@@ -728,17 +171,17 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -170,
-              "away": 125
+              "home": -165,
+              "away": 120
             },
             "total": 3.5,
             "totalOdds": {
-              "over": -115,
-              "under": -105
+              "over": -110,
+              "under": -110
             },
             "ml": {
-              "home": -450,
-              "away": 1000
+              "home": -425,
+              "away": 950
             },
             "draw": 600
           },
@@ -771,11 +214,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 3.5,
-          "odds": -105,
-          "fair": 0.4891657638136511
+          "odds": -110,
+          "fair": 0.5
         },
         "moved": "away",
-        "label": "DraftKings opened 3.5 (-115), now 3.5 (-105)"
+        "label": "DraftKings opened 3.5 (-115), now 3.5 (-110)"
       },
       "dkHistory": [
         {
@@ -783,6 +226,12 @@ window.PICKS_DATA = {
           "line": 3.5,
           "odds": -105,
           "fair": 0.4892
+        },
+        {
+          "at": "2027-01-02T05:28:45.100Z",
+          "line": 3.5,
+          "odds": -110,
+          "fair": 0.5
         }
       ],
       "mkt": null,
@@ -822,7 +271,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2027-01-02T15:00:00Z",
-      "start": "Tomorrow 10:00 AM ET",
+      "start": "Today 10:00 AM ET",
       "market": "Moneyline",
       "pick": "Hull City ML",
       "odds": 310,
@@ -903,7 +352,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 22.7% (-1.7 points against the best price). For reference only.",
-          "Market: DraftKings opened +285, now +320, moving against this side since the open.",
+          "Market: DraftKings opened +285, now +330, moving against this side since the open.",
           "Weather at kickoff: Mainly clear, 38°F, wind 11 mph, 0% rain.",
           "Records: Hull City 6-7-5 · Sunderland 4-5-9 · Stadium of Light, Sunderland."
         ],
@@ -958,19 +407,19 @@ window.PICKS_DATA = {
           "now": {
             "spread": -0.5,
             "spreadOdds": {
-              "home": -110,
-              "away": -125
+              "home": -105,
+              "away": -130
             },
-            "total": 2.5,
+            "total": 1.5,
             "totalOdds": {
-              "over": 140,
-              "under": -175
+              "over": -185,
+              "under": 150
             },
             "ml": {
-              "home": 100,
-              "away": 320
+              "home": 105,
+              "away": 330
             },
-            "draw": 220
+            "draw": 210
           },
           "open": {
             "spread": -0.5,
@@ -1001,11 +450,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 320,
-          "fair": 0.22662889518413595
+          "odds": 330,
+          "fair": 0.2229824561403509
         },
         "moved": "away",
-        "label": "DraftKings opened +285, now +320"
+        "label": "DraftKings opened +285, now +330"
       },
       "dkHistory": [
         {
@@ -1019,6 +468,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 320,
           "fair": 0.2266
+        },
+        {
+          "at": "2027-01-02T05:28:45.100Z",
+          "line": null,
+          "odds": 330,
+          "fair": 0.223
         }
       ],
       "mkt": null,
@@ -1045,503 +500,6 @@ window.PICKS_DATA = {
       "availability": null
     },
     {
-      "id": "1ab2241c43-h2h-Boston-Celtics",
-      "sport": "NBA",
-      "league": "NBA",
-      "sportKey": "basketball_nba",
-      "event": "Boston Celtics @ Utah Jazz",
-      "home": "Utah Jazz",
-      "away": "Boston Celtics",
-      "marketKey": "h2h",
-      "outcome": {
-        "name": "Boston Celtics",
-        "point": null
-      },
-      "commence": "2027-01-02T02:40:00Z",
-      "start": "Today 9:40 PM ET",
-      "market": "Moneyline",
-      "pick": "Boston Celtics ML",
-      "odds": -295,
-      "book": "BetOnline.ag",
-      "prices": {
-        "FanDuel": -390,
-        "BetRivers": -315,
-        "DraftKings": -369,
-        "BetMGM": -350,
-        "BetOnline.ag": -295,
-        "theScore Bet": -300,
-        "Bovada": -340,
-        "Unibet": -385,
-        "Caesars": -350,
-        "ESPN BET": -400,
-        "PointsBet": -345
-      },
-      "pricesAt": "2027-01-02T02:31:33.126Z",
-      "books": 8,
-      "anchor": "Pinnacle",
-      "modelProb": 0.8748,
-      "ev": 0.1713,
-      "confidence": "High",
-      "basis": "game",
-      "model": {
-        "margin": -14,
-        "total": 223.4,
-        "sd": 14.3,
-        "sdTotal": 19,
-        "gp": 34,
-        "gpHome": 34,
-        "gpAway": 34,
-        "thin": false,
-        "parts": {
-          "ratingHome": -4.9,
-          "ratingAway": 9.6,
-          "lastHome": -8.4,
-          "lastAway": 7.7,
-          "homeEdge": 1.9,
-          "rest": 0,
-          "injuriesHome": -4.9,
-          "injuriesAway": 3.5,
-          "scoringOut": 0,
-          "pace": 223.4
-        },
-        "reasons": {
-          "for": [
-            "Utah Jazz rate -4.9 a game over 34 (9-25), Boston Celtics +9.6 over 34 (26-8); last season -8.4 and +7.7 a game",
-            "Boston Celtics trending: last five +16.2 vs +10.5 on the season",
-            "Utah Jazz without Ace Bailey (G), Josh Green (G), Jaxson Hayes (C) and 2 more (-4.9), out per the 3:30 PM ET official report",
-            "Projected margin +14 for Boston Celtics"
-          ],
-          "against": [
-            "Utah Jazz trending: last five +1.2 vs -5.5 on the season",
-            "Home edge +1.9 for Utah Jazz",
-            "Utah Jazz have Chucky Hepburn (G) available per the 3:30 PM ET official report (ESPN still lists him day-to-day)",
-            "Boston Celtics without Mitchell Robinson (C), Jayson Tatum (F) (+3.5), out per the 3:30 PM ET official report"
-          ]
-        }
-      },
-      "marketFair": 0.7256,
-      "marketEdge": -0.0213,
-      "rationale": "Our probability is 87.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -14 for the home side). BetOnline.ag offers -295, which implies only 74.7%. Its bar is 5.0 points: the model's own margin of error on this side, with 34 games behind the thinner team (±3.05 points on the margin). It clears it by 7.8. Not graded against other books' prices; for reference the market makes it 72.6%.",
-      "factors": [
-        "Best price -295 at BetOnline.ag",
-        "Probability 87.5% from game data, not other books",
-        "Edge 12.8 points over the price, 7.8 past its bar of 5.0",
-        "Market reference 72.6%"
-      ],
-      "breakdown": {
-        "tier": "High",
-        "tierWhy": "Our probability for this side is 87.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 74.7%, so the edge is 12.8 points. Its bar is 5.0 points: the model's own margin of error on this side, with 34 games behind the thinner team (±3.05 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 7.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability is 87.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -14 for the home side). BetOnline.ag offers -295, which implies only 74.7%. Its bar is 5.0 points: the model's own margin of error on this side, with 34 games behind the thinner team (±3.05 points on the margin). It clears it by 7.8. Not graded against other books' prices; for reference the market makes it 72.6%.",
-        "support": [
-          "Utah Jazz rate -4.9 a game over 34 (9-25), Boston Celtics +9.6 over 34 (26-8); last season -8.4 and +7.7 a game.",
-          "Boston Celtics trending: last five +16.2 vs +10.5 on the season.",
-          "Utah Jazz without Ace Bailey (G), Josh Green (G), Jaxson Hayes (C) and 2 more (-4.9), out per the 3:30 PM ET official report.",
-          "Projected margin +14 for Boston Celtics."
-        ],
-        "risks": [
-          "Utah Jazz trending: last five +1.2 vs -5.5 on the season.",
-          "Home edge +1.9 for Utah Jazz.",
-          "Utah Jazz have Chucky Hepburn (G) available per the 3:30 PM ET official report (ESPN still lists him day-to-day).",
-          "Boston Celtics without Mitchell Robinson (C), Jayson Tatum (F) (+3.5), out per the 3:30 PM ET official report."
-        ],
-        "notes": [
-          "Where the market sits: Pinnacle's de-vigged price makes this side 72.6% (-2.1 points against the best price). For reference only.",
-          "Market: DraftKings opened -290, now -336, moving toward this side since the open.",
-          "Market: The market (8 books) opened -177, now -305, the consensus moving toward this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Records: Boston Celtics 25-8 · Utah Jazz 9-25 · Delta Center, Salt Lake City."
-        ],
-        "verdict": "The game data lines up behind this side at this price."
-      },
-      "context": {
-        "espnEventId": "401910240",
-        "venue": "Delta Center, Salt Lake City",
-        "indoor": true,
-        "records": {
-          "Utah Jazz": {
-            "overall": "9-25",
-            "home": "3-14",
-            "away": "6-11"
-          },
-          "Boston Celtics": {
-            "overall": "25-8",
-            "home": "14-2",
-            "away": "11-6"
-          }
-        },
-        "probables": {},
-        "injuries": {
-          "Utah Jazz": [
-            {
-              "name": "Josh Green",
-              "pos": "G",
-              "athleteId": "4432811",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png",
-              "status": "Out",
-              "type": "Ankle",
-              "detail": "Sprain",
-              "returnDate": "2027-01-04",
-              "date": "2027-01-01T00:13Z",
-              "note": "Green (ankle) has been ruled out for Friday's game against the Celtics."
-            },
-            {
-              "name": "Ace Bailey",
-              "pos": "G",
-              "athleteId": "4873138",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
-              "status": "Out",
-              "type": "Hip",
-              "detail": "Soreness",
-              "returnDate": "2027-01-02",
-              "date": "2027-01-01T00:09Z",
-              "note": "Bailey (hip) won't play in Friday's game against the Celtics."
-            },
-            {
-              "name": "Jaxson Hayes",
-              "pos": "C",
-              "athleteId": "4397077",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png",
-              "status": "Out",
-              "type": "Knee",
-              "detail": "Tendinitis",
-              "returnDate": "2027-01-02",
-              "date": "2027-01-01T00:06Z",
-              "note": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
-            },
-            {
-              "name": "Jusuf Nurkic",
-              "pos": "C",
-              "athleteId": "3102530",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png",
-              "status": "Out",
-              "type": "Foot",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2027-01-01T00:02Z",
-              "note": "Nurkic (foot) has been ruled out for Friday's game against the Celtics."
-            },
-            {
-              "name": "Chucky Hepburn",
-              "pos": "G",
-              "athleteId": "4590360",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4590360.png",
-              "status": "Day-To-Day",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2026-12-31T16:39Z",
-              "note": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun."
-            },
-            {
-              "name": "Harrison Ingram",
-              "pos": "F",
-              "athleteId": "4433618",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433618.png",
-              "status": "Day-To-Day",
-              "type": "Undisclosed",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2026-12-31T16:25Z",
-              "note": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports."
-            },
-            {
-              "name": "Darryn Peterson",
-              "pos": "G",
-              "athleteId": "5041955",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041955.png",
-              "status": "Out",
-              "type": "Groin",
-              "detail": "Strain",
-              "returnDate": "2027-01-04",
-              "date": "2026-12-26T20:06Z",
-              "note": "Peterson (adductor) will be re-evaluated in one week."
-            }
-          ],
-          "Boston Celtics": [
-            {
-              "name": "Devin Carter",
-              "pos": "G",
-              "athleteId": "4433188",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433188.png",
-              "status": "Out",
-              "type": "Wrist",
-              "detail": "Sprain",
-              "returnDate": "2027-01-02",
-              "date": "2027-01-01T19:15Z",
-              "note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports."
-            },
-            {
-              "name": "Mitchell Robinson",
-              "pos": "C",
-              "athleteId": "4351852",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4351852.png",
-              "status": "Out",
-              "type": "Rest",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2027-01-01T19:13Z",
-              "note": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
-            },
-            {
-              "name": "Jayson Tatum",
-              "pos": "F",
-              "athleteId": "4065648",
-              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
-              "status": "Out",
-              "type": "Rest",
-              "detail": "",
-              "returnDate": "2027-01-02",
-              "date": "2027-01-01T19:11Z",
-              "note": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
-            }
-          ]
-        },
-        "rest": {
-          "Utah Jazz": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-31",
-            "gamesLast7": 3
-          },
-          "Boston Celtics": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-31",
-            "gamesLast7": 2
-          }
-        },
-        "weather": null,
-        "broadcast": "NBA League Pass",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": 8.5,
-            "spreadOdds": {
-              "home": -109,
-              "away": -111
-            },
-            "total": 224.5,
-            "totalOdds": {
-              "over": -113,
-              "under": -107
-            },
-            "ml": {
-              "home": 270,
-              "away": -336
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": 7.5,
-            "spreadOdds": {
-              "home": -110,
-              "away": -110
-            },
-            "total": 223.5,
-            "totalOdds": {
-              "over": -110,
-              "under": -110
-            },
-            "ml": {
-              "home": 236,
-              "away": -290
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": null,
-          "odds": -290,
-          "fair": 0.714160070360598
-        },
-        "now": {
-          "line": null,
-          "odds": -336,
-          "fair": 0.7403525488327775
-        },
-        "moved": "toward",
-        "label": "DraftKings opened -290, now -336"
-      },
-      "dkHistory": [
-        {
-          "at": "2027-01-01T20:30:43.713Z",
-          "line": null,
-          "odds": -298,
-          "fair": 0.7192
-        },
-        {
-          "at": "2027-01-02T02:31:33.126Z",
-          "line": null,
-          "odds": -336,
-          "fair": 0.7404
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 8,
-        "open": {
-          "line": null,
-          "odds": -177
-        },
-        "now": {
-          "line": null,
-          "odds": -305
-        },
-        "moved": "toward",
-        "label": "The market (8 books) opened -177, now -305"
-      },
-      "sgo": {
-        "at": "2027-01-02T02:31:33.126Z",
-        "n": 8,
-        "best": {
-          "book": "Bovada",
-          "odds": -340
-        },
-        "fair": 0.7524,
-        "vendorFair": 0.7531,
-        "open": {
-          "line": null,
-          "odds": -177
-        },
-        "now": {
-          "line": null,
-          "odds": -305
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2027-01-01T20:30:43.713Z",
-          "fair": 0.719,
-          "vendorFair": 0.7183,
-          "line": null,
-          "odds": -255,
-          "best": -275,
-          "n": 8
-        },
-        {
-          "at": "2027-01-01T21:38:43.345Z",
-          "fair": 0.7295,
-          "vendorFair": 0.7275,
-          "line": null,
-          "odds": -267,
-          "best": -300,
-          "n": 8
-        },
-        {
-          "at": "2027-01-02T02:31:33.126Z",
-          "fair": 0.7524,
-          "vendorFair": 0.7531,
-          "line": null,
-          "odds": -305,
-          "best": -340,
-          "n": 8
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2027-01-01T20:30:43.713Z",
-      "valueTo": -472,
-      "bar": 0.0495,
-      "past": 0.0785,
-      "barParts": {
-        "error": 0.0495,
-        "units": 3.05,
-        "unit": "points",
-        "gp": 34,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
-      "availability": {
-        "changed": false,
-        "note": null,
-        "swing": null,
-        "changes": [],
-        "checkedAt": "2027-01-02T02:31:33.126Z",
-        "posted": {
-          "read": "2027-01-01T20:30:43.713Z",
-          "report": {
-            "source": "NBA official injury report",
-            "label": "3:30 PM ET",
-            "at": "2027-01-01T20:30:00.000Z",
-            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30PM.pdf"
-          },
-          "players": [
-            {
-              "side": "home",
-              "name": "Ace Bailey",
-              "status": "Out",
-              "source": "official",
-              "at": "2027-01-01T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Josh Green",
-              "status": "Out",
-              "source": "official",
-              "at": "2027-01-01T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Jaxson Hayes",
-              "status": "Out",
-              "source": "official",
-              "at": "2027-01-01T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Harrison Ingram",
-              "status": "Questionable",
-              "source": "official",
-              "at": "2027-01-01T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Jusuf Nurkic",
-              "status": "Out",
-              "source": "official",
-              "at": "2027-01-01T20:30:00.000Z"
-            },
-            {
-              "side": "home",
-              "name": "Darryn Peterson",
-              "status": "Out",
-              "source": "official",
-              "at": "2027-01-01T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Devin Carter",
-              "status": "Out",
-              "source": "official",
-              "at": "2027-01-01T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Mitchell Robinson",
-              "status": "Out",
-              "source": "official",
-              "at": "2027-01-01T20:30:00.000Z"
-            },
-            {
-              "side": "away",
-              "name": "Jayson Tatum",
-              "status": "Out",
-              "source": "official",
-              "at": "2027-01-01T20:30:00.000Z"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "93a99f25db-spreads-Chicago-Blackhawks",
       "sport": "NHL",
       "league": "NHL",
@@ -1555,7 +513,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2027-01-03T01:10:00Z",
-      "start": "Tomorrow 8:10 PM ET",
+      "start": "Today 8:10 PM ET",
       "market": "Puck line",
       "pick": "Chicago Blackhawks +1.5",
       "odds": 105,
@@ -1636,7 +594,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 48.1% (-0.7 points against the best price). For reference only.",
-          "Market: DraftKings opened +1.5 (+105), now +1.5 (-108), moving toward this side since the open.",
+          "Market: DraftKings opened +1.5 (+105), now +1.5 (-112), moving toward this side since the open.",
           "Market: The market (4 books) opened +1.5 (+112), now +1.5 (+109), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Stars Jake Oettinger · Blackhawks Drew Commesso.",
@@ -1787,8 +745,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -112,
-              "away": -108
+              "home": -108,
+              "away": -112
             },
             "total": 5.5,
             "totalOdds": {
@@ -1796,8 +754,8 @@ window.PICKS_DATA = {
               "under": 105
             },
             "ml": {
-              "home": -310,
-              "away": 250
+              "home": -298,
+              "away": 240
             },
             "draw": null
           },
@@ -1830,11 +788,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": -108,
-          "fair": 0.4956702459300312
+          "odds": -112,
+          "fair": 0.5043297540699688
         },
         "moved": "toward",
-        "label": "DraftKings opened +1.5 (+105), now +1.5 (-108)"
+        "label": "DraftKings opened +1.5 (+105), now +1.5 (-112)"
       },
       "dkHistory": [
         {
@@ -1848,6 +806,12 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": -108,
           "fair": 0.4957
+        },
+        {
+          "at": "2027-01-02T05:28:45.100Z",
+          "line": 1.5,
+          "odds": -112,
+          "fair": 0.5043
         }
       ],
       "mkt": {
@@ -1927,7 +891,7 @@ window.PICKS_DATA = {
         "point": 3.5
       },
       "commence": "2027-01-02T15:00:00Z",
-      "start": "Tomorrow 10:00 AM ET",
+      "start": "Today 10:00 AM ET",
       "market": "Total",
       "pick": "Under 3.5 goals",
       "odds": -127,
@@ -1993,7 +957,6 @@ window.PICKS_DATA = {
         "risks": [],
         "notes": [
           "Where the market sits: the de-vigged consensus of 3 books makes this side 53.5% (-2.4 points against the best price). For reference only.",
-          "Market: DraftKings opened 3.5 (-140), now 3.5 (-135), moving against this side since the open.",
           "Weather at kickoff: Overcast, 41°F, wind 7 mph, 0% rain.",
           "Records: Ipswich Town 3-4-11 · Arsenal 12-5-1 · Emirates Stadium, London."
         ],
@@ -2049,16 +1012,16 @@ window.PICKS_DATA = {
             "spread": -2.5,
             "spreadOdds": {
               "home": 110,
-              "away": -150
+              "away": -155
             },
             "total": 3.5,
             "totalOdds": {
-              "over": 105,
-              "under": -135
+              "over": 110,
+              "under": -140
             },
             "ml": {
-              "home": -650,
-              "away": 1600
+              "home": -700,
+              "away": 1700
             },
             "draw": 750
           },
@@ -2091,11 +1054,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 3.5,
-          "odds": -135,
-          "fair": 0.5407914020517831
+          "odds": -140,
+          "fair": 0.550561797752809
         },
-        "moved": "away",
-        "label": "DraftKings opened 3.5 (-140), now 3.5 (-135)"
+        "moved": null,
+        "label": "DraftKings opened 3.5 (-140), now 3.5 (-140)"
       },
       "dkHistory": [
         {
@@ -2103,6 +1066,12 @@ window.PICKS_DATA = {
           "line": 3.5,
           "odds": -135,
           "fair": 0.5408
+        },
+        {
+          "at": "2027-01-02T05:28:45.100Z",
+          "line": 3.5,
+          "odds": -140,
+          "fair": 0.5506
         }
       ],
       "mkt": null,
@@ -2142,7 +1111,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2027-01-03T00:10:00Z",
-      "start": "Tomorrow 7:10 PM ET",
+      "start": "Today 7:10 PM ET",
       "market": "Moneyline",
       "pick": "San Jose Sharks ML",
       "odds": 128,
@@ -2228,7 +1197,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 44.0% (+0.1 points against the best price). For reference only.",
-          "Market: DraftKings opened +114, now +124, moving against this side since the open.",
+          "Market: DraftKings opened +114, now +120, moving against this side since the open.",
           "Market: The market (4 books) opened +122, now +125, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Sharks Eric Comrie · Leafs Anthony Stolarz.",
@@ -2384,12 +1353,12 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -105,
-              "under": -115
+              "over": -102,
+              "under": -118
             },
             "ml": {
-              "home": 124,
-              "away": -148
+              "home": 120,
+              "away": -142
             },
             "draw": null
           },
@@ -2422,11 +1391,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 124,
-          "fair": 0.42794036443953615
+          "odds": 120,
+          "fair": 0.43650793650793646
         },
         "moved": "away",
-        "label": "DraftKings opened +114, now +124"
+        "label": "DraftKings opened +114, now +120"
       },
       "dkHistory": [
         {
@@ -2440,6 +1409,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 124,
           "fair": 0.4279
+        },
+        {
+          "at": "2027-01-02T05:28:45.100Z",
+          "line": null,
+          "odds": 120,
+          "fair": 0.4365
         }
       ],
       "mkt": {
@@ -2519,7 +1494,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2027-01-03T03:10:00Z",
-      "start": "Tomorrow 10:10 PM ET",
+      "start": "Today 10:10 PM ET",
       "market": "Moneyline",
       "pick": "Seattle Kraken ML",
       "odds": 115,
@@ -2920,7 +1895,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2027-01-03T01:01:00Z",
-      "start": "Tomorrow 8:01 PM ET",
+      "start": "Today 8:01 PM ET",
       "market": "Moneyline",
       "pick": "Los Angeles Chargers ML",
       "odds": 320,
@@ -3010,7 +1985,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 24.3% (+0.4 points against the best price). For reference only.",
-          "Market: DraftKings opened -125, now +311, moving against this side since the open.",
+          "Market: DraftKings opened -125, now +299, moving against this side since the open.",
           "Market: The market (8 books) opened +432, now +320, the consensus moving toward this side since the open.",
           "Weather at kickoff: Clear, 52°F, wind 5 mph, 0% rain.",
           "Records: Kansas City Chiefs 10-5 · Los Angeles Chargers 3-12 · SoFi Stadium, Inglewood."
@@ -3284,8 +2259,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": 7,
             "spreadOdds": {
-              "home": -105,
-              "away": -115
+              "home": -107,
+              "away": -112
             },
             "total": 43.5,
             "totalOdds": {
@@ -3293,8 +2268,8 @@ window.PICKS_DATA = {
               "under": 102
             },
             "ml": {
-              "home": 311,
-              "away": -392
+              "home": 299,
+              "away": -375
             },
             "draw": null
           },
@@ -3327,11 +2302,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 311,
-          "fair": 0.23393814903571836
+          "odds": 299,
+          "fair": 0.24096385542168675
         },
         "moved": "away",
-        "label": "DraftKings opened -125, now +311"
+        "label": "DraftKings opened -125, now +299"
       },
       "dkHistory": [
         {
@@ -3345,6 +2320,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 311,
           "fair": 0.2339
+        },
+        {
+          "at": "2027-01-02T05:28:45.100Z",
+          "line": null,
+          "odds": 299,
+          "fair": 0.241
         }
       ],
       "mkt": {
@@ -3424,7 +2405,7 @@ window.PICKS_DATA = {
         "point": 1.5
       },
       "commence": "2027-01-03T00:10:00Z",
-      "start": "Tomorrow 7:10 PM ET",
+      "start": "Today 7:10 PM ET",
       "market": "Puck line",
       "pick": "Nashville Predators +1.5",
       "odds": 116,
@@ -3685,7 +2666,7 @@ window.PICKS_DATA = {
         "point": null
       },
       "commence": "2027-01-01T23:10:00Z",
-      "start": "Today 6:10 PM ET",
+      "start": "Yesterday 6:10 PM ET",
       "market": "Moneyline",
       "pick": "Pittsburgh Penguins ML",
       "odds": 180,
@@ -4118,6 +3099,506 @@ window.PICKS_DATA = {
       },
       "standing": "below",
       "availability": null
+    },
+    {
+      "id": "1ab2241c43-h2h-Boston-Celtics",
+      "sport": "NBA",
+      "league": "NBA",
+      "sportKey": "basketball_nba",
+      "event": "Boston Celtics @ Utah Jazz",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics",
+      "marketKey": "h2h",
+      "outcome": {
+        "name": "Boston Celtics",
+        "point": null
+      },
+      "commence": "2027-01-02T02:40:00Z",
+      "start": "Yesterday 9:40 PM ET",
+      "market": "Moneyline",
+      "pick": "Boston Celtics ML",
+      "odds": -295,
+      "book": "BetOnline.ag",
+      "prices": {
+        "FanDuel": -390,
+        "BetRivers": -315,
+        "DraftKings": -369,
+        "BetMGM": -350,
+        "BetOnline.ag": -295,
+        "theScore Bet": -300,
+        "Bovada": -340,
+        "Unibet": -385,
+        "Caesars": -350,
+        "ESPN BET": -400,
+        "PointsBet": -345
+      },
+      "pricesAt": "2027-01-02T02:31:33.126Z",
+      "books": 8,
+      "anchor": "Pinnacle",
+      "modelProb": 0.8748,
+      "ev": 0.1713,
+      "confidence": "High",
+      "basis": "game",
+      "model": {
+        "margin": -14,
+        "total": 223.4,
+        "sd": 14.3,
+        "sdTotal": 19,
+        "gp": 34,
+        "gpHome": 34,
+        "gpAway": 34,
+        "thin": false,
+        "parts": {
+          "ratingHome": -4.9,
+          "ratingAway": 9.6,
+          "lastHome": -8.4,
+          "lastAway": 7.7,
+          "homeEdge": 1.9,
+          "rest": 0,
+          "injuriesHome": -4.9,
+          "injuriesAway": 3.5,
+          "scoringOut": 0,
+          "pace": 223.4
+        },
+        "reasons": {
+          "for": [
+            "Utah Jazz rate -4.9 a game over 34 (9-25), Boston Celtics +9.6 over 34 (26-8); last season -8.4 and +7.7 a game",
+            "Boston Celtics trending: last five +16.2 vs +10.5 on the season",
+            "Utah Jazz without Ace Bailey (G), Josh Green (G), Jaxson Hayes (C) and 2 more (-4.9), out per the 3:30 PM ET official report",
+            "Projected margin +14 for Boston Celtics"
+          ],
+          "against": [
+            "Utah Jazz trending: last five +1.2 vs -5.5 on the season",
+            "Home edge +1.9 for Utah Jazz",
+            "Utah Jazz have Chucky Hepburn (G) available per the 3:30 PM ET official report (ESPN still lists him day-to-day)",
+            "Boston Celtics without Mitchell Robinson (C), Jayson Tatum (F) (+3.5), out per the 3:30 PM ET official report"
+          ]
+        }
+      },
+      "marketFair": 0.7256,
+      "marketEdge": -0.0213,
+      "rationale": "Our probability is 87.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -14 for the home side). BetOnline.ag offers -295, which implies only 74.7%. Its bar is 5.0 points: the model's own margin of error on this side, with 34 games behind the thinner team (±3.05 points on the margin). It clears it by 7.8. Not graded against other books' prices; for reference the market makes it 72.6%.",
+      "factors": [
+        "Best price -295 at BetOnline.ag",
+        "Probability 87.5% from game data, not other books",
+        "Edge 12.8 points over the price, 7.8 past its bar of 5.0",
+        "Market reference 72.6%"
+      ],
+      "breakdown": {
+        "tier": "High",
+        "tierWhy": "Our probability for this side is 87.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at BetOnline.ag implies 74.7%, so the edge is 12.8 points. Its bar is 5.0 points: the model's own margin of error on this side, with 34 games behind the thinner team (±3.05 points on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 7.8 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability is 87.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -14 for the home side). BetOnline.ag offers -295, which implies only 74.7%. Its bar is 5.0 points: the model's own margin of error on this side, with 34 games behind the thinner team (±3.05 points on the margin). It clears it by 7.8. Not graded against other books' prices; for reference the market makes it 72.6%.",
+        "support": [
+          "Utah Jazz rate -4.9 a game over 34 (9-25), Boston Celtics +9.6 over 34 (26-8); last season -8.4 and +7.7 a game.",
+          "Boston Celtics trending: last five +16.2 vs +10.5 on the season.",
+          "Utah Jazz without Ace Bailey (G), Josh Green (G), Jaxson Hayes (C) and 2 more (-4.9), out per the 3:30 PM ET official report.",
+          "Projected margin +14 for Boston Celtics."
+        ],
+        "risks": [
+          "Utah Jazz trending: last five +1.2 vs -5.5 on the season.",
+          "Home edge +1.9 for Utah Jazz.",
+          "Utah Jazz have Chucky Hepburn (G) available per the 3:30 PM ET official report (ESPN still lists him day-to-day).",
+          "Boston Celtics without Mitchell Robinson (C), Jayson Tatum (F) (+3.5), out per the 3:30 PM ET official report."
+        ],
+        "notes": [
+          "Where the market sits: Pinnacle's de-vigged price makes this side 72.6% (-2.1 points against the best price). For reference only.",
+          "Market: DraftKings opened -290, now -336, moving toward this side since the open.",
+          "Market: The market (8 books) opened -177, now -305, the consensus moving toward this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Records: Boston Celtics 25-8 · Utah Jazz 9-25 · Delta Center, Salt Lake City."
+        ],
+        "verdict": "The game data lines up behind this side at this price."
+      },
+      "context": {
+        "espnEventId": "401910240",
+        "venue": "Delta Center, Salt Lake City",
+        "indoor": true,
+        "records": {
+          "Utah Jazz": {
+            "overall": "9-25",
+            "home": "3-14",
+            "away": "6-11"
+          },
+          "Boston Celtics": {
+            "overall": "25-8",
+            "home": "14-2",
+            "away": "11-6"
+          }
+        },
+        "probables": {},
+        "injuries": {
+          "Utah Jazz": [
+            {
+              "name": "Josh Green",
+              "pos": "G",
+              "athleteId": "4432811",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png",
+              "status": "Out",
+              "type": "Ankle",
+              "detail": "Sprain",
+              "returnDate": "2027-01-04",
+              "date": "2027-01-01T00:13Z",
+              "note": "Green (ankle) has been ruled out for Friday's game against the Celtics."
+            },
+            {
+              "name": "Ace Bailey",
+              "pos": "G",
+              "athleteId": "4873138",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
+              "status": "Out",
+              "type": "Hip",
+              "detail": "Soreness",
+              "returnDate": "2027-01-02",
+              "date": "2027-01-01T00:09Z",
+              "note": "Bailey (hip) won't play in Friday's game against the Celtics."
+            },
+            {
+              "name": "Jaxson Hayes",
+              "pos": "C",
+              "athleteId": "4397077",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png",
+              "status": "Out",
+              "type": "Knee",
+              "detail": "Tendinitis",
+              "returnDate": "2027-01-02",
+              "date": "2027-01-01T00:06Z",
+              "note": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
+            },
+            {
+              "name": "Jusuf Nurkic",
+              "pos": "C",
+              "athleteId": "3102530",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png",
+              "status": "Out",
+              "type": "Foot",
+              "detail": "",
+              "returnDate": "2027-01-02",
+              "date": "2027-01-01T00:02Z",
+              "note": "Nurkic (foot) has been ruled out for Friday's game against the Celtics."
+            },
+            {
+              "name": "Chucky Hepburn",
+              "pos": "G",
+              "athleteId": "4590360",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4590360.png",
+              "status": "Day-To-Day",
+              "type": "Undisclosed",
+              "detail": "",
+              "returnDate": "2027-01-02",
+              "date": "2026-12-31T16:39Z",
+              "note": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun."
+            },
+            {
+              "name": "Harrison Ingram",
+              "pos": "F",
+              "athleteId": "4433618",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433618.png",
+              "status": "Day-To-Day",
+              "type": "Undisclosed",
+              "detail": "",
+              "returnDate": "2027-01-02",
+              "date": "2026-12-31T16:25Z",
+              "note": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports."
+            },
+            {
+              "name": "Darryn Peterson",
+              "pos": "G",
+              "athleteId": "5041955",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041955.png",
+              "status": "Out",
+              "type": "Groin",
+              "detail": "Strain",
+              "returnDate": "2027-01-04",
+              "date": "2026-12-26T20:06Z",
+              "note": "Peterson (adductor) will be re-evaluated in one week."
+            }
+          ],
+          "Boston Celtics": [
+            {
+              "name": "Devin Carter",
+              "pos": "G",
+              "athleteId": "4433188",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433188.png",
+              "status": "Out",
+              "type": "Wrist",
+              "detail": "Sprain",
+              "returnDate": "2027-01-02",
+              "date": "2027-01-01T19:15Z",
+              "note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports."
+            },
+            {
+              "name": "Mitchell Robinson",
+              "pos": "C",
+              "athleteId": "4351852",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4351852.png",
+              "status": "Out",
+              "type": "Rest",
+              "detail": "",
+              "returnDate": "2027-01-02",
+              "date": "2027-01-01T19:13Z",
+              "note": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+            },
+            {
+              "name": "Jayson Tatum",
+              "pos": "F",
+              "athleteId": "4065648",
+              "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+              "status": "Out",
+              "type": "Rest",
+              "detail": "",
+              "returnDate": "2027-01-02",
+              "date": "2027-01-01T19:11Z",
+              "note": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+            }
+          ]
+        },
+        "rest": {
+          "Utah Jazz": {
+            "restDays": 2,
+            "b2b": false,
+            "lastGame": "2026-12-31",
+            "gamesLast7": 3
+          },
+          "Boston Celtics": {
+            "restDays": 2,
+            "b2b": false,
+            "lastGame": "2026-12-31",
+            "gamesLast7": 2
+          }
+        },
+        "weather": null,
+        "broadcast": "NBA League Pass",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": 8.5,
+            "spreadOdds": {
+              "home": -109,
+              "away": -111
+            },
+            "total": 224.5,
+            "totalOdds": {
+              "over": -113,
+              "under": -107
+            },
+            "ml": {
+              "home": 270,
+              "away": -336
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": 7.5,
+            "spreadOdds": {
+              "home": -110,
+              "away": -110
+            },
+            "total": 223.5,
+            "totalOdds": {
+              "over": -110,
+              "under": -110
+            },
+            "ml": {
+              "home": 236,
+              "away": -290
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": null,
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": null,
+          "odds": -290,
+          "fair": 0.714160070360598
+        },
+        "now": {
+          "line": null,
+          "odds": -336,
+          "fair": 0.7403525488327775
+        },
+        "moved": "toward",
+        "label": "DraftKings opened -290, now -336"
+      },
+      "dkHistory": [
+        {
+          "at": "2027-01-01T20:30:43.713Z",
+          "line": null,
+          "odds": -298,
+          "fair": 0.7192
+        },
+        {
+          "at": "2027-01-02T02:31:33.126Z",
+          "line": null,
+          "odds": -336,
+          "fair": 0.7404
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 8,
+        "open": {
+          "line": null,
+          "odds": -177
+        },
+        "now": {
+          "line": null,
+          "odds": -305
+        },
+        "moved": "toward",
+        "label": "The market (8 books) opened -177, now -305"
+      },
+      "sgo": {
+        "at": "2027-01-02T02:31:33.126Z",
+        "n": 8,
+        "best": {
+          "book": "Bovada",
+          "odds": -340
+        },
+        "fair": 0.7524,
+        "vendorFair": 0.7531,
+        "open": {
+          "line": null,
+          "odds": -177
+        },
+        "now": {
+          "line": null,
+          "odds": -305
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2027-01-01T20:30:43.713Z",
+          "fair": 0.719,
+          "vendorFair": 0.7183,
+          "line": null,
+          "odds": -255,
+          "best": -275,
+          "n": 8
+        },
+        {
+          "at": "2027-01-01T21:38:43.345Z",
+          "fair": 0.7295,
+          "vendorFair": 0.7275,
+          "line": null,
+          "odds": -267,
+          "best": -300,
+          "n": 8
+        },
+        {
+          "at": "2027-01-02T02:31:33.126Z",
+          "fair": 0.7524,
+          "vendorFair": 0.7531,
+          "line": null,
+          "odds": -305,
+          "best": -340,
+          "n": 8
+        }
+      ],
+      "status": "graded",
+      "started": true,
+      "result": "Win",
+      "units": 0.34,
+      "score": {
+        "home": 107,
+        "away": 121
+      },
+      "loggedAt": "2027-01-01T20:30:43.713Z",
+      "valueTo": -472,
+      "bar": 0.0495,
+      "past": 0.0785,
+      "barParts": {
+        "error": 0.0495,
+        "units": 3.05,
+        "unit": "points",
+        "gp": 34,
+        "floor": 0.03
+      },
+      "now": null,
+      "standing": null,
+      "availability": {
+        "changed": false,
+        "note": null,
+        "swing": null,
+        "changes": [],
+        "checkedAt": "2027-01-02T02:31:33.126Z",
+        "posted": {
+          "read": "2027-01-01T20:30:43.713Z",
+          "report": {
+            "source": "NBA official injury report",
+            "label": "3:30 PM ET",
+            "at": "2027-01-01T20:30:00.000Z",
+            "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30PM.pdf"
+          },
+          "players": [
+            {
+              "side": "home",
+              "name": "Ace Bailey",
+              "status": "Out",
+              "source": "official",
+              "at": "2027-01-01T20:30:00.000Z"
+            },
+            {
+              "side": "home",
+              "name": "Josh Green",
+              "status": "Out",
+              "source": "official",
+              "at": "2027-01-01T20:30:00.000Z"
+            },
+            {
+              "side": "home",
+              "name": "Jaxson Hayes",
+              "status": "Out",
+              "source": "official",
+              "at": "2027-01-01T20:30:00.000Z"
+            },
+            {
+              "side": "home",
+              "name": "Harrison Ingram",
+              "status": "Questionable",
+              "source": "official",
+              "at": "2027-01-01T20:30:00.000Z"
+            },
+            {
+              "side": "home",
+              "name": "Jusuf Nurkic",
+              "status": "Out",
+              "source": "official",
+              "at": "2027-01-01T20:30:00.000Z"
+            },
+            {
+              "side": "home",
+              "name": "Darryn Peterson",
+              "status": "Out",
+              "source": "official",
+              "at": "2027-01-01T20:30:00.000Z"
+            },
+            {
+              "side": "away",
+              "name": "Devin Carter",
+              "status": "Out",
+              "source": "official",
+              "at": "2027-01-01T20:30:00.000Z"
+            },
+            {
+              "side": "away",
+              "name": "Mitchell Robinson",
+              "status": "Out",
+              "source": "official",
+              "at": "2027-01-01T20:30:00.000Z"
+            },
+            {
+              "side": "away",
+              "name": "Jayson Tatum",
+              "status": "Out",
+              "source": "official",
+              "at": "2027-01-01T20:30:00.000Z"
+            }
+          ]
+        }
+      }
     }
   ]
 };

@@ -13,24 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:a6702828a0-totals-Over@edgeline
-DTSTAMP:20261203T140729Z
-DTSTART:20261203T030000Z
-DTEND:20261203T060000Z
-SUMMARY:Over 2.5 goals -128 at BetOnline.ag · Won +0.78u
-DESCRIPTION:Soccer · San Jose Earthquakes vs. Houston Dynamo · Wed Dec 2\
- , 10:00 PM ET\nTotal: Over 2.5 goals at -128 (BetOnline.ag). Won +0.78u.\n
- Final: 1-3\nClosing line value: -6.7 pts (closed -110\, DraftKings close (
- ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-a
- i/performance.html
-LOCATION:PayPal Park\, San Jose\, California
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261203T140729Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:235055b997-h2h-Toronto-Maple-Leafs@edgeline
 DTSTAMP:20261204T093409Z
 DTSTART:20261204T001000Z
@@ -2556,69 +2538,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parlay-2027-01-01@edgeline
-DTSTAMP:20270102T023133Z
-DTSTART:20270102T013000Z
-DTEND:20270102T054000Z
-SUMMARY:Parlay lean of the day: 2 legs +156 at Caesars
-DESCRIPTION:All legs priced at Caesars. Fair 50.9%\, implied 39.1%\, EV +30
- .3% per unit.\n- NBA: Boston Celtics ML -275 · Boston Celtics @ Utah Jazz
- \n- NBA: Naji Marshall under 23.5 pts + reb + ast -114 · Dallas Mavericks
-  @ Houston Rockets\n\nEvery parlay: https://ajur21.github.io/edgeline-ai/p
- icks.html#parlays
-URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
-CATEGORIES:Parlay
-LAST-MODIFIED:20270102T023133Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Parlay lean of the day: 2 legs +156 at Caesars
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1ab2241c43-h2h-Boston-Celtics@edgeline
-DTSTAMP:20270102T023133Z
+DTSTAMP:20270102T052845Z
 DTSTART:20270102T024000Z
 DTEND:20270102T054000Z
-SUMMARY:Lean of the day: Boston Celtics ML -295 at BetOnline.ag · High
+SUMMARY:Boston Celtics ML -295 at BetOnline.ag · Won +0.34u
 DESCRIPTION:NBA · Boston Celtics @ Utah Jazz · Fri Jan 1\, 9:40 PM ET\nMo
- neyline: Boston Celtics ML at -295 (BetOnline.ag). Our probability 87.5% f
- rom game data\, the price implies 74.7%\, edge +12.8 pts\, EV +17.1% per u
- nit. Confidence: High.\nOur probability is 87.5%\, from the game data: thi
- s season's results and margins\, recent form\, rest\, the injury report an
- d home edge (projected margin -14 for the home side). BetOnline.ag offers 
- -295\, which implies only 74.7%. Its bar is 5.0 points: the model's own ma
- rgin of error on this side\, with 34 games behind the thinner team (±3.05
-  points on the margin). It clears it by 7.8. Not graded against other book
- s' prices\; for reference the market makes it 72.6%.\nWhat supports it:\n-
-  Utah Jazz rate -4.9 a game over 34 (9-25)\, Boston Celtics +9.6 over 34 (
- 26-8)\; last season -8.4 and +7.7 a game.\n- Boston Celtics trending: last
-  five +16.2 vs +10.5 on the season.\n- Utah Jazz without Ace Bailey (G)\, 
- Josh Green (G)\, Jaxson Hayes (C) and 2 more (-4.9)\, out per the 3:30 PM 
- ET official report.\n- Projected margin +14 for Boston Celtics.\nWhat coul
- d go wrong:\n- Utah Jazz trending: last five +1.2 vs -5.5 on the season.\n
- - Home edge +1.9 for Utah Jazz.\n- Utah Jazz have Chucky Hepburn (G) avail
- able per the 3:30 PM ET official report (ESPN still lists him day-to-day).
- \n- Boston Celtics without Mitchell Robinson (C)\, Jayson Tatum (F) (+3.5)
- \, out per the 3:30 PM ET official report.\nVerdict: The game data lines u
- p behind this side at this price.\nPrices: BetOnline.ag -295\, theScore Be
- t -300\, BetRivers -315\, Bovada -340\, PointsBet -345 and 6 more.\nFull b
- reakdown: https://ajur21.github.io/edgeline-ai/picks.html#1ab2241c43-h2h-B
- oston-Celtics
+ neyline: Boston Celtics ML at -295 (BetOnline.ag). Won +0.34u.\nFinal: 121
+ -107\nClosing line value: +0.9 pts (closed -369\, DraftKings close (ESPN))
+ .\nRecord and every graded lean: https://ajur21.github.io/edgeline-ai/perf
+ ormance.html
 LOCATION:Delta Center\, Salt Lake City
-URL:https://ajur21.github.io/edgeline-ai/picks.html#1ab2241c43-h2h-Boston-C
- eltics
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NBA
-LAST-MODIFIED:20270102T023133Z
+LAST-MODIFIED:20270102T052845Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lean of the day: Boston Celtics ML -295 at BetOnline.ag · High
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0adfaae378-totals-Under@edgeline
