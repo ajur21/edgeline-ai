@@ -2661,7 +2661,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:06206fcfec-h2h-San-Jose-Sharks@edgeline
-DTSTAMP:20270101T203043Z
+DTSTAMP:20270102T131708Z
 DTSTART:20270103T001000Z
 DTEND:20270103T031000Z
 SUMMARY:San Jose Sharks ML +128 at BetOnline.ag · Medium
@@ -2684,14 +2684,14 @@ DESCRIPTION:NHL · Toronto Maple Leafs @ San Jose Sharks · Sat Jan 2\, 7:1
   (3 days).\n- San Jose Sharks without Zack Ostapchuk (C) (-0.2).\n- San Jo
  se Sharks have Michael Misa (C) listed day-to-day or questionable.\nVerdic
  t: The game data lines up behind this side at this price.\nPrices: BetOnli
- ne.ag +128\, FanDuel +122\, DraftKings +120\, theScore Bet +115\, ESPN BET
-  +115 and 2 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/pi
- cks.html#06206fcfec-h2h-San-Jose-Sharks
+ ne.ag +128\, FanDuel +125\, ESPN BET +125\, Bovada +125\, BetMGM +125 and 
+ 5 more.\nFull breakdown: https://ajur21.github.io/edgeline-ai/picks.html#0
+ 6206fcfec-h2h-San-Jose-Sharks
 LOCATION:SAP Center at San Jose\, San Jose
 URL:https://ajur21.github.io/edgeline-ai/picks.html#06206fcfec-h2h-San-Jose
  -Sharks
 CATEGORIES:NHL
-LAST-MODIFIED:20270101T203043Z
+LAST-MODIFIED:20270102T131708Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2702,7 +2702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:904524d964-spreads-Nashville-Predators@edgeline
-DTSTAMP:20270101T203043Z
+DTSTAMP:20270102T131708Z
 DTSTART:20270103T001000Z
 DTEND:20270103T031000Z
 SUMMARY:Nashville Predators +1.5 +116 at FanDuel · Low
@@ -2721,15 +2721,14 @@ DESCRIPTION:NHL · Nashville Predators @ Carolina Hurricanes · Sat Jan 2\,
  e Predators +0.1 over 40 (21-19)\; last season +0.7 and -0.3 a game.\n- Ho
  me edge +0.2 for Carolina Hurricanes.\n- Projected margin -1.2 for Nashvil
  le Predators against +1.5.\nVerdict: More working against this one than fo
- r it\; size down.\nPrices: FanDuel +116\, DraftKings +114\, Caesars +113\,
-  theScore Bet +110\, ESPN BET +110 and 1 more.\nFull breakdown: https://aj
- ur21.github.io/edgeline-ai/picks.html#904524d964-spreads-Nashville-Predato
- rs
+ r it\; size down.\nPrices: ESPN BET +115\, Bovada +115\, DraftKings +114\,
+  Caesars +113\, FanDuel +112 and 2 more.\nFull breakdown: https://ajur21.g
+ ithub.io/edgeline-ai/picks.html#904524d964-spreads-Nashville-Predators
 LOCATION:Lenovo Center\, Raleigh
 URL:https://ajur21.github.io/edgeline-ai/picks.html#904524d964-spreads-Nash
  ville-Predators
 CATEGORIES:NHL
-LAST-MODIFIED:20270101T203043Z
+LAST-MODIFIED:20270102T131708Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2740,7 +2739,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:67d842cb73-h2h-Los-Angeles-Chargers@edgeline
-DTSTAMP:20270101T203043Z
+DTSTAMP:20270102T131708Z
 DTSTART:20270103T010100Z
 DTEND:20270103T040100Z
 SUMMARY:Los Angeles Chargers ML +320 at FanDuel · Low
@@ -2756,21 +2755,21 @@ DESCRIPTION:NFL · Kansas City Chiefs @ Los Angeles Chargers · Sat Jan 2\,
   other books' prices\; for reference the market makes it 24.2%.\nWhat supp
  orts it:\n- Home edge +2.1 for Los Angeles Chargers.\n- Kansas City Chiefs
   without Harrison Butker (PK)\, Bryson Eason (DT)\, Jadon Canady (CB) and 
- 3 more (+2.6).\nWhat could go wrong:\n- Los Angeles Chargers rate -3.4 and
-  Kansas City Chiefs +4.4 points a game against their schedules (this seaso
- n's results\, last season carried over)\; EPA a play -0.09 and +0.08 net o
- f defence (nflverse).\n- Los Angeles Chargers without Daiyan Henley (LB)\,
-  Alec Ingold (FB)\, Rashawn Slater (OT) and 2 more (-1.5).\n- Projected ma
- rgin -6.4 for Los Angeles Chargers.\nVerdict: More working against this on
- e than for it\; size down.\nPrices: FanDuel +320\, DraftKings +312\, BetRi
- vers +310\, Unibet +310\, PointsBet +310 and 6 more.\nFull breakdown: http
- s://ajur21.github.io/edgeline-ai/picks.html#67d842cb73-h2h-Los-Angeles-Cha
- rgers
+ 3 more (+2.6).\n- A better price is available now: +340 at FanDuel.\nWhat 
+ could go wrong:\n- Los Angeles Chargers rate -3.4 and Kansas City Chiefs +
+ 4.4 points a game against their schedules (this season's results\, last se
+ ason carried over)\; EPA a play -0.09 and +0.08 net of defence (nflverse).
+ \n- Los Angeles Chargers without Daiyan Henley (LB)\, Alec Ingold (FB)\, R
+ ashawn Slater (OT) and 2 more (-1.5).\n- Projected margin -6.4 for Los Ang
+ eles Chargers.\nVerdict: The game data lines up behind this side at this p
+ rice.\nPrices: FanDuel +340\, ESPN BET +320\, BetRivers +310\, BetMGM +310
+ \, Bovada +310 and 6 more.\nFull breakdown: https://ajur21.github.io/edgel
+ ine-ai/picks.html#67d842cb73-h2h-Los-Angeles-Chargers
 LOCATION:SoFi Stadium\, Inglewood
 URL:https://ajur21.github.io/edgeline-ai/picks.html#67d842cb73-h2h-Los-Ange
  les-Chargers
 CATEGORIES:NFL
-LAST-MODIFIED:20270101T203043Z
+LAST-MODIFIED:20270102T131708Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2781,7 +2780,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:93a99f25db-spreads-Chicago-Blackhawks@edgeline
-DTSTAMP:20270101T203043Z
+DTSTAMP:20270102T131708Z
 DTSTART:20270103T011000Z
 DTEND:20270103T041000Z
 SUMMARY:Chicago Blackhawks +1.5 +105 at DraftKings · High
@@ -2803,15 +2802,15 @@ DESCRIPTION:NHL · Chicago Blackhawks @ Dallas Stars · Sat Jan 2\, 8:10 PM
   +0.6 and -0.8 a game.\n- Home edge +0.2 for Dallas Stars.\n- Chicago Blac
  khawks without Connor Bedard (C) (+0.1).\n- Projected margin -0.6 for Chic
  ago Blackhawks against +1.5.\nVerdict: More working against this one than 
- for it\; size down.\nPrices: DraftKings +105\, Caesars +104\, theScore Bet
-  +100\, ESPN BET +100\, BetRivers -103 and 1 more.\nFull breakdown: https:
- //ajur21.github.io/edgeline-ai/picks.html#93a99f25db-spreads-Chicago-Black
- hawks
+ for it\; size down.\nPrices: theScore Bet +100\, BetRivers -103\, Caesars 
+ -109\, FanDuel -110\, DraftKings -112 and 3 more.\nFull breakdown: https:/
+ /ajur21.github.io/edgeline-ai/picks.html#93a99f25db-spreads-Chicago-Blackh
+ awks
 LOCATION:American Airlines Center\, Dallas
 URL:https://ajur21.github.io/edgeline-ai/picks.html#93a99f25db-spreads-Chic
  ago-Blackhawks
 CATEGORIES:NHL
-LAST-MODIFIED:20270101T203043Z
+LAST-MODIFIED:20270102T131708Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

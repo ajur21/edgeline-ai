@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2027-01-01T20:30:43.713Z",
-  "trackedAt": "2027-01-02T05:28:45.100Z",
+  "trackedAt": "2027-01-02T13:17:08.332Z",
   "playOfDay": null,
   "parlayOfDay": null,
   "ofDay": {
@@ -116,7 +116,7 @@ window.PICKS_DATA = {
         "risks": [],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 48.4% (-0.6 points against the best price). For reference only.",
-          "Market: DraftKings opened 3.5 (-115), now 3.5 (-110), moving against this side since the open.",
+          "Market: DraftKings opened 3.5 (-115), now 3.5 (+100), moving against this side since the open.",
           "Weather at kickoff: Overcast, 42°F, wind 11 mph, 0% rain.",
           "Records: Coventry City 5-1-12 · Liverpool 9-6-3 · Anfield, Liverpool."
         ],
@@ -171,19 +171,19 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -165,
-              "away": 120
+              "home": -160,
+              "away": 115
             },
             "total": 3.5,
             "totalOdds": {
-              "over": -110,
-              "under": -110
+              "over": -125,
+              "under": 100
             },
             "ml": {
-              "home": -425,
+              "home": -400,
               "away": 950
             },
-            "draw": 600
+            "draw": 550
           },
           "open": {
             "spread": -1.5,
@@ -214,11 +214,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 3.5,
-          "odds": -110,
-          "fair": 0.5
+          "odds": 100,
+          "fair": 0.47368421052631576
         },
         "moved": "away",
-        "label": "DraftKings opened 3.5 (-115), now 3.5 (-110)"
+        "label": "DraftKings opened 3.5 (-115), now 3.5 (+100)"
       },
       "dkHistory": [
         {
@@ -232,6 +232,12 @@ window.PICKS_DATA = {
           "line": 3.5,
           "odds": -110,
           "fair": 0.5
+        },
+        {
+          "at": "2027-01-02T13:17:08.332Z",
+          "line": 3.5,
+          "odds": 100,
+          "fair": 0.4737
         }
       ],
       "mkt": null,
@@ -352,7 +358,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 22.7% (-1.7 points against the best price). For reference only.",
-          "Market: DraftKings opened +285, now +330, moving against this side since the open.",
+          "Market: DraftKings opened +285, now +310, moving against this side since the open.",
           "Weather at kickoff: Mainly clear, 38°F, wind 11 mph, 0% rain.",
           "Records: Hull City 6-7-5 · Sunderland 4-5-9 · Stadium of Light, Sunderland."
         ],
@@ -408,16 +414,16 @@ window.PICKS_DATA = {
             "spread": -0.5,
             "spreadOdds": {
               "home": -105,
-              "away": -130
+              "away": -135
             },
             "total": 1.5,
             "totalOdds": {
-              "over": -185,
+              "over": -190,
               "under": 150
             },
             "ml": {
               "home": 105,
-              "away": 330
+              "away": 310
             },
             "draw": 210
           },
@@ -450,11 +456,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 330,
-          "fair": 0.2229824561403509
+          "odds": 310,
+          "fair": 0.23134328358208955
         },
         "moved": "away",
-        "label": "DraftKings opened +285, now +330"
+        "label": "DraftKings opened +285, now +310"
       },
       "dkHistory": [
         {
@@ -474,6 +480,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 330,
           "fair": 0.223
+        },
+        {
+          "at": "2027-01-02T13:17:08.332Z",
+          "line": null,
+          "odds": 310,
+          "fair": 0.2313
         }
       ],
       "mkt": null,
@@ -519,14 +531,16 @@ window.PICKS_DATA = {
       "odds": 105,
       "book": "DraftKings",
       "prices": {
-        "DraftKings": 105,
+        "DraftKings": -112,
         "theScore Bet": 100,
         "BetRivers": -103,
-        "FanDuel": -108,
-        "ESPN BET": 100,
-        "Caesars": 104
+        "FanDuel": -110,
+        "ESPN BET": -115,
+        "Caesars": -109,
+        "Bovada": -117,
+        "BetMGM": -115
       },
-      "pricesAt": "2027-01-01T20:30:43.713Z",
+      "pricesAt": "2027-01-02T13:17:08.332Z",
       "books": 4,
       "anchor": null,
       "modelProb": 0.6108,
@@ -595,7 +609,7 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 48.1% (-0.7 points against the best price). For reference only.",
           "Market: DraftKings opened +1.5 (+105), now +1.5 (-112), moving toward this side since the open.",
-          "Market: The market (4 books) opened +1.5 (+112), now +1.5 (+109), the consensus moving toward this side since the open.",
+          "Market: The market (6 books) opened +1.5 (+112), now +1.5 (-103), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Stars Jake Oettinger · Blackhawks Drew Commesso.",
           "Records: Chicago Blackhawks 14-22-2 · Dallas Stars 22-14-3 · American Airlines Center, Dallas."
@@ -816,34 +830,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 4,
+        "n": 6,
         "open": {
           "line": 1.5,
           "odds": 112
         },
         "now": {
           "line": 1.5,
-          "odds": 109
+          "odds": -103
         },
         "moved": "toward",
-        "label": "The market (4 books) opened +1.5 (+112), now +1.5 (+109)"
+        "label": "The market (6 books) opened +1.5 (+112), now +1.5 (-103)"
       },
       "sgo": {
-        "at": "2027-01-01T20:30:43.713Z",
-        "n": 4,
+        "at": "2027-01-02T13:17:08.332Z",
+        "n": 6,
         "best": {
-          "book": "DraftKings",
-          "odds": 105
+          "book": "Caesars",
+          "odds": -109
         },
-        "fair": 0.4782,
-        "vendorFair": 0.4785,
+        "fair": 0.507,
+        "vendorFair": 0.5074,
         "open": {
           "line": 1.5,
           "odds": 112
         },
         "now": {
           "line": 1.5,
-          "odds": 109
+          "odds": -103
         }
       },
       "sgoHistory": [
@@ -855,6 +869,15 @@ window.PICKS_DATA = {
           "odds": 109,
           "best": 105,
           "n": 4
+        },
+        {
+          "at": "2027-01-02T13:17:08.332Z",
+          "fair": 0.507,
+          "vendorFair": 0.5074,
+          "line": 1.5,
+          "odds": -103,
+          "best": -109,
+          "n": 6
         }
       ],
       "status": "pending",
@@ -957,6 +980,7 @@ window.PICKS_DATA = {
         "risks": [],
         "notes": [
           "Where the market sits: the de-vigged consensus of 3 books makes this side 53.5% (-2.4 points against the best price). For reference only.",
+          "Market: DraftKings opened 3.5 (-140), now 3.5 (-160), moving toward this side since the open.",
           "Weather at kickoff: Overcast, 41°F, wind 7 mph, 0% rain.",
           "Records: Ipswich Town 3-4-11 · Arsenal 12-5-1 · Emirates Stadium, London."
         ],
@@ -1011,19 +1035,19 @@ window.PICKS_DATA = {
           "now": {
             "spread": -2.5,
             "spreadOdds": {
-              "home": 110,
-              "away": -155
+              "home": 125,
+              "away": -170
             },
             "total": 3.5,
             "totalOdds": {
-              "over": 110,
-              "under": -140
+              "over": 130,
+              "under": -160
             },
             "ml": {
-              "home": -700,
-              "away": 1700
+              "home": -650,
+              "away": 1800
             },
-            "draw": 750
+            "draw": 700
           },
           "open": {
             "spread": -2.5,
@@ -1054,11 +1078,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 3.5,
-          "odds": -140,
-          "fair": 0.550561797752809
+          "odds": -160,
+          "fair": 0.5859872611464969
         },
-        "moved": null,
-        "label": "DraftKings opened 3.5 (-140), now 3.5 (-140)"
+        "moved": "toward",
+        "label": "DraftKings opened 3.5 (-140), now 3.5 (-160)"
       },
       "dkHistory": [
         {
@@ -1072,6 +1096,12 @@ window.PICKS_DATA = {
           "line": 3.5,
           "odds": -140,
           "fair": 0.5506
+        },
+        {
+          "at": "2027-01-02T13:17:08.332Z",
+          "line": 3.5,
+          "odds": -160,
+          "fair": 0.586
         }
       ],
       "mkt": null,
@@ -1117,15 +1147,18 @@ window.PICKS_DATA = {
       "odds": 128,
       "book": "BetOnline.ag",
       "prices": {
-        "DraftKings": 120,
+        "DraftKings": 124,
         "theScore Bet": 115,
         "BetRivers": 110,
-        "FanDuel": 122,
+        "FanDuel": 125,
         "BetOnline.ag": 128,
-        "Caesars": 110,
-        "ESPN BET": 115
+        "Caesars": 120,
+        "ESPN BET": 125,
+        "Bovada": 125,
+        "BetMGM": 125,
+        "PointsBet": 120
       },
-      "pricesAt": "2027-01-01T20:30:43.713Z",
+      "pricesAt": "2027-01-02T13:17:08.332Z",
       "books": 5,
       "anchor": null,
       "modelProb": 0.546,
@@ -1197,8 +1230,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 44.0% (+0.1 points against the best price). For reference only.",
-          "Market: DraftKings opened +114, now +120, moving against this side since the open.",
-          "Market: The market (4 books) opened +122, now +125, the consensus moving against this side since the open.",
+          "Market: DraftKings opened +114, now +124, moving against this side since the open.",
+          "Market: The market (7 books) opened +122, now +133, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Sharks Eric Comrie · Leafs Anthony Stolarz.",
           "Records: Toronto Maple Leafs 13-22-7 · San Jose Sharks 21-19-3 · SAP Center at San Jose, San Jose."
@@ -1353,12 +1386,12 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -102,
-              "under": -118
+              "over": -105,
+              "under": -115
             },
             "ml": {
-              "home": 120,
-              "away": -142
+              "home": 124,
+              "away": -148
             },
             "draw": null
           },
@@ -1391,11 +1424,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 120,
-          "fair": 0.43650793650793646
+          "odds": 124,
+          "fair": 0.42794036443953615
         },
         "moved": "away",
-        "label": "DraftKings opened +114, now +120"
+        "label": "DraftKings opened +114, now +124"
       },
       "dkHistory": [
         {
@@ -1415,38 +1448,44 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 120,
           "fair": 0.4365
+        },
+        {
+          "at": "2027-01-02T13:17:08.332Z",
+          "line": null,
+          "odds": 124,
+          "fair": 0.4279
         }
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 4,
+        "n": 7,
         "open": {
           "line": null,
           "odds": 122
         },
         "now": {
           "line": null,
-          "odds": 125
+          "odds": 133
         },
         "moved": "away",
-        "label": "The market (4 books) opened +122, now +125"
+        "label": "The market (7 books) opened +122, now +133"
       },
       "sgo": {
-        "at": "2027-01-01T20:30:43.713Z",
-        "n": 4,
+        "at": "2027-01-02T13:17:08.332Z",
+        "n": 7,
         "best": {
-          "book": "FanDuel",
-          "odds": 122
+          "book": "ESPN BET",
+          "odds": 125
         },
-        "fair": 0.4416,
-        "vendorFair": 0.4444,
+        "fair": 0.4293,
+        "vendorFair": 0.4292,
         "open": {
           "line": null,
           "odds": 122
         },
         "now": {
           "line": null,
-          "odds": 125
+          "odds": 133
         }
       },
       "sgoHistory": [
@@ -1458,6 +1497,15 @@ window.PICKS_DATA = {
           "odds": 125,
           "best": 122,
           "n": 4
+        },
+        {
+          "at": "2027-01-02T13:17:08.332Z",
+          "fair": 0.4293,
+          "vendorFair": 0.4292,
+          "line": null,
+          "odds": 133,
+          "best": 125,
+          "n": 7
         }
       ],
       "status": "pending",
@@ -1901,19 +1949,19 @@ window.PICKS_DATA = {
       "odds": 320,
       "book": "FanDuel",
       "prices": {
-        "DraftKings": 312,
-        "FanDuel": 320,
+        "DraftKings": 299,
+        "FanDuel": 340,
         "BetOnline.ag": 299,
         "BetRivers": 310,
-        "BetMGM": 300,
+        "BetMGM": 310,
         "theScore Bet": 300,
-        "Bovada": 300,
+        "Bovada": 310,
         "Caesars": 290,
-        "Unibet": 310,
-        "PointsBet": 310,
-        "ESPN BET": 300
+        "Unibet": 280,
+        "PointsBet": 300,
+        "ESPN BET": 320
       },
-      "pricesAt": "2027-01-01T20:30:43.713Z",
+      "pricesAt": "2027-01-02T13:17:08.332Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.3282,
@@ -1976,7 +2024,8 @@ window.PICKS_DATA = {
         "price": "Our probability is 32.8%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin -6.4 for the home side). FanDuel offers +320, which implies only 23.8%. Its bar is 8.8 points: the model's own margin of error on this side, with 15 games behind the thinner team (±3.54 points on the margin). It clears it by 0.2. Not graded against other books' prices; for reference the market makes it 24.2%.",
         "support": [
           "Home edge +2.1 for Los Angeles Chargers.",
-          "Kansas City Chiefs without Harrison Butker (PK), Bryson Eason (DT), Jadon Canady (CB) and 3 more (+2.6)."
+          "Kansas City Chiefs without Harrison Butker (PK), Bryson Eason (DT), Jadon Canady (CB) and 3 more (+2.6).",
+          "A better price is available now: +340 at FanDuel."
         ],
         "risks": [
           "Los Angeles Chargers rate -3.4 and Kansas City Chiefs +4.4 points a game against their schedules (this season's results, last season carried over); EPA a play -0.09 and +0.08 net of defence (nflverse).",
@@ -1986,11 +2035,11 @@ window.PICKS_DATA = {
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 24.3% (+0.4 points against the best price). For reference only.",
           "Market: DraftKings opened -125, now +299, moving against this side since the open.",
-          "Market: The market (8 books) opened +432, now +320, the consensus moving toward this side since the open.",
+          "Market: The market (8 books) opened +432, now +318, the consensus moving toward this side since the open.",
           "Weather at kickoff: Clear, 52°F, wind 5 mph, 0% rain.",
           "Records: Kansas City Chiefs 10-5 · Los Angeles Chargers 3-12 · SoFi Stadium, Inglewood."
         ],
-        "verdict": "More working against this one than for it; size down."
+        "verdict": "The game data lines up behind this side at this price."
       },
       "context": {
         "espnEventId": "401873158",
@@ -2269,7 +2318,7 @@ window.PICKS_DATA = {
             },
             "ml": {
               "home": 299,
-              "away": -375
+              "away": -376
             },
             "draw": null
           },
@@ -2303,7 +2352,7 @@ window.PICKS_DATA = {
         "now": {
           "line": null,
           "odds": 299,
-          "fair": 0.24096385542168675
+          "fair": 0.24086143383394726
         },
         "moved": "away",
         "label": "DraftKings opened -125, now +299"
@@ -2337,27 +2386,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 320
+          "odds": 318
         },
         "moved": "toward",
-        "label": "The market (8 books) opened +432, now +320"
+        "label": "The market (8 books) opened +432, now +318"
       },
       "sgo": {
-        "at": "2027-01-01T20:30:43.713Z",
+        "at": "2027-01-02T13:17:08.332Z",
         "n": 8,
         "best": {
           "book": "FanDuel",
-          "odds": 320
+          "odds": 340
         },
-        "fair": 0.2363,
-        "vendorFair": 0.2381,
+        "fair": 0.2366,
+        "vendorFair": 0.2392,
         "open": {
           "line": null,
           "odds": 432
         },
         "now": {
           "line": null,
-          "odds": 320
+          "odds": 318
         }
       },
       "sgoHistory": [
@@ -2368,6 +2417,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 320,
           "best": 320,
+          "n": 8
+        },
+        {
+          "at": "2027-01-02T13:17:08.332Z",
+          "fair": 0.2366,
+          "vendorFair": 0.2392,
+          "line": null,
+          "odds": 318,
+          "best": 340,
           "n": 8
         }
       ],
@@ -2414,11 +2472,12 @@ window.PICKS_DATA = {
         "DraftKings": 114,
         "theScore Bet": 110,
         "BetRivers": -103,
-        "FanDuel": 116,
-        "ESPN BET": 110,
-        "Caesars": 113
+        "FanDuel": 112,
+        "ESPN BET": 115,
+        "Caesars": 113,
+        "Bovada": 115
       },
-      "pricesAt": "2027-01-01T20:30:43.713Z",
+      "pricesAt": "2027-01-02T13:17:08.332Z",
       "books": 4,
       "anchor": null,
       "modelProb": 0.5254,
@@ -2480,7 +2539,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 45.7% (-0.6 points against the best price). For reference only.",
-          "Market: The market (4 books) opened +1.5 (+116), now +1.5 (+113), the consensus moving toward this side since the open.",
+          "Market: The market (5 books) opened +1.5 (+116), now +1.5 (+124), the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Hurricanes Pyotr Kochetkov · Predators Justus Annunen.",
           "Records: Nashville Predators 21-10-9 · Carolina Hurricanes 31-6-3 · Lenovo Center, Raleigh."
@@ -2591,34 +2650,34 @@ window.PICKS_DATA = {
       ],
       "mkt": {
         "book": "Market consensus",
-        "n": 4,
+        "n": 5,
         "open": {
           "line": 1.5,
           "odds": 116
         },
         "now": {
           "line": 1.5,
-          "odds": 113
+          "odds": 124
         },
-        "moved": "toward",
-        "label": "The market (4 books) opened +1.5 (+116), now +1.5 (+113)"
+        "moved": "away",
+        "label": "The market (5 books) opened +1.5 (+116), now +1.5 (+124)"
       },
       "sgo": {
-        "at": "2027-01-01T20:30:43.713Z",
-        "n": 4,
+        "at": "2027-01-02T13:17:08.332Z",
+        "n": 5,
         "best": {
-          "book": "FanDuel",
-          "odds": 116
+          "book": "ESPN BET",
+          "odds": 115
         },
-        "fair": 0.4497,
-        "vendorFair": 0.4695,
+        "fair": 0.4485,
+        "vendorFair": 0.4464,
         "open": {
           "line": 1.5,
           "odds": 116
         },
         "now": {
           "line": 1.5,
-          "odds": 113
+          "odds": 124
         }
       },
       "sgoHistory": [
@@ -2630,6 +2689,15 @@ window.PICKS_DATA = {
           "odds": 113,
           "best": 116,
           "n": 4
+        },
+        {
+          "at": "2027-01-02T13:17:08.332Z",
+          "fair": 0.4485,
+          "vendorFair": 0.4464,
+          "line": 1.5,
+          "odds": 124,
+          "best": 115,
+          "n": 5
         }
       ],
       "status": "pending",
