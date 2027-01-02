@@ -116112,8 +116112,8 @@
    "Edge 7.3 points over the price, 1.0 past its bar of 6.2",
    "Market reference 36.0%"
   ],
-  "status": "pending",
-  "units": 0,
+  "status": "graded",
+  "units": -1,
   "loggedAt": "2026-12-31T20:30:48.205Z",
   "availability": null,
   "current": {
@@ -116496,7 +116496,30 @@
      "fair": 0.3268
     }
    ]
-  }
+  },
+  "result": "Loss",
+  "score": "5-2",
+  "finalScore": {
+   "home": 2,
+   "away": 5
+  },
+  "gradedAt": "2027-01-02T02:31:33.126Z",
+  "close": {
+   "source": "DraftKings close (ESPN)",
+   "espnEventId": "401893046",
+   "line": null,
+   "odds": 205,
+   "fair": 0.3146,
+   "moved": null,
+   "open": {
+    "line": null,
+    "odds": 145,
+    "fair": 0.3908
+   },
+   "samples": 3
+  },
+  "clv": -0.0425,
+  "lineMove": null
  },
  {
   "type": "prop",
@@ -116743,8 +116766,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -165,
-      "away": 120
+      "home": -170,
+      "away": 125
      },
      "total": 3.5,
      "totalOdds": {
@@ -116752,8 +116775,8 @@
       "under": -105
      },
      "ml": {
-      "home": -425,
-      "away": 950
+      "home": -450,
+      "away": 1000
      },
      "draw": 600
     },
@@ -116841,17 +116864,17 @@
   "odds": -295,
   "book": "BetOnline.ag",
   "prices": {
-   "FanDuel": -330,
+   "FanDuel": -390,
    "BetRivers": -315,
-   "DraftKings": -309,
-   "BetMGM": -300,
+   "DraftKings": -369,
+   "BetMGM": -350,
    "BetOnline.ag": -295,
    "theScore Bet": -300,
-   "Bovada": -310,
-   "Unibet": -333,
-   "Caesars": -333,
-   "ESPN BET": -300,
-   "PointsBet": -323
+   "Bovada": -340,
+   "Unibet": -385,
+   "Caesars": -350,
+   "ESPN BET": -400,
+   "PointsBet": -345
   },
   "books": 8,
   "anchor": "Pinnacle",
@@ -117095,12 +117118,12 @@
    "note": null,
    "swing": null,
    "changes": [],
-   "checkedAt": "2027-01-01T21:38:43.345Z",
+   "checkedAt": "2027-01-02T02:31:33.126Z",
    "read": {
-    "at": "2027-01-01T21:38:43.345Z",
+    "at": "2027-01-02T02:31:33.126Z",
     "report": {
-     "label": "4:30 PM ET",
-     "at": "2027-01-01T21:30:00.000Z"
+     "label": "9:30 PM ET",
+     "at": "2027-01-02T02:30:00.000Z"
     }
    }
   },
@@ -117284,17 +117307,17 @@
     "now": {
      "spread": 8.5,
      "spreadOdds": {
-      "home": -114,
-      "away": -106
+      "home": -109,
+      "away": -111
      },
      "total": 224.5,
      "totalOdds": {
-      "over": -107,
-      "under": -113
+      "over": -113,
+      "under": -107
      },
      "ml": {
-      "home": 242,
-      "away": -298
+      "home": 270,
+      "away": -336
      },
      "draw": null
     },
@@ -117323,6 +117346,12 @@
     "line": null,
     "odds": -298,
     "fair": 0.7192
+   },
+   {
+    "at": "2027-01-02T02:31:33.126Z",
+    "line": null,
+    "odds": -336,
+    "fair": 0.7404
    }
   ],
   "dk": {
@@ -117334,11 +117363,11 @@
    },
    "now": {
     "line": null,
-    "odds": -298,
-    "fair": 0.7191566231053658
+    "odds": -336,
+    "fair": 0.7403525488327775
    },
    "moved": "toward",
-   "label": "DraftKings opened -290, now -298"
+   "label": "DraftKings opened -290, now -336"
   },
   "mkt": {
    "book": "Market consensus",
@@ -117349,10 +117378,10 @@
    },
    "now": {
     "line": null,
-    "odds": -267
+    "odds": -305
    },
    "moved": "toward",
-   "label": "The market (8 books) opened -177, now -267"
+   "label": "The market (8 books) opened -177, now -305"
   },
   "breakdown": {
    "tier": "High",
@@ -117372,8 +117401,8 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 72.6% (-2.1 points against the best price). For reference only.",
-    "Market: DraftKings opened -290, now -298, moving toward this side since the open.",
-    "Market: The market (8 books) opened -177, now -267, the consensus moving toward this side since the open.",
+    "Market: DraftKings opened -290, now -336, moving toward this side since the open.",
+    "Market: The market (8 books) opened -177, now -305, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Records: Boston Celtics 25-8 · Utah Jazz 9-25 · Delta Center, Salt Lake City."
    ],
@@ -117383,28 +117412,28 @@
   "sgo": {
    "source": "SportsGameOdds",
    "eventId": "jdr8bqadqHwcdISivxPF",
-   "at": "2027-01-01T21:38:43.345Z",
+   "at": "2027-01-02T02:31:33.126Z",
    "books": {
-    "FanDuel": -330,
-    "Unibet": -333,
-    "Caesars": -333,
-    "DraftKings": -309,
-    "BetMGM": -300,
-    "ESPN BET": -300,
-    "Bovada": -310,
-    "PointsBet": -323
+    "FanDuel": -390,
+    "Unibet": -385,
+    "Caesars": -350,
+    "DraftKings": -369,
+    "BetMGM": -350,
+    "ESPN BET": -400,
+    "Bovada": -340,
+    "PointsBet": -345
    },
    "n": 8,
    "best": {
-    "book": "BetMGM",
-    "odds": -300
+    "book": "Bovada",
+    "odds": -340
    },
-   "fair": 0.7295,
+   "fair": 0.7524,
    "fairBooks": 8,
    "vendor": {
     "line": null,
-    "odds": -267,
-    "fair": 0.7275,
+    "odds": -305,
+    "fair": 0.7531,
     "sameLine": true
    },
    "open": {
@@ -117413,12 +117442,12 @@
    },
    "now": {
     "line": null,
-    "odds": -267
+    "odds": -305
    },
    "finished": false,
    "score": null
   },
-  "pricesAt": "2027-01-01T21:38:43.345Z",
+  "pricesAt": "2027-01-02T02:31:33.126Z",
   "sgoHistory": [
    {
     "at": "2027-01-01T20:30:43.713Z",
@@ -117436,6 +117465,15 @@
     "line": null,
     "odds": -267,
     "best": -300,
+    "n": 8
+   },
+   {
+    "at": "2027-01-02T02:31:33.126Z",
+    "fair": 0.7524,
+    "vendorFair": 0.7531,
+    "line": null,
+    "odds": -305,
+    "best": -340,
     "n": 8
    }
   ],
@@ -117924,8 +117962,8 @@
     "now": {
      "spread": -1.5,
      "spreadOdds": {
-      "home": -125,
-      "away": 105
+      "home": -112,
+      "away": -108
      },
      "total": 5.5,
      "totalOdds": {
@@ -117963,6 +118001,12 @@
     "line": 1.5,
     "odds": 105,
     "fair": 0.4675
+   },
+   {
+    "at": "2027-01-02T02:31:33.126Z",
+    "line": 1.5,
+    "odds": -108,
+    "fair": 0.4957
    }
   ],
   "dk": {
@@ -117974,11 +118018,11 @@
    },
    "now": {
     "line": 1.5,
-    "odds": 105,
-    "fair": 0.4675324675324675
+    "odds": -108,
+    "fair": 0.4956702459300312
    },
-   "moved": null,
-   "label": "DraftKings opened +1.5 (+105), now +1.5 (+105)"
+   "moved": "toward",
+   "label": "DraftKings opened +1.5 (+105), now +1.5 (-108)"
   },
   "mkt": {
    "book": "Market consensus",
@@ -118011,6 +118055,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 4 books makes this side 48.1% (-0.7 points against the best price). For reference only.",
+    "Market: DraftKings opened +1.5 (+105), now +1.5 (-108), moving toward this side since the open.",
     "Market: The market (4 books) opened +1.5 (+112), now +1.5 (+109), the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Stars Jake Oettinger · Blackhawks Drew Commesso.",
@@ -118227,8 +118272,8 @@
     "now": {
      "spread": -0.5,
      "spreadOdds": {
-      "home": -105,
-      "away": -130
+      "home": -110,
+      "away": -125
      },
      "total": 2.5,
      "totalOdds": {
@@ -118236,10 +118281,10 @@
       "under": -175
      },
      "ml": {
-      "home": 105,
-      "away": 300
+      "home": 100,
+      "away": 320
      },
-     "draw": 225
+     "draw": 220
     },
     "open": {
      "spread": -0.5,
@@ -118266,6 +118311,12 @@
     "line": null,
     "odds": 300,
     "fair": 0.2391
+   },
+   {
+    "at": "2027-01-02T02:31:33.126Z",
+    "line": null,
+    "odds": 320,
+    "fair": 0.2266
    }
   ],
   "dk": {
@@ -118277,11 +118328,11 @@
    },
    "now": {
     "line": null,
-    "odds": 300,
-    "fair": 0.23912068192014357
+    "odds": 320,
+    "fair": 0.22662889518413595
    },
    "moved": "away",
-   "label": "DraftKings opened +285, now +300"
+   "label": "DraftKings opened +285, now +320"
   },
   "mkt": null,
   "breakdown": {
@@ -118301,7 +118352,7 @@
    ],
    "notes": [
     "Where the market sits: Pinnacle's de-vigged price makes this side 22.7% (-1.7 points against the best price). For reference only.",
-    "Market: DraftKings opened +285, now +300, moving against this side since the open.",
+    "Market: DraftKings opened +285, now +320, moving against this side since the open.",
     "Weather at kickoff: Mainly clear, 38°F, wind 11 mph, 0% rain.",
     "Records: Hull City 6-7-5 · Sunderland 4-5-9 · Stadium of Light, Sunderland."
    ],
@@ -118571,12 +118622,12 @@
      },
      "total": 6.5,
      "totalOdds": {
-      "over": -115,
-      "under": -105
+      "over": -105,
+      "under": -115
      },
      "ml": {
-      "home": 120,
-      "away": -142
+      "home": 124,
+      "away": -148
      },
      "draw": null
     },
@@ -118605,6 +118656,12 @@
     "line": null,
     "odds": 120,
     "fair": 0.4365
+   },
+   {
+    "at": "2027-01-02T02:31:33.126Z",
+    "line": null,
+    "odds": 124,
+    "fair": 0.4279
    }
   ],
   "dk": {
@@ -118616,11 +118673,11 @@
    },
    "now": {
     "line": null,
-    "odds": 120,
-    "fair": 0.43650793650793646
+    "odds": 124,
+    "fair": 0.42794036443953615
    },
    "moved": "away",
-   "label": "DraftKings opened +114, now +120"
+   "label": "DraftKings opened +114, now +124"
   },
   "mkt": {
    "book": "Market consensus",
@@ -118655,7 +118712,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 44.0% (+0.1 points against the best price). For reference only.",
-    "Market: DraftKings opened +114, now +120, moving against this side since the open.",
+    "Market: DraftKings opened +114, now +124, moving against this side since the open.",
     "Market: The market (4 books) opened +122, now +125, the consensus moving against this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Sharks Eric Comrie · Leafs Anthony Stolarz.",
@@ -119002,8 +119059,8 @@
       "under": -130
      },
      "ml": {
-      "home": 105,
-      "away": -125
+      "home": 110,
+      "away": -130
      },
      "draw": null
     },
@@ -119032,6 +119089,12 @@
     "line": null,
     "odds": 105,
     "fair": 0.4675
+   },
+   {
+    "at": "2027-01-02T02:31:33.126Z",
+    "line": null,
+    "odds": 110,
+    "fair": 0.4573
    }
   ],
   "dk": {
@@ -119043,11 +119106,11 @@
    },
    "now": {
     "line": null,
-    "odds": 105,
-    "fair": 0.4675324675324675
+    "odds": 110,
+    "fair": 0.4572564612326044
    },
-   "moved": null,
-   "label": "DraftKings opened +105, now +105"
+   "moved": "away",
+   "label": "DraftKings opened +105, now +110"
   },
   "mkt": {
    "book": "Market consensus",
@@ -119082,6 +119145,7 @@
    ],
    "notes": [
     "Where the market sits: the de-vigged consensus of 5 books makes this side 46.0% (-0.5 points against the best price). For reference only.",
+    "Market: DraftKings opened +105, now +110, moving against this side since the open.",
     "Market: The market (4 books) opened +138, now +118, the consensus moving toward this side since the open.",
     "Indoor venue; weather is not a factor.",
     "Probable pitchers: Kraken Philipp Grubauer · Islanders Ilya Sorokin.",
@@ -119527,8 +119591,8 @@
     "now": {
      "spread": 7,
      "spreadOdds": {
-      "home": -104,
-      "away": -116
+      "home": -105,
+      "away": -115
      },
      "total": 43.5,
      "totalOdds": {
@@ -119840,8 +119904,8 @@
       "under": -108
      },
      "ml": {
-      "home": -305,
-      "away": 245
+      "home": -360,
+      "away": 285
      },
      "draw": null
     },

@@ -3,7 +3,7 @@ window.PICKS_DATA = {
   "sample": false,
   "source": "The Odds API",
   "generatedAt": "2027-01-01T20:30:43.713Z",
-  "trackedAt": "2027-01-01T21:38:43.345Z",
+  "trackedAt": "2027-01-02T02:31:33.126Z",
   "playOfDay": {
     "id": "1ab2241c43-h2h-Boston-Celtics",
     "sport": "NBA",
@@ -24,19 +24,19 @@ window.PICKS_DATA = {
     "odds": -295,
     "book": "BetOnline.ag",
     "prices": {
-      "FanDuel": -330,
+      "FanDuel": -390,
       "BetRivers": -315,
-      "DraftKings": -309,
-      "BetMGM": -300,
+      "DraftKings": -369,
+      "BetMGM": -350,
       "BetOnline.ag": -295,
       "theScore Bet": -300,
-      "Bovada": -310,
-      "Unibet": -333,
-      "Caesars": -333,
-      "ESPN BET": -300,
-      "PointsBet": -323
+      "Bovada": -340,
+      "Unibet": -385,
+      "Caesars": -350,
+      "ESPN BET": -400,
+      "PointsBet": -345
     },
-    "pricesAt": "2027-01-01T21:38:43.345Z",
+    "pricesAt": "2027-01-02T02:31:33.126Z",
     "books": 8,
     "anchor": "Pinnacle",
     "modelProb": 0.8748,
@@ -106,8 +106,8 @@ window.PICKS_DATA = {
       ],
       "notes": [
         "Where the market sits: Pinnacle's de-vigged price makes this side 72.6% (-2.1 points against the best price). For reference only.",
-        "Market: DraftKings opened -290, now -298, moving toward this side since the open.",
-        "Market: The market (8 books) opened -177, now -267, the consensus moving toward this side since the open.",
+        "Market: DraftKings opened -290, now -336, moving toward this side since the open.",
+        "Market: The market (8 books) opened -177, now -305, the consensus moving toward this side since the open.",
         "Indoor venue; weather is not a factor.",
         "Records: Boston Celtics 25-8 · Utah Jazz 9-25 · Delta Center, Salt Lake City."
       ],
@@ -277,17 +277,17 @@ window.PICKS_DATA = {
         "now": {
           "spread": 8.5,
           "spreadOdds": {
-            "home": -114,
-            "away": -106
+            "home": -109,
+            "away": -111
           },
           "total": 224.5,
           "totalOdds": {
-            "over": -107,
-            "under": -113
+            "over": -113,
+            "under": -107
           },
           "ml": {
-            "home": 242,
-            "away": -298
+            "home": 270,
+            "away": -336
           },
           "draw": null
         },
@@ -320,11 +320,11 @@ window.PICKS_DATA = {
       },
       "now": {
         "line": null,
-        "odds": -298,
-        "fair": 0.7191566231053658
+        "odds": -336,
+        "fair": 0.7403525488327775
       },
       "moved": "toward",
-      "label": "DraftKings opened -290, now -298"
+      "label": "DraftKings opened -290, now -336"
     },
     "dkHistory": [
       {
@@ -332,6 +332,12 @@ window.PICKS_DATA = {
         "line": null,
         "odds": -298,
         "fair": 0.7192
+      },
+      {
+        "at": "2027-01-02T02:31:33.126Z",
+        "line": null,
+        "odds": -336,
+        "fair": 0.7404
       }
     ],
     "mkt": {
@@ -343,27 +349,27 @@ window.PICKS_DATA = {
       },
       "now": {
         "line": null,
-        "odds": -267
+        "odds": -305
       },
       "moved": "toward",
-      "label": "The market (8 books) opened -177, now -267"
+      "label": "The market (8 books) opened -177, now -305"
     },
     "sgo": {
-      "at": "2027-01-01T21:38:43.345Z",
+      "at": "2027-01-02T02:31:33.126Z",
       "n": 8,
       "best": {
-        "book": "BetMGM",
-        "odds": -300
+        "book": "Bovada",
+        "odds": -340
       },
-      "fair": 0.7295,
-      "vendorFair": 0.7275,
+      "fair": 0.7524,
+      "vendorFair": 0.7531,
       "open": {
         "line": null,
         "odds": -177
       },
       "now": {
         "line": null,
-        "odds": -267
+        "odds": -305
       }
     },
     "sgoHistory": [
@@ -383,6 +389,15 @@ window.PICKS_DATA = {
         "line": null,
         "odds": -267,
         "best": -300,
+        "n": 8
+      },
+      {
+        "at": "2027-01-02T02:31:33.126Z",
+        "fair": 0.7524,
+        "vendorFair": 0.7531,
+        "line": null,
+        "odds": -305,
+        "best": -340,
         "n": 8
       }
     ],
@@ -409,7 +424,7 @@ window.PICKS_DATA = {
       "note": null,
       "swing": null,
       "changes": [],
-      "checkedAt": "2027-01-01T21:38:43.345Z",
+      "checkedAt": "2027-01-02T02:31:33.126Z",
       "posted": {
         "read": "2027-01-01T20:30:43.713Z",
         "report": {
@@ -521,7 +536,7 @@ window.PICKS_DATA = {
         "sport": "NBA",
         "price": -114,
         "commence": "2027-01-02T01:30:00.000Z",
-        "started": false,
+        "started": true,
         "result": null,
         "void": false,
         "league": "NBA",
@@ -713,8 +728,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -165,
-              "away": 120
+              "home": -170,
+              "away": 125
             },
             "total": 3.5,
             "totalOdds": {
@@ -722,8 +737,8 @@ window.PICKS_DATA = {
               "under": -105
             },
             "ml": {
-              "home": -425,
-              "away": 950
+              "home": -450,
+              "away": 1000
             },
             "draw": 600
           },
@@ -888,7 +903,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 22.7% (-1.7 points against the best price). For reference only.",
-          "Market: DraftKings opened +285, now +300, moving against this side since the open.",
+          "Market: DraftKings opened +285, now +320, moving against this side since the open.",
           "Weather at kickoff: Mainly clear, 38°F, wind 11 mph, 0% rain.",
           "Records: Hull City 6-7-5 · Sunderland 4-5-9 · Stadium of Light, Sunderland."
         ],
@@ -943,8 +958,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -0.5,
             "spreadOdds": {
-              "home": -105,
-              "away": -130
+              "home": -110,
+              "away": -125
             },
             "total": 2.5,
             "totalOdds": {
@@ -952,10 +967,10 @@ window.PICKS_DATA = {
               "under": -175
             },
             "ml": {
-              "home": 105,
-              "away": 300
+              "home": 100,
+              "away": 320
             },
-            "draw": 225
+            "draw": 220
           },
           "open": {
             "spread": -0.5,
@@ -986,11 +1001,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 300,
-          "fair": 0.23912068192014357
+          "odds": 320,
+          "fair": 0.22662889518413595
         },
         "moved": "away",
-        "label": "DraftKings opened +285, now +300"
+        "label": "DraftKings opened +285, now +320"
       },
       "dkHistory": [
         {
@@ -998,6 +1013,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 300,
           "fair": 0.2391
+        },
+        {
+          "at": "2027-01-02T02:31:33.126Z",
+          "line": null,
+          "odds": 320,
+          "fair": 0.2266
         }
       ],
       "mkt": null,
@@ -1043,19 +1064,19 @@ window.PICKS_DATA = {
       "odds": -295,
       "book": "BetOnline.ag",
       "prices": {
-        "FanDuel": -330,
+        "FanDuel": -390,
         "BetRivers": -315,
-        "DraftKings": -309,
-        "BetMGM": -300,
+        "DraftKings": -369,
+        "BetMGM": -350,
         "BetOnline.ag": -295,
         "theScore Bet": -300,
-        "Bovada": -310,
-        "Unibet": -333,
-        "Caesars": -333,
-        "ESPN BET": -300,
-        "PointsBet": -323
+        "Bovada": -340,
+        "Unibet": -385,
+        "Caesars": -350,
+        "ESPN BET": -400,
+        "PointsBet": -345
       },
-      "pricesAt": "2027-01-01T21:38:43.345Z",
+      "pricesAt": "2027-01-02T02:31:33.126Z",
       "books": 8,
       "anchor": "Pinnacle",
       "modelProb": 0.8748,
@@ -1125,8 +1146,8 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: Pinnacle's de-vigged price makes this side 72.6% (-2.1 points against the best price). For reference only.",
-          "Market: DraftKings opened -290, now -298, moving toward this side since the open.",
-          "Market: The market (8 books) opened -177, now -267, the consensus moving toward this side since the open.",
+          "Market: DraftKings opened -290, now -336, moving toward this side since the open.",
+          "Market: The market (8 books) opened -177, now -305, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Records: Boston Celtics 25-8 · Utah Jazz 9-25 · Delta Center, Salt Lake City."
         ],
@@ -1296,17 +1317,17 @@ window.PICKS_DATA = {
           "now": {
             "spread": 8.5,
             "spreadOdds": {
-              "home": -114,
-              "away": -106
+              "home": -109,
+              "away": -111
             },
             "total": 224.5,
             "totalOdds": {
-              "over": -107,
-              "under": -113
+              "over": -113,
+              "under": -107
             },
             "ml": {
-              "home": 242,
-              "away": -298
+              "home": 270,
+              "away": -336
             },
             "draw": null
           },
@@ -1339,11 +1360,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -298,
-          "fair": 0.7191566231053658
+          "odds": -336,
+          "fair": 0.7403525488327775
         },
         "moved": "toward",
-        "label": "DraftKings opened -290, now -298"
+        "label": "DraftKings opened -290, now -336"
       },
       "dkHistory": [
         {
@@ -1351,6 +1372,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -298,
           "fair": 0.7192
+        },
+        {
+          "at": "2027-01-02T02:31:33.126Z",
+          "line": null,
+          "odds": -336,
+          "fair": 0.7404
         }
       ],
       "mkt": {
@@ -1362,27 +1389,27 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": -267
+          "odds": -305
         },
         "moved": "toward",
-        "label": "The market (8 books) opened -177, now -267"
+        "label": "The market (8 books) opened -177, now -305"
       },
       "sgo": {
-        "at": "2027-01-01T21:38:43.345Z",
+        "at": "2027-01-02T02:31:33.126Z",
         "n": 8,
         "best": {
-          "book": "BetMGM",
-          "odds": -300
+          "book": "Bovada",
+          "odds": -340
         },
-        "fair": 0.7295,
-        "vendorFair": 0.7275,
+        "fair": 0.7524,
+        "vendorFair": 0.7531,
         "open": {
           "line": null,
           "odds": -177
         },
         "now": {
           "line": null,
-          "odds": -267
+          "odds": -305
         }
       },
       "sgoHistory": [
@@ -1402,6 +1429,15 @@ window.PICKS_DATA = {
           "line": null,
           "odds": -267,
           "best": -300,
+          "n": 8
+        },
+        {
+          "at": "2027-01-02T02:31:33.126Z",
+          "fair": 0.7524,
+          "vendorFair": 0.7531,
+          "line": null,
+          "odds": -305,
+          "best": -340,
           "n": 8
         }
       ],
@@ -1428,7 +1464,7 @@ window.PICKS_DATA = {
         "note": null,
         "swing": null,
         "changes": [],
-        "checkedAt": "2027-01-01T21:38:43.345Z",
+        "checkedAt": "2027-01-02T02:31:33.126Z",
         "posted": {
           "read": "2027-01-01T20:30:43.713Z",
           "report": {
@@ -1600,6 +1636,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 4 books makes this side 48.1% (-0.7 points against the best price). For reference only.",
+          "Market: DraftKings opened +1.5 (+105), now +1.5 (-108), moving toward this side since the open.",
           "Market: The market (4 books) opened +1.5 (+112), now +1.5 (+109), the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Stars Jake Oettinger · Blackhawks Drew Commesso.",
@@ -1750,8 +1787,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": -1.5,
             "spreadOdds": {
-              "home": -125,
-              "away": 105
+              "home": -112,
+              "away": -108
             },
             "total": 5.5,
             "totalOdds": {
@@ -1793,11 +1830,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": 1.5,
-          "odds": 105,
-          "fair": 0.4675324675324675
+          "odds": -108,
+          "fair": 0.4956702459300312
         },
-        "moved": null,
-        "label": "DraftKings opened +1.5 (+105), now +1.5 (+105)"
+        "moved": "toward",
+        "label": "DraftKings opened +1.5 (+105), now +1.5 (-108)"
       },
       "dkHistory": [
         {
@@ -1805,6 +1842,12 @@ window.PICKS_DATA = {
           "line": 1.5,
           "odds": 105,
           "fair": 0.4675
+        },
+        {
+          "at": "2027-01-02T02:31:33.126Z",
+          "line": 1.5,
+          "odds": -108,
+          "fair": 0.4957
         }
       ],
       "mkt": {
@@ -2185,7 +2228,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 44.0% (+0.1 points against the best price). For reference only.",
-          "Market: DraftKings opened +114, now +120, moving against this side since the open.",
+          "Market: DraftKings opened +114, now +124, moving against this side since the open.",
           "Market: The market (4 books) opened +122, now +125, the consensus moving against this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Sharks Eric Comrie · Leafs Anthony Stolarz.",
@@ -2341,12 +2384,12 @@ window.PICKS_DATA = {
             },
             "total": 6.5,
             "totalOdds": {
-              "over": -115,
-              "under": -105
+              "over": -105,
+              "under": -115
             },
             "ml": {
-              "home": 120,
-              "away": -142
+              "home": 124,
+              "away": -148
             },
             "draw": null
           },
@@ -2379,11 +2422,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 120,
-          "fair": 0.43650793650793646
+          "odds": 124,
+          "fair": 0.42794036443953615
         },
         "moved": "away",
-        "label": "DraftKings opened +114, now +120"
+        "label": "DraftKings opened +114, now +124"
       },
       "dkHistory": [
         {
@@ -2391,6 +2434,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 120,
           "fair": 0.4365
+        },
+        {
+          "at": "2027-01-02T02:31:33.126Z",
+          "line": null,
+          "odds": 124,
+          "fair": 0.4279
         }
       ],
       "mkt": {
@@ -2556,6 +2605,7 @@ window.PICKS_DATA = {
         ],
         "notes": [
           "Where the market sits: the de-vigged consensus of 5 books makes this side 46.0% (-0.5 points against the best price). For reference only.",
+          "Market: DraftKings opened +105, now +110, moving against this side since the open.",
           "Market: The market (4 books) opened +138, now +118, the consensus moving toward this side since the open.",
           "Indoor venue; weather is not a factor.",
           "Probable pitchers: Kraken Philipp Grubauer · Islanders Ilya Sorokin.",
@@ -2739,8 +2789,8 @@ window.PICKS_DATA = {
               "under": -130
             },
             "ml": {
-              "home": 105,
-              "away": -125
+              "home": 110,
+              "away": -130
             },
             "draw": null
           },
@@ -2773,11 +2823,11 @@ window.PICKS_DATA = {
         },
         "now": {
           "line": null,
-          "odds": 105,
-          "fair": 0.4675324675324675
+          "odds": 110,
+          "fair": 0.4572564612326044
         },
-        "moved": null,
-        "label": "DraftKings opened +105, now +105"
+        "moved": "away",
+        "label": "DraftKings opened +105, now +110"
       },
       "dkHistory": [
         {
@@ -2785,6 +2835,12 @@ window.PICKS_DATA = {
           "line": null,
           "odds": 105,
           "fair": 0.4675
+        },
+        {
+          "at": "2027-01-02T02:31:33.126Z",
+          "line": null,
+          "odds": 110,
+          "fair": 0.4573
         }
       ],
       "mkt": {
@@ -3228,8 +3284,8 @@ window.PICKS_DATA = {
           "now": {
             "spread": 7,
             "spreadOdds": {
-              "home": -104,
-              "away": -116
+              "home": -105,
+              "away": -115
             },
             "total": 43.5,
             "totalOdds": {
@@ -3348,6 +3404,267 @@ window.PICKS_DATA = {
         "units": 3.54,
         "unit": "points",
         "gp": 15,
+        "floor": 0.03
+      },
+      "now": null,
+      "standing": null,
+      "availability": null
+    },
+    {
+      "id": "904524d964-spreads-Nashville-Predators",
+      "sport": "NHL",
+      "league": "NHL",
+      "sportKey": "icehockey_nhl",
+      "event": "Nashville Predators @ Carolina Hurricanes",
+      "home": "Carolina Hurricanes",
+      "away": "Nashville Predators",
+      "marketKey": "spreads",
+      "outcome": {
+        "name": "Nashville Predators",
+        "point": 1.5
+      },
+      "commence": "2027-01-03T00:10:00Z",
+      "start": "Tomorrow 7:10 PM ET",
+      "market": "Puck line",
+      "pick": "Nashville Predators +1.5",
+      "odds": 116,
+      "book": "FanDuel",
+      "prices": {
+        "DraftKings": 114,
+        "theScore Bet": 110,
+        "BetRivers": -103,
+        "FanDuel": 116,
+        "ESPN BET": 110,
+        "Caesars": 113
+      },
+      "pricesAt": "2027-01-01T20:30:43.713Z",
+      "books": 4,
+      "anchor": null,
+      "modelProb": 0.5254,
+      "ev": 0.1349,
+      "confidence": "Lean",
+      "basis": "game",
+      "model": {
+        "margin": 1.2,
+        "total": 6.3,
+        "sd": 2.4,
+        "sdTotal": 2.3,
+        "gp": 40,
+        "gpHome": 40,
+        "gpAway": 40,
+        "thin": false,
+        "parts": {
+          "ratingHome": 1.1,
+          "ratingAway": 0.1,
+          "lastHome": 0.7,
+          "lastAway": -0.3,
+          "homeEdge": 0.24,
+          "rest": 0,
+          "injuriesHome": 0,
+          "injuriesAway": 0,
+          "scoringOut": 0,
+          "pace": 6.3
+        },
+        "reasons": {
+          "for": [
+            "Nashville Predators are rested (4 days)"
+          ],
+          "against": [
+            "Carolina Hurricanes rate +1.1 a game over 40 (31-9), Nashville Predators +0.1 over 40 (21-19); last season +0.7 and -0.3 a game",
+            "Home edge +0.2 for Carolina Hurricanes",
+            "Projected margin -1.2 for Nashville Predators against +1.5"
+          ]
+        }
+      },
+      "marketFair": 0.4567,
+      "marketEdge": -0.0062,
+      "rationale": "Our probability at +1.5 is 52.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +1.2 for the home side). FanDuel offers +116, which implies only 46.3%. Its bar is 6.0 points: the model's own margin of error on this side, with 40 games behind the thinner team (±0.38 goals on the margin). It clears it by 0.2. Not graded against other books' prices; for reference the market makes it 45.7%.",
+      "factors": [
+        "Best price +116 at FanDuel",
+        "Probability 52.5% from game data, not other books",
+        "Edge 6.2 points over the price, 0.2 past its bar of 6.0",
+        "Market reference 45.7%"
+      ],
+      "breakdown": {
+        "tier": "Lean",
+        "tierWhy": "Our probability for this side is 52.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 46.3%, so the edge is 6.2 points. Its bar is 6.0 points: the model's own margin of error on this side, with 40 games behind the thinner team (±0.38 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 0.2 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
+        "price": "Our probability at +1.5 is 52.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +1.2 for the home side). FanDuel offers +116, which implies only 46.3%. Its bar is 6.0 points: the model's own margin of error on this side, with 40 games behind the thinner team (±0.38 goals on the margin). It clears it by 0.2. Not graded against other books' prices; for reference the market makes it 45.7%.",
+        "support": [
+          "Nashville Predators are rested (4 days)."
+        ],
+        "risks": [
+          "Carolina Hurricanes rate +1.1 a game over 40 (31-9), Nashville Predators +0.1 over 40 (21-19); last season +0.7 and -0.3 a game.",
+          "Home edge +0.2 for Carolina Hurricanes.",
+          "Projected margin -1.2 for Nashville Predators against +1.5."
+        ],
+        "notes": [
+          "Where the market sits: the de-vigged consensus of 4 books makes this side 45.7% (-0.6 points against the best price). For reference only.",
+          "Market: The market (4 books) opened +1.5 (+116), now +1.5 (+113), the consensus moving toward this side since the open.",
+          "Indoor venue; weather is not a factor.",
+          "Probable pitchers: Hurricanes Pyotr Kochetkov · Predators Justus Annunen.",
+          "Records: Nashville Predators 21-10-9 · Carolina Hurricanes 31-6-3 · Lenovo Center, Raleigh."
+        ],
+        "verdict": "More working against this one than for it; size down."
+      },
+      "context": {
+        "espnEventId": "401893051",
+        "venue": "Lenovo Center, Raleigh",
+        "indoor": true,
+        "records": {
+          "Carolina Hurricanes": {
+            "overall": "31-6-3",
+            "home": "15-2-2",
+            "away": "16-4-1"
+          },
+          "Nashville Predators": {
+            "overall": "21-10-9",
+            "home": "9-6-4",
+            "away": "12-4-5"
+          }
+        },
+        "probables": {
+          "Carolina Hurricanes": "Pyotr Kochetkov",
+          "Nashville Predators": "Justus Annunen"
+        },
+        "injuries": {
+          "Carolina Hurricanes": [],
+          "Nashville Predators": []
+        },
+        "rest": {
+          "Carolina Hurricanes": {
+            "restDays": 2,
+            "b2b": false,
+            "lastGame": "2026-12-31",
+            "gamesLast7": 3
+          },
+          "Nashville Predators": {
+            "restDays": 4,
+            "b2b": false,
+            "lastGame": "2026-12-30",
+            "gamesLast7": 2
+          }
+        },
+        "weather": null,
+        "broadcast": "ESPN+",
+        "odds": {
+          "provider": "DraftKings",
+          "now": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": -135,
+              "away": 114
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -112,
+              "under": -108
+            },
+            "ml": {
+              "home": -360,
+              "away": 285
+            },
+            "draw": null
+          },
+          "open": {
+            "spread": -1.5,
+            "spreadOdds": {
+              "home": -135,
+              "away": 114
+            },
+            "total": 6.5,
+            "totalOdds": {
+              "over": -118,
+              "under": -102
+            },
+            "ml": {
+              "home": -325,
+              "away": 260
+            },
+            "draw": null
+          }
+        }
+      },
+      "movement": null,
+      "dk": {
+        "book": "DraftKings",
+        "open": {
+          "line": 1.5,
+          "odds": 114,
+          "fair": 0.448558885283451
+        },
+        "now": {
+          "line": 1.5,
+          "odds": 114,
+          "fair": 0.448558885283451
+        },
+        "moved": null,
+        "label": "DraftKings opened +1.5 (+114), now +1.5 (+114)"
+      },
+      "dkHistory": [
+        {
+          "at": "2027-01-01T20:30:43.713Z",
+          "line": 1.5,
+          "odds": 114,
+          "fair": 0.4486
+        }
+      ],
+      "mkt": {
+        "book": "Market consensus",
+        "n": 4,
+        "open": {
+          "line": 1.5,
+          "odds": 116
+        },
+        "now": {
+          "line": 1.5,
+          "odds": 113
+        },
+        "moved": "toward",
+        "label": "The market (4 books) opened +1.5 (+116), now +1.5 (+113)"
+      },
+      "sgo": {
+        "at": "2027-01-01T20:30:43.713Z",
+        "n": 4,
+        "best": {
+          "book": "FanDuel",
+          "odds": 116
+        },
+        "fair": 0.4497,
+        "vendorFair": 0.4695,
+        "open": {
+          "line": 1.5,
+          "odds": 116
+        },
+        "now": {
+          "line": 1.5,
+          "odds": 113
+        }
+      },
+      "sgoHistory": [
+        {
+          "at": "2027-01-01T20:30:43.713Z",
+          "fair": 0.4497,
+          "vendorFair": 0.4695,
+          "line": 1.5,
+          "odds": 113,
+          "best": 116,
+          "n": 4
+        }
+      ],
+      "status": "pending",
+      "started": false,
+      "result": null,
+      "units": null,
+      "score": null,
+      "loggedAt": "2027-01-01T20:30:43.713Z",
+      "valueTo": 116,
+      "bar": 0.0604,
+      "past": 0.002,
+      "barParts": {
+        "error": 0.0604,
+        "units": 0.38,
+        "unit": "goals",
+        "gp": 40,
         "floor": 0.03
       },
       "now": null,
@@ -3772,11 +4089,14 @@ window.PICKS_DATA = {
           "n": 7
         }
       ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
+      "status": "graded",
+      "started": true,
+      "result": "Loss",
+      "units": -1,
+      "score": {
+        "home": 2,
+        "away": 5
+      },
       "loggedAt": "2026-12-31T20:30:48.205Z",
       "valueTo": 173,
       "bar": 0.0623,
@@ -3797,267 +4117,6 @@ window.PICKS_DATA = {
         "bar": 0.0606
       },
       "standing": "below",
-      "availability": null
-    },
-    {
-      "id": "904524d964-spreads-Nashville-Predators",
-      "sport": "NHL",
-      "league": "NHL",
-      "sportKey": "icehockey_nhl",
-      "event": "Nashville Predators @ Carolina Hurricanes",
-      "home": "Carolina Hurricanes",
-      "away": "Nashville Predators",
-      "marketKey": "spreads",
-      "outcome": {
-        "name": "Nashville Predators",
-        "point": 1.5
-      },
-      "commence": "2027-01-03T00:10:00Z",
-      "start": "Tomorrow 7:10 PM ET",
-      "market": "Puck line",
-      "pick": "Nashville Predators +1.5",
-      "odds": 116,
-      "book": "FanDuel",
-      "prices": {
-        "DraftKings": 114,
-        "theScore Bet": 110,
-        "BetRivers": -103,
-        "FanDuel": 116,
-        "ESPN BET": 110,
-        "Caesars": 113
-      },
-      "pricesAt": "2027-01-01T20:30:43.713Z",
-      "books": 4,
-      "anchor": null,
-      "modelProb": 0.5254,
-      "ev": 0.1349,
-      "confidence": "Lean",
-      "basis": "game",
-      "model": {
-        "margin": 1.2,
-        "total": 6.3,
-        "sd": 2.4,
-        "sdTotal": 2.3,
-        "gp": 40,
-        "gpHome": 40,
-        "gpAway": 40,
-        "thin": false,
-        "parts": {
-          "ratingHome": 1.1,
-          "ratingAway": 0.1,
-          "lastHome": 0.7,
-          "lastAway": -0.3,
-          "homeEdge": 0.24,
-          "rest": 0,
-          "injuriesHome": 0,
-          "injuriesAway": 0,
-          "scoringOut": 0,
-          "pace": 6.3
-        },
-        "reasons": {
-          "for": [
-            "Nashville Predators are rested (4 days)"
-          ],
-          "against": [
-            "Carolina Hurricanes rate +1.1 a game over 40 (31-9), Nashville Predators +0.1 over 40 (21-19); last season +0.7 and -0.3 a game",
-            "Home edge +0.2 for Carolina Hurricanes",
-            "Projected margin -1.2 for Nashville Predators against +1.5"
-          ]
-        }
-      },
-      "marketFair": 0.4567,
-      "marketEdge": -0.0062,
-      "rationale": "Our probability at +1.5 is 52.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +1.2 for the home side). FanDuel offers +116, which implies only 46.3%. Its bar is 6.0 points: the model's own margin of error on this side, with 40 games behind the thinner team (±0.38 goals on the margin). It clears it by 0.2. Not graded against other books' prices; for reference the market makes it 45.7%.",
-      "factors": [
-        "Best price +116 at FanDuel",
-        "Probability 52.5% from game data, not other books",
-        "Edge 6.2 points over the price, 0.2 past its bar of 6.0",
-        "Market reference 45.7%"
-      ],
-      "breakdown": {
-        "tier": "Lean",
-        "tierWhy": "Our probability for this side is 52.5%, from the game data: results and margins this season, recent form, rest, the injury report and home edge. The price at FanDuel implies 46.3%, so the edge is 6.2 points. Its bar is 6.0 points: the model's own margin of error on this side, with 40 games behind the thinner team (±0.38 goals on the margin); it falls as the season fills in and never drops under 3.0 points. It clears it by 0.2 points; Medium needs 2.0 points past the bar, High 5.0 points. Nothing here is graded against other books' prices; the market lines below are shown only for reference.",
-        "price": "Our probability at +1.5 is 52.5%, from the game data: this season's results and margins, recent form, rest, the injury report and home edge (projected margin +1.2 for the home side). FanDuel offers +116, which implies only 46.3%. Its bar is 6.0 points: the model's own margin of error on this side, with 40 games behind the thinner team (±0.38 goals on the margin). It clears it by 0.2. Not graded against other books' prices; for reference the market makes it 45.7%.",
-        "support": [
-          "Nashville Predators are rested (4 days)."
-        ],
-        "risks": [
-          "Carolina Hurricanes rate +1.1 a game over 40 (31-9), Nashville Predators +0.1 over 40 (21-19); last season +0.7 and -0.3 a game.",
-          "Home edge +0.2 for Carolina Hurricanes.",
-          "Projected margin -1.2 for Nashville Predators against +1.5."
-        ],
-        "notes": [
-          "Where the market sits: the de-vigged consensus of 4 books makes this side 45.7% (-0.6 points against the best price). For reference only.",
-          "Market: The market (4 books) opened +1.5 (+116), now +1.5 (+113), the consensus moving toward this side since the open.",
-          "Indoor venue; weather is not a factor.",
-          "Probable pitchers: Hurricanes Pyotr Kochetkov · Predators Justus Annunen.",
-          "Records: Nashville Predators 21-10-9 · Carolina Hurricanes 31-6-3 · Lenovo Center, Raleigh."
-        ],
-        "verdict": "More working against this one than for it; size down."
-      },
-      "context": {
-        "espnEventId": "401893051",
-        "venue": "Lenovo Center, Raleigh",
-        "indoor": true,
-        "records": {
-          "Carolina Hurricanes": {
-            "overall": "31-6-3",
-            "home": "15-2-2",
-            "away": "16-4-1"
-          },
-          "Nashville Predators": {
-            "overall": "21-10-9",
-            "home": "9-6-4",
-            "away": "12-4-5"
-          }
-        },
-        "probables": {
-          "Carolina Hurricanes": "Pyotr Kochetkov",
-          "Nashville Predators": "Justus Annunen"
-        },
-        "injuries": {
-          "Carolina Hurricanes": [],
-          "Nashville Predators": []
-        },
-        "rest": {
-          "Carolina Hurricanes": {
-            "restDays": 2,
-            "b2b": false,
-            "lastGame": "2026-12-31",
-            "gamesLast7": 3
-          },
-          "Nashville Predators": {
-            "restDays": 4,
-            "b2b": false,
-            "lastGame": "2026-12-30",
-            "gamesLast7": 2
-          }
-        },
-        "weather": null,
-        "broadcast": "ESPN+",
-        "odds": {
-          "provider": "DraftKings",
-          "now": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": -135,
-              "away": 114
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -112,
-              "under": -108
-            },
-            "ml": {
-              "home": -305,
-              "away": 245
-            },
-            "draw": null
-          },
-          "open": {
-            "spread": -1.5,
-            "spreadOdds": {
-              "home": -135,
-              "away": 114
-            },
-            "total": 6.5,
-            "totalOdds": {
-              "over": -118,
-              "under": -102
-            },
-            "ml": {
-              "home": -325,
-              "away": 260
-            },
-            "draw": null
-          }
-        }
-      },
-      "movement": null,
-      "dk": {
-        "book": "DraftKings",
-        "open": {
-          "line": 1.5,
-          "odds": 114,
-          "fair": 0.448558885283451
-        },
-        "now": {
-          "line": 1.5,
-          "odds": 114,
-          "fair": 0.448558885283451
-        },
-        "moved": null,
-        "label": "DraftKings opened +1.5 (+114), now +1.5 (+114)"
-      },
-      "dkHistory": [
-        {
-          "at": "2027-01-01T20:30:43.713Z",
-          "line": 1.5,
-          "odds": 114,
-          "fair": 0.4486
-        }
-      ],
-      "mkt": {
-        "book": "Market consensus",
-        "n": 4,
-        "open": {
-          "line": 1.5,
-          "odds": 116
-        },
-        "now": {
-          "line": 1.5,
-          "odds": 113
-        },
-        "moved": "toward",
-        "label": "The market (4 books) opened +1.5 (+116), now +1.5 (+113)"
-      },
-      "sgo": {
-        "at": "2027-01-01T20:30:43.713Z",
-        "n": 4,
-        "best": {
-          "book": "FanDuel",
-          "odds": 116
-        },
-        "fair": 0.4497,
-        "vendorFair": 0.4695,
-        "open": {
-          "line": 1.5,
-          "odds": 116
-        },
-        "now": {
-          "line": 1.5,
-          "odds": 113
-        }
-      },
-      "sgoHistory": [
-        {
-          "at": "2027-01-01T20:30:43.713Z",
-          "fair": 0.4497,
-          "vendorFair": 0.4695,
-          "line": 1.5,
-          "odds": 113,
-          "best": 116,
-          "n": 4
-        }
-      ],
-      "status": "pending",
-      "started": false,
-      "result": null,
-      "units": null,
-      "score": null,
-      "loggedAt": "2027-01-01T20:30:43.713Z",
-      "valueTo": 116,
-      "bar": 0.0604,
-      "past": 0.002,
-      "barParts": {
-        "error": 0.0604,
-        "units": 0.38,
-        "unit": "goals",
-        "gp": 40,
-        "floor": 0.03
-      },
-      "now": null,
-      "standing": null,
       "availability": null
     }
   ]

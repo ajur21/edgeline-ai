@@ -13,40 +13,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:4e26855561-totals-Over@edgeline
-DTSTAMP:20261203T140729Z
-DTSTART:20261203T000000Z
-DTEND:20261203T030000Z
-SUMMARY:Over 2.75 goals -110 at Bovada · Won +0.91u
-DESCRIPTION:Soccer · New England Revolution vs. Philadelphia Union · Wed 
- Dec 2\, 7:00 PM ET\nTotal: Over 2.75 goals at -110 (Bovada). Won +0.91u.\n
- Final: 1-2\nThe line moved away the lean before close.\nRecord and every g
- raded lean: https://ajur21.github.io/edgeline-ai/performance.html
-LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:Soccer
-LAST-MODIFIED:20261203T140729Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:81a0c36038-totals-Over@edgeline
-DTSTAMP:20261203T140729Z
-DTSTART:20261203T004000Z
-DTEND:20261203T034000Z
-SUMMARY:Over 6 +109 at BetOnline.ag · Lost -1.00u
-DESCRIPTION:NHL · Tampa Bay Lightning @ Montréal Canadiens · Wed Dec 2\,
-  7:40 PM ET\nTotal: Over 6 at +109 (BetOnline.ag). Lost -1.00u.\nFinal: 2-
- 1\nThe line moved away the lean before close.\nRecord and every graded lea
- n: https://ajur21.github.io/edgeline-ai/performance.html
-LOCATION:Bell Centre\, Montreal
-URL:https://ajur21.github.io/edgeline-ai/performance.html
-CATEGORIES:NHL
-LAST-MODIFIED:20261203T140729Z
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a6702828a0-totals-Over@edgeline
 DTSTAMP:20261203T140729Z
 DTSTART:20261203T030000Z
@@ -2573,51 +2539,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea45dd769f-h2h-Pittsburgh-Penguins@edgeline
-DTSTAMP:20270101T213843Z
+DTSTAMP:20270102T023133Z
 DTSTART:20270101T231000Z
 DTEND:20270102T021000Z
-SUMMARY:Pittsburgh Penguins ML +180 at FanDuel · Low
+SUMMARY:Pittsburgh Penguins ML +180 at FanDuel · Lost -1.00u
 DESCRIPTION:NHL · Minnesota Wild @ Pittsburgh Penguins · Fri Jan 1\, 6:10
-  PM ET\nMoneyline: Pittsburgh Penguins ML at +180 (FanDuel). Our probabili
- ty 43.0% from game data\, the price implies 35.7%\, edge +7.3 pts\, EV +20
- .4% per unit. Confidence: Lean.\nOur probability is 43.0%\, from the game 
- data: this season's results and margins\, recent form\, rest\, the injury 
- report and home edge (projected margin -0.4 for the home side). FanDuel of
- fers +180\, which implies only 35.7%. Its bar is 6.2 points: the model's o
- wn margin of error on this side\, with 39 games behind the thinner team (
- ±0.38 goals on the margin). It clears it by 1.0. Not graded against other
-  books' prices\; for reference the market makes it 36.0%.\nWhat supports i
- t:\n- Minnesota Wild trending: last five -1.2 vs +0.7 on the season.\n- Ho
- me edge +0.2 for Pittsburgh Penguins.\n- Pittsburgh Penguins are rested (3
-  days).\n- Minnesota Wild without Zach Bogosian (D)\, Yakov Trenin (C) (+0
- .2).\n- A better price is available now: +200 at Bovada.\nWhat could go wr
- ong:\n- Pittsburgh Penguins rate -0.3 a game over 39 (15-24)\, Minnesota W
- ild +0.3 over 41 (25-16)\; last season +0.3 and +0.4 a game.\n- Pittsburgh
-  Penguins trending: last five -2 vs -0.5 on the season.\n- Minnesota Wild 
- are rested (4 days).\n- Pittsburgh Penguins without Rickard Rakell (RW)\, 
- Blake Lizotte (C)\, Egor Chinakhov (RW) (-0.3).\n- Projected margin -0.4 f
- or Pittsburgh Penguins.\n- At current prices our edge is 4.0 points\, unde
- r its bar of 6.1 points\; the pick stays posted and is graded at the price
-  it was posted at.\nVerdict: More working against this one than for it\; s
- ize down.\nPrices: Bovada +200\, FanDuel +198\, BetMGM +195\, ESPN BET +19
- 5\, DraftKings +190 and 5 more.\nFull breakdown: https://ajur21.github.io/
- edgeline-ai/picks.html#ea45dd769f-h2h-Pittsburgh-Penguins
+  PM ET\nMoneyline: Pittsburgh Penguins ML at +180 (FanDuel). Lost -1.00u.\
+ nFinal: 5-2\nClosing line value: -4.3 pts (closed +205\, DraftKings close 
+ (ESPN)).\nRecord and every graded lean: https://ajur21.github.io/edgeline-
+ ai/performance.html
 LOCATION:PPG Paints Arena\, Pittsburgh
-URL:https://ajur21.github.io/edgeline-ai/picks.html#ea45dd769f-h2h-Pittsbur
- gh-Penguins
+URL:https://ajur21.github.io/edgeline-ai/performance.html
 CATEGORIES:NHL
-LAST-MODIFIED:20270101T213843Z
+LAST-MODIFIED:20270102T023133Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Pittsburgh Penguins ML +180 at FanDuel · Low
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parlay-2027-01-01@edgeline
-DTSTAMP:20270101T213843Z
+DTSTAMP:20270102T023133Z
 DTSTART:20270102T013000Z
 DTEND:20270102T054000Z
 SUMMARY:Parlay lean of the day: 2 legs +156 at Caesars
@@ -2628,7 +2568,7 @@ DESCRIPTION:All legs priced at Caesars. Fair 50.9%\, implied 39.1%\, EV +30
  icks.html#parlays
 URL:https://ajur21.github.io/edgeline-ai/picks.html#parlays
 CATEGORIES:Parlay
-LAST-MODIFIED:20270101T213843Z
+LAST-MODIFIED:20270102T023133Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2639,7 +2579,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1ab2241c43-h2h-Boston-Celtics@edgeline
-DTSTAMP:20270101T213843Z
+DTSTAMP:20270102T023133Z
 DTSTART:20270102T024000Z
 DTEND:20270102T054000Z
 SUMMARY:Lean of the day: Boston Celtics ML -295 at BetOnline.ag · High
@@ -2663,15 +2603,15 @@ DESCRIPTION:NBA · Boston Celtics @ Utah Jazz · Fri Jan 1\, 9:40 PM ET\nMo
  able per the 3:30 PM ET official report (ESPN still lists him day-to-day).
  \n- Boston Celtics without Mitchell Robinson (C)\, Jayson Tatum (F) (+3.5)
  \, out per the 3:30 PM ET official report.\nVerdict: The game data lines u
- p behind this side at this price.\nPrices: BetOnline.ag -295\, BetMGM -300
- \, theScore Bet -300\, ESPN BET -300\, DraftKings -309 and 6 more.\nFull b
+ p behind this side at this price.\nPrices: BetOnline.ag -295\, theScore Be
+ t -300\, BetRivers -315\, Bovada -340\, PointsBet -345 and 6 more.\nFull b
  reakdown: https://ajur21.github.io/edgeline-ai/picks.html#1ab2241c43-h2h-B
  oston-Celtics
 LOCATION:Delta Center\, Salt Lake City
 URL:https://ajur21.github.io/edgeline-ai/picks.html#1ab2241c43-h2h-Boston-C
  eltics
 CATEGORIES:NBA
-LAST-MODIFIED:20270101T213843Z
+LAST-MODIFIED:20270102T023133Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
